@@ -1,3 +1,3 @@
-hero.jpg https://unsplash.com/photos/09o3XFZoVOg/download?force=true&w=1600
-u1.jpg https://unsplash.com/photos/Q5GssbrOLSw/download?force=true&w=1600
-u2.jpg https://unsplash.com/photos/19JW5upbJUc/download?force=true&w=1600
+hero.jpg https://pd.w.org/2024/05/593663b36dd1cae81.74119135.jpg
+u1.jpg https://pd.w.org/2025/06/501685d2ca89ef600.18774801-rotated.jpg
+u2.jpg https://pd.w.org/2025/01/392677d1ae3b3bb12.93142249.jpg
