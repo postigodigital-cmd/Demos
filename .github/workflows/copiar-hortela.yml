@@ -1,0 +1,44 @@
+name: Copiar site Hortela (HTML) + detalhe SEO
+on:
+  push:
+    paths: ['.github/workflows/copiar-hortela.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Copiar páginas
+        run: |
+          rm -rf _hortela; mkdir -p _hortela/site
+          cd _hortela/site
+          wget -q -r -l 3 -np -nH -E --reject-regex 'wordpress-antigo|wp-' \
+            -A 'html,htm,css,js,xml,txt,webmanifest,json' -R '*.jpg,*.jpeg,*.png,*.webp,*.avif,*.mp4,*.gif' \
+            https://horteladaribeira.pt/ https://horteladaribeira.pt/robots.txt https://horteladaribeira.pt/sitemap.xml || true
+          cd ..; find site -type f | sort > ficheiros.txt
+          find ../_hortela/site -type f \( -name '*.html' \) -exec grep -ohE '(src|href|srcset)="[^"]+\.(jpe?g|png|webp|avif)' {} \; | sort -u > imagens.txt || true
+      - name: SEO (Lighthouse)
+        run: |
+          npm i -g lighthouse@12 >/dev/null 2>&1
+          lighthouse https://horteladaribeira.pt/ --quiet --only-categories=seo,accessibility,best-practices --output=json --output-path=/tmp/lh.json \
+            --form-factor=mobile --chrome-flags="--headless=new --no-sandbox" || true
+          python3 - <<'P'
+          import json
+          r=json.load(open('/tmp/lh.json')); a=r['audits']; out=[]
+          for cat in r['categories'].values():
+              for ref in cat['auditRefs']:
+                  x=a[ref['id']]
+                  if x.get('score') is not None and x['score']<1:
+                      items=[{k:v for k,v in i.items() if isinstance(v,(str,int,float))} for i in (x.get('details') or {}).get('items',[])[:10]]
+                      out.append({'cat':cat['id'],'id':ref['id'],'titulo':x['title'],'score':x['score'],'itens':items, 'node':[str((i.get('node') or {}).get('snippet','')) for i in (x.get('details') or {}).get('items',[])[:10]]})
+          json.dump(out,open('_hortela/falhas.json','w'),ensure_ascii=False,indent=1)
+          P
+      - name: Guardar
+        run: |
+          git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
+          git add -A _hortela
+          git diff --cached --quiet || (git commit -m "Copia HTML Hortela + SEO" && git pull --rebase && git push)
