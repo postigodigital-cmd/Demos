@@ -1,0 +1,21 @@
+name: Testar pedido.php da Hortela
+on:
+  push:
+    paths: ['.github/workflows/teste-pedido.yml']
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p _testes/resultados
+          { echo "== GET"; curl -s -i --max-time 30 https://horteladaribeira.pt/pedido.php | head -20
+            echo; echo "== POST"; curl -s -i --max-time 30 -H 'Accept: application/json' \
+              --data-urlencode 'nome=Teste Postigo' --data-urlencode 'email=postigodigital@gmail.com' \
+              --data-urlencode 'chegada=2026-12-10' --data-urlencode 'saida=2026-12-12' --data-urlencode 'pessoas=2' \
+              --data-urlencode 'lingua=pt' --data-urlencode 'mensagem=Teste automatico do formulario' \
+              https://horteladaribeira.pt/pedido.php | head -40; } > _testes/resultados/hortela-pedido.txt 2>&1
+          git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
+          git add _testes/resultados/hortela-pedido.txt; git commit -m "Teste pedido Hortela" && git pull --rebase && git push
