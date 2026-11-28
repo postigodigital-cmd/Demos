@@ -41,6 +41,14 @@ else:
     out["ano_rodape"] = max(anos) if anos else None
     m = re.search(r"<title[^>]*>(.*?)</title>", txt, re.I | re.S); out["titulo"] = html.unescape(m.group(1).strip())[:120] if m else None
     m = re.search(r'<meta[^>]+name=["\']generator["\'][^>]+content=["\']([^"\']+)', txt, re.I); out["feito_com"] = m.group(1)[:60] if m else None
+    imgs = re.findall(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', txt, re.I)
+    imgs += re.findall(r'<img[^>]+(?:data-src|src)=["\']([^"\']+\.(?:jpe?g|webp|png))(?:\?[^"\']*)?["\']', tudo, re.I)
+    vis, lista = set(), []
+    for i in imgs:
+        u = urllib.parse.urljoin(base, html.unescape(i))
+        if u in vis or re.search(r"logo|icon|favicon|sprite|avatar|flag|badge|payment|thumb-?\d{2}x", u, re.I): continue
+        vis.add(u); lista.append(u)
+    out["imagens"] = lista[:12]
     out["viewport_telemovel"] = bool(re.search(r'name=["\']viewport', txt, re.I))
 os.makedirs("_testes/resultados", exist_ok=True)
 json.dump(out, open(f"_testes/resultados/{slug}-pagina.json", "w"), ensure_ascii=False, indent=1)
