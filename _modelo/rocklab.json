@@ -1,0 +1,39 @@
+{
+ "nome": "RockLab",
+ "local": "Braga",
+ "cor": "#17171C",
+ "acento": "#E0452F",
+ "hero": "img/hero.jpg",
+ "kicker": "Escola de música · Braga",
+ "titulo": "Aprender a tocar, a sério e com gosto.",
+ "sub": "Aulas de guitarra, baixo, bateria e mais, para miúdos e graúdos, do primeiro acorde ao primeiro concerto.",
+ "k_serv": "Aulas",
+ "t_serv": "Escolha o instrumento. Nós tratamos do resto.",
+ "servicos": [
+  {
+   "nome": "Guitarra e baixo",
+   "desc": "Aulas individuais ou em grupo, todos os níveis",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bateria e banda",
+   "desc": "Ritmo, ensaios e tocar com outros músicos",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Dois irmãos, uma escola feita de música.",
+ "destaques": [
+  "🎸 Todos os níveis",
+  "🥁 Aulas de grupo",
+  "🎤 Ensaios de banda",
+  "🧒 Miúdos e adultos"
+ ],
+ "horario": [
+  "Seg a Sex · 15:00–21:00",
+  "Sáb · 10:00–13:00"
+ ],
+ "morada": "Braga",
+ "linguas": "PT · EN",
+ "cta1": "Ver as aulas",
+ "fotos_ilustrativas": true
+}

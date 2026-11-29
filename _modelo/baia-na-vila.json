@@ -1,0 +1,39 @@
+{
+ "nome": "Baía na Vila",
+ "local": "Vila Nogueira de Azeitão",
+ "cor": "#1F4E5F",
+ "acento": "#C2662D",
+ "hero": "img/hero.jpg",
+ "kicker": "Casa de petiscos · Azeitão",
+ "titulo": "Petiscos para partilhar, nos antigos lavadouros da Vila.",
+ "sub": "Uma mesa comprida, um copo de vinho da região e petiscos que chegam à mesa aos poucos.",
+ "k_serv": "Na mesa",
+ "t_serv": "Petiscar é para partilhar.",
+ "servicos": [
+  {
+   "nome": "Petiscos da casa",
+   "desc": "Para ir pedindo e dividir pela mesa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Vinhos de Azeitão",
+   "desc": "Copo ou garrafa, a acompanhar os petiscos",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Um sítio novo com história.",
+ "destaques": [
+  "🧺 Antigos lavadouros",
+  "🍷 Vinhos da região",
+  "👥 Mesas para grupos",
+  "📍 No centro da Vila"
+ ],
+ "horario": [
+  "Ter a Dom · 12:00–23:00",
+  "Seg · Fechado"
+ ],
+ "morada": "Vila Nogueira de Azeitão, Setúbal",
+ "linguas": "PT · EN",
+ "cta1": "Ver os petiscos",
+ "fotos_ilustrativas": true
+}

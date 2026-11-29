@@ -1,0 +1,39 @@
+{
+ "nome": "V-gan Café",
+ "local": "Faro",
+ "cor": "#2E4A35",
+ "acento": "#D08A3C",
+ "hero": "img/hero.jpg",
+ "kicker": "Café vegan · Faro",
+ "titulo": "Café, bolos e pequenos-almoços 100 % vegan.",
+ "sub": "Um café de bairro em Faro, onde tudo o que está no balcão é feito sem produtos de origem animal.",
+ "k_serv": "No balcão",
+ "t_serv": "Para quem é vegan e para quem só gosta de comer bem.",
+ "servicos": [
+  {
+   "nome": "Bolos e doces",
+   "desc": "Feitos aqui, todos os dias",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Café e pequeno-almoço",
+   "desc": "Bebidas com bebidas vegetais à escolha",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Novo em Faro, feito em família.",
+ "destaques": [
+  "🌱 100 % vegan",
+  "🍰 Bolos caseiros",
+  "☕ Café de especialidade",
+  "🥡 Para levar"
+ ],
+ "horario": [
+  "Seg a Sáb · 8:30–19:00",
+  "Dom · Fechado"
+ ],
+ "morada": "Faro",
+ "linguas": "PT · EN",
+ "cta1": "Ver o balcão",
+ "fotos_ilustrativas": true
+}

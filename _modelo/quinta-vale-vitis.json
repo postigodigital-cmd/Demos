@@ -1,0 +1,35 @@
+{
+ "nome": "Quinta Vale Vitis",
+ "local": "São Vicente · Ilha da Madeira",
+ "cor": "#2F4A3A",
+ "acento": "#8E3B46",
+ "hero": "img/hero.jpg",
+ "kicker": "São Vicente · Ilha da Madeira",
+ "titulo": "Uma quinta entre vinhas, no norte da Madeira.",
+ "sub": "Quartos com nomes de castas, piscina com vista para o vale e pequeno-almoço com produtos da ilha.",
+ "k_unid": "Os quartos",
+ "t_unid": "Cada quarto tem o nome de uma casta.",
+ "unidades": [
+  {
+   "nome": "Quarto Malvasia",
+   "desc": "Vista para o vale · casa de banho privada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "Servido todas as manhãs, com produtos da Madeira",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "preco": "Ver datas",
+ "t_dest": "O norte da Madeira, ao natural.",
+ "destaques": [
+  "🍇 Entre vinhas",
+  "🏊 Piscina",
+  "🍳 Pequeno-almoço",
+  "🍸 Bar O Amigo",
+  "🌿 São Vicente",
+  "🗺️ Levadas por perto"
+ ],
+ "extra": "<section style=\"padding-top:0\"><div class=\"k\" style=\"color:var(--a)\">Os quartos</div><h2>Malvasia, Boal, Verdelho, Cardinal.</h2><div class=\"min\"><div style=\"background:#2F4A3A\">Quarto<br>Malvasia</div><div style=\"background:#8E3B46\">Quarto<br>Boal</div><div style=\"background:#6B7A3A\">Quarto<br>Verdelho</div><div style=\"background:#7A4E2D\">Quarto<br>Cardinal</div></div></section>"
+}

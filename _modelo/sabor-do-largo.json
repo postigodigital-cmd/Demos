@@ -1,0 +1,39 @@
+{
+ "nome": "Sabor do Largo",
+ "local": "Damaia, Amadora",
+ "cor": "#5A3E2B",
+ "acento": "#C0712F",
+ "hero": "img/hero.jpg",
+ "kicker": "Padaria · Damaia",
+ "titulo": "Pão quente e pastelaria fresca, todas as manhãs.",
+ "sub": "A padaria do bairro: pão, bolos e salgados acabados de fazer, e encomendas para festas.",
+ "k_serv": "Do forno",
+ "t_serv": "Fornadas ao longo do dia.",
+ "servicos": [
+  {
+   "nome": "Pastelaria",
+   "desc": "Croissants, bolos e doces do dia",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Café e lanches",
+   "desc": "Ao balcão ou para levar",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Feito no bairro, para o bairro.",
+ "destaques": [
+  "🥖 Pão do dia",
+  "🥐 Pastelaria fresca",
+  "🎂 Encomendas",
+  "☕ Café ao balcão"
+ ],
+ "horario": [
+  "Seg a Sáb · 7:00–20:00",
+  "Dom · 7:30–13:00"
+ ],
+ "morada": "Damaia, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Ver o que há hoje",
+ "fotos_ilustrativas": true
+}

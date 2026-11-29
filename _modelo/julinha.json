@@ -1,0 +1,39 @@
+{
+ "nome": "Julinha",
+ "local": "Ponte da Barca",
+ "cor": "#3B2F2A",
+ "acento": "#B5532E",
+ "hero": "img/hero.jpg",
+ "kicker": "Restaurante · Ponte da Barca",
+ "titulo": "Cozinha de casa, à beira do Lima.",
+ "sub": "Pratos do Minho feitos com tempo, para almoços demorados e jantares em família.",
+ "k_serv": "A cozinha",
+ "t_serv": "O que sai da cozinha da Julinha.",
+ "servicos": [
+  {
+   "nome": "Pratos do dia",
+   "desc": "Cozinha minhota, com produtos da época",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A sala",
+   "desc": "Para almoços de família e grupos",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Acabado de abrir, com sabor de sempre.",
+ "destaques": [
+  "🍲 Cozinha minhota",
+  "👨‍👩‍👧 Família e grupos",
+  "📅 Reservas por WhatsApp",
+  "📍 Ponte da Barca"
+ ],
+ "horario": [
+  "Ter a Dom · 12:00–15:00 · 19:00–22:30",
+  "Seg · Fechado"
+ ],
+ "morada": "Ponte da Barca",
+ "linguas": "PT · EN",
+ "cta1": "Ver a cozinha",
+ "fotos_ilustrativas": true
+}
