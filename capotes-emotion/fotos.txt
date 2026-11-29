@@ -1,4 +1,0 @@
-hero.jpg https://www.capotes.pt/assets/images/capotes/mourisco/2.jpg
-u1.jpg https://www.capotes.pt/assets/images/capotes/cobalto/9.jpeg
-u2.jpg https://www.capotes.pt/assets/images/capotes/cereja/21.jpeg
-u3.jpg https://www.capotes.pt/assets/images/capotes/dalia/1.jpeg
