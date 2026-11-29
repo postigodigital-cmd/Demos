@@ -1,0 +1,10 @@
+revelacao-salao hair salon
+revelacao-cabelo hairdresser
+julinha-prato portuguese food
+julinha-restaurante restaurant interior
+rocklab-guitarra electric guitar
+rocklab-bateria drums
+baia-petiscos tapas
+baia-vinho wine glass
+vgan-cafe coffee
+vgan-bolo vegan cake

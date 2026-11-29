@@ -1,0 +1,17 @@
+name: Procurar fotos livres (CC0) para demos sem fotos próprias
+on:
+  push:
+    paths: ['_testes/livres.txt', '.github/workflows/fotos-livres.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  procurar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 _testes/livres.py
+      - run: |
+          git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
+          git add -A _testes/livres
+          git diff --cached --quiet || (git commit -m "Fotos livres para escolha" && git pull --rebase && git push)
