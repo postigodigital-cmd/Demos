@@ -11,3 +11,6 @@ vgan-bolo vegan cake
 revelacao-tesoura scissors
 revelacao-barber barber
 revelacao-beauty beauty
+sabor-pao bread
+sabor-croissant croissant
+sabor-padaria bakery
