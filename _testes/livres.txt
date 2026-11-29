@@ -8,3 +8,6 @@ baia-petiscos tapas
 baia-vinho wine glass
 vgan-cafe coffee
 vgan-bolo vegan cake
+revelacao-tesoura scissors
+revelacao-barber barber
+revelacao-beauty beauty
