@@ -4,6 +4,7 @@ import sys, io
 from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
 slug, out = sys.argv[1], sys.argv[2]
+SUB = sys.argv[3] if len(sys.argv) > 3 else "um esboço do novo site, feito com as vossas fotografias"
 W, H, SB, K = 390, 844, 44, 2
 CREME = (246, 240, 230)
 with sync_playwright() as p:
@@ -30,7 +31,7 @@ def centro(t, f, y, cor):
     while d.textlength(t, font=f) > CW - 120: f = ImageFont.truetype(f.path, f.size - 2)
     d.text(((CW - d.textlength(t, font=f)) / 2, y), t, font=f, fill=cor)
 centro(nome, fnt("DejaVuSerif.ttf", 56), 70, (35, 35, 35))
-centro("um esboço do novo site, feito com as vossas fotografias", fnt("DejaVuSans.ttf", 30), 145, (110, 105, 95))
+centro(SUB, fnt("DejaVuSans.ttf", 30), 145, (110, 105, 95))
 # telemóvel: largura 600, cortado em baixo
 sw = 600; sh = int(sw * H / W); borda, raio = 20, 70
 ecra = tela.resize((sw, sh), Image.LANCZOS)
