@@ -1,0 +1,44 @@
+{
+ "site": "https://www.capotes.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.capotes.pt",
+ "emails": [
+  "geral@capotes.pt"
+ ],
+ "telefones": [
+  "+351 967 099 330"
+ ],
+ "instagram": [
+  "https://www.instagram.com/capotesemotion",
+  "https://www.instagram.com/capotesemotion/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CapotesEmotion",
+  "https://www.facebook.com/CapotesEmotion/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Capote's Emotion | A Emoção de Inovar",
+ "feito_com": null,
+ "imagens": [
+  "https:///assets/images/capotes/mourisco/2.jpg",
+  "https:///assets/images/capotes/menu.JPG",
+  "https:///assets/images/capotes/menu_mobile.JPG",
+  "https:///assets/images/capotes/surrobeco/12.jpeg",
+  "https:///assets/images/capotes/porcelana/2.jpeg",
+  "https:///assets/images/capotes/mourisco/17.jpeg",
+  "https:///assets/images/capotes/cobalto/9.jpeg",
+  "https:///assets/images/capotes/cobre/1.jpeg",
+  "https:///assets/images/capotes/dalia/1.jpeg",
+  "https:///assets/images/capotes/cereja/21.jpeg",
+  "https:///assets/images/capotes/lirio/2.jpeg",
+  "https:///assets/images/capotes/lgrecla.png"
+ ],
+ "viewport_telemovel": true
+}

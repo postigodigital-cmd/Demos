@@ -1,0 +1,36 @@
+{
+ "site": "https://www.restaurante-solar.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://restaurante-solar.com/",
+ "emails": [
+  "geral@restaurante-solar.com"
+ ],
+ "telefones": [
+  "+351966723818",
+  "202829124",
+  "232 761 382",
+  "966 723 818"
+ ],
+ "instagram": [
+  "https://www.instagram.com/restaurante.osolar/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/restauranteosolar"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://restaurante-solar.com/wp-content/plugins/wp-whatsapp/assets/dist/css/style.css?ver=7.0.9"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Restaurante O Solar - radição, Qualidade e Inovação em Oliveira de Frades",
+ "feito_com": "WordPress 7.0.9",
+ "imagens": [
+  "https://restaurante-solar.com/wp-content/uploads/2025/09/Sobre-nos-e1758553412737.jpg"
+ ],
+ "viewport_telemovel": true
+}

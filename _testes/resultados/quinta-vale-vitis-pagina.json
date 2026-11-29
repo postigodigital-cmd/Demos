@@ -1,0 +1,50 @@
+{
+ "site": "https://www.quintavalevitis.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintavalevitis.com/",
+ "emails": [
+  "info@quintavalevitis.com"
+ ],
+ "telefones": [
+  "255505842",
+  "271706424",
+  "280241079",
+  "281482996",
+  "288819613",
+  "288913120"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintavalevitis"
+ ],
+ "facebook": [
+  "https://www.facebook.com/valevitis"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta Vale Vitis - Quinta Vale Vitis São Vicente Madeira Island Ilha da Madeira",
+ "feito_com": "WordPress 7.1.4",
+ "imagens": [
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/img.youtube.com/vi/4aVavuIT5Ns/sddefault.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/05/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-15.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/07/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Piscina-Pool-4.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/07/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Malvasia-Quarto-Room-3.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/05/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Boal-Quarto-Room-destaque.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/07/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Cardinal-Quarto-Room-destaque.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/07/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Verdelho-Quarto-Room-destaque.jpg",
+  "https://quintavalevitis.com/wp-content/plugins/widget-google-reviews/assets/img/guest.png",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/01/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Breakfast-Pequeno-Almoco-destaque1-1.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/01/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Bar-O-Amigo-Destaque.jpg",
+  "https://cdn-kdmgp.nitrocdn.com/vcDMiuWAjCTaozCHvBfnNxVqMGJknuYD/assets/images/optimized/rev-217e6c5/quintavalevitis.com/wp-content/uploads/2023/01/Vale-Vitis-Madeira-Island-Sao-Vicente-Hotel-Piscina-Pool-Destaque.jpg"
+ ],
+ "viewport_telemovel": true
+}

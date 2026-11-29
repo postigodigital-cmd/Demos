@@ -1,0 +1,16 @@
+{
+ "site": "https://www.restaurante-solar.com",
+ "data": "2026-11-29T10:32:16.278Z",
+ "modo": "telemóvel",
+ "velocidade": 67,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.5 s",
+ "maior_conteudo": "16.0 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

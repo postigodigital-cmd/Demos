@@ -1,0 +1,16 @@
+{
+ "site": "https://www.capotes.pt",
+ "data": "2026-11-29T10:32:33.678Z",
+ "modo": "telemóvel",
+ "velocidade": 38,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 83,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "15.4 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0.537",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
