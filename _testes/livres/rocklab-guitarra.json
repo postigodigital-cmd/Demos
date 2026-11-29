@@ -1,0 +1,29 @@
+{
+ "termo": "electric guitar",
+ "fotos": [
+  {
+   "i": 0,
+   "url": "https://pd.w.org/2025/09/31268c59ac0ad0ba9.11127705.jpeg",
+   "w": 5712,
+   "h": 4284
+  },
+  {
+   "i": 1,
+   "url": "https://pd.w.org/2025/09/31268c59ac0ad0ba9.11127705-rotated.jpeg",
+   "w": 4284,
+   "h": 5712
+  },
+  {
+   "i": 2,
+   "url": "https://pd.w.org/2025/01/375678e0ba411a6d6.32013871.jpg",
+   "w": 6000,
+   "h": 4000
+  },
+  {
+   "i": 3,
+   "url": "https://pd.w.org/2023/08/44364ee0729b8c1b5.96673239.jpg",
+   "w": 2000,
+   "h": 3001
+  }
+ ]
+}
