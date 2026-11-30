@@ -1,0 +1,38 @@
+{
+ "nome": "Bordal",
+ "local": "Funchal",
+ "cor": "#1F3554",
+ "acento": "#C9A45C",
+ "hero": "img/u1.jpg",
+ "kicker": "Bordados da Madeira · desde 1962",
+ "titulo": "Bordado Madeira, feito à mão desde 1962.",
+ "sub": "Cerca de 400 bordadeiras e mais de sessenta anos de trabalho, numa loja com história no Funchal.",
+ "k_serv": "O nosso trabalho",
+ "t_serv": "Peças bordadas à mão, uma a uma.",
+ "servicos": [
+  {
+   "nome": "As bordadeiras",
+   "desc": "Um saber que passa de geração em geração",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A família Bordal",
+   "desc": "Desde 1962 no centro do Funchal",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Uma loja com história, aberta ao mundo.",
+ "destaques": [
+  "🧵 Bordado à mão",
+  "🏛️ Loja com história",
+  "🌍 Envios internacionais",
+  "🗣️ PT · EN · DE · FR"
+ ],
+ "horario": [
+  "Seg a Sex · 9:00–19:00",
+  "Sáb · 9:00–13:00"
+ ],
+ "morada": "Funchal, Madeira",
+ "linguas": "PT · EN · DE · FR",
+ "cta1": "Ver as peças"
+}

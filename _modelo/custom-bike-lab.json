@@ -1,0 +1,39 @@
+{
+ "nome": "Custom Bike Lab",
+ "local": "Brejos de Azeitão",
+ "cor": "#1E2328",
+ "acento": "#E2702E",
+ "hero": "img/hero.jpg",
+ "kicker": "Bicicletas à medida · Azeitão",
+ "titulo": "Bicicletas feitas à sua medida, e afinadas por quem as conhece.",
+ "sub": "Montagem por medida, reparação e afinação, para estrada, gravel e montanha.",
+ "k_serv": "Na oficina",
+ "t_serv": "Da escolha das peças à primeira volta.",
+ "servicos": [
+  {
+   "nome": "Montagem à medida",
+   "desc": "Escolhemos consigo cada peça",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Oficina",
+   "desc": "Revisões, afinações e reparações",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Três amigos e uma paixão por bicicletas.",
+ "destaques": [
+  "🚲 À medida",
+  "🔧 Oficina",
+  "⛰️ Estrada e montanha",
+  "📅 Marcações por WhatsApp"
+ ],
+ "horario": [
+  "Seg a Sex · 10:00–19:00",
+  "Sáb · 10:00–13:00"
+ ],
+ "morada": "Brejos de Azeitão, Setúbal",
+ "linguas": "PT · EN",
+ "cta1": "Ver a oficina",
+ "fotos_ilustrativas": true
+}

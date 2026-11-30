@@ -1,0 +1,34 @@
+{
+ "nome": "Casa do Cabeço",
+ "local": "Tondela · Dão-Lafões",
+ "cor": "#3E4B2F",
+ "acento": "#B9783A",
+ "hero": "img/u4.jpg",
+ "kicker": "Turismo rural · Tondela",
+ "titulo": "Uma casa antiga entre árvores, perto da Serra do Caramulo.",
+ "sub": "Quartos com madeira e pedra, sala com lareira e cascatas a poucos passos.",
+ "k_unid": "A casa",
+ "t_unid": "Pedra, madeira e silêncio.",
+ "unidades": [
+  {
+   "nome": "Os quartos",
+   "desc": "Camas em madeira, luz natural",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A sala",
+   "desc": "Lareira, sofás e janelas para o jardim",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "preco": "Ver datas",
+ "t_dest": "O Dão, ao natural.",
+ "destaques": [
+  "🌳 Jardim",
+  "🔥 Lareira",
+  "💧 Cascatas perto",
+  "🍷 Rota do Dão",
+  "⛰️ Serra do Caramulo",
+  "🗣️ PT · EN · ES · FR"
+ ]
+}

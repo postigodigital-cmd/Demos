@@ -1,0 +1,39 @@
+{
+ "nome": "Marquise",
+ "local": "Bonfim, Porto",
+ "cor": "#3A2A2E",
+ "acento": "#C98B6B",
+ "hero": "img/hero.jpg",
+ "kicker": "Confeitaria e café · Bonfim",
+ "titulo": "Doces de vitrine e café com calma, no Bonfim.",
+ "sub": "Bolos, pastelaria fina e café de especialidade, para levar ou para ficar à mesa.",
+ "k_serv": "Na vitrine",
+ "t_serv": "Feito aqui, todos os dias.",
+ "servicos": [
+  {
+   "nome": "Pastelaria",
+   "desc": "Croissants, folhados e doces do dia",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Café e bolos à fatia",
+   "desc": "Para uma pausa a meio da tarde",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Uma confeitaria nova com receitas de sempre.",
+ "destaques": [
+  "🧁 Pastelaria fina",
+  "☕ Café de especialidade",
+  "🎂 Bolos por encomenda",
+  "📍 Bonfim, Porto"
+ ],
+ "horario": [
+  "Ter a Sáb · 8:30–19:30",
+  "Dom · 9:00–13:00"
+ ],
+ "morada": "Bonfim, Porto",
+ "linguas": "PT · EN",
+ "cta1": "Ver a vitrine",
+ "fotos_ilustrativas": true
+}

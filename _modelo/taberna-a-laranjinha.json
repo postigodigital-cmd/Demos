@@ -1,0 +1,39 @@
+{
+ "nome": "Taberna A Laranjinha",
+ "local": "Covilhã",
+ "cor": "#3B2A1E",
+ "acento": "#E08A2E",
+ "hero": "img/hero.jpg",
+ "kicker": "Taberna · centro histórico da Covilhã",
+ "titulo": "Petiscos e copos, na Rua 1.º de Dezembro.",
+ "sub": "Uma taberna no centro histórico, para petiscar ao fim do dia, depois da serra ou antes do jantar.",
+ "k_serv": "Na mesa",
+ "t_serv": "Petiscos da Serra, para partilhar.",
+ "servicos": [
+  {
+   "nome": "Petiscos",
+   "desc": "Queijos, enchidos e pratos para partilhar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Copos",
+   "desc": "Cerveja, vinho da região e licores",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "No coração da Covilhã.",
+ "destaques": [
+  "🧀 Queijo da Serra",
+  "🍷 Vinhos da Beira",
+  "👥 Grupos",
+  "📍 Centro histórico"
+ ],
+ "horario": [
+  "Ter a Sáb · 17:00–24:00",
+  "Dom e Seg · Fechado"
+ ],
+ "morada": "Rua 1.º de Dezembro, Covilhã",
+ "linguas": "PT · EN · ES",
+ "cta1": "Ver os petiscos",
+ "fotos_ilustrativas": true
+}

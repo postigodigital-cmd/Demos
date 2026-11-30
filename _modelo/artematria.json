@@ -1,0 +1,39 @@
+{
+ "nome": "Artemátria",
+ "local": "Faro",
+ "cor": "#2F4B5A",
+ "acento": "#C8693B",
+ "hero": "img/hero.jpg",
+ "kicker": "Artesanato algarvio · Faro",
+ "titulo": "Artesanato do Algarve, feito à mão.",
+ "sub": "Barro, cerâmica e peças de artesãos algarvios, numa loja acabada de abrir em Faro.",
+ "k_serv": "Na loja",
+ "t_serv": "Peças com história, para oferecer ou para casa.",
+ "servicos": [
+  {
+   "nome": "Barro e cerâmica",
+   "desc": "Peças de artesãos da região",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Para oferecer",
+   "desc": "Lembranças do Algarve feitas à mão",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Um espaço novo dedicado aos artesãos do Algarve.",
+ "destaques": [
+  "🏺 Feito à mão",
+  "🎁 Para oferecer",
+  "📦 Envios para todo o país",
+  "📍 Centro de Faro"
+ ],
+ "horario": [
+  "Seg a Sáb · 10:00–19:00",
+  "Dom · Fechado"
+ ],
+ "morada": "Faro",
+ "linguas": "PT · EN · FR",
+ "cta1": "Ver as peças",
+ "fotos_ilustrativas": true
+}

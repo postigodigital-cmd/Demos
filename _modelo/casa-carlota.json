@@ -1,0 +1,39 @@
+{
+ "nome": "Casa Carlota",
+ "local": "Barcarena, Oeiras",
+ "cor": "#40513B",
+ "acento": "#D6A24E",
+ "hero": "img/hero.jpg",
+ "kicker": "Mercearia e brunch · Barcarena",
+ "titulo": "Brunch sem pressa e uma mercearia de produtos bons.",
+ "sub": "Panquecas, ovos e pão quente ao fim de semana, e uma prateleira de produtos escolhidos para levar para casa.",
+ "k_serv": "Na Casa Carlota",
+ "t_serv": "Para comer cá ou levar para casa.",
+ "servicos": [
+  {
+   "nome": "Brunch",
+   "desc": "Panquecas, ovos e pão do dia",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Mercearia",
+   "desc": "Produtos escolhidos, para levar",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Um cantinho novo em Barcarena.",
+ "destaques": [
+  "🥞 Brunch",
+  "🧺 Mercearia",
+  "☕ Café",
+  "👨‍👩‍👧 Para famílias"
+ ],
+ "horario": [
+  "Ter a Sex · 9:00–18:00",
+  "Sáb e Dom · 9:30–16:00"
+ ],
+ "morada": "Barcarena, Oeiras",
+ "linguas": "PT · EN",
+ "cta1": "Ver o brunch",
+ "fotos_ilustrativas": true
+}
