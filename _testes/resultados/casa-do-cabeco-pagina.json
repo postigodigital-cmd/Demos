@@ -1,0 +1,51 @@
+{
+ "site": "https://www.casadocabeco.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadocabeco.pt/",
+ "emails": [
+  "info@casadocabeco.pt"
+ ],
+ "telefones": [
+  "257126065",
+  "264946519",
+  "271557674",
+  "918353353",
+  "918359186",
+  "918383705"
+ ],
+ "instagram": [
+  "http://www.instagram.com/casadocabeco"
+ ],
+ "facebook": [
+  "https://facebook.com/casadocabeco"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "es",
+  "pt"
+ ],
+ "ano_rodape": 2017,
+ "titulo": "CASA DO CABEÇO | RURAL TOURISM",
+ "feito_com": "WordPress 6.1.17",
+ "imagens": [
+  "https://casadocabeco.pt/wp-content/uploads/2021/03/Foto-Principal-scaled.jpg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/f65bd38b-6d7e-4386-9134-d58a6d6e7582-scaled.jpeg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/10/IMF_2780-scaled.jpg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/0016f20d-1629-40c9-9a8a-7f3952398cfc-scaled.jpeg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/Front-cover-1-scaled.jpg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/724f54b8-6e17-4355-8c2a-5f1bb7d19afc-scaled.jpeg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/DSC08617.jpeg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/0471f36b-485d-4ec7-b4be-4206da1ea667-scaled.jpeg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/IMG_20210330_165018_462-scaled-600x600.jpg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/52c6eb22-b2b1-40f0-b697-a268eb658c19-scaled-600x600.jpeg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/IMG_20220809_165157_717-600x600.jpg",
+  "https://casadocabeco.pt/wp-content/uploads/2023/05/IMG_20230515_192501_300-600x600.jpg"
+ ],
+ "viewport_telemovel": true
+}

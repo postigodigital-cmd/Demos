@@ -1,0 +1,45 @@
+{
+ "site": "https://www.vinhosdeserpa.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.vinhosdeserpa.com",
+ "emails": [],
+ "telefones": [],
+ "instagram": [
+  "https://instagram.com/vinhos_de_serpa",
+  "https://www.instagram.com/p/DdxGg24oYiW/",
+  "https://www.instagram.com/p/De2T-4_iA4i/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/vinhosdeserpa"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-US",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Homepage - Vinhos de Serpa",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/vinha-1.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/family-1024x491.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/vinha-768x481.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/02/vindima.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/Barricas_-768x512.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/09-11_reservabranco_-768x575.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/family-768x368.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/EncostasdeSerpa_Tinto_semano_72dpi.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/varietais.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/EncostasdeSerpa_Reserva_Branco_semano_72dpi.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/anforas.webp",
+  "https://www.vinhosdeserpa.com/wp-content/uploads/2026/01/EncostasdeSerpa_PetitSyrah_semano_72dpi.webp"
+ ],
+ "viewport_telemovel": true
+}

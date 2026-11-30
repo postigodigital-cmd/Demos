@@ -1,0 +1,16 @@
+{
+ "site": "https://www.bordal.pt",
+ "data": "2026-11-30T18:31:40.511Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 95,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "7.2 s",
+ "maior_conteudo": "14.4 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0.006",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

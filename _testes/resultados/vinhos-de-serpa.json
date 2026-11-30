@@ -1,0 +1,16 @@
+{
+ "site": "https://www.vinhosdeserpa.com",
+ "data": "2026-11-30T18:32:15.292Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 84,
+ "boas_praticas": 96,
+ "seo": 85,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "7.6 s",
+ "tempo_total_bloqueio": "150 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

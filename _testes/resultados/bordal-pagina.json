@@ -1,0 +1,51 @@
+{
+ "site": "https://www.bordal.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.bordal.pt",
+ "emails": [
+  "bordal@bordal.pt"
+ ],
+ "telefones": [
+  "210943801",
+  "218218709",
+  "241221969",
+  "273396389",
+  "291 222965",
+  "292490160"
+ ],
+ "instagram": [
+  "https://scontent-bru2-1.cdninstagram.com/v/t51.82787-15/864380702_18645499729039483_812916472514441508_n.jpg?stp=dst-jpg_e35_tt6&",
+  "https://scontent-bru2-1.cdninstagram.com/v/t51.82787-15/870005659_18647484313039483_1418827810705433735_n.jpg?stp=dst-jpg_e35_tt6&",
+  "https://scontent-bru2-1.cdninstagram.com/v/t51.82787-15/887197921_18650736919039483_8547289287260661945_n.jpg?stp=dst-jpg_e35_tt6&"
+ ],
+ "facebook": [
+  "https://www.facebook.com/bordalbordadosmadeira"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://www.bordal.pt/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css?ver=4.47"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Bordal - Bordados da Madeira, Desde 1962",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://www.bordal.pt/wp-content/uploads/2024/03/banner-principal-bordal-2024.webp",
+  "https://www.bordal.pt/wp-content/uploads/2024/03/producao-banner-pagina-inicial-2024.webp",
+  "https://www.bordal.pt/wp-content/uploads/2023/06/944724_5f3b317e30ba4d7cb1125ceae76b294bmv2.webp",
+  "https://www.bordal.pt/wp-content/uploads/2023/10/banner-quem-somos-desktop-frontpage.jpg",
+  "https://www.bordal.pt/wp-content/uploads/2023/10/banner-quem-somos-mobile.jpg",
+  "https://www.bordal.pt/wp-content/plugins/instagram-feed-pro/img/placeholder.png",
+  "https://www.bordal.pt/wp-content/uploads/2024/03/banner-madeira-tao-tua-bordal-2024-desktopV2.webp",
+  "https://www.bordal.pt/wp-content/uploads/2024/03/banner-madeira-tao-tua-bordal-2024-mobileV2.webp",
+  "https://www.bordal.pt/wp-content/uploads/2023/08/madeira-islands.webp",
+  "https://www.bordal.pt/wp-content/uploads/2023/08/rodape-mobile.webp",
+  "https://www.bordal.pt/wp-content/uploads/2023/08/footer-ram.webp",
+  "https://www.bordal.pt/wp-content/uploads/2023/08/footer-ue.webp"
+ ],
+ "viewport_telemovel": true
+}
