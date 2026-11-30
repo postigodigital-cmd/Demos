@@ -7,3 +7,6 @@ delizia https://www.deliziagelatonatural.com
 restaurante-o-solar https://www.restaurante-solar.com
 capotes-emotion https://www.capotes.pt
 quinta-vale-vitis https://www.quintavalevitis.com
+bordal https://www.bordal.pt
+vinhos-de-serpa https://www.vinhosdeserpa.com
+casa-do-cabeco https://www.casadocabeco.pt

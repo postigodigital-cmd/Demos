@@ -14,3 +14,13 @@ revelacao-beauty beauty
 sabor-pao bread
 sabor-croissant croissant
 sabor-padaria bakery
+marquise-bolo cake
+marquise-pastel pastry
+carlota-brunch brunch
+carlota-panquecas pancakes
+pilates-estudio pilates
+pilates-yoga yoga studio
+bike-oficina bicycle repair
+bike-bicicleta bicycle
+laranjinha-taberna tavern
+laranjinha-cerveja beer
