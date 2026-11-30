@@ -1,0 +1,4 @@
+hero.jpg https://www.bordal.pt/wp-content/uploads/2024/03/banner-principal-bordal-2024.webp
+u1.jpg https://www.bordal.pt/wp-content/uploads/2024/03/producao-banner-pagina-inicial-2024.webp
+u2.jpg https://www.bordal.pt/wp-content/uploads/2023/06/944724_5f3b317e30ba4d7cb1125ceae76b294bmv2.webp
+u3.jpg https://www.bordal.pt/wp-content/uploads/2023/10/banner-quem-somos-desktop-frontpage.jpg
