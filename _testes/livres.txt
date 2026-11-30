@@ -24,3 +24,5 @@ bike-oficina bicycle repair
 bike-bicicleta bicycle
 laranjinha-taberna tavern
 laranjinha-cerveja beer
+arte-ceramica pottery
+arte-artesanato handmade ceramics
