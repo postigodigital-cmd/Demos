@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="only light">
+<title>Quinta do Circo · Turismo Rural na Serra da Estrela</title>
+<meta name="description" content="Casa de pedra com piscina na Bouça, Cortes do Meio, no sopé da Varanda dos Pastores. Até 8 hóspedes, ribeira ao fundo da quinta e trilhos a partir da porta.">
+<style>
+:root{color-scheme:only light;--verde:#2F3A2C;--terra:#A85A2A;--papel:#FAF6EE;--creme:#F1E9DA;--pedra:#E3D9C6;--tinta:#25261F;--suave:#6C6A5D;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--papel);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 44px);margin:0 auto}
+.aviso{background:#111;color:#ccc;font-size:12px;text-align:center;padding:7px 12px}.aviso b{color:#fff}
+
+/* cabeçalho fixo */
+header{position:sticky;top:0;z-index:20;background:rgba(250,246,238,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #e6dccb}
+.hin{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
+.selo{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--verde);display:grid;place-items:center;font:600 15px var(--serif);letter-spacing:.02em}
+.marca b{font:400 21px/1 var(--serif);white-space:nowrap}
+.marca small{display:block;font:600 9.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--terra);margin-top:4px}
+nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;color:var(--verde)}nav.menu a:hover{color:var(--terra)}
+.hact{display:flex;align-items:center;gap:12px}
+.lang{font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--suave)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap;transition:transform .2s,background .2s}
+.pill:hover{transform:translateY(-1px)}
+.p-terra{background:var(--terra);color:#fff;padding:10px 18px;font-size:14px}
+.p-grande{padding:15px 26px;font-size:16px}
+.p-claro{border:1.5px solid rgba(255,255,255,.75);color:#fff;padding:14px 24px;font-size:16px}
+.p-verde{border:1.5px solid var(--verde);color:var(--verde);padding:14px 24px;font-size:16px}
+@media(max-width:900px){nav.menu,.lang{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#0d1420 url(img/hero.jpg) center 60%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72) 100%)}
+.hero .wrap{position:relative;padding:0 0 56px}
+.k{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.hero .k{opacity:.9}
+.hero h1{font:400 clamp(40px,7vw,76px)/1.02 var(--serif);margin:14px 0 16px;max-width:14ch}
+.hero p{font:400 clamp(17px,2.2vw,21px)/1.5 var(--serif);max-width:40ch;opacity:.95}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.nota-hero{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:14px}
+.nota-hero .n{background:#003b95;color:#fff;font-weight:700;border-radius:8px 8px 8px 0;padding:6px 9px;font-size:16px}
+
+section{padding:84px 0}
+h2{font:400 clamp(30px,4.4vw,46px)/1.1 var(--serif);color:var(--verde);margin:12px 0 18px}
+.lead{font:400 19px/1.65 var(--serif);color:#3f4136;max-width:60ch}
+.k.t{color:var(--terra)}
+
+/* a quinta */
+.duas{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.duas img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.factos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:30px;border-top:1px solid #ddd2bf}
+.factos div{padding:18px 14px 0 0}.factos b{display:block;font:400 30px var(--serif);color:var(--verde)}.factos span{font-size:13.5px;color:var(--suave)}
+@media(max-width:860px){.duas{grid-template-columns:1fr;gap:30px}section{padding:64px 0}}
+
+/* a casa */
+.casa{background:var(--creme)}
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:10px;margin-top:34px}
+.galeria figure{position:relative;overflow:hidden;border-radius:14px;background:var(--pedra)}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figcaption{position:absolute;left:10px;bottom:10px;background:rgba(250,246,238,.92);color:var(--verde);font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.g-l{grid-column:span 2;grid-row:span 2}.g-w{grid-column:span 2}
+@media(max-width:860px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.g-l{grid-column:span 2;grid-row:span 2}}
+.comod{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+.comod div{background:var(--papel);border:1px solid #e3d8c4;border-radius:14px;padding:16px;font-size:14.5px}
+.comod b{display:block;font:400 18px var(--serif);color:var(--verde);margin-bottom:2px}
+@media(max-width:860px){.comod{grid-template-columns:1fr 1fr}}
+
+/* exterior */
+.faixa{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.faixa figure img{aspect-ratio:4/5;object-fit:cover;border-radius:16px;width:100%}
+.faixa figcaption{font-size:14px;color:var(--suave);margin-top:10px}.faixa figcaption b{display:block;font:400 19px var(--serif);color:var(--verde)}
+@media(max-width:760px){.faixa{grid-template-columns:1fr}.faixa figure img{aspect-ratio:4/3}}
+
+/* ribeira */
+.ribeira{background:var(--verde);color:#efe9dc}
+.ribeira h2{color:#fff}.ribeira .lead{color:#dcd5c4}.ribeira .k.t{color:#E3A06B}
+.rib{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:34px}
+.rib img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.rib .col{display:grid;gap:12px}
+.rib .grande{aspect-ratio:4/3}
+@media(max-width:760px){.rib{grid-template-columns:1fr}.rib .col{grid-template-columns:1fr 1fr}.rib .col img{aspect-ratio:1}}
+.estacoes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;border-top:1px solid rgba(255,255,255,.18)}
+.estacoes div{padding:20px 18px 0 0;font-size:14.5px;color:#d7d0bf}.estacoes b{display:block;font:400 19px var(--serif);color:#fff;margin-bottom:4px}
+@media(max-width:760px){.estacoes{grid-template-columns:1fr 1fr;row-gap:18px}}
+
+/* noite */
+.noite{position:relative;color:#fff;padding:120px 0;background:#0b1430 url(img/bouca.jpg) center/cover}
+.noite:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,30,.78),rgba(8,12,30,.2))}
+.noite .wrap{position:relative}.noite h2{color:#fff;max-width:16ch}.noite p{font:400 19px/1.6 var(--serif);max-width:44ch;opacity:.92}
+
+/* opiniões */
+.top-op{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.nb{background:#003b95;color:#fff;font:700 26px var(--sans);border-radius:12px 12px 12px 0;padding:10px 14px}
+.top-op b{font:400 24px var(--serif);color:var(--verde);display:block}.top-op span{font-size:14px;color:var(--suave)}
+.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.ops blockquote{background:#fff;border:1px solid #e8dfcf;border-radius:16px;padding:22px;font:400 17px/1.55 var(--serif);color:#34352c}
+.ops cite{display:block;margin-top:12px;font:600 13px var(--sans);font-style:normal;color:var(--suave)}
+@media(max-width:860px){.ops{grid-template-columns:1fr}}
+
+/* reservar */
+.reservar{background:var(--creme)}
+.res{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.cartao{background:#fff;border:1px solid #e3d8c4;border-radius:20px;padding:28px}
+.cartao h3{font:400 24px var(--serif);color:var(--verde);margin-bottom:6px}
+.cartao p{color:var(--suave);font-size:15px}
+.cartao .ctas{margin-top:20px}
+.lista{list-style:none;margin-top:18px;display:grid;gap:10px;font-size:15px}
+.lista li{padding-left:26px;position:relative}.lista li:before{content:"✓";position:absolute;left:0;color:var(--terra);font-weight:700}
+.outros{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.outros a{font-size:14px;color:var(--verde);border:1px solid #d6cab3;border-radius:999px;padding:8px 14px;text-decoration:none}
+.res>*{min-width:0}.cartao .pill{white-space:normal;text-align:center;justify-content:center}
+@media(max-width:860px){.res{grid-template-columns:1fr}}
+
+/* como chegar */
+.chegar ol{margin:18px 0 0 18px;display:grid;gap:8px;font-size:16px;max-width:62ch}
+
+footer{background:#1d241b;color:#bdb7a7;padding:48px 0 110px;font-size:14px}
+footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer b{color:#fff;font:400 20px var(--serif);display:block;margin-bottom:8px}
+footer a{color:#e3d9c6;text-decoration:none}
+footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#8f8a7d}
+@media(max-width:760px){footer .fg{grid-template-columns:1fr}}
+
+/* botões fixos no telemóvel */
+.barra{display:none}
+@media(max-width:760px){.barra{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,246,238,.97);border-top:1px solid #e3d8c4}
+.barra a{justify-content:center;padding:13px 8px;font-size:15px}}
+</style>
+</head>
+<body>
+<div class="aviso"><b>Esboço</b> preparado pela Postigo Digital para a Quinta do Circo · ainda não publicado</div>
+
+<header>
+  <div class="wrap hin">
+    <a class="marca" href="#"><span class="selo">QC</span><span><b>Quinta do Circo</b><small>Serra da Estrela</small></span></a>
+    <nav class="menu"><a href="#quinta">A Quinta</a><a href="#casa">A Casa</a><a href="#ribeira">A Ribeira</a><a href="#opinioes">Opiniões</a><a href="#chegar">Como chegar</a></nav>
+    <div class="hact"><span class="lang">PT · EN · FR · ES</span><a class="pill p-terra" href="#reservar">Reservar</a></div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="k">Turismo rural · Bouça · Cortes do Meio</div>
+    <h1>Uma casa de pedra no sopé da Serra.</h1>
+    <p>Piscina, jardim e a ribeira ao fundo da quinta, a 800 metros de altitude, no Parque Natural da Serra da Estrela.</p>
+    <div class="ctas"><a class="pill p-terra p-grande" href="#reservar">Ver datas e reservar →</a><a class="pill p-claro" href="https://wa.me/351919990379">WhatsApp</a></div>
+    <div class="nota-hero"><span class="n">9,6</span><span><b>Excecional</b> · 20 comentários no Booking.com</span></div>
+  </div>
+</div>
+
+<section id="quinta">
+  <div class="wrap duas">
+    <div>
+      <div class="k t">A Quinta</div>
+      <h2>Rodeada de caminhos de pastores.</h2>
+      <p class="lead">O nome vem de "Quinta do Cerco": uma propriedade cercada pelos caminhos por onde os pastores levavam os rebanhos. Com o tempo, a língua do povo fez dela Quinta do Circo, e assim ficou.</p>
+      <p class="lead" style="margin-top:14px">Fica na encosta sul da Serra da Estrela, no vale da Ribeira de Cortes e no sopé da Varanda dos Pastores, a 500 metros da aldeia da Bouça. São dois hectares de árvores de fruto e jardins, com vista para a aldeia e para a Serra.</p>
+      <div class="factos"><div><b>800 m</b><span>de altitude</span></div><div><b>2 ha</b><span>de quinta e jardins</span></div><div><b>9,6</b><span>no Booking.com</span></div></div>
+    </div>
+    <img src="img/casa.jpg" alt="Casa de pedra da Quinta do Circo, com alpendre e churrasqueira" loading="lazy">
+  </div>
+</section>
+
+<section class="casa" id="casa">
+  <div class="wrap">
+    <div class="k t">A Casa</div>
+    <h2>Pedra, madeira e lareira.</h2>
+    <p class="lead">Uma casa só para si, com sala de lareira em granito, sala de jantar para o grupo todo, cozinha equipada e quartos forrados a madeira, quentes no inverno.</p>
+    <div class="galeria">
+      <figure class="g-l"><img src="img/sala.jpg" alt="Sala com lareira em pedra" loading="lazy"><figcaption>Sala com lareira</figcaption></figure>
+      <figure class="g-w"><img src="img/jantar.jpg" alt="Sala de jantar" loading="lazy"><figcaption>Sala de jantar</figcaption></figure>
+      <figure><img src="img/q1.jpg" alt="Quarto de casal" loading="lazy"><figcaption>Quarto</figcaption></figure>
+      <figure><img src="img/cozinha.jpg" alt="Cozinha equipada" loading="lazy"><figcaption>Cozinha</figcaption></figure>
+      <figure><img src="img/q2.jpg" alt="Quarto no sótão" loading="lazy"></figure>
+      <figure><img src="img/q3.jpg" alt="Quarto de casal" loading="lazy"></figure>
+      <figure><img src="img/jogos.jpg" alt="Mesa de jogos feita de pipas" loading="lazy"><figcaption>Jogos de mesa</figcaption></figure>
+      <figure><img src="img/wc.jpg" alt="Casa de banho" loading="lazy"></figure>
+    </div>
+    <div class="comod">
+      <div><b>Até 8 hóspedes</b>4 quartos · 3 casas de banho</div>
+      <div><b>Piscina</b>exterior, de água salgada</div>
+      <div><b>Lareira</b>e aquecimento</div>
+      <div><b>Cozinha</b>equipada, com máquina de café</div>
+      <div><b>Wi-Fi</b>gratuito</div>
+      <div><b>Estacionamento</b>gratuito</div>
+      <div><b>Churrasqueira</b>e terraço com mesa de pedra</div>
+      <div><b>Animais</b>bem-vindos (fora da piscina)</div>
+    </div>
+  </div>
+</section>
+
+<section id="exterior">
+  <div class="wrap">
+    <div class="k t">Lá fora</div>
+    <h2>Dias inteiros ao ar livre.</h2>
+    <div class="faixa">
+      <figure><img src="img/jardim.jpg" alt="Jardim com mó antiga e piscina" loading="lazy"><figcaption><b>Jardim e piscina</b>Relva, sombra e uma mó antiga a servir de mesa.</figcaption></figure>
+      <figure><img src="img/terraco.jpg" alt="Terraço com mesa de granito debaixo da figueira" loading="lazy"><figcaption><b>Terraço da figueira</b>Mesa de granito para refeições com vista para o vale.</figcaption></figure>
+      <figure><img src="img/churrasco.jpg" alt="Churrasqueira exterior" loading="lazy"><figcaption><b>Churrasqueira</b>Para as noites de verão, com água ao lado.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ribeira" id="ribeira">
+  <div class="wrap">
+    <div class="k t">A Ribeira</div>
+    <h2>A ribeira ao fundo da quinta.</h2>
+    <p class="lead">A Ribeira de Cortes passa mesmo ao fundo da quinta, com poços de água transparente para os dias quentes. Daqui partem trilhos para a Varanda dos Pastores e as Penhas da Saúde.</p>
+    <div class="rib">
+      <img class="grande" src="img/ribeira1.jpg" alt="Poço da ribeira ao fundo da Quinta do Circo" loading="lazy">
+      <div class="col"><img src="img/ribeira2.jpg" alt="Cascata na Ribeira de Cortes" loading="lazy"><img src="img/ribeira3.jpg" alt="Ribeira com pequenas quedas de água" loading="lazy"></div>
+    </div>
+    <div class="estacoes">
+      <div><b>Primavera</b>Trilhos em flor e água a correr.</div>
+      <div><b>Verão</b>Piscina, ribeira e noites no terraço.</div>
+      <div><b>Outono</b>Cores no vale e aguardente feita no alambique.</div>
+      <div><b>Inverno</b>Lareira acesa e neve a poucos minutos.</div>
+    </div>
+  </div>
+</section>
+
+<section class="noite">
+  <div class="wrap">
+    <div class="k">A Bouça</div>
+    <h2>Quando a aldeia se acende.</h2>
+    <p>Ao fim do dia, a Bouça ilumina-se na encosta e o céu da Serra enche-se de estrelas. Longe do ruído, perto de tudo.</p>
+  </div>
+</section>
+
+<section id="opinioes">
+  <div class="wrap">
+    <div class="k t">Opiniões</div>
+    <h2>O que dizem os hóspedes.</h2>
+    <div class="top-op"><span class="nb">9,6</span><div><b>Excecional</b><span>20 comentários no Booking.com · Limpeza 9,6 · Funcionários 9,6</span></div></div>
+    <div class="ops">
+      <blockquote>"Ambiente muito acolhedor, vista muito gira, o proprietário muito simpático e prestável."<cite>João · Booking.com</cite></blockquote>
+      <blockquote>"Boa tarde, gostamos muito de tudo. A localização é ótima, ao redor da montanha, com um rio abaixo."<cite>Oleg · Booking.com</cite></blockquote>
+      <blockquote>"Piscina e espaço envolvente bem cuidado e agradável. Trilhos e rio perto para passeios pedestres."<cite>Nuno · Booking.com</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="reservar" id="reservar">
+  <div class="wrap res">
+    <div>
+      <div class="k t">Reservar</div>
+      <h2>Reserve diretamente connosco.</h2>
+      <p class="lead">Diga-nos as datas e quantas pessoas são. Respondemos pessoalmente, com o melhor preço e sem intermediários.</p>
+      <ul class="lista"><li>Melhor preço ao reservar diretamente</li><li>Resposta de quem vos recebe</li><li>Entrada a partir das 15h</li></ul>
+    </div>
+    <div class="cartao">
+      <h3>Bruno Abelho</h3>
+      <p>Reservas e informações</p>
+      <div class="ctas"><a class="pill p-terra p-grande" href="https://wa.me/351919990379?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20a%20disponibilidade%20da%20Quinta%20do%20Circo.">Pedir disponibilidade por WhatsApp</a><a class="pill p-verde" href="tel:+351919990379">919 990 379</a></div>
+      <p style="margin-top:20px">Também pode reservar em:</p>
+      <div class="outros"><a href="https://www.booking.com/hotel/pt/casas-do-circo.pt-pt.html">Booking.com</a><a href="https://www.airbnb.pt/rooms/3172246">Airbnb</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="chegar" id="chegar">
+  <div class="wrap">
+    <div class="k t">Como chegar</div>
+    <h2>Na Bouça, entre a Covilhã e a Serra.</h2>
+    <ol>
+      <li>Saia da A23 em Covilhã Sul, na direção de Tortosendo.</li>
+      <li>Siga para Unhais da Serra e, 9 km depois de Tortosendo, saia para Cortes do Meio / Bouça.</li>
+      <li>Entre na aldeia da Bouça. O ponto de encontro é o café da aldeia.</li>
+    </ol>
+    <div class="ctas"><a class="pill p-verde" href="https://maps.google.com/?q=Quinta+do+Circo+Bou%C3%A7a+Cortes+do+Meio">Abrir no Google Maps</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><b>Quinta do Circo</b>Quinta do Circo, Bouça<br>6215-121 Cortes do Meio · Covilhã</div>
+      <div><b>Contactos</b><a href="tel:+351919990379">919 990 379</a><br><a href="https://wa.me/351919990379">WhatsApp</a></div>
+      <div><b>Siga-nos</b><a href="https://www.facebook.com/quintadocirco/">Facebook</a><br>Instagram (em breve)</div>
+    </div>
+    <div class="leg">Turismo no Espaço Rural · Registo n.º ____ · <a href="https://www.livroreclamacoes.pt">Livro de Reclamações</a> · Política de privacidade<br>Esboço preparado pela Postigo Digital · postigodigital.pt</div>
+  </div>
+</footer>
+
+<div class="barra"><a class="pill p-terra" href="#reservar">Reservar</a><a class="pill p-verde" href="https://wa.me/351919990379">WhatsApp</a></div>
+</body>
+</html>
