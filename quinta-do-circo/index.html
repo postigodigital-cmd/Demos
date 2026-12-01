@@ -36,9 +36,15 @@ nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;
 @media(max-width:900px){nav.menu,.lang{display:none}}
 
 /* hero */
-.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#24434B url(img/casa.jpg) center 45%/cover}
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#24434B url(img/piscina.jpg) center 55%/cover}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,30,.15) 0%,rgba(10,25,30,.45) 40%,rgba(10,25,30,.85) 100%)}
-@media(max-width:760px){.hero{min-height:620px;background-position:30% 40%}}
+.hero .foto-m{display:none}
+@media(max-width:760px){
+.hero{display:block;min-height:0;background:#24434B}
+.hero:before{display:none}
+.hero:after{content:"";display:block}
+.hero .foto-m{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero .wrap{padding:30px 0 36px!important}}
 .hero .wrap{position:relative;padding:0 0 56px}
 .k{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
 .hero .k{opacity:.9}
@@ -148,6 +154,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 </header>
 
 <div class="hero">
+  <img class="foto-m" src="img/piscina.jpg" alt="Piscina com a casa de pedra ao fundo">
   <div class="wrap">
     <div class="k">Turismo rural · Bouça · Cortes do Meio</div>
     <h1>Uma casa de pedra no sopé da Serra.</h1>
