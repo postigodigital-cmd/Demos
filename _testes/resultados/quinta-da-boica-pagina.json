@@ -1,0 +1,44 @@
+{
+ "site": "https://www.quintadaboica.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadaboica.com",
+ "emails": [
+  "geral@quintadaboica.com"
+ ],
+ "telefones": [
+  "+351 232 671 397",
+  "+351 967 130 517",
+  "251291959"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadaboica/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quinta.daboica/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Quinta da Boiça Eventos | Canas de Senhorim",
+ "feito_com": "WordPress 6.2.2",
+ "imagens": [
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/IMG-20230719-WA0006-1024x682.jpeg",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/marriage.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/newborn.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/kid.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/pilgrimage.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/employee.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/exhibition.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/training.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/surprise.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/champagne.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/fireworks.png",
+  "https://www.quintadaboica.com/wp-content/uploads/2023/08/restaurante1-1024x748.jpg"
+ ],
+ "viewport_telemovel": true
+}

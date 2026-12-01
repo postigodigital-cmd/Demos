@@ -1,0 +1,41 @@
+{
+ "site": "https://biovetnatura.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://biovetnatura.pt",
+ "emails": [
+  "geral@biovetnatura.pt"
+ ],
+ "telefones": [
+  "966529489"
+ ],
+ "instagram": [
+  "https://www.instagram.com/biovetnatura"
+ ],
+ "facebook": [
+  "https://www.facebook.com/biovetnatura"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://biovetnatura.pt/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css?ver=4.21"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Biovetnatura - Clínica Veterinária na Ilha da Madeira",
+ "feito_com": "WordPress 5.8.20",
+ "imagens": [
+  "https://biovetnatura.pt/wp-content/uploads/2026/04/BIOVET_NATURA_25022026_0872_site-scaled.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2018/01/Comportamento-BiovetNatura-_00007-320x213-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2018/01/Cardiologia-BiovetNatura-_00026-320x213-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2018/01/BiovetNatura-_00012-320x213-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2015/12/background-blur-operating-room-dark-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2015/12/shutterstock_261881903-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2015/12/shutterstock_104586299-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2018/01/BiovetNatura-_00005-320x213-320x213.jpg",
+  "https://biovetnatura.pt/wp-content/uploads/2015/11/vet_00008-320x212.jpg"
+ ],
+ "viewport_telemovel": true
+}

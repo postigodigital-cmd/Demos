@@ -1,0 +1,34 @@
+{
+ "site": "https://www.geracoesdatalha.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://geracoesdatalha.com/",
+ "emails": [
+  "enoturismo.geracoes@gmail.com"
+ ],
+ "telefones": [
+  "212707519",
+  "231382563",
+  "914031309",
+  "967 566 930"
+ ],
+ "instagram": [
+  "https://www.instagram.com/geracoesdatalha/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/geracoesdatalha"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Gerações da Talha – Um vinho ímpar talhado por Gerações",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://geracoesdatalha.com/wp-content/uploads/truck1.png"
+ ],
+ "viewport_telemovel": true
+}

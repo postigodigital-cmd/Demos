@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadaboica.com",
+ "data": "2026-12-01T14:12:16.303Z",
+ "modo": "telemóvel",
+ "velocidade": 30,
+ "acessibilidade": 93,
+ "boas_praticas": 61,
+ "seo": 100,
+ "primeiro_conteudo": "7.2 s",
+ "maior_conteudo": "16.2 s",
+ "tempo_total_bloqueio": "1,800 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

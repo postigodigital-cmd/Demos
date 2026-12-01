@@ -1,0 +1,16 @@
+{
+ "site": "https://biovetnatura.pt",
+ "data": "2026-12-01T14:11:14.111Z",
+ "modo": "telemóvel",
+ "velocidade": 29,
+ "acessibilidade": 85,
+ "boas_praticas": 75,
+ "seo": 92,
+ "primeiro_conteudo": "6.3 s",
+ "maior_conteudo": "23.0 s",
+ "tempo_total_bloqueio": "1,830 ms",
+ "estabilidade_cls": "0.073",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

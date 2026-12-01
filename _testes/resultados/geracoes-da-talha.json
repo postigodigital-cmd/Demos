@@ -1,0 +1,16 @@
+{
+ "site": "https://www.geracoesdatalha.com",
+ "data": "2026-12-01T14:11:51.497Z",
+ "modo": "telemóvel",
+ "velocidade": 59,
+ "acessibilidade": 87,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "4.7 s",
+ "maior_conteudo": "7.4 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
