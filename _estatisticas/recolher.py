@@ -5,7 +5,14 @@ def req(url, data=None):
     r=urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
         headers={"Authorization":f"Bearer {T}","Content-Type":"application/json"})
     return json.load(urllib.request.urlopen(r, timeout=60))
-acc=os.environ.get("CF_ACCOUNT_ID") or req("https://api.cloudflare.com/client/v4/accounts")["result"][0]["id"]
+acc=os.environ.get("CF_ACCOUNT_ID")
+if not acc:
+    for u in ("https://api.cloudflare.com/client/v4/accounts","https://api.cloudflare.com/client/v4/zones"):
+        try:
+            r=req(u)["result"]
+            if r: acc=r[0]["id"] if "accounts" in u else r[0]["account"]["id"]; break
+        except Exception as e: print("falhou",u,e)
+if not acc: raise SystemExit("Sem ID de conta: criar o segredo CF_ACCOUNT_ID")
 fim=datetime.date.today()-datetime.timedelta(days=1); ini=fim-datetime.timedelta(days=6)
 q="""query($a:String!,$i:Date!,$f:Date!){viewer{accounts(filter:{accountTag:$a}){
  rumPageloadEventsAdaptiveGroups(limit:5000,filter:{date_geq:$i,date_leq:$f,bot:0}){
