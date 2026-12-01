@@ -1,0 +1,25 @@
+name: Estatísticas semanais (Cloudflare Web Analytics)
+on:
+  schedule:
+    - cron: '30 5 * * 1'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/estatisticas.yml']
+permissions:
+  contents: write
+jobs:
+  recolher:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recolher
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ]; then echo "Falta o segredo CF_API_TOKEN"; exit 0; fi
+          python3 _estatisticas/recolher.py
+      - run: |
+          git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
+          git add -A _estatisticas
+          git diff --cached --quiet || (git commit -m "Estatísticas semanais" && git pull --rebase && git push)
