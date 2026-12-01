@@ -1,0 +1,48 @@
+{
+ "nome": "BioVetNatura",
+ "local": "Santana e Machico, Madeira",
+ "cor": "#1F4D4A",
+ "acento": "#E0A23A",
+ "hero": "img/hero.jpg",
+ "kicker": "Clínica veterinária · Santana e Machico",
+ "titulo": "Cuidamos dos seus animais, em Santana e agora também em Machico.",
+ "sub": "Consultas, cirurgia, vacinação e acompanhamento, com uma equipa que conhece cada paciente pelo nome.",
+ "k_serv": "Serviços",
+ "t_serv": "Tudo o que o seu animal precisa, perto de casa.",
+ "servicos": [
+  {
+   "nome": "Consultas e vacinação",
+   "desc": "Medicina preventiva, desparasitação e check-ups"
+  },
+  {
+   "nome": "Cirurgia",
+   "desc": "Bloco operatório e internamento"
+  },
+  {
+   "nome": "Cardiologia",
+   "desc": "Exames e acompanhamento do coração"
+  },
+  {
+   "nome": "Comportamento",
+   "desc": "Ajuda para cães e gatos com medos ou ansiedade"
+  },
+  {
+   "nome": "Consultas ao domicílio",
+   "desc": "Quando o animal não pode sair de casa"
+  }
+ ],
+ "t_dest": "Duas clínicas, a mesma equipa.",
+ "destaques": [
+  "🐾 Cães, gatos e exóticos",
+  "📍 Santana e Machico",
+  "🚑 Urgências por telefone",
+  "🏠 Domicílios"
+ ],
+ "horario": [
+  "Seg a Sex · 9:00–19:00",
+  "Sáb · 9:00–13:00"
+ ],
+ "morada": "Santana · Machico, Madeira",
+ "linguas": "PT · EN",
+ "cta1": "Ver os serviços"
+}
