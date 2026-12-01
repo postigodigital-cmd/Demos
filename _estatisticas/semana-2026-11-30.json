@@ -1,0 +1,45 @@
+{
+ "de": "2026-11-24",
+ "ate": "2026-11-30",
+ "sites": {
+  "postigodigital.pt": {
+   "visitas": 44,
+   "paginas": 44,
+   "por_pagina": {
+    "/": 44
+   },
+   "origens": {
+    "direto": 29,
+    "m.facebook.com": 2,
+    "www.facebook.com": 4,
+    "demo.postigodigital.pt": 9
+   },
+   "por_dia": {
+    "2026-11-29": 8,
+    "2026-11-24": 10,
+    "2026-11-26": 3,
+    "2026-11-27": 1,
+    "2026-11-30": 9,
+    "2026-11-28": 6,
+    "2026-11-25": 7
+   }
+  },
+  "demo.postigodigital.pt": {
+   "visitas": 2,
+   "paginas": 5,
+   "por_pagina": {
+    "/casas-serranas/": 4,
+    "/exemplo-negocio/": 1
+   },
+   "origens": {
+    "demo.postigodigital.pt": 0,
+    "direto": 1,
+    "www.google.com": 1
+   },
+   "por_dia": {
+    "2026-11-27": 1,
+    "2026-11-28": 1
+   }
+  }
+ }
+}
