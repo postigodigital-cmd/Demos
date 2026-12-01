@@ -1,0 +1,24 @@
+name: Fotos Hortela para Google
+on:
+  push:
+    paths: ['.github/workflows/fotos-hortela.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarregar
+        run: |
+          mkdir -p ig/hortela
+          for f in hero-1500 quinta1-856 quinta2-750 g1-1728 g2-856 g3-856 g4-856 g5-750 g6-1000 casa-1-01-1728 casa-1-12-1728 casa-2-05-1728 cta-856 casa-1-02-1000 casa-1-24-1000 casa-2-23-856; do
+            curl -sfL -A "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36" -o ig/hortela/$f.jpg https://horteladaribeira.pt/assets/img/$f.jpg || echo "falhou $f"
+          done
+          file ig/hortela/* | head -40
+      - name: Guardar
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add ig/hortela; git commit -m "Fotos Hortela" || exit 0
+          git pull --rebase; git push
