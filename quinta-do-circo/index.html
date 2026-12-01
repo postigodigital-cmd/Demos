@@ -8,7 +8,7 @@
 <title>Quinta do Circo · Turismo Rural na Serra da Estrela</title>
 <meta name="description" content="Casa de pedra com piscina na Bouça, Cortes do Meio, no sopé da Varanda dos Pastores. Até 8 hóspedes, ribeira ao fundo da quinta e trilhos a partir da porta.">
 <style>
-:root{color-scheme:only light;--verde:#2F3A2C;--terra:#A85A2A;--papel:#FAF6EE;--creme:#F1E9DA;--pedra:#E3D9C6;--tinta:#25261F;--suave:#6C6A5D;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+:root{color-scheme:only light;--verde:#24434B;--terra:#4C808C;--papel:#FAF6EE;--creme:#F1E9DA;--pedra:#E3D9C6;--tinta:#25261F;--suave:#6C6A5D;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--sans);background:var(--papel);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -23,7 +23,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(250,246,238,.96);backdro
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
 .selo{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--verde);display:grid;place-items:center;font:600 15px var(--serif);letter-spacing:.02em}
 .marca b{font:400 21px/1 var(--serif);white-space:nowrap}
-.marca small{display:block;font:600 9.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--terra);margin-top:4px}
+.marca small{display:block;font:600 9.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#4C808C;margin-top:4px}
 nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;color:var(--verde)}nav.menu a:hover{color:var(--terra)}
 .hact{display:flex;align-items:center;gap:12px}
 .lang{font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--suave)}
@@ -36,8 +36,9 @@ nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;
 @media(max-width:900px){nav.menu,.lang{display:none}}
 
 /* hero */
-.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#0d1420 url(img/hero.jpg) center 60%/cover}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72) 100%)}
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#24434B url(img/casa.jpg) center 45%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,30,.15) 0%,rgba(10,25,30,.45) 40%,rgba(10,25,30,.85) 100%)}
+@media(max-width:760px){.hero{min-height:620px;background-position:30% 40%}}
 .hero .wrap{position:relative;padding:0 0 56px}
 .k{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
 .hero .k{opacity:.9}
@@ -80,8 +81,8 @@ h2{font:400 clamp(30px,4.4vw,46px)/1.1 var(--serif);color:var(--verde);margin:12
 @media(max-width:760px){.faixa{grid-template-columns:1fr}.faixa figure img{aspect-ratio:4/3}}
 
 /* ribeira */
-.ribeira{background:var(--verde);color:#efe9dc}
-.ribeira h2{color:#fff}.ribeira .lead{color:#dcd5c4}.ribeira .k.t{color:#E3A06B}
+.ribeira{background:#24434B;color:#e8efef}
+.ribeira h2{color:#fff}.ribeira .lead{color:#dcd5c4}.ribeira .k.t{color:#9CC4CC}
 .rib{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:34px}
 .rib img{width:100%;height:100%;object-fit:cover;border-radius:16px}
 .rib .col{display:grid;gap:12px}
@@ -122,7 +123,7 @@ h2{font:400 clamp(30px,4.4vw,46px)/1.1 var(--serif);color:var(--verde);margin:12
 /* como chegar */
 .chegar ol{margin:18px 0 0 18px;display:grid;gap:8px;font-size:16px;max-width:62ch}
 
-footer{background:#1d241b;color:#bdb7a7;padding:48px 0 110px;font-size:14px}
+footer{background:#1B3238;color:#bdb7a7;padding:48px 0 110px;font-size:14px}
 footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
 footer b{color:#fff;font:400 20px var(--serif);display:block;margin-bottom:8px}
 footer a{color:#e3d9c6;text-decoration:none}
@@ -140,7 +141,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 
 <header>
   <div class="wrap hin">
-    <a class="marca" href="#"><span class="selo">QC</span><span><b>Quinta do Circo</b><small>Serra da Estrela</small></span></a>
+    <a class="marca" href="#"><img src="img/logo.png" alt="" width="44" height="44" style="width:44px;height:44px"><span><b>Quinta do Circo</b><small>Serra da Estrela</small></span></a>
     <nav class="menu"><a href="#quinta">A Quinta</a><a href="#casa">A Casa</a><a href="#ribeira">A Ribeira</a><a href="#opinioes">Opiniões</a><a href="#chegar">Como chegar</a></nav>
     <div class="hact"><span class="lang">PT · EN · FR · ES</span><a class="pill p-terra" href="#reservar">Reservar</a></div>
   </div>
@@ -282,7 +283,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 <footer>
   <div class="wrap">
     <div class="fg">
-      <div><b>Quinta do Circo</b>Quinta do Circo, Bouça<br>6215-121 Cortes do Meio · Covilhã</div>
+      <div><img src="img/logo.png" alt="Quinta do Circo" width="84" height="84" style="margin-bottom:12px"><b>Quinta do Circo</b>Quinta do Circo, Bouça<br>6215-121 Cortes do Meio · Covilhã</div>
       <div><b>Contactos</b><a href="tel:+351919990379">919 990 379</a><br><a href="https://wa.me/351919990379">WhatsApp</a></div>
       <div><b>Siga-nos</b><a href="https://www.facebook.com/quintadocirco/">Facebook</a><br>Instagram (em breve)</div>
     </div>
