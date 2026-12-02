@@ -48,7 +48,7 @@ for y in range(corte - 260, CH):
     a = min(255, int(255 * (y - (corte - 260)) / 260)); fd.line([(0, y), (CW, y)], fill=a)
 base.paste(Image.new("RGB", (CW, CH), CREME), (0, 0), fade)
 d = ImageDraw.Draw(base)
-centro("Querem ver o resto?", fnt("DejaVuSerif-Bold.ttf", 44), corte + 40, (35, 35, 35))
+centro("Veja o esboço completo", fnt("DejaVuSerif-Bold.ttf", 44), corte + 40, (35, 35, 35))
 centro("Esboço de demonstração · preparado pela Postigo Digital", fnt("DejaVuSans.ttf", 24), corte + 115, (120, 115, 105))
 centro("não é o site oficial", fnt("DejaVuSans.ttf", 22), corte + 150, (150, 145, 135))
 base.save(out, quality=82, optimize=True)
