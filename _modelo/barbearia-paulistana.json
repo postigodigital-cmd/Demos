@@ -1,0 +1,38 @@
+{
+ "nome": "Barbearia Paulistana",
+ "local": "Setúbal",
+ "cor": "#22262B",
+ "acento": "#C9A14A",
+ "hero": "img/hero.jpg",
+ "kicker": "Barbearia · Setúbal",
+ "titulo": "O estilo de São Paulo, em Setúbal.",
+ "sub": "Cortes, barba e acabamentos com o cuidado de quem gosta do que faz. Marque em segundos.",
+ "k_serv": "Serviços",
+ "t_serv": "Corte, barba e estilo.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "desc": "Degradê, clássico ou moderno",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Barba",
+   "desc": "Desenho e acabamento",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Uma barbearia nova em Setúbal.",
+ "destaques": [
+  "✂️ Cortes",
+  "🧔 Barba",
+  "📅 Marcação online",
+  "📍 Setúbal"
+ ],
+ "horario": [
+  "Seg a Sáb · 10:00–20:00"
+ ],
+ "morada": "Setúbal",
+ "linguas": "PT · EN",
+ "cta1": "Marcar corte",
+ "fotos_ilustrativas": true
+}

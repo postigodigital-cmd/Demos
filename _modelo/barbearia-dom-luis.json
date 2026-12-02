@@ -1,0 +1,38 @@
+{
+ "nome": "Barbearia Dom Luís",
+ "local": "Campanhã, Porto",
+ "cor": "#1F2A33",
+ "acento": "#B8893C",
+ "hero": "img/hero.jpg",
+ "kicker": "Barbearia · Campanhã",
+ "titulo": "Corte, barba e conversa, em Campanhã.",
+ "sub": "Cortes clássicos e modernos, barba à navalha e marcação online em poucos segundos.",
+ "k_serv": "Serviços",
+ "t_serv": "Feito à mão, à moda antiga.",
+ "servicos": [
+  {
+   "nome": "Corte de cabelo",
+   "desc": "Clássico, degradê ou à tesoura",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Barba",
+   "desc": "À navalha, com toalha quente",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Uma barbearia nova com o cuidado de sempre.",
+ "destaques": [
+  "✂️ Cortes",
+  "🪒 Barba à navalha",
+  "📅 Marcação online",
+  "📍 Campanhã, Porto"
+ ],
+ "horario": [
+  "Ter a Sáb · 9:00–19:30"
+ ],
+ "morada": "Campanhã, Porto",
+ "linguas": "PT · EN",
+ "cta1": "Marcar corte",
+ "fotos_ilustrativas": true
+}

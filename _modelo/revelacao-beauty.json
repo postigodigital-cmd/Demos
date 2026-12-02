@@ -1,0 +1,38 @@
+{
+ "nome": "Revelação Beauty",
+ "local": "Paço de Arcos, Oeiras",
+ "cor": "#3A2C33",
+ "acento": "#C98B8B",
+ "hero": "img/hero.jpg",
+ "kicker": "Cabeleireiro · Paço de Arcos",
+ "titulo": "O seu cabelo, tratado com tempo e cuidado.",
+ "sub": "Cortes, cor e tratamentos no novo salão em Paço de Arcos, com a experiência de sempre.",
+ "k_serv": "Serviços",
+ "t_serv": "Do corte à cor.",
+ "servicos": [
+  {
+   "nome": "Corte e brushing",
+   "desc": "Para todos os estilos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Cor e tratamentos",
+   "desc": "Madeixas, coloração e hidratação",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Salão novo, a mesma equipa de confiança.",
+ "destaques": [
+  "✂️ Cortes",
+  "🎨 Cor",
+  "💆 Tratamentos",
+  "📍 Paço de Arcos"
+ ],
+ "horario": [
+  "Ter a Sáb · 9:30–19:00"
+ ],
+ "morada": "Paço de Arcos, Oeiras",
+ "linguas": "PT · EN",
+ "cta1": "Marcar",
+ "fotos_ilustrativas": true
+}
