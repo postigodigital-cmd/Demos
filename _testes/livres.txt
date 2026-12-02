@@ -26,3 +26,10 @@ laranjinha-taberna tavern
 laranjinha-cerveja beer
 arte-ceramica pottery
 arte-artesanato handmade ceramics
+medamares-clinica clinic
+medamares-acupuntura acupuncture
+medamares-chas herbal tea
+cardeal-quarto hotel room
+cardeal-apartamento apartment interior
+cardeal-faro faro portugal
+paulistana-barbearia barbershop
