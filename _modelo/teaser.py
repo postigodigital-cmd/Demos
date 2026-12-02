@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 slug, out = sys.argv[1], sys.argv[2]
 SUB = sys.argv[3] if len(sys.argv) > 3 else "um esboço do novo site, feito com as vossas fotografias"
 W, H, SB, K = 390, 844, 44, 2
-CREME = (246, 240, 230)
+CREME = (255, 255, 255)
 with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page(viewport={"width": W, "height": H - SB}, device_scale_factor=K, color_scheme="light")
