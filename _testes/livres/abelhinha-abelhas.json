@@ -1,0 +1,23 @@
+{
+ "termo": "bees honeycomb",
+ "fotos": [
+  {
+   "i": 0,
+   "url": "https://pd.w.org/2024/07/45266a4b98d9404d2.41203323.jpg",
+   "w": 3264,
+   "h": 2448
+  },
+  {
+   "i": 1,
+   "url": "https://pd.w.org/2024/03/87665e976fd18dc21.46438286.jpeg",
+   "w": 4032,
+   "h": 3024
+  },
+  {
+   "i": 2,
+   "url": "https://pd.w.org/2024/03/87665e976fd18dc21.46438286-rotated.jpeg",
+   "w": 3024,
+   "h": 4032
+  }
+ ]
+}
