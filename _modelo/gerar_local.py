@@ -37,7 +37,7 @@ footer{{padding:28px 22px;font:13px -apple-system,Roboto,sans-serif;color:var(--
 @media(min-width:760px){{body{{max-width:760px;margin:0 auto}}}}
 </style></head><body>
 <div class="aviso"><b>Esboço de demonstração</b> preparado pela Postigo Digital para {e(d["nome"])} · não é o site oficial{" · imagens ilustrativas" if d.get("fotos_ilustrativas") else ""}</div>
-<header><a class="marca" href="#">{e(d["nome"])}</a><span class="hd"><a class="hb" href="#">Contactar</a></span></header>
+<header><a class="marca" href="#">{e(d.get("marca",d["nome"]))}</a><span class="hd"><span class="lang">PT · EN</span><a class="hb" href="#">Contactar</a></span></header>
 <div class="hero"><div class="k">{e(d["kicker"])}</div><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>
 <div class="ctas"><a class="btn p" href="#servicos">{e(d.get("cta1","Ver o que fazemos"))} →</a><a class="btn o" href="#">Falar por WhatsApp</a></div></div>
 <section id="servicos"><div class="k" style="color:var(--a)">{e(d["k_serv"])}</div><h2>{e(d["t_serv"])}</h2>{units}{extra}</section>
