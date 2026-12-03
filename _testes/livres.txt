@@ -37,3 +37,21 @@ abelhinha-mel honey jar
 abelhinha-abelhas bees honeycomb
 abelhinha-licor liqueir bottle
 abelhinha-acores azores landscape
+medamares-clinica wellness clinic
+medamares-terapia acupuncture
+medamares-nutricao healthy food
+tania-estetica beauty salon
+tania-tratamento facial treatment
+tania-spa spa towels
+cardeal-faro faro portugal
+cardeal-quarto bedroom apartment
+cardeal-pequeno breakfast oranges
+farm-pico pico island azores
+farm-quinta organic farm
+farm-ovos eggs basket
+paco-covilha covilha portugal
+paco-quarto boutique hotel room
+paco-mesa restaurant table
+konceito-roupa second hand clothes
+konceito-loja vintage clothing store
+konceito-cabides clothing rack
