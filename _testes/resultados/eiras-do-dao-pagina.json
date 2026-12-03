@@ -1,0 +1,39 @@
+{
+ "site": "https://eirasdodao.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.eirasdodao.pt/",
+ "emails": [
+  "geral@eirasdodao.pt"
+ ],
+ "telefones": [
+  "960 411 209"
+ ],
+ "instagram": [
+  "https://www.instagram.com/eirasdodao?igshid=479ej9ejfs1f"
+ ],
+ "facebook": [
+  "https://www.facebook.com/eirasdodao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Eiras do Dão - Eiras do Dão",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/5.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/4.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/Casa-Maria.jpeg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/Casa-Penalva-3.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2023/04/Quarto-Marco-3.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/Casa-Lourival-5.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/9.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/7-1.jpg",
+  "https://www.eirasdodao.pt/wp-content/uploads/2026/02/8.jpg"
+ ],
+ "viewport_telemovel": true
+}

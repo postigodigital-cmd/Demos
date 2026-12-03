@@ -1,0 +1,16 @@
+{
+ "site": "https://eirasdodao.pt",
+ "data": "2026-12-03T20:25:53.775Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 92,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "6.8 s",
+ "maior_conteudo": "21.8 s",
+ "tempo_total_bloqueio": "150 ms",
+ "estabilidade_cls": "0.108",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,51 @@
+{
+ "site": "https://bioquintadopantano.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://bioquintadopantano.com",
+ "emails": [
+  "geral@bioquintadopantano.com"
+ ],
+ "telefones": [
+  "+351 914 006 918",
+  "+351 914006918",
+  "+351 964 006 907",
+  "209966872",
+  "230277987",
+  "290099977"
+ ],
+ "instagram": [
+  "https://www.instagram.com/bioquintadopantano/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/QuintadoPantano/"
+ ],
+ "booking": [
+  "https://www.sustainability.booking.com/"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-US"
+ ],
+ "ano_rodape": 2023,
+ "titulo": "Home - Bio Quinta do Pântano Agro- Turismo",
+ "feito_com": "Powered by LayerSlider 8.4.1 - Build Heros, Sliders, and Pop",
+ "imagens": [
+  "https://bioquintadopantano.com/wp-content/uploads/2022/01/20427588.jpg",
+  "https://bioquintadopantano.com/wp-content/uploads/2023/01/loqo-bioquinta-300dpi.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2023/01/loqo-bioquinta-72dpi.png",
+  "https://bioquintadopantano.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2023/01/loqo-bioquinta-300dpi-768x229.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2022/07/market.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2022/07/golf64.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2022/07/plane.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2022/07/sunset.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2022/07/paw.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2022/07/wifi.png",
+  "https://bioquintadopantano.com/wp-content/uploads/2026/05/kiwi-frente-do-quarto.webp"
+ ],
+ "viewport_telemovel": true
+}
