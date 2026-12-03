@@ -1,0 +1,33 @@
+{
+ "nome": "Abelhinha",
+ "local": "Ilha Terceira · Açores",
+ "cor": "#5A3E10",
+ "acento": "#D9A21B",
+ "hero": "img/hero2.jpg",
+ "fotos_ilustrativas": true,
+ "kicker": "Mel dos Açores · Ilha Terceira",
+ "titulo": "Licor de mel açoriano, para levar para casa.",
+ "sub": "Mel dos Açores e aguardente vínica, num licor que os visitantes da Terceira querem voltar a encomendar.",
+ "k_serv": "Os produtos",
+ "t_serv": "Do mel ao licor.",
+ "servicos": [
+  {
+   "nome": "Licor de mel",
+   "desc": "A especialidade da casa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Mel dos Açores",
+   "desc": "Das colmeias da ilha",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Um sabor dos Açores, onde estiver.",
+ "destaques": [
+  "🍯 Mel açoriano",
+  "🥃 Licor de mel",
+  "📦 Encomendas",
+  "🗣️ PT · EN"
+ ],
+ "linguas": "PT · EN"
+}

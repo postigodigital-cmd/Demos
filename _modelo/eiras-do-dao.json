@@ -1,0 +1,33 @@
+{
+ "nome": "Eiras do Dão",
+ "local": "Penalva do Castelo · Dão",
+ "cor": "#4A3B2C",
+ "acento": "#B5562F",
+ "hero": "img/hero.jpg",
+ "kicker": "Penalva do Castelo · Região do Dão",
+ "titulo": "Casas de pedra no coração do Dão.",
+ "sub": "Casas recuperadas com granito e madeira, entre vinhas e campos, para descansar ao ritmo da aldeia.",
+ "k_unid": "As casas",
+ "t_unid": "Cada casa com o seu nome e a sua história.",
+ "unidades": [
+  {
+   "nome": "Casa Penalva",
+   "desc": "Pedra, madeira e o pátio à porta",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa Maria · Casa Lourival",
+   "desc": "E as restantes casas do conjunto",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "preco": "80 €",
+ "t_dest": "O Dão à sua porta.",
+ "destaques": [
+  "🏡 Casas de pedra",
+  "🍷 Região do Dão",
+  "🌿 Natureza e sossego",
+  "💬 Reserva direta",
+  "🗣️ PT · EN"
+ ]
+}

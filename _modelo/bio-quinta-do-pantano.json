@@ -1,0 +1,34 @@
+{
+ "nome": "Bio Quinta do Pântano",
+ "local": "Santo da Serra · Madeira",
+ "cor": "#2F4A3A",
+ "acento": "#C0712F",
+ "hero": "img/hero.jpg",
+ "kicker": "Agroturismo biológico · Santo da Serra · Madeira",
+ "titulo": "Uma quinta biológica no Santo da Serra.",
+ "sub": "Estúdios no meio do jardim e da horta, com o sossego do interior da Madeira.",
+ "k_unid": "Os estúdios",
+ "t_unid": "Acordar no jardim.",
+ "unidades": [
+  {
+   "nome": "Estúdios com vista para o jardim",
+   "desc": "Cada um com a sua entrada e o seu espaço",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A quinta",
+   "desc": "Horta biológica, jardim e natureza à volta",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "preco": "70 €",
+ "t_dest": "Natureza, sossego e produtos da quinta.",
+ "destaques": [
+  "🌱 Agricultura biológica",
+  "🏡 Estúdios",
+  "🌺 Jardim",
+  "💬 Reserva direta",
+  "🗣️ PT · EN"
+ ],
+ "marca": "Quinta do Pântano"
+}
