@@ -33,3 +33,7 @@ cardeal-quarto hotel room
 cardeal-apartamento apartment interior
 cardeal-faro faro portugal
 paulistana-barbearia barbershop
+abelhinha-mel honey jar
+abelhinha-abelhas bees honeycomb
+abelhinha-licor liqueir bottle
+abelhinha-acores azores landscape
