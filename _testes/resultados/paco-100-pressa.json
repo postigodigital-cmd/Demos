@@ -1,0 +1,16 @@
+{
+ "site": "https://www.paco100pressa.pt",
+ "data": "2026-12-03T21:12:06.413Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 90,
+ "boas_praticas": 96,
+ "seo": 85,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "4.4 s",
+ "tempo_total_bloqueio": "1,900 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

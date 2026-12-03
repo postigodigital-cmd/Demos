@@ -1,0 +1,40 @@
+{
+ "site": "https://www.paco100pressa.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.paco100pressa.pt",
+ "emails": [
+  "paco100pressa@gmail.com"
+ ],
+ "telefones": [
+  "+351 925 869 123",
+  "204825819",
+  "218203707",
+  "237347657",
+  "914172805",
+  "922440141"
+ ],
+ "instagram": [
+  "https://instagram.com/paco100pressa"
+ ],
+ "facebook": [
+  "https://facebook.com/paco100pressa"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Paço 100 Pressa",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/59efb1f0/dms3rep/multi/opt/WhatsApp+Image+2023-11-07+at+01.13.37-1920w.jpeg",
+  "https://irp.cdn-website.com/59efb1f0/dms3rep/multi/opt/Pa%C3%A7o+100+Pressa+BRANCO+PNG-87w.png",
+  "https://irp.cdn-website.com//59efb1f0/dms3rep/multi/opt/empty_02-799x346-468w.png",
+  "https://irp.cdn-website.com//59efb1f0/dms3rep/multi/opt/Pa%C3%A7o+100+Pressa+BRANCO+PNG-168w.png",
+  "https://irp.cdn-website.com//59efb1f0/dms3rep/multi/opt/IMG_1951-dd1c8e15-30w.jpg"
+ ],
+ "viewport_telemovel": true
+}
