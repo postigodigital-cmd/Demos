@@ -1,0 +1,32 @@
+{
+ "nome": "Konceito.R",
+ "local": "Faro",
+ "cor": "#3B2F3A",
+ "acento": "#C2577A",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "kicker": "Roupa em segunda mão · Faro · desde 2011",
+ "titulo": "Roupa em segunda mão, com história.",
+ "sub": "Desde 2011 em Faro, antes de estar na moda. Novidades todas as semanas.",
+ "k_serv": "A loja",
+ "t_serv": "Peças escolhidas, uma a uma.",
+ "servicos": [
+  {
+   "nome": "Novidades da semana",
+   "desc": "As peças que acabaram de chegar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A loja em Faro",
+   "desc": "Morada no mapa e horário",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Moda circular, em Faro.",
+ "destaques": [
+  "♻️ Segunda mão",
+  "🧥 Novidades semanais",
+  "📍 Faro",
+  "💬 WhatsApp"
+ ]
+}

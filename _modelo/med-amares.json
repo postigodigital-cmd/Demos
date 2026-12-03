@@ -1,0 +1,32 @@
+{
+ "nome": "Med Amares",
+ "local": "Amares · Braga",
+ "cor": "#2E4A45",
+ "acento": "#6FA58F",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "kicker": "Clínica · Amares",
+ "titulo": "Corpo e mente, no mesmo espaço.",
+ "sub": "Medicina chinesa, nutrição e psicologia, com marcação de consultas simples.",
+ "k_serv": "Especialidades",
+ "t_serv": "Cuidar de si, por inteiro.",
+ "servicos": [
+  {
+   "nome": "Medicina chinesa",
+   "desc": "Acupuntura e terapias",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Nutrição e psicologia",
+   "desc": "Acompanhamento à medida",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Marque a sua consulta.",
+ "destaques": [
+  "🌿 Medicina chinesa",
+  "🥗 Nutrição",
+  "🧠 Psicologia",
+  "📅 Marcação online"
+ ]
+}

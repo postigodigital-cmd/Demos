@@ -1,0 +1,35 @@
+{
+ "nome": "Make It Happen Farm",
+ "marca": "Make It Happen",
+ "local": "Ilha do Pico · Açores",
+ "cor": "#2F4A3A",
+ "acento": "#C0712F",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "kicker": "Agroturismo · Açores",
+ "titulo": "Uma quinta biológica com o Pico à janela.",
+ "sub": "Seis estúdios numa quinta biológica, com fruta e ovos da quinta ao pequeno-almoço.",
+ "k_unid": "A quinta",
+ "t_unid": "Seis estúdios, uma montanha à frente.",
+ "unidades": [
+  {
+   "nome": "6 estúdios",
+   "desc": "Com vista para o Pico",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A quinta biológica",
+   "desc": "Fruta, ovos e natureza à volta",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "preco": "60 €",
+ "t_dest": "O Pico, de perto.",
+ "destaques": [
+  "🌋 Vista para o Pico",
+  "🌱 Quinta biológica",
+  "🥚 Produtos da quinta",
+  "💬 Reserva direta",
+  "🗣️ PT · EN"
+ ]
+}

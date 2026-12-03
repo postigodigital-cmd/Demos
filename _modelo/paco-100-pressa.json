@@ -1,0 +1,34 @@
+{
+ "nome": "Paço 100 Pressa",
+ "local": "Serra da Estrela",
+ "cor": "#3A2E2A",
+ "acento": "#B5562F",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "kicker": "B&B e restaurante · Serra da Estrela",
+ "titulo": "Um edifício de 1911, com arte e cozinha da Serra.",
+ "sub": "Quartos boutique e um restaurante de produtos locais, num edifício centenário com arte urbana.",
+ "k_unid": "O Paço",
+ "t_unid": "Dormir e comer sem pressa.",
+ "unidades": [
+  {
+   "nome": "Os quartos",
+   "desc": "Num edifício de 1911",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "O restaurante",
+   "desc": "Cozinha de produtos locais",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "preco": "80 €",
+ "t_dest": "Sem pressa, na Serra.",
+ "destaques": [
+  "🏛️ Edifício de 1911",
+  "🎨 Arte urbana",
+  "🍽️ Restaurante",
+  "💬 Reserva direta",
+  "🗣️ PT · EN"
+ ]
+}
