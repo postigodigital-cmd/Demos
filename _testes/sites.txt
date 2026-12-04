@@ -23,3 +23,4 @@ quinta-das-delicias https://quintadasdelicias.pt
 casa-rio-contenca https://casariocontenca.pt
 soito-wines https://soitowines.com
 xxvi-talhas https://xxvi-talhas.pt
+restaurante-o-solar https://restaurante-solar.com
