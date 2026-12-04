@@ -11,7 +11,7 @@ tmp = tempfile.mkdtemp()
 for f in os.listdir(aqui):
     if f != "gerar_kit.py": shutil.copy(os.path.join(aqui, f), tmp)
 txt = f"Olá! Venho da parte de {nome} (código {cod}). Gostava de saber mais sobre um site / Instagram."
-q = qrcode.QRCode(border=1, box_size=12); q.add_data("https://wa.me/351917274312?text=" + urllib.parse.quote(txt)); q.make()
+q = qrcode.QRCode(border=1, box_size=12); q.add_data("https://wa.me/351923225607?text=" + urllib.parse.quote(txt)); q.make()
 q.make_image(fill_color="#1E3227", back_color="#FFFFFF").save(os.path.join(tmp, "qr.png"))
 h = open(os.path.join(tmp, "kit.html"), encoding="utf-8").read().replace("@@NOME@@", html.escape(nome)).replace("@@CODIGO@@", html.escape(cod))
 open(os.path.join(tmp, "kit.html"), "w", encoding="utf-8").write(h)
