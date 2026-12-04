@@ -55,3 +55,15 @@ paco-mesa restaurant table
 konceito-roupa second hand clothes
 konceito-loja vintage clothing store
 konceito-cabides clothing rack
+tania-tratamento facial skincare treatment
+tania-sala beauty salon interior
+tania-produtos skincare products
+avozinha-comida portuguese food plate
+avozinha-sala rustic restaurant interior
+avozinha-ilha azores coast village
+adega-forno wood fired oven bread
+adega-mesa traditional restaurant table
+adega-prato roast meat dish
+gelados-gelado gelato cones
+gelados-vitrine gelato display
+gelados-porto marina harbour
