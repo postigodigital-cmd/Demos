@@ -1,2 +1,6 @@
+User-agent: facebookexternalhit
+Allow: /am/
+Disallow: /
+
 User-agent: *
 Disallow: /
