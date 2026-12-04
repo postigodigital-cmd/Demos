@@ -1,0 +1,16 @@
+{
+ "site": "https://casariocontenca.pt",
+ "data": "2026-12-04T18:32:27.066Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 91,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "3.1 s",
+ "maior_conteudo": "14.2 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

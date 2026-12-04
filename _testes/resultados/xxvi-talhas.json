@@ -1,0 +1,16 @@
+{
+ "site": "https://xxvi-talhas.pt",
+ "data": "2026-12-04T18:33:36.637Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "2.5 s",
+ "maior_conteudo": "10.9 s",
+ "tempo_total_bloqueio": "700 ms",
+ "estabilidade_cls": "0.048",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

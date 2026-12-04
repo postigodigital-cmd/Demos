@@ -1,0 +1,49 @@
+{
+ "site": "https://xxvi-talhas.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.xxvi-talhas.pt/",
+ "emails": [
+  "info.xxvi.talhas@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8",
+  "visit.xxvi.talhas@gmail.com"
+ ],
+ "telefones": [
+  "+351 928 502 775",
+  "210654213",
+  "212499999",
+  "213.178191",
+  "224999999",
+  "234707365"
+ ],
+ "instagram": [
+  "https://www.instagram.com/xxvi_talhas/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/xxvi.talhas/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en-us",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Vinho De Talha | Vila Alva | XXVI Talhas",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/e30a61_9c59156c650b4d4593fbf99916b48fc2~mv2.png/v1/fill/w_170,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/xxvi-web.png",
+  "https://static.wixstatic.com/media/e30a61_5138197bc90d435ab59c7f6e6bd8019c~mv2.jpg/v1/fill/w_80,h_47,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/e30a61_5138197bc90d435ab59c7f6e6bd8019c~mv2.jpg",
+  "https://static.wixstatic.com/media/e30a61_95e94e13037048b28d596cdc0b49f971~mv2.png/v1/fill/w_55,h_55,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GE.png",
+  "https://static.wixstatic.com/media/e30a61_1cd99dd7e15946148f31098ed169caf5~mv2.jpeg/v1/crop/x_0,y_17,w_2799,h_1244/fill/w_280,h_145,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Vila_Alva-3.jpeg"
+ ],
+ "viewport_telemovel": true
+}

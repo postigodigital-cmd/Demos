@@ -1,0 +1,39 @@
+{
+ "site": "https://quintadasdelicias.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadasdelicias.pt",
+ "emails": [
+  "geral@asdelicias.net"
+ ],
+ "telefones": [
+  "914 720 682"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [
+  "http://www.booking.com/hotel/pt/quinta-das-delicias.fr.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Acolhimento",
+ "feito_com": "Serif WebPlus X8 (16,0,4,32)",
+ "imagens": [
+  "https:///_wp_generated/wp6a16e9c6_06.png",
+  "https:///_wp_generated/wp94d02813_05_06.jpg",
+  "https:///_wp_generated/wpfe9f6778_06.png",
+  "https:///_wp_generated/wpf1805738_06.png",
+  "https:///_wp_generated/wpe1dc4602_06.png",
+  "https:///_wp_generated/wp96f2aecc_05_06.jpg",
+  "https:///_wp_generated/wpe006daf0_05_06.jpg",
+  "https:///_wp_generated/wp1b083918_06.png",
+  "https:///_wp_generated/wp8f3aef41_05_06.jpg",
+  "https:///_wp_generated/wp5e2e040d_06.png",
+  "https:///_wp_generated/wpebae311c_06.png"
+ ],
+ "viewport_telemovel": true
+}

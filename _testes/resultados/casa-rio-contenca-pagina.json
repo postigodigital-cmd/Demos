@@ -1,0 +1,44 @@
+{
+ "site": "https://casariocontenca.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casariocontenca.pt",
+ "emails": [
+  "e-mailgeral@casariocontenca.pttelefone",
+  "geral@casariocontenca.pt"
+ ],
+ "telefones": [
+  "966 796 366",
+  "966796366"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casariocontenca.pt/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casariocontenca.pt"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Casa Rio Contença",
+ "feito_com": "WordPress 6.6.12",
+ "imagens": [
+  "https://casariocontenca.pt/wp-content/uploads/2024/01/casa-rio-contenca_slide1.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2024/01/alojamento-sao-pedro-do-sul-casa-de-campo.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2024/01/alojamento-local-sao-pedro-do-sul-com-piscina.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2024/01/mobile2.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2024/01/mobile3.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2024/01/mobile1.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2024/02/Janela-580x740.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2023/06/Sala5-1024x683.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2023/06/Quarto4-1024x683.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2023/10/Cozinha-1024x683.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2023/10/Sala5-2-1024x683.jpg",
+  "https://casariocontenca.pt/wp-content/uploads/2023/10/Quarto2-1-1024x683.jpg"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,47 @@
+{
+ "site": "https://soitowines.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://soitowines.com",
+ "emails": [
+  "contab@soitowines.com",
+  "geral@soitowines.com",
+  "winetourism@soitowines.com"
+ ],
+ "telefones": [
+  "+351 916 205 087",
+  "+351 928 368 234",
+  "+351 963 034 140",
+  "212707519",
+  "231382563",
+  "232 244 754"
+ ],
+ "instagram": [
+  "https://instagram.com/soitowines"
+ ],
+ "facebook": [
+  "https://www.facebook.com/soitowines/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta do Soito | Viseu | Soito Wines",
+ "feito_com": "All in One SEO (AIOSEO) 5.0.6.1",
+ "imagens": [
+  "https://soitowines.com/wp-content/uploads/2024/01/Envios-Torrestir.png",
+  "https://soitowines.com/wp-content/uploads/2024/01/envios-iberoweb.png",
+  "https://soitowines.com/wp-content/uploads/2021/10/Ficha_Projeto_2016-724x1024.png",
+  "https://soitowines.com/wp-content/uploads/2021/10/Ficha_Projeto_2016_01-724x1024.png",
+  "https://soitowines.com/wp-content/uploads/2024/01/1200px-Multibanco.svg_.png"
+ ],
+ "viewport_telemovel": true
+}

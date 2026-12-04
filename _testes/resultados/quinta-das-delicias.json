@@ -1,0 +1,16 @@
+{
+ "site": "https://quintadasdelicias.pt",
+ "data": "2026-12-04T18:31:47.214Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 83,
+ "boas_praticas": 89,
+ "seo": 83,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "8.0 s",
+ "tempo_total_bloqueio": "640 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
