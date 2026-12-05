@@ -67,3 +67,17 @@ adega-prato roast meat dish
 gelados-gelado gelato cones
 gelados-vitrine gelato display
 gelados-porto marina harbour
+soito-vinha vineyard
+soito-vinho wine
+soito-barricas barrels
+solar-jardim garden
+geral-comida food
+geral-carne steak
+gelados2-ice ice cream
+gelados2-gelato gelato
+geral-mar ocean
+tania2-spa spa
+tania2-massagem massage
+queijo-queijo cheese
+queijo-ovelhas sheep
+talhas-anfora amphora
