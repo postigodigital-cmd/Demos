@@ -1,0 +1,8 @@
+f0.jpg https://www.quintadecerdeiro.pt/static/_img/share.jpg
+f1.jpg https://www.quintadecerdeiro.pt/static/_img/client/banner_home/banner001.jpg
+f2.jpg https://www.quintadecerdeiro.pt/static/_img/client/banner_home/banner002.jpg
+f3.jpg https://www.quintadecerdeiro.pt/static/_img/client/banner_home/banner003.jpg
+f4.jpg https://www.quintadecerdeiro.pt/static/_img/client/promos/1.jpg
+f5.jpg https://www.quintadecerdeiro.pt/static/_img/client/promos/2.jpg
+f6.jpg https://www.quintadecerdeiro.pt/static/_img/client/promos/3.jpg
+f7.jpg https://www.quintadecerdeiro.pt/static/_img/client/banner_contacts.jpg
