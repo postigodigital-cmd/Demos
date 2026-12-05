@@ -244,10 +244,10 @@ footer a{color:var(--suave)}
 @keyframes roda{0%{opacity:0;transform:translateY(100%)}3%,14%{opacity:1;transform:none}17%,100%{opacity:0;transform:translateY(-100%)}}
 .h2palco{position:relative;height:560px;opacity:0;animation:entra 1.2s .5s var(--ease) forwards}
 .h2palco .tel{position:absolute;width:240px;--h:470px}
-.h2palco .ta{left:0;top:10px;z-index:2;transform:rotate(-4deg);animation:flutua 7s ease-in-out infinite}
-.h2palco .tb{right:0;top:70px;z-index:1;transform:rotate(4deg);animation:flutua2 8s ease-in-out infinite}
-@keyframes flutua{50%{transform:rotate(-4deg) translateY(-12px)}}
-@keyframes flutua2{50%{transform:rotate(4deg) translateY(10px)}}
+.h2palco .ta{left:0;top:10px;z-index:2;animation:flutua 7s ease-in-out infinite}
+.h2palco .tb{right:0;top:70px;z-index:1;animation:flutua2 8s ease-in-out infinite}
+@keyframes flutua{50%{transform:translateY(-14px)}}
+@keyframes flutua2{50%{transform:translateY(12px)}}
 .trab-cab{padding-bottom:0!important}
 @media(max-width:860px){.h2grid{grid-template-columns:1fr}.h2palco{height:400px;margin-top:10px}.h2palco .tel{width:168px;--h:330px}.h2palco .ta{left:2%}.h2palco .tb{right:2%}}
 </style>
