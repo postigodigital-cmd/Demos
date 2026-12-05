@@ -1,0 +1,38 @@
+{
+ "nome": "Restaurante O Solar",
+ "local": "Oliveira de Frades · Lafões",
+ "cor": "#3E2F22",
+ "acento": "#B5562F",
+ "hero": "img/f0.jpg",
+ "kicker": "Oliveira de Frades · desde 1987",
+ "titulo": "Tradição, qualidade e inovação à mesa.",
+ "sub": "Cozinha de Lafões numa casa antiga com jardins, há quase 40 anos.",
+ "k_serv": "O Solar",
+ "t_serv": "Uma casa para almoços longos.",
+ "servicos": [
+  {
+   "nome": "A cozinha",
+   "desc": "Sabores de Lafões, com um toque de hoje",
+   "img": "img/f0.jpg"
+  },
+  {
+   "nome": "Os jardins",
+   "desc": "Uma casa antiga rodeada de verde",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "t_dest": "Lafões à mesa.",
+ "destaques": [
+  "🍽️ Cozinha regional",
+  "🌳 Casa com jardins",
+  "👨‍👩‍👧 Almoços de família",
+  "📞 Reservas"
+ ],
+ "morada": "Oliveira de Frades",
+ "linguas": "PT · EN",
+ "cta1": "Reservar mesa",
+ "fotos_ilustrativas": true,
+ "horario": [
+  "Horário a confirmar convosco"
+ ]
+}

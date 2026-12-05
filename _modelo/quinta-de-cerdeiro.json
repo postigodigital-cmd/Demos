@@ -1,0 +1,20 @@
+{
+ "nome": "Quinta de Cerdeiró",
+ "local": "Mões · Castro Daire",
+ "cor": "#2F4A3A",
+ "acento": "#B5562F",
+ "hero": "img/f1.jpg",
+ "kicker": "Mões · Castro Daire · Montemuro",
+ "titulo": "Casas de pedra e piscina, com a serra à volta.",
+ "sub": "Turismo rural com conforto e natureza no centro de Portugal, para descansar entre o Montemuro e o vale.",
+ "k_unid": "A quinta",
+ "t_unid": "Pedra, piscina e silêncio.",
+ "unidades": [
+  {"nome": "As casas", "desc": "Casas de pedra recuperadas, com conforto", "img": "img/f2.jpg"},
+  {"nome": "Sala comum", "desc": "Salamandra, sofás e luz natural", "img": "img/f6.jpg"},
+  {"nome": "A serra", "desc": "Paisagens do Montemuro à porta", "img": "img/f4.jpg"}
+ ],
+ "preco": "95 €",
+ "t_dest": "O Montemuro à sua porta.",
+ "destaques": ["🏊 Piscina", "🏡 Casas de pedra", "⛰️ Serra do Montemuro", "🌿 Natureza", "💬 Reserva direta", "🗣️ PT · EN"]
+}

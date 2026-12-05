@@ -1,0 +1,43 @@
+{
+ "nome": "Restaurante Avozinha",
+ "local": "Flamengos · Faial · Açores",
+ "cor": "#2E4057",
+ "acento": "#C0712F",
+ "hero": "img/hero.jpg",
+ "kicker": "Flamengos · Ilha do Faial",
+ "titulo": "Comida de casa, no coração do Faial.",
+ "sub": "Um restaurante nos Flamengos para almoçar ou jantar sem pressa, como em casa da avó.",
+ "k_serv": "À mesa",
+ "t_serv": "Pratos que sabem a casa.",
+ "servicos": [
+  {
+   "nome": "A cozinha",
+   "desc": "Pratos do dia e receitas de família",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A sala",
+   "desc": "Para almoços e jantares em família",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "O Faial",
+   "desc": "Uma paragem na volta à ilha",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Feito na ilha, para quem cá vem.",
+ "destaques": [
+  "🍲 Comida caseira",
+  "👨‍👩‍👧 Família e grupos",
+  "📞 Reservas",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Flamengos, Faial",
+ "linguas": "PT · EN",
+ "cta1": "Ver o menu",
+ "fotos_ilustrativas": true,
+ "horario": [
+  "Horário a confirmar convosco"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "nome": "Quinta do Soito",
+ "marca": "Soito Wines",
+ "local": "Fornos de Maceira Dão · Mangualde",
+ "cor": "#4A2B33",
+ "acento": "#A8763E",
+ "hero": "img/hero.jpg",
+ "kicker": "Dão · Mangualde",
+ "titulo": "Vinhos do Dão, feitos na quinta.",
+ "sub": "Vinhos, visitas e provas numa quinta do Dão, para conhecer com calma e levar para casa.",
+ "k_serv": "Na quinta",
+ "t_serv": "Do copo à vinha.",
+ "servicos": [
+  {
+   "nome": "Os vinhos",
+   "desc": "Tintos e brancos da região do Dão",
+   "img": "img/v1.jpg"
+  },
+  {
+   "nome": "Visitas e provas",
+   "desc": "Marque a sua visita à quinta",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A vinha",
+   "desc": "Uma quinta para conhecer em cada estação",
+   "img": "img/u1.jpg"
+  }
+ ],
+ "t_dest": "Uma paragem no Dão.",
+ "destaques": [
+  "🍷 Vinhos do Dão",
+  "🍇 Visitas à vinha",
+  "🥂 Provas",
+  "📦 Envios",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Fornos de Maceira Dão, Mangualde",
+ "linguas": "PT · EN",
+ "cta1": "Marcar visita",
+ "fotos_ilustrativas": true,
+ "horario": [
+  "Horário a confirmar convosco"
+ ]
+}

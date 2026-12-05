@@ -1,0 +1,43 @@
+{
+ "nome": "XXVI Talhas",
+ "local": "Vila Alva · Cuba · Alentejo",
+ "cor": "#5A3A2A",
+ "acento": "#B07A3A",
+ "hero": "img/f1.jpg",
+ "kicker": "Adega do Mestre Daniel · Vila Alva",
+ "titulo": "Vinho de talha, como se faz há gerações.",
+ "sub": "Uma adega em Vila Alva onde o vinho ainda nasce no barro, à maneira antiga do Alentejo.",
+ "k_serv": "A adega",
+ "t_serv": "Do barro para o copo.",
+ "servicos": [
+  {
+   "nome": "As talhas",
+   "desc": "Vinho feito em talhas de barro",
+   "img": "img/f1.jpg"
+  },
+  {
+   "nome": "Visitas e provas",
+   "desc": "Venha conhecer a adega",
+   "img": "img/v1.jpg"
+  },
+  {
+   "nome": "Vila Alva",
+   "desc": "Uma aldeia do Alentejo para descobrir",
+   "img": "img/f0.jpg"
+  }
+ ],
+ "t_dest": "O Alentejo num copo.",
+ "destaques": [
+  "🏺 Vinho de talha",
+  "🍷 Provas",
+  "🏡 Vila Alva",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Vila Alva, Cuba",
+ "linguas": "PT · EN",
+ "cta1": "Marcar visita",
+ "fotos_ilustrativas": true,
+ "horario": [
+  "Horário a confirmar convosco"
+ ]
+}

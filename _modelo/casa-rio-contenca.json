@@ -1,0 +1,20 @@
+{
+ "nome": "Casa Rio Contença",
+ "local": "São Pedro do Sul · Lafões",
+ "cor": "#2F4A3A",
+ "acento": "#3B7EA1",
+ "hero": "img/f5.jpg",
+ "kicker": "São Pedro do Sul · Lafões",
+ "titulo": "Uma casa de pedra com piscina, entre o verde de Lafões.",
+ "sub": "Casa de campo com piscina, jardim e espaço para a família toda, para dias sem pressa no centro de Portugal.",
+ "k_unid": "A casa",
+ "t_unid": "Pedra, madeira e luz natural.",
+ "unidades": [
+  {"nome": "Sala e cozinha", "desc": "Mesa grande e cozinha equipada", "img": "img/f7.jpg"},
+  {"nome": "Quartos", "desc": "Quartos de casal e duplos, simples e confortáveis", "img": "img/f8.jpg"},
+  {"nome": "Piscina e jardim", "desc": "Espreguiçadeiras e relva à volta da piscina", "img": "img/f3.jpg"}
+ ],
+ "preco": "120 €",
+ "t_dest": "Lafões à sua porta.",
+ "destaques": ["🏊 Piscina", "🏡 Casa de pedra", "🌳 Jardim e natureza", "👨‍👩‍👧 Ideal para famílias", "💬 Reserva direta", "🗣️ PT · EN"]
+}

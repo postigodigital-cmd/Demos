@@ -1,0 +1,44 @@
+{
+ "nome": "Adega dos Sabores",
+ "local": "Terra Chã · Angra do Heroísmo · Açores",
+ "cor": "#4A2B2B",
+ "acento": "#B5562F",
+ "hero": "img/hero.jpg",
+ "kicker": "Terra Chã · Ilha Terceira",
+ "titulo": "Sabores da Terceira, à mesa.",
+ "sub": "Um restaurante na Terra Chã para quem gosta de comer bem e partilhar a mesa.",
+ "k_serv": "À mesa",
+ "t_serv": "Para partilhar.",
+ "servicos": [
+  {
+   "nome": "Carnes",
+   "desc": "Pratos de carne bem servidos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Petiscos",
+   "desc": "Para começar ou para partilhar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Grupos",
+   "desc": "Almoços e jantares de família e amigos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "A Terceira à mesa.",
+ "destaques": [
+  "🥩 Carnes",
+  "🍷 Vinhos",
+  "👨‍👩‍👧 Grupos",
+  "📞 Reservas",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Terra Chã, Angra do Heroísmo",
+ "linguas": "PT · EN",
+ "cta1": "Reservar mesa",
+ "fotos_ilustrativas": true,
+ "horario": [
+  "Horário a confirmar convosco"
+ ]
+}

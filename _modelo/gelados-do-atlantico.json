@@ -1,0 +1,43 @@
+{
+ "nome": "Gelados do Atlântico",
+ "local": "Largo do Infante · Horta · Faial",
+ "cor": "#1F4E5F",
+ "acento": "#E07A5F",
+ "hero": "img/hero.jpg",
+ "kicker": "Horta · Ilha do Faial",
+ "titulo": "Gelados para um passeio na Horta.",
+ "sub": "No Largo do Infante, a dois passos da marina: gelados, taças e uma pausa doce à beira do Atlântico.",
+ "k_serv": "Na vitrine",
+ "t_serv": "Escolha o seu sabor.",
+ "servicos": [
+  {
+   "nome": "Gelados",
+   "desc": "Copos e cones para levar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Taças",
+   "desc": "Para comer com calma",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A Horta",
+   "desc": "Junto à marina e ao mar",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Uma pausa doce na Horta.",
+ "destaques": [
+  "🍨 Gelados",
+  "🍧 Taças",
+  "⚓ Junto à marina",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Largo do Infante, Horta",
+ "linguas": "PT · EN",
+ "cta1": "Ver sabores",
+ "fotos_ilustrativas": true,
+ "horario": [
+  "Horário a confirmar convosco"
+ ]
+}
