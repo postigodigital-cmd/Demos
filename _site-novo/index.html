@@ -368,6 +368,7 @@ section.claro .para span{border-color:rgba(30,50,39,.22);color:#1E3227;backgroun
  .h2palco .tb .etq{left:auto;right:0;transform:none;text-align:right;white-space:normal;bottom:-44px;line-height:1.35}
  .etq-tb .sep{display:none}.etq-tb .l2{display:block}
 }
+@media(max-width:920px){.pq2{gap:32px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Postigo Digital","url":"https://postigodigital.pt/","description":"Sites e Instagram para alojamentos turísticos e negócios locais.","telephone":"+351923225607","email":"francisco@postigodigital.pt","areaServed":"PT","priceRange":"€€","founder":{"@type":"Person","name":"Francisco Nunes Cardoso"}}</script>
 </head>
@@ -526,7 +527,7 @@ section.claro .para span{border-color:rgba(30,50,39,.22);color:#1E3227;backgroun
     <p class="kicker rv">Preços</p>
     <h2 class="rv d1">Preço fechado. Sem surpresas.</h2>
     <p class="lead rv d2">Promoção por tempo limitado. Paga 50% no início e 50% na entrega. Antes de decidir, recebe um esboço grátis feito com as suas fotografias.</p>
-    <div class="sel" data-alvo=".precos" role="tablist"><button type="button">Essencial</button><button type="button" class="on">Site + Instagram</button><button type="button">Completo</button></div>
+    <div class="sel" data-alvo=".precos" data-ini="0" role="tablist"><button type="button" class="on">Essencial</button><button type="button">Site + Instagram</button><button type="button">Completo</button></div>
     <div class="precos">
       <div class="preco rv">
         <h3>Site Essencial</h3>
@@ -652,6 +653,6 @@ section.claro .para span{border-color:rgba(30,50,39,.22);color:#1E3227;backgroun
   } else els.forEach(function(el){el.classList.add('vis')});
 })();
 </script>
-<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a6a53b91c1564ab09297e2832be69264"}'></script><script>(function(){var g=document.querySelectorAll('.sel');for(var i=0;i<g.length;i++)(function(sel){var c=document.querySelector(sel.getAttribute('data-alvo')),b=sel.querySelectorAll('button'),k=c.children;function ver(n){for(var j=0;j<b.length;j++){b[j].className=j==n?'on':'';if(k[j])k[j].className=k[j].className.replace(/ ?ativo/g,'')+(j==n?' ativo':'')}}for(var j=0;j<b.length;j++)(function(j){b[j].onclick=function(){ver(j)}})(j);ver(1)})(g[i])})();</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a6a53b91c1564ab09297e2832be69264"}'></script><script>(function(){var g=document.querySelectorAll('.sel');for(var i=0;i<g.length;i++)(function(sel){var c=document.querySelector(sel.getAttribute('data-alvo')),b=sel.querySelectorAll('button'),k=c.children;function ver(n){for(var j=0;j<b.length;j++){b[j].className=j==n?'on':'';if(k[j])k[j].className=k[j].className.replace(/ ?ativo/g,'')+(j==n?' ativo':'')}}for(var j=0;j<b.length;j++)(function(j){b[j].onclick=function(){ver(j)}})(j);ver(+(sel.getAttribute('data-ini')||1))})(g[i])})();</script>
 </body>
 </html>
