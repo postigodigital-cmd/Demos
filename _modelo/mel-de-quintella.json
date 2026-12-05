@@ -1,0 +1,38 @@
+{
+ "nome": "Mel de Quintella",
+ "local": "Mangualde · Dão",
+ "cor": "#5A3E10",
+ "acento": "#D9A21B",
+ "hero": "img/hero.jpg",
+ "kicker": "Mel e destilaria · Mangualde",
+ "titulo": "Mel do Dão, das nossas colmeias.",
+ "sub": "Mel e uma pequena destilaria em Mangualde, com produtos para provar, oferecer e encomendar.",
+ "k_serv": "Os produtos",
+ "t_serv": "Da colmeia para casa.",
+ "servicos": [
+  {
+   "nome": "Mel",
+   "desc": "Das colmeias da casa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Destilaria",
+   "desc": "Pequena produção, feita com calma",
+   "img": "img/u1.jpg"
+  }
+ ],
+ "t_dest": "Um sabor do Dão, onde estiver.",
+ "destaques": [
+  "🍯 Mel do Dão",
+  "🥃 Destilaria",
+  "🎁 Para oferecer",
+  "📦 Encomendas"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Mangualde",
+ "linguas": "PT · EN",
+ "cta1": "Ver os produtos",
+ "fotos_ilustrativas": true
+}

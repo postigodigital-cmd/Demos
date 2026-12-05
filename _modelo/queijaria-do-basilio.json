@@ -1,0 +1,43 @@
+{
+ "nome": "Queijaria do Basílio",
+ "local": "Mangualde · Dão",
+ "cor": "#4A3B2C",
+ "acento": "#C0812F",
+ "hero": "img/hero.jpg",
+ "kicker": "Queijo artesanal · Mangualde",
+ "titulo": "Queijo artesanal, feito em Mangualde.",
+ "sub": "Queijos feitos à mão no Dão, para comprar na queijaria ou encomendar para fora.",
+ "k_serv": "Os queijos",
+ "t_serv": "Do rebanho para a mesa.",
+ "servicos": [
+  {
+   "nome": "Os queijos",
+   "desc": "Queijo artesanal da queijaria",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Para a mesa",
+   "desc": "Para petiscar, oferecer e partilhar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Encomendas",
+   "desc": "Para fora e para o Natal",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Um sabor do Dão, onde estiver.",
+ "destaques": [
+  "🧀 Queijo artesanal",
+  "🎁 Para oferecer",
+  "📦 Encomendas",
+  "🗣️ PT · EN"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Mangualde",
+ "linguas": "PT · EN",
+ "cta1": "Ver os queijos",
+ "fotos_ilustrativas": true
+}
