@@ -6,7 +6,7 @@
  "hero": "img/hero.jpg",
  "kicker": "Horta · Ilha do Faial",
  "titulo": "Gelados para um passeio na Horta.",
- "sub": "No Largo do Infante, a dois passos da marina: gelados, taças e uma pausa doce à beira do Atlântico.",
+ "sub": "No Largo do Infante, a dois passos da marina: gelados, waffles e crepes, à beira do Atlântico.",
  "k_serv": "Na vitrine",
  "t_serv": "Escolha o seu sabor.",
  "servicos": [
@@ -16,8 +16,8 @@
    "img": "img/u1.jpg"
   },
   {
-   "nome": "Taças",
-   "desc": "Para comer com calma",
+   "nome": "Waffles e crepes",
+   "desc": "Taças, waffles e crepes para comer com calma",
    "img": "img/u2.jpg"
   },
   {
@@ -29,7 +29,7 @@
  "t_dest": "Uma pausa doce na Horta.",
  "destaques": [
   "🍨 Gelados",
-  "🍧 Taças",
+  "🧇 Waffles e crepes",
   "⚓ Junto à marina",
   "🗣️ PT · EN"
  ],

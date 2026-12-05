@@ -5,14 +5,14 @@
  "acento": "#B5562F",
  "hero": "img/hero.jpg",
  "kicker": "Terra Chã · Ilha Terceira",
- "titulo": "Sabores da Terceira, à mesa.",
- "sub": "Um restaurante na Terra Chã para quem gosta de comer bem e partilhar a mesa.",
+ "titulo": "Comida caseira, do forno a lenha.",
+ "sub": "Um restaurante na Terra Chã, com pratos caseiros feitos no forno a lenha, para partilhar à mesa.",
  "k_serv": "À mesa",
  "t_serv": "Para partilhar.",
  "servicos": [
   {
-   "nome": "Carnes",
-   "desc": "Pratos de carne bem servidos",
+   "nome": "Do forno a lenha",
+   "desc": "Pratos caseiros, feitos sem pressa",
    "img": "img/u1.jpg"
   },
   {
@@ -28,8 +28,8 @@
  ],
  "t_dest": "A Terceira à mesa.",
  "destaques": [
-  "🥩 Carnes",
-  "🍷 Vinhos",
+  "🔥 Forno a lenha",
+  "🍲 Comida caseira",
   "👨‍👩‍👧 Grupos",
   "📞 Reservas",
   "🗣️ PT · EN"

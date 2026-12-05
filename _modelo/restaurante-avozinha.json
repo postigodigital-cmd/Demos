@@ -6,18 +6,18 @@
  "hero": "img/hero.jpg",
  "kicker": "Flamengos · Ilha do Faial",
  "titulo": "Comida de casa, no coração do Faial.",
- "sub": "Um restaurante nos Flamengos para almoçar ou jantar sem pressa, como em casa da avó.",
+ "sub": "Comida açoriana caseira nos Flamengos: prato do dia, self-service e take-away, a bom preço.",
  "k_serv": "À mesa",
  "t_serv": "Pratos que sabem a casa.",
  "servicos": [
   {
-   "nome": "A cozinha",
-   "desc": "Pratos do dia e receitas de família",
+   "nome": "Prato do dia",
+   "desc": "Comida caseira, a bom preço",
    "img": "img/u1.jpg"
   },
   {
-   "nome": "A sala",
-   "desc": "Para almoços e jantares em família",
+   "nome": "Take-away",
+   "desc": "Para levar para casa ou para a praia",
    "img": "img/u2.jpg"
   },
   {
@@ -29,8 +29,8 @@
  "t_dest": "Feito na ilha, para quem cá vem.",
  "destaques": [
   "🍲 Comida caseira",
-  "👨‍👩‍👧 Família e grupos",
-  "📞 Reservas",
+  "🥡 Take-away",
+  "💶 Bom preço",
   "🗣️ PT · EN"
  ],
  "morada": "Flamengos, Faial",
