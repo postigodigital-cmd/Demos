@@ -81,3 +81,10 @@ tania2-massagem massage
 queijo-queijo cheese
 queijo-ovelhas sheep
 talhas-anfora amphora
+tania3-unhas nails
+tania3-cosmetica cosmetics
+tania3-velas candles
+tania3-toalhas towels
+queijo2-cabra goat
+queijo2-roda cheese wheel
+queijo2-tabua cheese board
