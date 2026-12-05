@@ -1,0 +1,47 @@
+{
+ "site": "https://thefoxhouse.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://thefoxhouse.pt",
+ "emails": [
+  "thefoxhouse@thefoxhouse.pt"
+ ],
+ "telefones": [
+  "214748364"
+ ],
+ "instagram": [
+  "https://www.instagram.com/p/C1Mri3HIuj-/",
+  "https://www.instagram.com/p/C3qgEtMigcT/?img_index=1",
+  "https://www.instagram.com/p/C7hQ6cSMniU/?img_index=1"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-US",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "The Fox House: Private Villa & Nature – Private Villa & Nature",
+ "feito_com": "Elementor 3.25.4; features: additional_custom_breakpoints, e",
+ "imagens": [
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/my-dream-diary-1.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/my-dream-diary-2.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/my-dream-diary-3.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/my-dream-diary-8.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/11/7-1.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/my-dream-diary-4.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/my-dream-diary-7.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/11/8-1.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/11/9-1.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/11/foto-fixa-1024x683.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/10/1-2.jpg",
+  "https://thefoxhouse.pt/wp-content/uploads/2024/11/2.jpg"
+ ],
+ "viewport_telemovel": true
+}

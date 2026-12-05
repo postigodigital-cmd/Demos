@@ -1,0 +1,16 @@
+{
+ "site": "https://quintadecerdeiro.pt",
+ "data": "2026-12-05T18:33:53.635Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 88,
+ "boas_praticas": 96,
+ "seo": 91,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "15.4 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

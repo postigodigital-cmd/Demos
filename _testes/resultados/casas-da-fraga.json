@@ -1,0 +1,16 @@
+{
+ "site": "https://ilovedao-casasdafraga.com",
+ "data": "2026-12-05T18:34:38.648Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 91,
+ "boas_praticas": 75,
+ "seo": 100,
+ "primeiro_conteudo": "2.5 s",
+ "maior_conteudo": "9.0 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0.12",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

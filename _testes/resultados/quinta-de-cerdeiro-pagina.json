@@ -1,0 +1,40 @@
+{
+ "site": "https://quintadecerdeiro.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadecerdeiro.pt/",
+ "emails": [],
+ "telefones": [
+  "+351 232 309 041",
+  "+351 939 558 280"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadecerdeiro/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintadecerdeiro"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Quinta de Cerdeiró - Turismo rural de aldeia no centro norte de Portugal - Castro Daire, Viseu",
+ "feito_com": null,
+ "imagens": [
+  "https://www.quintadecerdeiro.pt/static/_img/share.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/banner_home/banner001.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/banner_home/banner002.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/banner_home/banner003.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/promos/1.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/promos/2.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/promos/3.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/success.png",
+  "https://www.quintadecerdeiro.pt/static/_img/error.png",
+  "https://www.quintadecerdeiro.pt/application/plugins/funding/funding.jpg",
+  "https://www.quintadecerdeiro.pt/static/_img/client/banner_contacts.jpg"
+ ],
+ "viewport_telemovel": true
+}

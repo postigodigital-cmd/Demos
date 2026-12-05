@@ -1,0 +1,16 @@
+{
+ "site": "https://thefoxhouse.pt",
+ "data": "2026-12-05T18:34:13.364Z",
+ "modo": "telemóvel",
+ "velocidade": 74,
+ "acessibilidade": 94,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "3.4 s",
+ "tempo_total_bloqueio": "210 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

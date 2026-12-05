@@ -1,0 +1,16 @@
+{
+ "site": "https://solaralegria.com",
+ "data": "2026-12-05T18:35:01.945Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 83,
+ "boas_praticas": 79,
+ "seo": 69,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "23.5 s",
+ "tempo_total_bloqueio": "350 ms",
+ "estabilidade_cls": "0.004",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
