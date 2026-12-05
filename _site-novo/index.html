@@ -264,6 +264,28 @@ footer a{color:var(--suave)}
 @media(max-width:860px){.h2palco .tb{border-radius:24px;padding:6px}.h2palco .tb .tela{border-radius:19px}.h2palco .tb .ilha{top:11px;width:38px;height:11px}}
 .h2palco .tb{width:160px;--h:310px;top:185px;border-radius:30px;padding:7px}.h2palco .tb .tela{border-radius:24px}.h2palco .tb .ilha{top:13px;width:46px;height:13px}
 @media(max-width:860px){.h2palco{height:370px}.h2palco .tb{width:106px;--h:206px;top:112px;border-radius:20px;padding:5px}.h2palco .tb .tela{border-radius:16px}.h2palco .tb .ilha{top:9px;width:32px;height:9px}}
+
+/* ritmo: secções claras */
+section.claro{background:#F3EEE3;color:#1E3227;border-top:0;--txt:#1E3227;--suave:#4E5D53;--fraco:#7A8478;--linha:rgba(30,50,39,.12);--linha2:rgba(30,50,39,.2)}
+section.claro h2,section.claro h3{color:#1E3227}
+section.claro .kicker{color:#8A6A2E}
+section.claro + section:not(.claro){border-top:0}
+/* serviços em cartões */
+.servicos{grid-template-columns:repeat(6,1fr);gap:18px;border-top:0}
+.serv,.serv+.serv,.serv:nth-child(3n+1){grid-column:span 2;padding:30px 30px 28px;border:1px solid var(--linha);border-radius:16px;background:#FBF8F2;box-shadow:0 18px 40px -30px rgba(30,50,39,.35)}
+.serv:nth-child(4),.serv:nth-child(5){grid-column:span 3}
+.serv .num{width:40px;height:40px;border-radius:12px;background:#1E3227;color:#E9B25A;display:grid;place-items:center;font-size:15px;margin-bottom:22px}
+.serv h3{font-size:25px}
+/* como funciona em cartões */
+.passos{gap:14px;border-top:0}
+.passo,.passo+.passo{padding:26px 22px;border:1px solid var(--linha);border-radius:16px;background:#FBF8F2}
+.passo::before{width:36px;height:36px;border-radius:11px;background:#1E3227;color:#E9B25A;display:grid;place-items:center;margin-bottom:18px}
+.passo h3{font-size:21px}.passo p{font-size:15px}
+section.claro details summary{color:#1E3227}
+section.claro details summary i::before,section.claro details summary i::after{background:#8A6A2E}
+#trabalhos{padding-bottom:0}
+@media(max-width:860px){.servicos{grid-template-columns:1fr;gap:12px}.serv,.serv+.serv,.serv:nth-child(3n+1),.serv:nth-child(4),.serv:nth-child(5){grid-column:auto;padding:24px 22px;border:1px solid var(--linha)}.passos{gap:12px}.passo,.passo+.passo{padding:22px;border:1px solid var(--linha)}}
+.passos{grid-template-columns:repeat(5,minmax(0,1fr))}.passo h3{font-size:18.5px;hyphens:manual}.passo,.passo+.passo{padding:24px 18px}@media(max-width:860px){.passos{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Postigo Digital","url":"https://postigodigital.pt/","description":"Sites e Instagram para alojamentos turísticos e negócios locais.","telephone":"+351923225607","email":"francisco@postigodigital.pt","areaServed":"PT","priceRange":"€€","founder":{"@type":"Person","name":"Francisco Nunes Cardoso"}}</script>
 </head>
@@ -342,12 +364,11 @@ footer a{color:var(--suave)}
   </div>
 </section>
 
-<section id="servicos">
+<section id="servicos" class="claro">
   <div class="wrap">
     <p class="kicker rv">O que fazemos</p>
     <h2 class="rv d1">Uma montra à altura da sua casa ou do seu negócio.</h2>
     <p class="lead rv d2">Os clientes encontram-no no Google, no Instagram ou no Booking, e é aí que decidem. Uma montra própria faz com que o escolham a si, diretamente, sem intermediários.</p>
-    <div class="para rv d3"><span>Turismo rural</span><span>Alojamento local</span><span>Quintas e casas de campo</span><span>Cafés e pastelarias</span><span>Restaurantes</span><span>Lojas</span><span>Clínicas e estética</span><span>Ateliers e artesãos</span><span>Atividades de natureza</span><span>Produtores locais</span></div>
     <div class="servicos">
       <div class="serv rv"><span class="num">01</span><h3>Site próprio</h3><p>Rápido no telemóvel, com fotografias grandes, horário, mapa e botões diretos para WhatsApp, telefone, Booking ou Airbnb. O site e o domínio ficam em seu nome.</p></div>
       <div class="serv rv d1"><span class="num">02</span><h3>Instagram</h3><p>Perfil redesenhado, grelha coerente com o site e um plano de publicações feito a partir das suas fotografias e vídeos.</p></div>
@@ -454,7 +475,7 @@ footer a{color:var(--suave)}
   </div>
 </section>
 
-<section>
+<section class="claro" id="como">
   <div class="wrap">
     <p class="kicker rv">Como funciona</p>
     <h2 class="rv d1">Dez dias até estar no ar. E depois, por perto.</h2>
@@ -482,7 +503,7 @@ footer a{color:var(--suave)}
   </div>
 </section>
 
-<section>
+<section class="claro" id="faq">
   <div class="wrap faq">
     <p class="kicker rv">Perguntas frequentes</p>
     <h2 class="rv d1">Antes de decidir.</h2>
