@@ -117,3 +117,11 @@ mbcakes-cupcake cupcakes
 insensato-livros books
 insensato-livraria bookshop
 insensato-ovos poached eggs
+pq-escritorio office
+pq-oficina workshop
+pq-obra construction
+pq-equipa team
+pq-camara townhall
+pq-aldeia village
+pq-biblioteca library
+pq-festa festival
