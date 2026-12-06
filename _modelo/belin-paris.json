@@ -1,0 +1,44 @@
+{
+ "nome": "Belin Paris",
+ "marca": "Belin Paris",
+ "local": "Barreiro",
+ "cor": "#2E3A59",
+ "acento": "#D7A6B3",
+ "kicker": "Pastelaria francesa · Barreiro",
+ "titulo": "O sabor de Paris, no Barreiro.",
+ "sub": "Pastelaria francesa artesanal, feita todos os dias: macarons, croissants de manteiga e tartes.",
+ "k_serv": "Na montra",
+ "t_serv": "Bonjour, gourmandise.",
+ "servicos": [
+  {
+   "nome": "Macarons",
+   "desc": "Sem corantes, feitos por nós",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Croissants de manteiga",
+   "desc": "Produção artesanal diária",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Tartes e bolos",
+   "desc": "Também por encomenda",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Pastelaria francesa a sério.",
+ "destaques": [
+  "🥐 Produção diária",
+  "🇫🇷 Receitas francesas",
+  "🎂 Encomendas",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Centro Comercial Alfredo da Silva, Rua da Bandeira, Loja M12, Barreiro",
+ "cta1": "Ver a montra",
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

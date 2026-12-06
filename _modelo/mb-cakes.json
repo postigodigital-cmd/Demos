@@ -1,0 +1,44 @@
+{
+ "nome": "MB Cakes",
+ "marca": "MB Cakes",
+ "local": "Loulé · Almancil",
+ "cor": "#6B2D4A",
+ "acento": "#E39BB5",
+ "kicker": "Café & bakery · Loulé e Almancil",
+ "titulo": "Brunch, bolos e flores.",
+ "sub": "Pequenos-almoços, brunch e bolos feitos à mão, em Loulé e em Almancil.",
+ "k_serv": "No café",
+ "t_serv": "Para todos os momentos doces.",
+ "servicos": [
+  {
+   "nome": "Brunch e pequeno-almoço",
+   "desc": "Pequenos-almoços e brunch, com calma",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bolos por encomenda",
+   "desc": "Aniversários e Natal",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Duas casas",
+   "desc": "Loulé e Almancil",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Um café cheio de flores.",
+ "destaques": [
+  "🌸 Espaço floral",
+  "🥐 Brunch",
+  "🎂 Bolos por encomenda",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Tv. Amorim Benevides 2, Loulé · R. Manuel dos Santos Vaquinhas 108, Almancil",
+ "cta1": "Ver menu",
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

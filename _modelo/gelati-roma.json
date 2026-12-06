@@ -1,0 +1,44 @@
+{
+ "nome": "Gelati Roma",
+ "marca": "Gelati Roma",
+ "local": "Rua Miguel Bombarda 27 · Évora",
+ "cor": "#3E2A47",
+ "acento": "#D98E73",
+ "kicker": "Gelataria artesanal · Évora",
+ "titulo": "Coppa o cono?",
+ "sub": "Gelado feito à mão, com ingredientes verdadeiros, no centro de Évora. Escolha os sabores e a quantidade que quiser.",
+ "k_serv": "Na vitrine",
+ "t_serv": "Sabores do dia.",
+ "servicos": [
+  {
+   "nome": "Gelados artesanais",
+   "desc": "Feitos com ingredientes verdadeiros, todos os dias",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Copo ou cone",
+   "desc": "Escolha os sabores e a quantidade",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Sem glúten e sem lactose",
+   "desc": "Também há opções para si",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Gelato a sério, em Évora.",
+ "destaques": [
+  "🍨 Feito à mão",
+  "🌿 Ingredientes verdadeiros",
+  "🌾 Opções sem glúten",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Rua Miguel Bombarda 27, Évora",
+ "cta1": "Ver sabores",
+ "horario": [
+  "Todos os dias: 14h–19h"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

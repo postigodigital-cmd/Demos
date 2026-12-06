@@ -1,0 +1,44 @@
+{
+ "nome": "Mila Bonjardim",
+ "marca": "Mila Bonjardim",
+ "local": "Rua do Bonjardim 448 · Porto",
+ "cor": "#5B3A29",
+ "acento": "#C9894B",
+ "kicker": "Padaria artesanal · Baixa do Porto",
+ "titulo": "Pão de fermentação lenta, na Baixa.",
+ "sub": "Pão, croissants e bolos feitos com tempo, e café de especialidade, na Rua do Bonjardim.",
+ "k_serv": "No balcão",
+ "t_serv": "Feito com tempo.",
+ "servicos": [
+  {
+   "nome": "Pão de fermentação lenta",
+   "desc": "Com farinhas Paulino Horta",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Croissants e pastelaria",
+   "desc": "Do cheesecake ao brioche",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Café",
+   "desc": "Para tomar com calma ou levar",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Uma padaria acolhedora no Porto.",
+ "destaques": [
+  "🥖 Fermentação lenta",
+  "🥐 Croissants",
+  "☕ Café de especialidade",
+  "🚶 Sem reserva"
+ ],
+ "morada": "Rua do Bonjardim 448, Porto",
+ "cta1": "Ver o balcão",
+ "horario": [
+  "Todos os dias: 9h–16h"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

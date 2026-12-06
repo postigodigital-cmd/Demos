@@ -1,0 +1,45 @@
+{
+ "nome": "Tradições",
+ "marca": "Tradições",
+ "local": "Praça do Brasil 12 · Setúbal",
+ "cor": "#5A2E2E",
+ "acento": "#C9963E",
+ "kicker": "Pastelaria e padaria · Setúbal",
+ "titulo": "Feito à mão, como antigamente.",
+ "sub": "Broa, pão de massa mãe, bolos e comida caseira, na Praça do Brasil.",
+ "k_serv": "Encomendas de Natal",
+ "t_serv": "Este Natal, a sobremesa é connosco.",
+ "servicos": [
+  {
+   "nome": "Bolo-rei e doces de Natal",
+   "desc": "Encomende com antecedência",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pão e broa",
+   "desc": "Massa mãe, feitos à mão todos os dias",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Bolos de aniversário",
+   "desc": "Por encomenda, para todas as ocasiões",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "promo": "🎄 Encomendas de Natal: 265 415 487",
+ "t_dest": "A pastelaria da Praça do Brasil.",
+ "destaques": [
+  "🥖 Massa mãe",
+  "🎂 Bolos por encomenda",
+  "🍲 Comida caseira",
+  "🎄 Encomendas de Natal"
+ ],
+ "morada": "Praça do Brasil 12, Setúbal",
+ "cta1": "Fazer encomenda",
+ "horario": [
+  "Segunda a sábado: 7h–19h"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

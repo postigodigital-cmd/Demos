@@ -1,0 +1,44 @@
+{
+ "nome": "Estúdio M",
+ "marca": "Estúdio M",
+ "local": "Évora",
+ "cor": "#22313F",
+ "acento": "#C8553D",
+ "kicker": "Treino personalizado · Évora",
+ "titulo": "Move. Melhora. Mantém.",
+ "sub": "Treino personalizado com acompanhamento de uma fisiologista do exercício. Para todas as idades.",
+ "k_serv": "O que fazemos",
+ "t_serv": "Treino à sua medida.",
+ "servicos": [
+  {
+   "nome": "Treino personalizado",
+   "desc": "Sessões individuais, planeadas para os seus objetivos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Avaliação inicial",
+   "desc": "Começamos por perceber onde está e onde quer chegar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Sessão experimental",
+   "desc": "Venha conhecer o estúdio antes de decidir",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Treino com quem percebe do corpo.",
+ "destaques": [
+  "🎓 Fisiologista do exercício",
+  "🏋️ Treino personalizado",
+  "👵 Dos 10 aos 80 anos",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Rua Maria Joaquina Caeiro, Évora",
+ "cta1": "Marcar sessão experimental",
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

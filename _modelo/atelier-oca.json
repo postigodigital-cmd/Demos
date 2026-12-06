@@ -1,0 +1,44 @@
+{
+ "nome": "Ateliê Oca",
+ "marca": "Ateliê Oca",
+ "local": "Rua do Heroísmo 190 · Porto",
+ "cor": "#2F3B35",
+ "acento": "#B5653E",
+ "kicker": "Ateliê de cerâmica · Porto",
+ "titulo": "Uma casa aberta à cerâmica.",
+ "sub": "Cerâmica autoral, loja, workshops e residência, na Rua do Heroísmo, em Campanhã.",
+ "k_serv": "No ateliê",
+ "t_serv": "Venha pôr as mãos no barro.",
+ "servicos": [
+  {
+   "nome": "Workshops",
+   "desc": "Abertos, privados e para grupos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Loja",
+   "desc": "Peças de cerâmica autoral",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Residência e queima de peças",
+   "desc": "Espaço e forno para ceramistas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Cerâmica para todos.",
+ "destaques": [
+  "🏺 Cerâmica autoral",
+  "👐 Workshops",
+  "🎁 Vales-presente",
+  "🎉 Eventos privados"
+ ],
+ "morada": "Rua do Heroísmo 190, 4300-258 Porto",
+ "cta1": "Ver workshops",
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

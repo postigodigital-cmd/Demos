@@ -1,0 +1,45 @@
+{
+ "nome": "Insensato",
+ "marca": "Insensato",
+ "local": "Tomar",
+ "cor": "#2D3A2E",
+ "acento": "#B0603A",
+ "kicker": "Restaurante e livraria · Tomar",
+ "titulo": "Livros, brunch e boa mesa.",
+ "sub": "Restaurante e livraria no centro de Tomar, com brunch aos fins de semana e opções vegan e sem glúten.",
+ "k_serv": "Na casa",
+ "t_serv": "Para comer e para ler.",
+ "servicos": [
+  {
+   "nome": "Livraria",
+   "desc": "Livros para levar ou folhear à mesa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Almoços",
+   "desc": "De quarta a sexta",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Brunch",
+   "desc": "Aos fins de semana",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Um sítio para recomendar aos amigos.",
+ "destaques": [
+  "📚 Livraria",
+  "🥚 Brunch",
+  "🌱 Opções vegan",
+  "🌾 Sem glúten"
+ ],
+ "morada": "Rua da Silva Magalhães 25, Tomar",
+ "cta1": "Ver menu",
+ "horario": [
+  "Quarta a sexta: 12h–15h",
+  "Sábado e domingo: brunch"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}

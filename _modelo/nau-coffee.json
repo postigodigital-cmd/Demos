@@ -1,0 +1,44 @@
+{
+ "nome": "Nau Coffee",
+ "marca": "Nau Coffee",
+ "local": "Coimbra",
+ "cor": "#1F3B4D",
+ "acento": "#C58B4E",
+ "kicker": "Café de especialidade · Coimbra",
+ "titulo": "O seu café em Coimbra.",
+ "sub": "Café de especialidade, brunch e boa comida, em duas casas: na Alta e na Baixa.",
+ "k_serv": "As nossas casas",
+ "t_serv": "Duas moradas, o mesmo café.",
+ "servicos": [
+  {
+   "nome": "Nau Alta",
+   "desc": "Brunch e café, na Rua Borges Carneiro",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Nau Baixa",
+   "desc": "Café e comida, na Rua Visconde da Luz",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Workshop Arte do Espresso",
+   "desc": "Aprenda a tirar o seu espresso",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Café a sério, com tempo.",
+ "destaques": [
+  "☕ Café de especialidade",
+  "🥞 Brunch",
+  "🐾 Patudos bem-vindos",
+  "🗣️ PT · EN"
+ ],
+ "morada": "Rua Borges Carneiro e Rua Visconde da Luz, Coimbra",
+ "cta1": "Ver menus",
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}
