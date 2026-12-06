@@ -88,3 +88,32 @@ tania3-toalhas towels
 queijo2-cabra goat
 queijo2-roda cheese wheel
 queijo2-tabua cheese board
+estudiom-gym gym
+estudiom-pesos dumbbells
+estudiom-treino fitness
+gelati-cone ice cream cone
+gelati-sorbet sorbet
+mila-sourdough sourdough
+mila-pastelaria pastries
+mila-cafe espresso
+oca-barro clay
+oca-torno pottery wheel
+oca-pecas ceramics
+argila-oficina workshop
+argila-maos hands clay
+argila-vasos vases
+nau-latte latte
+nau-tosta avocado toast
+nau-cafe coffee shop
+tradicoes-broa bread loaf
+tradicoes-tarte tart
+tradicoes-natal christmas cake
+belin-macarons macarons
+belin-croissant croissants
+belin-patisserie patisserie
+mbcakes-bolo layer cake
+mbcakes-flores flowers
+mbcakes-cupcake cupcakes
+insensato-livros books
+insensato-livraria bookshop
+insensato-ovos poached eggs
