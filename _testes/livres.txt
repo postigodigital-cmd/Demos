@@ -128,3 +128,7 @@ pq-festa festival
 junta-aldeia village
 junta-praca town square
 junta-igreja church
+junta-pt1 portugal
+junta-pt2 portugal village
+junta-pt3 lisbon
+junta-pt4 azulejo
