@@ -1,0 +1,21 @@
+{
+ "nome": "The Fox House",
+ "marca": "The Fox House",
+ "local": "São Pedro do Sul · Lafões",
+ "cor": "#2F3B2E",
+ "acento": "#9C3D54",
+ "hero": "img/f10.jpg",
+ "kicker": "São Pedro do Sul · Private villa",
+ "titulo": "Uma villa privada para dias especiais, no meio da natureza.",
+ "sub": "Casa de pedra com jardins, piscina e espaço para casamentos e eventos, em São Pedro do Sul.",
+ "k_unid": "A villa",
+ "t_unid": "Jardins, piscina e pedra.",
+ "unidades": [
+  {"nome": "Esplanada e salas", "desc": "Espaços amplos para receber família e amigos", "img": "img/f11.jpg"},
+  {"nome": "Piscina", "desc": "Piscina rodeada de jardim", "img": "img/f3.jpg"},
+  {"nome": "Casamentos e eventos", "desc": "Mesas no jardim, debaixo das árvores", "img": "img/f8.jpg"}
+ ],
+ "preco": "450 €",
+ "t_dest": "Feita para celebrar.",
+ "destaques": ["💍 Casamentos", "🌿 Jardins", "🏊 Piscina", "🏡 Villa privada", "💬 Reserva direta", "🗣️ PT · EN"]
+}

@@ -1,0 +1,21 @@
+{
+ "nome": "Solar Alegria",
+ "marca": "Solar Alegria",
+ "local": "Sever do Vouga · Centro",
+ "cor": "#1F3A5F",
+ "acento": "#A8641A",
+ "hero": "img/f7.jpg",
+ "kicker": "Sever do Vouga · Vale do Vouga",
+ "titulo": "Pequenos-almoços com vista para o vale do Vouga.",
+ "sub": "Turismo rural com yoga, trilhos e a ecopista à porta, para férias calmas no centro de Portugal.",
+ "k_unid": "O solar",
+ "t_unid": "Quartos com cor e luz.",
+ "unidades": [
+  {"nome": "Quartos", "desc": "Quartos coloridos, com vista para o jardim", "img": "img/f8.jpg"},
+  {"nome": "Casa e piscina", "desc": "Pedra, jardim e piscina para os dias de calor", "img": "img/f6.jpg"},
+  {"nome": "Natureza à volta", "desc": "Cascatas, trilhos e ecopista de bicicleta", "img": "img/f5.jpg"}
+ ],
+ "preco": "90 €",
+ "t_dest": "O vale do Vouga à sua porta.",
+ "destaques": ["🧘 Yoga", "🥾 Trilhos", "🚲 Ecopista do Vouga", "🏊 Piscina", "💬 Reserva direta", "🗣️ PT · EN · FR · ES"]
+}
