@@ -1,0 +1,78 @@
+{
+ "de": "2026-11-30",
+ "ate": "2026-12-06",
+ "sites": {
+  "horteladaribeira.pt": {
+   "visitas": 270,
+   "paginas": 340,
+   "por_pagina": {
+    "/fauna-e-flora.html": 10,
+    "/": 290,
+    "/en/": 10,
+    "/o-nome.html": 10,
+    "/produtos.html": 10,
+    "/en/index.html": 10
+   },
+   "origens": {
+    "direto": 190,
+    "www.google.com": 70,
+    "m.baidu.com": 10,
+    "horteladaribeira.pt": 0
+   },
+   "por_dia": {
+    "2026-12-05": 30,
+    "2026-12-03": 100,
+    "2026-12-02": 50,
+    "2026-12-04": 20,
+    "2026-12-01": 50,
+    "2026-12-06": 20
+   }
+  },
+  "postigodigital.pt": {
+   "visitas": 80,
+   "paginas": 130,
+   "por_pagina": {
+    "/": 120,
+    "/en/": 10
+   },
+   "origens": {
+    "www.google.com": 10,
+    "www.facebook.com": 20,
+    "direto": 30,
+    "postigodigital.pt": 0,
+    "horteladaribeira.pt": 10,
+    "m.facebook.com": 10
+   },
+   "por_dia": {
+    "2026-12-02": 10,
+    "2026-11-30": 20,
+    "2026-12-03": 20,
+    "2026-12-01": 20,
+    "2026-12-06": 0,
+    "2026-12-05": 10,
+    "2026-12-04": 0
+   }
+  },
+  "demo.postigodigital.pt": {
+   "visitas": 70,
+   "paginas": 80,
+   "por_pagina": {
+    "/julinha/": 10,
+    "/_site-novo/": 50,
+    "/sabor-do-largo/": 10,
+    "/biovetnatura/": 10
+   },
+   "origens": {
+    "m.facebook.com": 10,
+    "direto": 50,
+    "demo.postigodigital.pt": 0,
+    "www.facebook.com": 10
+   },
+   "por_dia": {
+    "2026-12-05": 20,
+    "2026-12-06": 40,
+    "2026-12-02": 10
+   }
+  }
+ }
+}
