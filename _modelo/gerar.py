@@ -61,7 +61,7 @@ ul.ch{{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;font:1
 .pedido{{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px}}.pedido div{{border:1px solid #e3dbcc;border-radius:10px;padding:8px 10px}}.pedido small{{display:block;font-size:11px;color:var(--suave)}}.pedido b{{font-size:15px}}
 .tot{{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #e3dbcc;padding:10px 2px;margin-bottom:6px;font-size:14px}}.tot b{{font:400 22px Georgia,serif;color:var(--c)}}
 footer{{padding:28px 22px;font:13px -apple-system,Roboto,sans-serif;color:var(--suave);text-align:center}}
-.barra{{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 18px 24px;background:rgba(251,248,242,.98);border-top:1px solid #e3dbcc}}
+.barra{{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 18px 24px;background:rgba(251,248,242,.98);border-top:1px solid #e3dbcc;transform:translateY(110%);transition:transform .25s}}.barra.on{{transform:none}}
 .barra .btn{{padding:13px 8px;font-size:15px}}.barra .w{{border:1.5px solid var(--c);color:var(--c)}}
 @media(min-width:760px){{body{{max-width:760px;margin:0 auto}}}}
 </style></head><body>
@@ -75,6 +75,6 @@ footer{{padding:28px 22px;font:13px -apple-system,Roboto,sans-serif;color:var(--
 {d.get("extra","")}<section style="padding-top:0"><div class="k" style="color:var(--a)">Porquê ficar aqui</div><h2>{e(d["t_dest"])}</h2><ul class="ch">{chips}</ul></section>
 <section class="dir"><h2>Reserve diretamente connosco</h2><p>Melhor preço, sem intermediários e resposta direta de quem vos recebe.</p><p class="s" style="font-size:14px">WhatsApp · Email · Calendário online</p></section><section style="padding:26px 22px;text-align:center"><p class="nota" style="font-size:13px">Este esboço é só um ponto de partida: cores, textos, secções e fotografias escolhem-se convosco, ao vosso gosto.</p></section>
 <footer>{e(d["nome"])} · {e(d["local"])}<br><span style="font-size:12px">Esboço preparado pela Postigo Digital · postigodigital.pt</span></footer>
-<div class="barra"><a class="btn p" href="#reservar">Reservar</a><a class="btn w" href="#">WhatsApp</a></div>
+<div class="barra"><a class="btn p" href="#reservar">Reservar</a><a class="btn w" href="#">WhatsApp</a></div><script>(function(){{var b=document.querySelector('.barra'),c=document.querySelector('.hero .ctas')||document.querySelector('.hero');if(!b)return;if(!c||!('IntersectionObserver' in window)){{b.classList.add('on');return}}new IntersectionObserver(function(x){{b.classList.toggle('on',!x[0].isIntersecting)}}).observe(c)}})()</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a3b89414fee64e46a75b1ccb7246c2ec"}}'></script><!-- End Cloudflare Web Analytics --></body></html>'''
 import os; os.makedirs(out,exist_ok=True); open(os.path.join(out,"index.html"),"w",encoding="utf-8").write(page); print("ok",out)
