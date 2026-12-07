@@ -132,3 +132,7 @@ junta-pt1 portugal
 junta-pt2 portugal village
 junta-pt3 lisbon
 junta-pt4 azulejo
+emp-obra1 renovation
+emp-obra2 construction worker
+emp-obra3 carpenter
+emp-obra4 bathroom renovation
