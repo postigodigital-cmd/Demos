@@ -125,3 +125,6 @@ pq-camara townhall
 pq-aldeia village
 pq-biblioteca library
 pq-festa festival
+junta-aldeia village
+junta-praca town square
+junta-igreja church
