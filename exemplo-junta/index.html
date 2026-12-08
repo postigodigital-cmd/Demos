@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
+<title>Freguesia de Exemplo · Esboço · Postigo Digital</title>
+<meta name="theme-color" content="#1F4E79">
+<style>
+:root{--c:#1F4E79;--a:#E9B25A;--papel:#F7F8FA;--creme:#EEF2F6;--tinta:#1B2430;--suave:#5B6676;--linha:#DCE2EA}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.55}
+.aviso{background:#000;color:#ddd;font-size:12px;text-align:center;padding:7px 12px}.aviso b{color:#fff}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--c);text-decoration:none;font-weight:700;font-size:17px;min-width:0}
+.marca i{flex:none;width:34px;height:34px;border-radius:9px;background:var(--c);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+.marca span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header nav{display:flex;gap:22px}header nav a{color:var(--tinta);text-decoration:none;font-size:15px}
+.hb{flex:none;font-weight:600;font-size:14px;color:#fff;background:var(--c);border-radius:99px;padding:9px 16px;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#1F4E79,#2E6A9E);color:#fff;padding:64px 0 72px}
+.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.12;max-width:720px}
+.hero p{margin-top:14px;font-size:18px;max-width:620px;opacity:.92}
+.atalhos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px}
+.atalhos a{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;border-radius:14px;padding:16px;font-weight:600;font-size:15px}
+.atalhos a small{display:block;font-weight:400;opacity:.85;margin-top:3px}
+section{padding:64px 0}
+.kick{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:700}
+h2{font-size:clamp(24px,4.4vw,34px);line-height:1.2;margin:8px 0 10px}
+.lead{color:var(--suave);font-size:17px;max-width:680px}
+.mods{display:grid;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.mod{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:22px}
+.mod.dest{grid-row:span 2;border:2px solid var(--a);background:#FFFBF3}
+.mod .ic{width:40px;height:40px;border-radius:11px;background:var(--creme);display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+.mod h3{font-size:18px;margin-bottom:6px}.mod p{color:var(--suave);font-size:15px}
+.mod .etq{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--a);color:#1B2430;border-radius:99px;padding:3px 9px;margin-bottom:10px}
+form{margin-top:16px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+select,textarea,input[type=text]{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--linha);border-radius:10px;background:#fff;width:100%}
+textarea{min-height:80px;resize:vertical}
+.foto{border:1.5px dashed #b9c4d2;border-radius:12px;padding:14px;text-align:center;color:var(--suave);font-weight:500;cursor:pointer;background:#fff}
+.foto input{display:none}.foto img{display:block;max-width:100%;max-height:160px;margin:8px auto 0;border-radius:8px}
+.loc{display:flex;gap:8px}.loc button{flex:none}
+.bt{font:inherit;font-weight:600;font-size:15px;border:0;border-radius:99px;padding:12px 18px;background:var(--c);color:#fff;cursor:pointer}
+.bt2{background:var(--creme);color:var(--c)}
+.ok{display:none;background:#E8F4EC;border:1px solid #B9DEC5;border-radius:12px;padding:16px;color:#1E5631}
+.ok b{display:block;font-size:17px;margin-bottom:4px}
+.nota{font-size:12.5px;color:var(--suave)}
+.app{display:flex;gap:14px;align-items:center;background:var(--creme);border-radius:16px;padding:18px 20px;margin-top:22px;color:var(--tinta)}
+.app b{display:block}
+.noticias{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.not{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:18px}.not time{font-size:13px;color:var(--c);font-weight:700}.not h3{font-size:17px;margin-top:6px}
+footer{background:#14273D;color:#C9D3DF;padding:36px 0;font-size:14px}footer b{color:#fff}
+.pd{display:block;margin-top:14px;font-size:12px;opacity:.7}
+@media(max-width:860px){header nav{display:none}.atalhos{grid-template-columns:repeat(2,minmax(0,1fr))}.mods,.noticias{grid-template-columns:1fr}.mod.dest{grid-row:auto}.hero{padding:44px 0 52px}section{padding:48px 0}}
+</style></head><body>
+<div class="aviso"><b>Esboço Postigo Digital</b> · exemplo fictício para juntas e associações · nada é enviado</div>
+<header><a class="marca" href="#"><i>JF</i><span>Freguesia de Exemplo</span></a><nav><a href="#servicos">Serviços online</a><a href="#noticias">Notícias</a><a href="#contactos">Contactos</a></nav><a class="hb" href="#ocorrencias">Reportar</a></header>
+<div class="hero"><div class="wrap">
+<h1>Os serviços da junta, no seu telemóvel.</h1>
+<p>Reporte um problema na rua, marque atendimento ou inscreva-se numa atividade, sem filas e a qualquer hora.</p>
+<div class="atalhos">
+<a href="#ocorrencias">Reportar ocorrência<small>com fotografia</small></a>
+<a href="#servicos">Marcar atendimento<small>escolha dia e hora</small></a>
+<a href="#servicos">Inscrições<small>desporto, seniores, férias</small></a>
+<a href="#servicos">Pedir documentos<small>atestados e declarações</small></a>
+</div></div></div>
+
+<section id="servicos"><div class="wrap">
+<p class="kick">Serviços online</p>
+<h2>Menos telefonemas, pedidos organizados.</h2>
+<p class="lead">Funciona no browser do telemóvel, sem instalar nada. Quem quiser pode juntar o ícone ao ecrã inicial.</p>
+<div class="mods">
+<div class="mod dest" id="ocorrencias"><span class="etq">Experimente</span><div class="ic">📍</div><h3>Reportar uma ocorrência</h3><p>Buracos, iluminação, lixo ou árvores: em 30 segundos, com fotografia e localização.</p>
+<form id="f" novalidate>
+<label>Tipo<select id="cat" required><option value="">Escolha…</option><option>Buraco na estrada ou passeio</option><option>Iluminação pública</option><option>Lixo ou ecoponto cheio</option><option>Árvore ou jardim</option><option>Outro</option></select></label>
+<div class="foto" id="fz">📷 Tirar ou escolher fotografia<input type="file" accept="image/*" capture="environment" id="foto"><img id="pv" alt="" hidden></div>
+<label>Localização<span class="loc"><input type="text" id="loc" placeholder="Rua ou ponto de referência"><button type="button" class="bt bt2" id="gps">Usar a minha</button></span></label>
+<label>Descrição (opcional)<textarea id="desc" placeholder="Ex.: buraco grande junto à paragem do autocarro"></textarea></label>
+<button class="bt" type="submit">Enviar à junta</button>
+<p class="nota">Neste esboço nada é enviado. No site real, o pedido chega ao email da junta com a fotografia e a localização.</p>
+</form>
+<div class="ok" id="ok"><b>Obrigado! Ocorrência registada.</b><span id="okt"></span><br>A equipa da junta trata do pedido e pode contactá-lo se precisar de mais informação.</div>
+</div>
+<div class="mod"><div class="ic">🗓️</div><h3>Marcações</h3><p>Atendimento, salas, transporte e gabinetes, com dia e hora escolhidos online.</p></div>
+<div class="mod"><div class="ic">✍️</div><h3>Inscrições em atividades</h3><p>Desporto, seniores e férias escolares, com a lista pronta para a equipa.</p></div>
+<div class="mod"><div class="ic">🔔</div><h3>Avisos por WhatsApp ou email</h3><p>Cortes de água, eventos e prazos, para quem quiser receber.</p></div>
+<div class="mod"><div class="ic">📄</div><h3>Pedidos de documentos</h3><p>Atestados e declarações pedidos online, com a lista do que levar.</p></div>
+</div>
+<div class="app"><span style="font-size:26px">📱</span><div><b>Como uma app, sem lojas de apps</b>Abre no telemóvel e pode ficar com um ícone no ecrã inicial.</div></div>
+</div></section>
+
+<section id="noticias" style="background:#fff"><div class="wrap">
+<p class="kick">Notícias e agenda</p><h2>O que se passa na freguesia</h2>
+<div class="noticias">
+<div class="not"><time>12 dez</time><h3>Mercado de Natal no largo</h3><p class="nota">Exemplo de notícia.</p></div>
+<div class="not"><time>15 dez</time><h3>Corte de água programado</h3><p class="nota">Exemplo de aviso.</p></div>
+<div class="not"><time>Janeiro</time><h3>Inscrições: ginástica sénior</h3><p class="nota">Exemplo de atividade.</p></div>
+</div></div></section>
+
+<footer id="contactos"><div class="wrap"><b>Freguesia de Exemplo</b> · morada, horário e contactos da junta<br>Livro de Reclamações · Política de privacidade · Acessibilidade
+<span class="pd">Esboço feito pela Postigo Digital · https://postigodigital.pt</span></div></footer>
+<script>
+(function(){var f=document.getElementById('f'),foto=document.getElementById('foto'),pv=document.getElementById('pv');
+document.getElementById('fz').onclick=function(e){if(e.target!==foto)foto.click()};
+foto.onchange=function(){var x=foto.files&&foto.files[0];if(x){pv.src=URL.createObjectURL(x);pv.hidden=false}};
+document.getElementById('gps').onclick=function(){var l=document.getElementById('loc');if(!navigator.geolocation){l.value='Localização não disponível';return}l.value='A obter localização…';navigator.geolocation.getCurrentPosition(function(p){l.value='GPS '+p.coords.latitude.toFixed(5)+', '+p.coords.longitude.toFixed(5)},function(){l.value='';l.placeholder='Escreva a rua ou um ponto de referência'})};
+f.onsubmit=function(e){e.preventDefault();var c=document.getElementById('cat');if(!c.value){c.focus();c.style.borderColor='#C0392B';return}var n='OC-'+String(Date.now()).slice(-5);document.getElementById('okt').textContent='N.º '+n+' · '+c.value+'. ';f.style.display='none';document.getElementById('ok').style.display='block'};})();
+</script>
+</body></html>
