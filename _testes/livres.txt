@@ -136,3 +136,10 @@ emp-obra1 renovation
 emp-obra2 construction worker
 emp-obra3 carpenter
 emp-obra4 bathroom renovation
+argila-roda pottery
+argila-pintura painted ceramics
+argila-torno pottery wheel
+delicias-casa stone house
+delicias-quinta farmhouse
+delicias-mesa rustic dinner
+delicias-piscina swimming pool garden
