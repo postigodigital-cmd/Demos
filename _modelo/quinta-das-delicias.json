@@ -1,0 +1,21 @@
+{
+ "nome": "Quinta das Delícias",
+ "marca": "Quinta das Delícias",
+ "local": "Santiaguinho · Oliveira de Frades",
+ "cor": "#3E4A2C",
+ "acento": "#A4512F",
+ "hero": "img/hero.jpg",
+ "kicker": "Oliveira de Frades · Lafões",
+ "titulo": "Dormir em sossego e jantar à mesa da quinta.",
+ "sub": "Hospedaria tranquila e restaurante intimista, com piscina e jardim, no coração de Lafões.",
+ "k_unid": "A quinta",
+ "t_unid": "Quartos em pedra, piscina e boa mesa.",
+ "unidades": [
+  {"nome": "Quartos", "desc": "Quartos amplos, com pedra à vista e luz do jardim", "img": "img/u2.jpg"},
+  {"nome": "Piscina e jardim", "desc": "Para os dias quentes, entre flores e sombra", "img": "img/u1.jpg"},
+  {"nome": "Restaurante", "desc": "Mesa intimista, com reserva para hóspedes e visitantes", "img": "img/u3.jpg"}
+ ],
+ "preco": "75 €",
+ "t_dest": "Uma pausa tranquila em Lafões.",
+ "destaques": ["🛏️ Hospedaria", "🍽️ Restaurante", "🏊 Piscina", "🌿 Jardim", "💬 Reserva direta", "🗣️ PT · FR · EN"]
+}
