@@ -1,0 +1,25 @@
+{
+ "nome": "Argila Cativa",
+ "marca": "Argila Cativa",
+ "local": "Rua do Monte Cativo 440 · Bonfim, Porto",
+ "cor": "#3A3F34",
+ "acento": "#B0573D",
+ "kicker": "Atelier de cerâmica · Bonfim, Porto",
+ "titulo": "Onde o barro ganha cor.",
+ "sub": "Workshops, oficinas, atelier livre e restauro de cerâmica, no Bonfim.",
+ "k_serv": "No atelier",
+ "t_serv": "Venha pôr as mãos no barro.",
+ "servicos": [
+  {"nome": "Workshops e oficinas", "desc": "Para começar do zero ou aprender técnicas novas", "img": "img/u1.jpg"},
+  {"nome": "Atelier livre e queimas", "desc": "Espaço e forno para quem já trabalha o barro", "img": "img/u2.jpg"},
+  {"nome": "Conservação e restauro", "desc": "Recuperamos as suas peças de cerâmica", "img": "img/u3.jpg"}
+ ],
+ "t_dest": "Cerâmica com tempo e com amigos.",
+ "destaques": ["👐 Workshops", "🏺 Atelier livre", "🔥 Queimas", "🎨 Engobes", "🛠️ Restauro", "📅 Marcação online"],
+ "morada": "Rua do Monte Cativo 440, Porto",
+ "cta1": "Marcar workshop",
+ "horario": ["Horário a confirmar convosco"],
+ "hero": "img/hero.jpg",
+ "linguas": "PT · EN",
+ "fotos_ilustrativas": true
+}
