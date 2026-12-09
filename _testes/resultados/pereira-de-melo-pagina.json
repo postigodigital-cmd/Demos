@@ -1,0 +1,38 @@
+{
+ "site": "https://pereirademelowines.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.pereirademelowines.com/",
+ "emails": [
+  "club@pereirademelowines.com",
+  "geral@pereirademelowines.com",
+  "user@domain.com.",
+  "visits@pereirademelowines.com"
+ ],
+ "telefones": [
+  "925352673",
+  "936 963 960",
+  "964 025 574"
+ ],
+ "instagram": [
+  "https://www.instagram.com/primado_wines/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100063520622984"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Pereira de Melo - Vinhos",
+ "feito_com": null,
+ "imagens": [
+  "https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/770298fb-ce44-49eb-ba84-b9f5e4aba0e1/Primado_Manuscritos_PT.png",
+  "https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/4804c075-8487-447f-9266-c8289ab96136/Primado_Manuscritos_EN.png",
+  "https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/348357e9-bf65-4891-b985-32a912856018/APT_PrimadoWine_Agosto2023_-34.jpg"
+ ],
+ "viewport_telemovel": true
+}

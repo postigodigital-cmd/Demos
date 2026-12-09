@@ -1,0 +1,16 @@
+{
+ "site": "https://pereirademelowines.com",
+ "data": "2026-12-09T20:24:56.509Z",
+ "modo": "telemóvel",
+ "velocidade": 23,
+ "acessibilidade": 91,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "6.5 s",
+ "maior_conteudo": "11.9 s",
+ "tempo_total_bloqueio": "1,130 ms",
+ "estabilidade_cls": "0.22",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
