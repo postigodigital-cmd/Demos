@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
+<title>Sociedade Filarmónica de Crestuma · Esboço · Postigo Digital</title>
+<meta name="theme-color" content="#7A1F2B">
+<style>
+:root{--c:#7A1F2B;--a:#D9A441;--papel:#FBF8F3;--creme:#F3ECE2;--tinta:#231C1C;--suave:#6B6060;--linha:#E6DDD2}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.55}
+.aviso{background:#000;color:#ddd;font-size:12px;text-align:center;padding:7px 12px}.aviso b{color:#fff}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--c);text-decoration:none;font-weight:700;font-size:16px;min-width:0}
+.marca i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--c);display:grid;place-items:center;color:#fff;font-style:normal;font:700 13px Georgia,serif}
+.marca span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header nav{display:flex;gap:22px}header nav a{color:var(--tinta);text-decoration:none;font-size:15px}
+.hb{flex:none;font-weight:600;font-size:14px;color:#fff;background:var(--c);border-radius:99px;padding:9px 16px;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{position:relative;color:#fff;padding:90px 0 80px;background:linear-gradient(180deg,rgba(35,28,28,.25),rgba(35,28,28,.75)),url(https://4ed4d92978.cbaul-cdnwnd.com/a3d73fee1632ec6e4872b4f3aa2dff39/200000170-8200282005/Imagem%20WhatsApp%202023-05-18%20%C3%A0s%2016.11.10.jpeg?ph=4ed4d92978) center/cover}
+.hero small{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--a);font-weight:700}
+.hero h1{font:700 clamp(32px,6.2vw,54px)/1.1 Georgia,serif;max-width:720px;margin-top:10px}
+.hero p{margin-top:14px;font-size:18px;max-width:600px;opacity:.95}
+.atalhos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px}
+.atalhos a{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;border-radius:14px;padding:16px;font-weight:600;font-size:15px;backdrop-filter:blur(4px)}
+.atalhos a small{display:block;font-weight:400;opacity:.85;margin-top:3px;letter-spacing:0;text-transform:none;color:#fff;font-size:13px}
+section{padding:64px 0}
+.kick{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:700}
+h2{font:700 clamp(24px,4.4vw,34px)/1.2 Georgia,serif;margin:8px 0 10px}
+.lead{color:var(--suave);font-size:17px;max-width:680px}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px;align-items:start}
+.mod{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:22px}
+.mod.dest{grid-row:span 2;border:2px solid var(--a);background:#FFFBF2}
+.mod .ic{width:40px;height:40px;border-radius:11px;background:var(--creme);display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+.mod h3{font-size:18px;margin-bottom:6px}.mod p{color:var(--suave);font-size:15px}
+.etq{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--a);color:#231C1C;border-radius:99px;padding:3px 9px;margin-bottom:10px}
+form{margin-top:16px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+select,input[type=text],input[type=tel]{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--linha);border-radius:10px;background:#fff;width:100%}
+.bt{font:inherit;font-weight:600;font-size:15px;border:0;border-radius:99px;padding:12px 18px;background:var(--c);color:#fff;cursor:pointer}
+.ok{display:none;background:#EEF6EF;border:1px solid #C5E1C9;border-radius:12px;padding:16px;color:#1E5631}.ok b{display:block;font-size:17px;margin-bottom:4px}
+.nota{font-size:12.5px;color:var(--suave)}
+.agenda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.ev{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:18px}.ev time{font-size:13px;color:var(--c);font-weight:700}.ev h3{font-size:17px;margin-top:6px}
+.app{display:flex;gap:14px;align-items:center;background:var(--creme);border-radius:16px;padding:18px 20px;margin-top:22px}
+footer{background:#2A1F1F;color:#D9CFC6;padding:36px 0;font-size:14px}footer b{color:#fff}
+.pd{display:block;margin-top:14px;font-size:12px;opacity:.7}
+@media(max-width:860px){header nav{display:none}.atalhos{grid-template-columns:repeat(2,minmax(0,1fr))}.mods,.agenda{grid-template-columns:1fr}.mod.dest{grid-row:auto}.hero{padding:56px 0 52px}section{padding:48px 0}}
+</style></head><body>
+<div class="aviso"><b>Esboço Postigo Digital</b> para a Sociedade Filarmónica de Crestuma · nada é enviado</div>
+<header><a class="marca" href="#"><i>SFC</i><span>Sociedade Filarmónica de Crestuma</span></a><nav><a href="#servicos">Serviços online</a><a href="#agenda">Agenda</a><a href="#contactos">Contactos</a></nav><a class="hb" href="#inscricoes">Inscrever</a></header>
+<div class="hero"><div class="wrap">
+<small>Desde 1921 · Um século em Sol Maior</small>
+<h1>A banda de Crestuma, mais perto de quem gosta de música.</h1>
+<p>Escola de Música, Orquestra Ligeira e Estágio D'Ouro. Inscrições, agenda de concertos e sócios, tudo no telemóvel.</p>
+<div class="atalhos">
+<a href="#inscricoes">Escola de Música<small>inscrição online</small></a>
+<a href="#agenda">Agenda<small>festas e concertos</small></a>
+<a href="#servicos">Ser sócio<small>ficha online</small></a>
+<a href="#servicos">Contratar a banda<small>pedido de data</small></a>
+</div></div></div>
+
+<section id="servicos"><div class="wrap">
+<p class="kick">Serviços online</p>
+<h2>Menos papelada, mais música.</h2>
+<p class="lead">Funciona no browser do telemóvel, sem instalar nada. As inscrições e os pedidos chegam organizados ao email da direção.</p>
+<div class="mods">
+<div class="mod dest" id="inscricoes"><span class="etq">Experimente</span><div class="ic">🎺</div><h3>Inscrição na Escola de Música</h3><p>Escolha o instrumento e deixe o contacto: a escola liga-lhe para combinar a primeira aula.</p>
+<form id="f" novalidate>
+<label>Nome do aluno<input type="text" id="nome" placeholder="Ex.: Inês Costa"></label>
+<label>Instrumento<select id="inst"><option value="">Escolha…</option><option>Flauta</option><option>Clarinete</option><option>Saxofone</option><option>Trompete</option><option>Trombone</option><option>Percussão</option><option>Ainda não sei (iniciação musical)</option></select></label>
+<label>Telemóvel do encarregado<input type="tel" id="tel" placeholder="9xx xxx xxx"></label>
+<button class="bt" type="submit">Enviar inscrição</button>
+<p class="nota">Neste esboço nada é enviado. No site real, a inscrição chega ao email da Escola de Música.</p>
+</form>
+<div class="ok" id="ok"><b>Inscrição recebida!</b><span id="okt"></span> A Escola de Música entra em contacto para combinar a primeira aula.</div>
+</div>
+<div class="mod"><div class="ic">🗓️</div><h3>Agenda de festas e concertos</h3><p>O mapa de festas deixa de ser um PDF: cada atuação com data, local e mapa.</p></div>
+<div class="mod"><div class="ic">🤝</div><h3>Ficha de sócio online</h3><p>Em vez de descarregar e enviar por email, preenche-se em 1 minuto.</p></div>
+<div class="mod"><div class="ic">🎉</div><h3>Contratar a banda</h3><p>Comissões de festas pedem a data e recebem resposta da direção.</p></div>
+<div class="mod"><div class="ic">🔔</div><h3>Avisos por WhatsApp ou email</h3><p>Ensaios, concertos e novidades, para quem quiser receber.</p></div>
+</div>
+<div class="app"><span style="font-size:26px">📱</span><div><b>Como uma app, sem lojas de apps</b><br>Abre no telemóvel e pode ficar com um ícone no ecrã inicial.</div></div>
+</div></section>
+
+<section id="agenda" style="background:#fff"><div class="wrap">
+<p class="kick">Agenda</p><h2>Acompanhe-nos ao vivo</h2>
+<div class="agenda">
+<div class="ev"><time>Exemplo · data</time><h3>Festa de Nossa Senhora</h3><p class="nota">Local e mapa da atuação.</p></div>
+<div class="ev"><time>Exemplo · data</time><h3>Concerto de Natal</h3><p class="nota">Entrada livre · sede da SFC.</p></div>
+<div class="ev"><time>Exemplo · data</time><h3>Estágio D'Ouro</h3><p class="nota">Inscrições abertas para sopros e percussão.</p></div>
+</div></div></section>
+
+<footer id="contactos"><div class="wrap"><b>Sociedade Filarmónica de Crestuma</b> · Rua Central 408, 4415-581 Crestuma · 934 263 507 · bandadecrestuma@sapo.pt<br>Política de privacidade · Acessibilidade
+<span class="pd">Esboço feito pela Postigo Digital · https://postigodigital.pt</span></div></footer>
+<script>
+(function(){var f=document.getElementById('f');f.onsubmit=function(e){e.preventDefault();var i=document.getElementById('inst');if(!i.value){i.focus();i.style.borderColor='#B3261E';return}document.getElementById('okt').textContent=' '+(document.getElementById('nome').value||'Aluno')+' · '+i.value+'.';f.style.display='none';document.getElementById('ok').style.display='block'}})();
+</script>
+</body></html>
