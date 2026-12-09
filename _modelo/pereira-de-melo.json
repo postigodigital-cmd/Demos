@@ -1,0 +1,24 @@
+{
+ "nome": "Pereira de Melo · Primado",
+ "marca": "Pereira de Melo",
+ "local": "Santa Comba Dão · Dão",
+ "cor": "#3B2A24",
+ "acento": "#9C7A3C",
+ "kicker": "Dão Family Estates · Santa Comba Dão",
+ "titulo": "Vinhos Primado, feitos em família no Dão.",
+ "sub": "Vinhos de criação artesanal, em edições muito limitadas. Visite a casa, prove e leve para casa.",
+ "k_serv": "Na casa",
+ "t_serv": "Da vinha à cave.",
+ "servicos": [
+  {"nome": "Os vinhos Primado", "desc": "Tinto, branco e rosé, em edições limitadas", "img": "img/p2.jpg"},
+  {"nome": "Visitas e provas", "desc": "Na vinha, na adega ou à mesa, com produtos de artesãos locais", "img": "img/p7.jpg"},
+  {"nome": "Clube Primado", "desc": "Para quem quer receber cada nova edição", "img": "img/p1.jpg"}
+ ],
+ "t_dest": "Entre serras e o grande lago.",
+ "destaques": ["🍷 Vinhos Primado", "🍇 Visitas à vinha", "🥂 Provas e refeições", "🍾 Clube", "📦 Loja online", "🗣️ PT · EN"],
+ "morada": "Santa Comba Dão",
+ "linguas": "PT · EN",
+ "cta1": "Marcar visita",
+ "horario": ["Visitas por marcação"],
+ "hero": "img/p5.jpg"
+}

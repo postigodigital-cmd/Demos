@@ -1,8 +1,4 @@
 p1.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/5d358bd0-14a6-44e5-9cef-a835d7f62310/APT_PrimadoWine_Agosto2023_-17.jpg?format=1500w
 p2.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/6f576076-d3db-4971-b8b5-2f55ebbd03fe/APT_PrimadoWine_Agosto2023_-3.jpg?format=1500w
-p3.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/8b928179-d337-4fc6-a0a5-468e15c447b8/APT_PrimadoWine_Agosto2023_-12.jpg?format=1500w
-p4.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/5d5bda94-04d8-4f7d-a80a-727c7440d574/APT_PrimadoWine_Agosto2023_-58.jpg?format=1500w
 p5.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/d42faa89-0450-42a2-8934-4935113b3f55/APT_PrimadoWine_Agosto2023_-57.jpg?format=1500w
-p6.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/fd997805-d9cb-43fd-9701-d7a1277480f3/APT_PrimadoWine_Agosto2023_-20.jpg?format=1500w
 p7.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/54960ad5-9871-48cf-98bc-cc424bc4adbd/APT_PrimadoWine_Agosto2023_-48.jpg?format=1500w
-p8.jpg https://images.squarespace-cdn.com/content/v1/64c2579ac65b463f971b507d/348357e9-bf65-4891-b985-32a912856018/APT_PrimadoWine_Agosto2023_-34.jpg?format=1500w

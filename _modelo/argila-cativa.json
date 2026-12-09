@@ -1,7 +1,7 @@
 {
  "nome": "Argila Cativa",
  "marca": "Argila Cativa",
- "local": "Rua do Monte Cativo 440 · Bonfim, Porto",
+ "local": "R. Monte Cativo 440 · Bonfim, Porto",
  "cor": "#3A3F34",
  "acento": "#B0573D",
  "kicker": "Atelier de cerâmica · Bonfim, Porto",
@@ -16,7 +16,7 @@
  ],
  "t_dest": "Cerâmica com tempo e com amigos.",
  "destaques": ["👐 Workshops", "🏺 Atelier livre", "🔥 Queimas", "🎨 Engobes", "🛠️ Restauro", "📅 Marcação online"],
- "morada": "Rua do Monte Cativo 440, Porto",
+ "morada": "R. Monte Cativo 440, Porto",
  "cta1": "Marcar workshop",
  "horario": ["Horário a confirmar convosco"],
  "hero": "img/hero.jpg",
