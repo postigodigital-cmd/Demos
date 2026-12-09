@@ -1,11 +1,4 @@
-c0.jpg https://static.wixstatic.com/media/8fee85_c7703691d0c24cbe914510a2bccc88f3.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
-c1.jpg https://static.wixstatic.com/media/8fee85_1a3e836a7045454396a8946c2972d934.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
-c2.jpg https://static.wixstatic.com/media/8fee85_26ffba48e9594d25ac096c5e73551002.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
-c3.jpg https://static.wixstatic.com/media/8fee85_a56d4d59ef2c41a99e21149ec6c1f1c4.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
-c4.jpg https://static.wixstatic.com/media/8fee85_56144c0efcaf40a7a9fb23f1db16f9a8.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
 c5.jpg https://static.wixstatic.com/media/8fee85_b5bcc39774eb4b5aa26c63ccf502c99f.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
 c6.jpg https://static.wixstatic.com/media/8fee85_c74eab11be1c4a1fb04b970af722f401.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
 c7.jpg https://static.wixstatic.com/media/8fee85_0d140e78d47e41dbae71863f00080cba.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
-c8.jpg https://static.wixstatic.com/media/8fee85_f1c056d5eb6247d7a87f1406f68c0f50.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
-c9.jpg https://static.wixstatic.com/media/8fee85_fa896d639c184bf79179bfed9c3ad987.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg
 c10.jpg https://static.wixstatic.com/media/8fee85_12bcff55ad294d49b3e8508f5fbdc393.jpg/v1/fill/w_1600,h_1067,al_c,q_85/f.jpg

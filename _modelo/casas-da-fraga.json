@@ -1,0 +1,21 @@
+{
+ "nome": "I Love Dão – Casas da Fraga",
+ "marca": "Casas da Fraga",
+ "local": "Beijós, Carregal do Sal · Dão",
+ "cor": "#2F4A35",
+ "acento": "#9A5B2E",
+ "hero": "img/c10.jpg",
+ "kicker": "Beijós · Carregal do Sal · Dão",
+ "titulo": "Quatro casas de campo junto ao rio, no coração do Dão.",
+ "sub": "Casas novas em pedra, com piscina, cascata e o moinho à porta. Até 6 pessoas por casa.",
+ "k_unid": "As casas",
+ "t_unid": "Videira, Oliveira, Nascente e Cascata.",
+ "unidades": [
+  {"nome": "Videira e Oliveira", "desc": "No alto da quinta, junto ao olival, com vista sobre o vale", "img": "img/c5.jpg"},
+  {"nome": "Nascente e Cascata", "desc": "Junto ao rio, à cascata e ao moinho", "img": "img/c6.jpg"},
+  {"nome": "Sítio da Fraga", "desc": "Árvores, rio e o som da água a cair na cascata", "img": "img/c7.jpg"}
+ ],
+ "preco": "95 €",
+ "t_dest": "Tudo para uns dias em calma no Dão.",
+ "destaques": ["🏡 4 casas até 6 pessoas", "🏊 Piscina", "🌊 Rio e cascata", "📶 Wi-Fi e ar condicionado", "💬 Reserva direta, sem sair do site", "🗣️ PT · EN"]
+}
