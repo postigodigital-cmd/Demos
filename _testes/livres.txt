@@ -143,3 +143,27 @@ delicias-casa stone house
 delicias-quinta farmhouse
 delicias-mesa rustic dinner
 delicias-piscina swimming pool garden
+pikas-tapas tapas
+pikas-mesa restaurant table
+pikas-grelha grilled fish
+grace-guisado stew
+grace-rest restaurant
+grace-feijao beans
+ahpad-pao bread
+ahpad-cafe breakfast
+ahpad-padaria bakery
+ruivos-bolos pastries
+ruivos-cafe espresso
+ruivos-balcao cafe
+spot-cafe coffee shop
+spot-croissant croissant
+spot-bolo cake
+artel-roupa boutique
+artel-arte art gallery
+artel-vestido dress
+corpo-massagem massage
+corpo-spa spa
+corpo-velas candles
+amav-danca dance
+amav-fitness fitness class
+amav-aula zumba
