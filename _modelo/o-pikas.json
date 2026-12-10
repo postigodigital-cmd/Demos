@@ -3,7 +3,7 @@
  "local": "Amadora",
  "cor": "#2E2A24",
  "acento": "#C4572B",
- "kicker": "Restaurante · petiscos · Amadora",
+ "kicker": "Restaurante · cervejaria · petiscos · Amadora",
  "titulo": "Cozinha portuguesa e africana, para partilhar.",
  "sub": "Petiscos desde 6 €, na Rua Elias Garcia. Nomeado nos Prémios NiT New in Amadora.",
  "k_serv": "Na mesa",
@@ -35,7 +35,8 @@
  ],
  "horario": [
   "Ter a Sáb · 12:00–23:00",
-  "Dom e Seg · Fechado"
+  "Dom · 12:00–15:00",
+  "Seg · Fechado"
  ],
  "morada": "Rua Elias Garcia 78D, Amadora",
  "linguas": "PT · EN",
