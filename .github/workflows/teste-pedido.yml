@@ -18,4 +18,4 @@ jobs:
               --data-urlencode 'lingua=pt' --data-urlencode 'mensagem=Teste automatico do formulario' \
               https://horteladaribeira.pt/pedido.php | head -40; } > _testes/resultados/hortela-pedido.txt 2>&1
           git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
-          git add _testes/resultados/hortela-pedido.txt; git commit -m "Teste pedido Hortela" && git pull --rebase && git push
+          git add _testes/resultados/hortela-pedido.txt; git commit -m "Teste pedido Hortela" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*7)); done; exit 1)

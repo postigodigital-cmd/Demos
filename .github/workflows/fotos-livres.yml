@@ -14,4 +14,4 @@ jobs:
       - run: |
           git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
           git add -A _testes/livres
-          git diff --cached --quiet || (git commit -m "Fotos livres para escolha" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "Fotos livres para escolha" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*7)); done; exit 1))
