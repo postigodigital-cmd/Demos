@@ -167,3 +167,11 @@ corpo-velas candles
 amav-danca dance
 amav-fitness fitness class
 amav-aula zumba
+corpo2-yoga yoga
+corpo2-relax relaxation
+corpo2-terapia aromatherapy
+amav2-ballet ballet
+amav2-danca dancers
+amav2-gin gym
+artel2-moda fashion
+artel2-loja clothing store
