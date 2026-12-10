@@ -1,38 +1,26 @@
 == GET
-HTTP/2 200 
-server: openresty/1.31.1.1
-date: Sat, 28 Nov 2026 22:33:22 GMT
-content-length: 12129
-content-type: text/html
-x-content-type-options: nosniff
-referrer-policy: strict-origin-when-cross-origin
-x-frame-options: SAMEORIGIN
-content-security-policy: script-src 'nonce-EmlXfvByXrEBJTFTZmZxTA=='; style-src 'nonce-EmlXfvByXrEBJTFTZmZxTA=='; frame-ancestors 'self'
-cache-control: private, no-cache, no-store, must-revalidate, max-age=0
-cf-edge-cache: no-cache
+HTTP/1.1 302 Found
+Server: nginx
+Date: Thu, 10 Dec 2026 10:32:10 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 0
+Connection: keep-alive
+X-Powered-By: PHP/7.4.33
+Location: /
+Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+alt-svc: h3=":9443"; ma=2592000, h3-29=":9443"; ma=2592000
+X-turbo-charged-by: LiteSpeed
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <script nonce="EmlXfvByXrEBJTFTZmZxTA==">
-      (function(){
-          setTimeout(function(){
 
 == POST
-HTTP/2 403 
-server: openresty/1.31.1.1
-date: Sat, 28 Nov 2026 22:33:22 GMT
-content-length: 107
-content-type: application/json
-x-content-type-options: nosniff
-referrer-policy: strict-origin-when-cross-origin
-x-frame-options: SAMEORIGIN
-content-security-policy: script-src 'nonce-CBHzkwLy0TDurBeUBqLldQ=='; style-src 'nonce-CBHzkwLy0TDurBeUBqLldQ=='; frame-ancestors 'self'
-cache-control: private, no-cache, no-store, must-revalidate, max-age=0
-cf-edge-cache: no-cache
+HTTP/1.1 200 OK
+Server: nginx
+Date: Thu, 10 Dec 2026 10:32:11 GMT
+Content-Type: application/json
+Content-Length: 11
+Connection: keep-alive
+X-Powered-By: PHP/7.4.33
+alt-svc: h3=":9443"; ma=2592000, h3-29=":9443"; ma=2592000
+X-turbo-charged-by: LiteSpeed
 
-{
-	"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+{"ok":true}
