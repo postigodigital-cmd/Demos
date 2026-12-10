@@ -1,0 +1,46 @@
+{
+ "nome": "O Pikas",
+ "local": "Amadora",
+ "cor": "#2E2A24",
+ "acento": "#C4572B",
+ "kicker": "Restaurante · petiscos · Amadora",
+ "titulo": "Cozinha portuguesa e africana, para partilhar.",
+ "sub": "Petiscos desde 6 €, na Rua Elias Garcia. Nomeado nos Prémios NiT New in Amadora.",
+ "k_serv": "Na mesa",
+ "t_serv": "Petiscos e pratos do dia.",
+ "servicos": [
+  {
+   "nome": "Petiscos",
+   "desc": "Para partilhar, desde 6 €",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pratos",
+   "desc": "Cozinha portuguesa e africana",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Grupos",
+   "desc": "Mesas para jantares de amigos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Reserve a sua mesa online",
+ "t_dest": "Na Rua Elias Garcia, na Amadora.",
+ "destaques": [
+  "🍤 Petiscos desde 6 €",
+  "🌍 Portuguesa e africana",
+  "🏆 Nomeado NiT 2026",
+  "📍 Amadora"
+ ],
+ "horario": [
+  "Ter a Sáb · 12:00–23:00",
+  "Dom e Seg · Fechado"
+ ],
+ "morada": "Rua Elias Garcia 78D, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Reservar mesa",
+ "marca": "O Pikas",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

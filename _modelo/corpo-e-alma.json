@@ -1,0 +1,45 @@
+{
+ "nome": "Corpo & Alma",
+ "local": "Amadora",
+ "cor": "#2F3B33",
+ "acento": "#B98A5E",
+ "kicker": "Massagens e terapias · Amadora",
+ "titulo": "Um momento só seu.",
+ "sub": "Massagens e terapias holísticas, num espaço criado por duas irmãs. Nomeado nos Prémios NiT New in Amadora.",
+ "k_serv": "Terapias",
+ "t_serv": "Para o corpo e para a mente.",
+ "servicos": [
+  {
+   "nome": "Massagens",
+   "desc": "Relaxamento e alívio de tensões",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Terapias holísticas",
+   "desc": "Equilíbrio e bem-estar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Vales-presente",
+   "desc": "Para oferecer neste Natal",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Marque a sua sessão online",
+ "t_dest": "Feito com cuidado, por duas irmãs.",
+ "destaques": [
+  "💆 Massagens",
+  "🌿 Terapias holísticas",
+  "🏆 Nomeado NiT 2026",
+  "📍 Amadora"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Marcar sessão",
+ "marca": "Corpo & Alma",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

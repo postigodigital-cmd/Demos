@@ -1,0 +1,45 @@
+{
+ "nome": "Pastelaria Ruivos",
+ "local": "Amadora",
+ "cor": "#3A2A20",
+ "acento": "#C98B3B",
+ "kicker": "Pastelaria desde 1979 · Amadora",
+ "titulo": "Desde 1979, agora também na Avenida do Brasil.",
+ "sub": "Bolos, café e almoço por 10 €. Nomeada nos Prémios NiT New in Amadora.",
+ "k_serv": "No balcão",
+ "t_serv": "Pastelaria e almoços.",
+ "servicos": [
+  {
+   "nome": "Pastelaria",
+   "desc": "Bolos e salgados de sempre",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Café",
+   "desc": "Para começar o dia",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Almoço",
+   "desc": "Prato do dia por 10 €",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Encomende online e levante na loja",
+ "t_dest": "Uma casa com história.",
+ "destaques": [
+  "🎂 Desde 1979",
+  "🍽️ Almoço por 10 €",
+  "🏆 Nomeada NiT 2026",
+  "📍 Av. do Brasil"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Av. do Brasil 20, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Ver o menu",
+ "marca": "Pastelaria Ruivos",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

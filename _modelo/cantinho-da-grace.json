@@ -1,0 +1,45 @@
+{
+ "nome": "Cantinho da Grace",
+ "local": "Amadora",
+ "cor": "#1F3A2E",
+ "acento": "#D9922E",
+ "kicker": "Restaurante cabo-verdiano · Amadora",
+ "titulo": "A cachupa de que toda a gente fala.",
+ "sub": "Cozinha de Cabo Verde na Avenida Canto e Castro. Nomeado nos Prémios NiT New in Amadora.",
+ "k_serv": "Na mesa",
+ "t_serv": "Sabores de Cabo Verde.",
+ "servicos": [
+  {
+   "nome": "Cachupa",
+   "desc": "A receita da casa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pratos do dia",
+   "desc": "Cozinha caseira cabo-verdiana",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Para levar",
+   "desc": "Também pela Uber Eats e Glovo",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Reserve a sua mesa online",
+ "t_dest": "Um cantinho de Cabo Verde na Amadora.",
+ "destaques": [
+  "🍲 Cachupa da casa",
+  "🛵 Entregas ao domicílio",
+  "🏆 Nomeado NiT 2026",
+  "📍 Amadora"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Av. Canto e Castro 11, loja A, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Reservar mesa",
+ "marca": "Cantinho da Grace",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

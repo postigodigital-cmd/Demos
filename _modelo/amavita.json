@@ -1,0 +1,45 @@
+{
+ "nome": "Fitness e Danças Amavita",
+ "marca": "Amavita",
+ "local": "Amadora",
+ "cor": "#2A2440",
+ "acento": "#E0663F",
+ "kicker": "Fitness e dança · Brandoa e Vila Chã",
+ "titulo": "Dançar faz bem, em qualquer idade.",
+ "sub": "Aulas de fitness e dança para crianças, jovens, adultos e seniores, na Brandoa e em Vila Chã.",
+ "k_serv": "Aulas",
+ "t_serv": "Uma aula para cada idade.",
+ "servicos": [
+  {
+   "nome": "Dança",
+   "desc": "Para crianças e jovens",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Fitness",
+   "desc": "Para adultos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Seniores",
+   "desc": "Aulas adaptadas e com calma",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Marque a sua aula experimental",
+ "t_dest": "Dois espaços, a mesma energia.",
+ "destaques": [
+  "💃 Dança",
+  "🏃 Fitness",
+  "👵 Todas as idades",
+  "📍 Brandoa · Vila Chã"
+ ],
+ "horario": [
+  "Horário das aulas a confirmar convosco"
+ ],
+ "morada": "Brandoa e Vila Chã, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Ver as aulas",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

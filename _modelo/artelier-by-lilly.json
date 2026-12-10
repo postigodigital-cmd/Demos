@@ -1,0 +1,45 @@
+{
+ "nome": "Artelier by Lilly",
+ "local": "Amadora",
+ "cor": "#2D2433",
+ "acento": "#C77D8E",
+ "kicker": "Moda e arte · Amadora",
+ "titulo": "Where Fashion Meets Art.",
+ "sub": "Marcas escolhidas a dedo e experiências criativas. Nomeado nos Prémios NiT New in Amadora.",
+ "k_serv": "No atelier",
+ "t_serv": "Moda, arte e experiências.",
+ "servicos": [
+  {
+   "nome": "Moda",
+   "desc": "Peças e marcas escolhidas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Arte",
+   "desc": "Peças únicas e coleções",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Experiências",
+   "desc": "Momentos criativos no atelier",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Marque a sua visita ou experiência",
+ "t_dest": "Um espaço diferente na Amadora.",
+ "destaques": [
+  "👗 Moda",
+  "🎨 Arte",
+  "🏆 Nomeado NiT 2026",
+  "📍 Amadora"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Ver as novidades",
+ "marca": "Artelier by Lilly",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

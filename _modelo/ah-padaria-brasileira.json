@@ -1,0 +1,45 @@
+{
+ "nome": "Ah Padaria Brasileira",
+ "local": "Caneças e Massamá",
+ "cor": "#2B3A1F",
+ "acento": "#E0A72E",
+ "kicker": "Padaria · pequeno-almoço à brasileira",
+ "titulo": "Pão de queijo quentinho, todos os dias.",
+ "sub": "Duas padarias, em Caneças e em Massamá, abertas todos os dias. Nomeada nos Prémios NiT New in Amadora.",
+ "k_serv": "No balcão",
+ "t_serv": "Do pequeno-almoço ao lanche.",
+ "servicos": [
+  {
+   "nome": "Pães",
+   "desc": "Feitos todos os dias",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "À moda brasileira",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Encomendas",
+   "desc": "Para festas e para o escritório",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Encomende online e levante na loja",
+ "t_dest": "Duas lojas, o mesmo sabor.",
+ "destaques": [
+  "🧀 Pão de queijo",
+  "☕ Pequeno-almoço",
+  "🏆 Nomeada NiT 2026",
+  "📍 Caneças · Massamá"
+ ],
+ "horario": [
+  "Todos os dias · 08:00–18:45"
+ ],
+ "morada": "Caneças e Massamá",
+ "linguas": "PT · EN",
+ "cta1": "Ver as lojas",
+ "marca": "Ah Padaria Brasileira",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

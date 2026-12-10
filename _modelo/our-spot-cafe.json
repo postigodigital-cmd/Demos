@@ -1,0 +1,45 @@
+{
+ "nome": "Our Spot Café",
+ "local": "Amadora",
+ "cor": "#26323A",
+ "acento": "#D08C5B",
+ "kicker": "Café · Amadora",
+ "titulo": "O seu cantinho na Avenida do Brasil.",
+ "sub": "Salgados e doces caseiros, café e boa conversa. Nomeado nos Prémios NiT New in Amadora.",
+ "k_serv": "No balcão",
+ "t_serv": "Tudo feito em casa.",
+ "servicos": [
+  {
+   "nome": "Café",
+   "desc": "Para ficar ou para levar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Salgados",
+   "desc": "Caseiros, saídos do forno",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Doces",
+   "desc": "Bolos e sobremesas da casa",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_marcar": "Encomende online e levante no café",
+ "t_dest": "Um café de bairro, feito com cuidado.",
+ "destaques": [
+  "☕ Café",
+  "🥐 Salgados caseiros",
+  "🏆 Nomeado NiT 2026",
+  "📍 Av. do Brasil"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Av. do Brasil 60C, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Ver o que há hoje",
+ "marca": "Our Spot Café",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
