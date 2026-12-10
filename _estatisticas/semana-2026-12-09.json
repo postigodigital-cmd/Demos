@@ -1,0 +1,138 @@
+{
+ "de": "2026-12-03",
+ "ate": "2026-12-09",
+ "sites": {
+  "horteladaribeira.pt": {
+   "visitas": 219,
+   "paginas": 302,
+   "por_pagina": {
+    "/es/": 13,
+    "/index.html": 24,
+    "/bouca.html": 3,
+    "/": 189,
+    "/historia.html": 4,
+    "/serra-da-estrela.html": 2,
+    "/o-nome.html": 5,
+    "/fr/": 11,
+    "/cortes-do-meio.html": 4,
+    "/en/": 14,
+    "/rota-das-pontes.html": 2,
+    "/es/index.html": 2,
+    "/fauna-e-flora.html": 3,
+    "/galeria.html": 9,
+    "/produtos.html": 4,
+    "/operadores.html": 2,
+    "/en/index.html": 3,
+    "/beneficios.html": 1,
+    "/piscinas-naturais.html": 2,
+    "/varanda-dos-pastores.html": 2,
+    "/parque-natural.html": 1,
+    "/fr/index.html": 2
+   },
+   "origens": {
+    "direto": 161,
+    "horteladaribeira.pt": 0,
+    "m.facebook.com": 4,
+    "www.google.com": 41,
+    "chatgpt.com": 1,
+    "postigodigital.pt": 3,
+    "l.instagram.com": 2,
+    "www.facebook.com": 2,
+    "www.bing.com": 2,
+    "portal.talkzai.com": 1,
+    "facebook.com": 1,
+    "www.serpcraft.online": 1
+   },
+   "por_dia": {
+    "2026-12-06": 25,
+    "2026-12-09": 12,
+    "2026-12-07": 47,
+    "2026-12-03": 62,
+    "2026-12-05": 18,
+    "2026-12-08": 29,
+    "2026-12-04": 26
+   }
+  },
+  "postigodigital.pt": {
+   "visitas": 118,
+   "paginas": 173,
+   "por_pagina": {
+    "/": 159,
+    "/en/": 14
+   },
+   "origens": {
+    "www.google.com": 6,
+    "postigodigital.pt": 0,
+    "lm.facebook.com": 3,
+    "direto": 90,
+    "facebook.com": 3,
+    "www.facebook.com": 6,
+    "m.facebook.com": 8,
+    "demo.postigodigital.pt": 2
+   },
+   "por_dia": {
+    "2026-12-06": 18,
+    "2026-12-04": 12,
+    "2026-12-08": 16,
+    "2026-12-03": 13,
+    "2026-12-07": 51,
+    "2026-12-05": 8
+   }
+  },
+  "demo.postigodigital.pt": {
+   "visitas": 155,
+   "paginas": 170,
+   "por_pagina": {
+    "/previa-site/": 20,
+    "/mila-bonjardim/": 3,
+    "/_site-novo/inicio/a.html": 3,
+    "/_site-novo/": 45,
+    "/solar-alegria/": 5,
+    "/insensato/": 3,
+    "/tradicoes-sem-horas/": 3,
+    "/_site-novo/inicio/b.html": 13,
+    "/konceito-r/": 2,
+    "/sabor-do-largo/": 6,
+    "/gelati-roma/": 4,
+    "/casas-da-fraga/": 1,
+    "/belin-paris/": 2,
+    "/soito-wines/": 2,
+    "/julinha/": 4,
+    "/gelados-do-atlantico/": 2,
+    "/atelier-oca/": 4,
+    "/med-amares/": 4,
+    "/abelhinha/": 4,
+    "/xxvi-talhas/": 4,
+    "/casa-rio-contenca/": 6,
+    "/baia-na-vila/": 3,
+    "/nau-coffee/": 3,
+    "/argila-cativa/": 2,
+    "/adega-dos-sabores/": 3,
+    "/_site-novo/inicio/c.html": 6,
+    "/rocklab/": 2,
+    "/estudio-m/": 3,
+    "/bio-quinta-do-pantano/": 1,
+    "/eiras-do-dao/": 1,
+    "/the-fox-house/": 3,
+    "/mb-cakes/": 3
+   },
+   "origens": {
+    "direto": 105,
+    "www.facebook.com": 20,
+    "demo.postigodigital.pt": 0,
+    "www.google.com": 7,
+    "m.facebook.com": 20,
+    "instagram.com": 3
+   },
+   "por_dia": {
+    "2026-12-08": 29,
+    "2026-12-07": 54,
+    "2026-12-05": 46,
+    "2026-12-09": 6,
+    "2026-12-03": 11,
+    "2026-12-06": 8,
+    "2026-12-04": 1
+   }
+  }
+ }
+}
