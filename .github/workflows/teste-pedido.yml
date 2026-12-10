@@ -2,6 +2,9 @@ name: Testar pedido.php da Hortela
 on:
   push:
     paths: ['.github/workflows/teste-pedido.yml']
+concurrency:
+  group: demos-git
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:

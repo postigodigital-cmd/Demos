@@ -3,6 +3,9 @@ on:
   push:
     paths: ['**/fotos.txt', '.github/workflows/fotos.yml']
   workflow_dispatch:
+concurrency:
+  group: demos-git
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:

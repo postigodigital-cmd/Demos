@@ -3,6 +3,9 @@ on:
   push:
     paths: ['.github/workflows/copiar-hortela.yml']
   workflow_dispatch:
+concurrency:
+  group: demos-git
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:

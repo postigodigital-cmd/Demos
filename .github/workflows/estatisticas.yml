@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
   push:
     paths: ['.github/workflows/estatisticas.yml']
+concurrency:
+  group: demos-git
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:

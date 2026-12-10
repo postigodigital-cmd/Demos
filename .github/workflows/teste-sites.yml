@@ -3,6 +3,9 @@ on:
   push:
     paths: ['_testes/sites.txt', '.github/workflows/teste-sites.yml']
   workflow_dispatch:
+concurrency:
+  group: demos-git
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
