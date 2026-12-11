@@ -1,0 +1,40 @@
+{
+ "nome": "Terrassi Villa",
+ "marca": "Terrassi Villa",
+ "local": "Angra do Heroísmo · Terceira",
+ "cor": "#24404A",
+ "acento": "#C2603A",
+ "hero": "img/hero.jpg",
+ "kicker": "Alojamento acessível · Terceira · Açores",
+ "titulo": "O primeiro alojamento acessível dos Açores.",
+ "sub": "Rampas, plataforma elevatória e entradas sem soleiras: para todos desfrutarem da Terceira.",
+ "k_unid": "A casa",
+ "t_unid": "Acessível, do princípio ao fim.",
+ "unidades": [
+  {
+   "nome": "Entrada sem barreiras",
+   "desc": "Rampas e sem soleiras",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Quartos",
+   "desc": "Pensados para todos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Terceira",
+   "desc": "Angra do Heroísmo e a ilha",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "preco": "100 €",
+ "t_dest": "Acessibilidade explicada antes de reservar.",
+ "destaques": [
+  "♿ Alojamento acessível",
+  "🛗 Plataforma elevatória",
+  "🌋 Ilha Terceira",
+  "💬 Reserva direta, sem sair do site",
+  "🗣️ PT · EN"
+ ],
+ "fotos_ilustrativas": true
+}

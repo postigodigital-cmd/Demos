@@ -1,0 +1,39 @@
+{
+ "nome": "Casa Estalagem 25",
+ "marca": "Casa Estalagem 25",
+ "local": "Portalegre",
+ "cor": "#4A3A2A",
+ "acento": "#9A5B2E",
+ "hero": "img/hero.jpg",
+ "kicker": "Alojamento local · Portalegre · Alentejo",
+ "titulo": "Uma casa nova, com o Alentejo à porta.",
+ "sub": "Alojamento local com ambiente rural, na Rua da Estalagem, em Portalegre.",
+ "k_unid": "A casa",
+ "t_unid": "Quartos e espaços comuns.",
+ "unidades": [
+  {
+   "nome": "Quartos",
+   "desc": "Descanso depois de um dia no Alto Alentejo",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Sala e cozinha",
+   "desc": "Para ficar à vontade",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Arredores",
+   "desc": "Portalegre e a serra a poucos minutos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "preco": "101 €",
+ "t_dest": "Tudo para uns dias calmos em Portalegre.",
+ "destaques": [
+  "🏡 Ambiente rural",
+  "📍 Portalegre",
+  "💬 Reserva direta, sem sair do site",
+  "🗣️ PT · EN"
+ ],
+ "fotos_ilustrativas": true
+}

@@ -1,0 +1,47 @@
+{
+ "nome": "Fermata",
+ "marca": "Fermata",
+ "local": "Lisboa (Benfica)",
+ "cor": "#2E3A2C",
+ "acento": "#C2603A",
+ "kicker": "Café de especialidade · Benfica",
+ "titulo": "Uma pausa, bem servida.",
+ "sub": "Café de especialidade, matcha, tostas e pão de queijo, em Benfica. Aos amigos de quatro patas também.",
+ "k_serv": "À mesa",
+ "t_serv": "O que sabe bem por aqui.",
+ "servicos": [
+  {
+   "nome": "Matcha e café",
+   "desc": "Especialidade, feito com calma",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Tostas",
+   "desc": "Para o pequeno-almoço ou o almoço",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Doces",
+   "desc": "Para acompanhar o café",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "t_dest": "Pequeno, acolhedor e pet friendly.",
+ "destaques": [
+  "☕ Café de especialidade",
+  "🍵 Matcha",
+  "🧀 Pão de queijo",
+  "🐶 Pet friendly",
+  "🍷 Fermata La Notte, às sextas"
+ ],
+ "horario": [
+  "Qua a sex 8h30–15h30",
+  "Fermata La Notte às sextas (horário a confirmar)"
+ ],
+ "morada": "Estrada de Benfica 751B, Lisboa",
+ "cta1": "Ver o menu",
+ "linguas": "PT · EN",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

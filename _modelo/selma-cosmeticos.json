@@ -1,0 +1,45 @@
+{
+ "nome": "Selma Cosméticos",
+ "marca": "Selma Cosméticos",
+ "local": "Amadora",
+ "cor": "#3D2A3E",
+ "acento": "#D2547A",
+ "kicker": "Cosméticos · Amadora",
+ "titulo": "As melhores marcas, aos melhores preços.",
+ "sub": "Cosméticos e produtos importados na Rua de Macau, Amadora. Venha à loja ou encomende por WhatsApp.",
+ "k_serv": "A loja",
+ "t_serv": "Tudo para cuidar de si.",
+ "servicos": [
+  {
+   "nome": "Maquilhagem",
+   "desc": "Marcas selecionadas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Cabelo",
+   "desc": "Produtos para todos os tipos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cuidados de pele",
+   "desc": "Rotinas simples, bons preços",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "t_dest": "Loja e encomendas, sem complicações.",
+ "destaques": [
+  "💄 Cosméticos",
+  "🌍 Produtos importados",
+  "💬 Encomendas por WhatsApp",
+  "📍 Rua de Macau, Amadora"
+ ],
+ "horario": [
+  "Horário a confirmar convosco"
+ ],
+ "morada": "Rua de Macau 6B, Amadora",
+ "cta1": "Encomendar por WhatsApp",
+ "linguas": "PT · EN",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

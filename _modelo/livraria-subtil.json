@@ -1,0 +1,45 @@
+{
+ "nome": "Livraria Subtil",
+ "marca": "Livraria Subtil",
+ "local": "Almada",
+ "cor": "#2D3A34",
+ "acento": "#B5542F",
+ "kicker": "Livraria independente · Almada",
+ "titulo": "Livros escolhidos com cuidado.",
+ "sub": "Poesia, ficção, teatro, ensaio e livros usados, numa livraria independente em Almada.",
+ "k_serv": "Na livraria",
+ "t_serv": "Para ler devagar.",
+ "servicos": [
+  {
+   "nome": "Poesia e ficção",
+   "desc": "Autores clássicos e contemporâneos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Teatro e ensaio",
+   "desc": "Para quem gosta de pensar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Livros usados",
+   "desc": "A preços simpáticos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "t_dest": "Vinte anos de livros, agora numa casa só sua.",
+ "destaques": [
+  "📚 Poesia e ficção",
+  "🎭 Teatro e ensaio",
+  "♻️ Livros usados",
+  "📍 Rua Capitão Leitão 50A"
+ ],
+ "horario": [
+  "Qua a dom 11h–19h"
+ ],
+ "morada": "Rua Capitão Leitão 50A, Almada",
+ "cta1": "Ver o horário",
+ "linguas": "PT · EN",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

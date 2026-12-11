@@ -1,0 +1,46 @@
+{
+ "nome": "Estudantina",
+ "marca": "Estudantina",
+ "local": "Lisboa (Alcântara)",
+ "cor": "#2B3340",
+ "acento": "#D9863B",
+ "kicker": "Café e papelaria · Alcântara",
+ "titulo": "Um café onde antes havia uma papelaria.",
+ "sub": "Café de especialidade, tarte basca, cookies, livros e papelaria, na antiga papelaria da Rua da Indústria.",
+ "k_serv": "Na casa",
+ "t_serv": "Café, doces e papel.",
+ "servicos": [
+  {
+   "nome": "Café de especialidade",
+   "desc": "Para ficar ou levar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Tarte basca e cookies",
+   "desc": "Feitos para acompanhar o café",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Livros e papelaria",
+   "desc": "A memória da casa, ainda à venda",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "t_dest": "Uma casa com história, em Alcântara.",
+ "destaques": [
+  "☕ Café de especialidade",
+  "🍰 Tarte basca",
+  "📚 Livros e papelaria",
+  "📍 Rua da Indústria 32"
+ ],
+ "horario": [
+  "Seg, qui e sex 8h30–15h30",
+  "Sáb e dom 9h–16h"
+ ],
+ "morada": "Rua da Indústria 32, Alcântara, Lisboa",
+ "cta1": "Ver o horário",
+ "linguas": "PT · EN",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
