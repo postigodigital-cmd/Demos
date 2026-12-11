@@ -187,3 +187,13 @@ fermata-matcha matcha
 fermata-tosta toast breakfast
 estud-bolo cookie
 estud-papelaria stationery notebook
+estal2-campo countryside
+estal2-oliveiras olive trees
+estal2-pedra stone house
+estal2-sala living room
+terra2-mar ocean cliffs
+terra2-verde green hills
+terra2-rampa wheelchair
+terra2-sala bright living room
+estud2-livros bookshelf
+estud2-cafe cafe interior
