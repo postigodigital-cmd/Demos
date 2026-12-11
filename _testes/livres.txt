@@ -175,3 +175,15 @@ amav2-danca dancers
 amav2-gin gym
 artel2-moda fashion
 artel2-loja clothing store
+estal-quarto bedroom
+estal-casa rustic house
+estal-alentejo alentejo
+terra-quarto hotel room
+terra-acores azores
+terra-varanda balcony ocean view
+sagres-surf surf
+sagres-praia beach cliff
+fermata-matcha matcha
+fermata-tosta toast breakfast
+estud-bolo cookie
+estud-papelaria stationery notebook
