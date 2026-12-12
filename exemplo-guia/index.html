@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Exemplo de guia digital do hóspede · Postigo Digital</title>
+<meta name="description" content="Exemplo de guia digital do hóspede feito pela Postigo Digital: chegada, Wi-Fi, regras da casa e sugestões da zona, no telemóvel, em português e inglês.">
+<link rel="icon" type="image/png" sizes="192x192" href="https://postigodigital.pt/favicon-192.png">
+<style>
+:root{--v:#1E3227;--v2:#2B4536;--c:#F3EEE3;--c2:#fff8ec;--d:#E9B25A;--d2:#B5741F;--t:#22302a;--m:#4E5D53}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:16.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--c);color:var(--t);-webkit-font-smoothing:antialiased}
+body.pt .en,body.en .pt{display:none!important}
+.faixa{background:var(--d);color:var(--v);font-size:13.5px;text-align:center;padding:7px 14px;font-weight:600}
+.faixa a{color:var(--v)}
+header{background:var(--v);color:var(--c);padding:30px 22px 26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{font:600 13px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--d)}
+.lang{display:flex;gap:6px}
+.lang button{border:1px solid var(--d);background:none;color:var(--d);border-radius:99px;padding:5px 13px;font:600 13px system-ui;cursor:pointer}
+.lang button.on{background:var(--d);color:var(--v)}
+h1{font:600 30px/1.15 Georgia,"Lora",serif;margin-top:22px}
+header p{opacity:.85;margin-top:8px;font-size:15.5px}
+.ola{margin-top:18px;background:rgba(243,238,227,.08);border:1px solid rgba(233,178,90,.35);border-radius:14px;padding:14px 16px;font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--c);border-bottom:1px solid rgba(30,50,39,.1);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;background:#fff;border:1px solid rgba(30,50,39,.12);border-radius:99px;padding:7px 14px;font-size:14px;color:var(--v);text-decoration:none;white-space:nowrap}
+main{max-width:640px;margin:0 auto;padding:6px 0 10px}
+section{background:#fff;margin:14px 14px;padding:20px 18px;border-radius:16px;border:1px solid rgba(30,50,39,.08)}
+h2{display:flex;align-items:center;gap:10px;font:600 21px/1.2 Georgia,"Lora",serif;color:var(--v);margin-bottom:12px}
+h2 svg{flex:none;width:26px;height:26px;stroke:var(--d2);stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+p{margin:0 0 10px}p:last-child{margin-bottom:0}
+ul{padding-left:20px}li{margin-bottom:6px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.caixa{background:var(--c2);border-radius:12px;padding:12px 14px}
+.caixa small{display:block;color:var(--m);font-size:13px}
+.caixa b{font:600 22px Georgia,serif;color:var(--v)}
+.wifi{background:var(--v);color:var(--c);border-radius:14px;padding:16px}
+.wifi small{display:block;opacity:.75;font-size:13px}
+.wifi b{display:block;font:600 19px ui-monospace,Menlo,monospace;margin:2px 0 10px;letter-spacing:.02em}
+.ver{border:0;background:var(--d);color:var(--v);border-radius:99px;padding:9px 16px;font:600 14px system-ui;cursor:pointer}
+.oculto{filter:blur(6px);user-select:none}
+.lista{list-style:none;padding:0}
+.lista li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(30,50,39,.08);margin:0}
+.lista li:last-child{border-bottom:0}
+.lista span{color:var(--m);font-size:14.5px}
+.sug{display:grid;gap:10px}
+.sug div{background:var(--c2);border-radius:12px;padding:12px 14px}
+.sug b{display:block;color:var(--v)}
+.sug span{color:var(--m);font-size:14.5px}
+.etq{display:inline-block;font-size:12px;font-weight:600;color:var(--d2);border:1px solid var(--d);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.btn{display:inline-block;background:var(--v);color:var(--c);text-decoration:none;border-radius:99px;padding:11px 20px;font-weight:600;font-size:15px}
+.btn.cl{background:var(--d);color:var(--v)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.nota{font-size:13.5px;color:var(--m);margin-top:10px}
+footer{max-width:640px;margin:0 auto;padding:22px 20px 40px;text-align:center;font-size:14px;color:var(--m)}
+footer .cta{background:var(--v);color:var(--c);border-radius:16px;padding:22px 18px;margin-bottom:18px;text-align:left}
+footer .cta h3{font:600 20px/1.25 Georgia,serif;margin-bottom:6px}
+footer .cta p{opacity:.85;font-size:15px}
+footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
+</style>
+</head>
+<body class="pt">
+<div class="faixa"><span class="pt">Exemplo fictício de guia digital do hóspede · feito pela <a href="https://postigodigital.pt/#online-alojamentos">Postigo Digital</a></span><span class="en">Fictional example of a digital guest guide · made by <a href="https://postigodigital.pt/en/#online-alojamentos">Postigo Digital</a></span></div>
+<header>
+  <div class="top"><span class="marca">Casa do Freixo</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Bem-vindo à Casa do Freixo</span><span class="en">Welcome to Casa do Freixo</span></h1>
+  <p><span class="pt">Tudo o que precisa para a estadia, no seu telemóvel.</span><span class="en">Everything you need for your stay, on your phone.</span></p>
+  <div class="ola"><span class="pt">Guarde esta página no ecrã inicial: funciona como uma app, sem instalar nada.</span><span class="en">Add this page to your home screen: it works like an app, with nothing to install.</span></div>
+</header>
+<nav aria-label="Secções">
+  <a href="#chegada"><span class="pt">Chegada</span><span class="en">Arrival</span></a>
+  <a href="#wifi"><span class="pt">Wi-Fi</span><span class="en">Wi-Fi</span></a>
+  <a href="#regras"><span class="pt">Regras</span><span class="en">House rules</span></a>
+  <a href="#casa"><span class="pt">A casa</span><span class="en">The house</span></a>
+  <a href="#perto"><span class="pt">Por perto</span><span class="en">Nearby</span></a>
+  <a href="#contactos"><span class="pt">Contactos</span><span class="en">Contacts</span></a>
+  <a href="#saida"><span class="pt">Saída</span><span class="en">Check-out</span></a>
+</nav>
+<main>
+<section id="chegada">
+  <h2><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span class="pt">Chegada</span><span class="en">Arrival</span></h2>
+  <div class="duas">
+    <div class="caixa"><small><span class="pt">Check-in</span><span class="en">Check-in</span></small><b><span class="pt">a partir das 16h</span><span class="en">from 4 pm</span></b></div>
+    <div class="caixa"><small><span class="pt">Check-out</span><span class="en">Check-out</span></small><b><span class="pt">até às 11h</span><span class="en">by 11 am</span></b></div>
+  </div>
+  <div class="pt"><p>A chave está no cofre ao lado da porta. O código chega por mensagem no dia da chegada.</p><p>Estacionamento gratuito em frente à casa.</p></div>
+  <div class="en"><p>The key is in the lockbox next to the door. You will get the code by message on your arrival day.</p><p>Free parking in front of the house.</p></div>
+  <div class="acoes"><a class="btn cl" href="#" onclick="return false"><span class="pt">Abrir no mapa</span><span class="en">Open in maps</span></a></div>
+</section>
+<section id="wifi">
+  <h2><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r=".8"/></svg>Wi-Fi</h2>
+  <div class="wifi"><small><span class="pt">Rede</span><span class="en">Network</span></small><b>CasaDoFreixo</b><small><span class="pt">Palavra-passe</span><span class="en">Password</span></small><b class="oculto" id="pw">freixo-exemplo</b><button class="ver" id="verpw"><span class="pt">Mostrar</span><span class="en">Show</span></button></div>
+  <p class="nota"><span class="pt">Num guia real, a palavra-passe e o código da chave ficam numa página escondida, que só os hóspedes recebem.</span><span class="en">In a real guide, the password and key code sit on a hidden page that only guests receive.</span></p>
+</section>
+<section id="regras">
+  <h2><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7z"/><path d="M10 8h4M10 12h4M10 16h2"/></svg><span class="pt">Regras da casa</span><span class="en">House rules</span></h2>
+  <ul class="pt"><li>Não é permitido fumar dentro de casa.</li><li>Silêncio entre as 22h e as 8h.</li><li>Animais de estimação bem-vindos, com aviso prévio.</li><li>Sem festas nem eventos.</li></ul>
+  <ul class="en"><li>No smoking indoors.</li><li>Quiet hours from 10 pm to 8 am.</li><li>Pets welcome, please let us know in advance.</li><li>No parties or events.</li></ul>
+</section>
+<section id="casa">
+  <h2><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-5h6v5"/><path d="M12 9v2"/></svg><span class="pt">A casa</span><span class="en">The house</span></h2>
+  <ul class="lista">
+    <li><b><span class="pt">Aquecimento</span><span class="en">Heating</span></b><span><span class="pt">Salamandra na sala; lenha no alpendre</span><span class="en">Wood stove in the living room; firewood on the porch</span></span></li>
+    <li><b><span class="pt">Cozinha</span><span class="en">Kitchen</span></b><span><span class="pt">Equipada para 6 pessoas, com máquina de café</span><span class="en">Equipped for 6, with a coffee machine</span></span></li>
+    <li><b><span class="pt">Lixo</span><span class="en">Rubbish</span></b><span><span class="pt">Ecoponto a 200 m, à saída da rua</span><span class="en">Recycling point 200 m away, at the end of the street</span></span></li>
+    <li><b><span class="pt">Roupa</span><span class="en">Linen</span></b><span><span class="pt">Toalhas extra no armário do corredor</span><span class="en">Extra towels in the hall cupboard</span></span></li>
+  </ul>
+</section>
+<section id="perto">
+  <h2><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span class="pt">Recomendamos por perto</span><span class="en">Our tips nearby</span></h2>
+  <div class="sug">
+    <div><b><span class="pt">Restaurante da aldeia</span><span class="en">Village restaurant</span><span class="etq">5 min</span></b><span><span class="pt">Cozinha regional. Reserve ao fim de semana.</span><span class="en">Regional cooking. Book at weekends.</span></span></div>
+    <div><b><span class="pt">Padaria</span><span class="en">Bakery</span><span class="etq">3 min</span></b><span><span class="pt">Pão quente a partir das 8h.</span><span class="en">Fresh bread from 8 am.</span></span></div>
+    <div><b><span class="pt">Trilho do rio</span><span class="en">River trail</span><span class="etq">6 km</span></b><span><span class="pt">Circular, fácil, com sombra no verão.</span><span class="en">Easy loop, shaded in summer.</span></span></div>
+    <div><b><span class="pt">Praia fluvial</span><span class="en">River beach</span><span class="etq">15 min</span></b><span><span class="pt">Com bar de apoio de junho a setembro.</span><span class="en">Café open from June to September.</span></span></div>
+  </div>
+  <p class="nota"><span class="pt">Num guia real, entram os sítios de que os donos gostam, com morada e contacto.</span><span class="en">In a real guide, the owners add the places they love, with address and contact.</span></p>
+</section>
+<section id="contactos">
+  <h2><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="pt">Contactos</span><span class="en">Contacts</span></h2>
+  <div class="pt"><p>Para qualquer dúvida, fale connosco por WhatsApp ou telefone.</p></div>
+  <div class="en"><p>For anything you need, reach us by WhatsApp or phone.</p></div>
+  <div class="acoes"><a class="btn" href="#" onclick="return false">WhatsApp</a><a class="btn cl" href="#" onclick="return false"><span class="pt">Ligar</span><span class="en">Call</span></a></div>
+  <ul class="lista" style="margin-top:12px">
+    <li><b><span class="pt">Emergência</span><span class="en">Emergency</span></b><span>112</span></li>
+    <li><b>SNS 24</b><span>808 24 24 24</span></li>
+  </ul>
+</section>
+<section id="saida">
+  <h2><svg viewBox="0 0 24 24"><path d="M14 4h5v16h-5"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h10"/></svg><span class="pt">Antes de sair</span><span class="en">Before you leave</span></h2>
+  <ul class="pt"><li>Deixe a loiça lavada ou na máquina.</li><li>Feche as janelas e desligue o aquecimento.</li><li>Deixe a chave no cofre e feche-o.</li></ul>
+  <ul class="en"><li>Leave the dishes washed or in the dishwasher.</li><li>Close the windows and turn off the heating.</li><li>Put the key back in the lockbox and close it.</li></ul>
+  <div class="caixa" style="margin-top:14px"><b style="font-size:18px"><span class="pt">Gostou da estadia?</span><span class="en">Enjoyed your stay?</span></b><p style="margin-top:4px"><span class="pt">Uma avaliação no Google ajuda-nos muito.</span><span class="en">A Google review helps us a lot.</span></p><div class="acoes"><a class="btn" href="#" onclick="return false"><span class="pt">Deixar avaliação</span><span class="en">Leave a review</span></a></div></div>
+</section>
+</main>
+<footer>
+  <div class="cta">
+    <h3><span class="pt">Quer um guia assim para o seu alojamento?</span><span class="en">Want a guide like this for your place?</span></h3>
+    <p><span class="pt">Fica no seu site, em várias línguas, e atualiza-se sem reimprimir nada. Menos mensagens repetidas, hóspedes mais tranquilos.</span><span class="en">It lives on your own website, in several languages, and you update it without reprinting anything. Fewer repeated messages, calmer guests.</span></p>
+    <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20o%20guia%20digital%20do%20h%C3%B3spede." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
+  </div>
+  <span class="pt">Exemplo fictício · conteúdos ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative content · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
+</footer>
+<script>
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(function(x){x.classList.toggle('on',x===b)})}});
+if(/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){document.querySelector('.lang button[data-l=en]').click()}
+document.getElementById('verpw').onclick=function(){document.getElementById('pw').classList.toggle('oculto')};
+</script>
+</body>
+</html>

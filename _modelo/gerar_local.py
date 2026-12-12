@@ -26,6 +26,11 @@ marcar=(f'''<section style="padding-top:0" id="marcar"><div class="k" style="col
 <div class="mcl">2 · Dia</div><div class="chs dd">{_dh}</div>
 <div class="mcl">3 · Hora</div><div class="chs hh">{_hh}</div>
 <a class="btn p" href="#">Pedir marcação</a><div class="nota" style="margin-top:8px">Recebe a confirmação por email ou WhatsApp. Horários ilustrativos, só para o esboço.</div></div></section>''' if _svs and d.get("marcacoes",True) else "")
+
+# Selos de avaliações (opcional): "avaliacoes": [{"fonte":"Google","nota":"4,9","total":"57"}]. Só com números reais, vistos na ficha.
+_sel_items="".join(f'<span class="selo"><em>★</em><b>{e(str(x["nota"]))}</b><span>{e(x["fonte"])}{(" · "+e(str(x["total"]))+" avaliações") if x.get("total") else ""}</span></span>' for x in d.get("avaliacoes",[]))
+_sel_css='.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.selo{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:6px 12px;font-size:13.5px;color:#fff;backdrop-filter:blur(4px)}.selo em{font-style:normal;color:#F2C14E}.selo b{font-size:15px}.selo span{opacity:.9}'
+selos=f'<style>{_sel_css}</style><div class="selos s">{_sel_items}</div>' if _sel_items else ""
 page=f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
 <title>{e(d["nome"])} · Esboço · Postigo Digital</title><style>
 :root{{color-scheme:only light;--c:{c};--a:{a};--papel:#FBF8F2;--creme:#F4EEE3;--tinta:#22261F;--suave:#6B6F62}}
@@ -57,7 +62,7 @@ footer{{padding:28px 22px;font:13px -apple-system,Roboto,sans-serif;color:var(--
 </style></head><body>
 <div class="aviso"><b>Esboço de demonstração</b> preparado pela Postigo Digital para {e(d["nome"])} · não é o site oficial{" · imagens ilustrativas" if d.get("fotos_ilustrativas") else ""} · <b>tudo ajustável ao vosso gosto</b></div>
 <header><a class="marca" href="#">{e(d.get("marca",d["nome"]))}</a><span class="hd"><span class="lang">PT · EN</span><a class="hb" href="#">Contactar</a></span></header>
-<div class="hero"><div class="k">{e(d["kicker"])}</div><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>
+<div class="hero"><div class="k">{e(d["kicker"])}</div><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{selos}
 <div class="ctas"><a class="btn p" href="#servicos">{e(d.get("cta1","Ver o que fazemos"))} →</a><a class="btn o" href="#">Falar por WhatsApp</a></div></div>
 <section id="servicos"><div class="k" style="color:var(--a)">{e(d["k_serv"])}</div><h2>{e(d["t_serv"])}</h2>{units}{extra}</section>
 {marcar}{d.get("extra","")}<section style="padding-top:0"><div class="k" style="color:var(--a)">Porquê nós</div><h2>{e(d["t_dest"])}</h2><ul class="ch">{chips}</ul></section>
