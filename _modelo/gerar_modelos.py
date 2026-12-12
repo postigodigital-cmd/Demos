@@ -55,6 +55,7 @@ section{padding:44px 20px}
 footer{padding:28px 20px 34px;text-align:center;font:13px system-ui,sans-serif;color:var(--sv)}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px 22px;background:var(--hbg);border-top:1px solid var(--ln);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}
 .barra.on{transform:none}.barra .btn{padding:12px 8px;font-size:15px;min-height:46px}.barra .w{border:1.5px solid var(--hc);color:var(--hc)}
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.selo{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:6px 12px;font:500 13.5px system-ui,sans-serif;background:var(--cb);border:1px solid var(--ln);color:var(--tx)}.selo em{font-style:normal;color:#E0A21B}.selo b{font-size:15px}.hf .selo,.hb2 .selo{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}.rv.vis{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.gav,.gav nav,.barra{transition:none}}
 @media(min-width:760px){body{max-width:760px;margin:0 auto;box-shadow:0 0 0 1px var(--ln)}header{max-width:760px;margin:0 auto}.barra{max-width:760px;margin:0 auto}}
@@ -101,13 +102,13 @@ def pagina(m, corpo, css_extra=""):
     varcss = ":root{" + ";".join(f"--{k}:{x}" for k, x in v.items()) + "}"
     menu = "".join(f'<a href="#{i}">{e(t)}</a>' for i, t in m["menu"])
     return f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
-<title>{e(m["nome"])} · Modelo {e(m["modelo"])} · Postigo Digital</title><style>{varcss}{BASE}{CAL_CSS}{css_extra}</style></head><body>
-<div class="aviso"><b>Modelo "{e(m["modelo"])}"</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b></div>
+<title>{e(m["nome"])} · {m.get("titulo_pag") or ("Modelo "+e(m["modelo"]))} · Postigo Digital</title><style>{varcss}{BASE}{CAL_CSS}{css_extra}</style></head><body>
+<div class="aviso">{m.get("aviso_html") or ('<b>Modelo "'+e(m["modelo"])+'"</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b>')}</div>
 <header><a class="marca" href="#">{e(m["nome"])}</a><span class="lg">PT · EN</span><a class="hb" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><button class="mn" aria-label="Menu" aria-expanded="false"><i></i></button></header>
 <div class="gav" aria-hidden="true"><nav><button class="x" aria-label="Fechar">×</button>{menu}<a href="#contactos">Contactos</a><span class="lgd">PT · EN</span></nav></div>
 {corpo}
 <section id="contactos" class="rv"><div class="k">Contactos</div><h2>{e(m["t_contactos"])}</h2>{info(m)}<div class="mapa" style="margin-top:16px">Mapa</div></section>
-<footer>{e(m["nome"])} · {e(m["local"])}<br><span style="font-size:12px">Modelo de esboço da Postigo Digital · postigodigital.pt</span></footer>
+<footer>{e(m["nome"])} · {e(m["local"])}<br><span style="font-size:12px">{m.get("rodape") or "Modelo de esboço da Postigo Digital · postigodigital.pt"}</span></footer>{m.get("beacon","")}
 <div class="barra"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><a class="btn w" href="#">WhatsApp</a></div>
 <script>(function(){{var g=document.querySelector('.gav'),b=document.querySelector('.mn');function t(o){{g.classList.toggle('on',o);b.setAttribute('aria-expanded',o);g.setAttribute('aria-hidden',!o)}}
 b.onclick=function(){{t(true)}};g.onclick=function(x){{if(x.target===g||x.target.closest('a')||x.target.closest('.x'))t(false)}};
@@ -115,30 +116,30 @@ var br=document.querySelector('.barra'),h=document.querySelector('.hero');if('In
 var io=new IntersectionObserver(function(x){{x.forEach(function(y){{if(y.isIntersecting){{y.target.classList.add('vis');io.unobserve(y.target)}}}})}},{{rootMargin:'0px 0px -8% 0px'}});document.querySelectorAll('.rv').forEach(function(r){{io.observe(r)}})}}else{{br.classList.add('on');document.querySelectorAll('.rv').forEach(function(r){{r.classList.add('vis')}})}}}})()</script>
 </body></html>'''
 
-def img(m, i): return f"img/{m['id']}-{i}.jpg"
+def img(m, i): return m["imgs"][i % len(m["imgs"])] if m.get("imgs") else f"../img/{m['id']}-{i}.jpg"
 def cards(m, itens):
-    return '<div class="grid">' + "".join(f'<div class="card rv"><div class="foto" style="background-image:url(../{img(m,i)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for i, n, d in itens) + "</div>"
+    return '<div class="grid">' + "".join(f'<div class="card rv"><div class="foto" style="background-image:url({img(m,i)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for i, n, d in itens) + "</div>"
 
 # ---------- heróis ----------
 def hero_full(m):  # fotografia a toda a altura, texto em baixo (escuro)
-    return f'''<div class="hero hf" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.45) 50%,rgba(0,0,0,.85)),url(../{img(m,0)})"><div class="k" style="color:#fff;opacity:.85">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>
+    return f'''<div class="hero hf" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.45) 50%,rgba(0,0,0,.85)),url({img(m,0)})"><div class="k" style="color:#fff;opacity:.85">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])} →</a><a class="btn o" style="color:#fff" href="#">Falar por WhatsApp</a></div></div>'''
 HF = ".hf{min-height:82vh;max-height:760px;color:#fff;padding:60px 20px 34px;display:flex;flex-direction:column;justify-content:flex-end;background:#333 center/cover}.hf h1{font-size:40px;margin:12px 0}.hf p{opacity:.92;font-size:17px;max-width:32ch}"
 
 def hero_split(m):  # texto em fundo claro, fotografia arredondada por baixo
-    return f'''<div class="hero hs"><div class="k">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p class="lead">{e(m["sub"])}</p>
+    return f'''<div class="hero hs"><div class="k">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p class="lead">{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas" style="grid-template-columns:1fr 1fr"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])}</a><a class="btn o" style="color:var(--h)" href="#">WhatsApp</a></div>
-<div class="hsf" style="background-image:url(../{img(m,0)})"></div></div>'''
+<div class="hsf" style="background-image:url({img(m,0)})"></div></div>'''
 HS = ".hs{padding:34px 20px 8px}.hs h1{font-size:40px;color:var(--h);margin:12px 0}.hsf{margin-top:24px;aspect-ratio:4/3;border-radius:var(--r);background:#ddd center/cover}"
 
 def hero_bloco(m):  # bloco de cor com texto e faixa de 3 fotografias
-    fs = "".join(f'<div style="background-image:url(../{img(m,i)})"></div>' for i in (0, 1, 2))
-    return f'''<div class="hero hb2"><div class="k" style="color:var(--a)">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>
+    fs = "".join(f'<div style="background-image:url({img(m,i)})"></div>' for i in (0, 1, 2))
+    return f'''<div class="hero hb2"><div class="k" style="color:var(--a)">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])} →</a></div><div class="tira">{fs}</div></div>'''
 HB = ".hb2{background:var(--h);color:var(--bg);padding:38px 20px 0}.hb2 h1{font-size:38px;margin:12px 0}.hb2 p{opacity:.85;max-width:34ch}.tira{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:28px 0 0}.tira div{aspect-ratio:3/4;background:#999 center/cover;border-radius:var(--r) var(--r) 0 0}"
 
 def hero_cartao(m):  # fotografia com cartão de informação por cima
-    return f'''<div class="hero hc"><div class="hcf" style="background-image:url(../{img(m,0)})"></div><div class="hcc"><div class="k">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p class="lead">{e(m["sub"])}</p>
+    return f'''<div class="hero hc"><div class="hcf" style="background-image:url({img(m,0)})"></div><div class="hcc"><div class="k">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p class="lead">{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])} →</a><a class="btn o" style="color:var(--h)" href="#">Ligar ou WhatsApp</a></div></div></div>'''
 HC = ".hcf{height:300px;background:#ccc center/cover}.hcc{margin:-60px 14px 0;position:relative;background:var(--cb);border:1px solid var(--ln);border-radius:var(--r);padding:22px 18px;box-shadow:0 10px 30px rgba(0,0,0,.08)}.hcc h1{font-size:33px;color:var(--h);margin:10px 0}"
 
@@ -224,25 +225,25 @@ def corpo(m):
         return f'''<section id="casa" class="rv"><div class="k">A casa</div><h2>Três quartos, uma lareira e o jardim.</h2>{cards(m,[(1,"Sala com vista","Janelas largas para o campo, lareira e mesa para 8."),(2,"Quartos","Dois de casal e um com camas separadas, todos com aquecimento.")])}</section>
 <section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>Escolha as datas.</h2>{calendario(m["nome"])}</section>
 <section id="perto" class="rv"><div class="k">Por perto</div><h2>Para fazer na zona.</h2><ul class="lista"><li><span><b>Praia fluvial</b><small>Águas calmas, sombra e merendas</small></span><span class="pr">8 min</span></li><li><span><b>Percurso dos moinhos</b><small>Trilho circular de 6 km</small></span><span class="pr">a pé</span></li><li><span><b>Mercado aos sábados</b><small>Queijo, mel e enchidos da região</small></span><span class="pr">15 min</span></li></ul>
-<div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url(../{img(m,3)})"></div></section>'''
+<div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url({img(m,3)})"></div></section>'''
     if i == "luminosa":
         return f'''<section id="casa" class="rv"><div class="k">Apartamentos</div><h2>Escolha o seu.</h2>{cards(m,[(1,"T1 Varanda","2 pessoas · varanda com sol da manhã"),(2,"T2 Família","4 pessoas · berço e cadeira de bebé")])}
 <div class="chips" style="margin-top:16px"><span>Wi-Fi rápido</span><span>Ar condicionado</span><span>Estacionamento</span><span>Check-in autónomo</span></div></section>
 <section id="reservar" class="rv"><div class="k">Reservar</div><h2>Sem comissões, direto connosco.</h2>{calendario(m["nome"])}</section>
-<section id="perto" class="rv" style="padding-top:0"><div class="foto" style="border-radius:var(--r);background-image:url(../{img(m,3)})"></div><p class="lead" style="margin-top:12px">Três praias a menos de 10 minutos. Pergunte-nos qual escolher em cada dia de vento.</p></section>'''
+<section id="perto" class="rv" style="padding-top:0"><div class="foto" style="border-radius:var(--r);background-image:url({img(m,3)})"></div><p class="lead" style="margin-top:12px">Três praias a menos de 10 minutos. Pergunte-nos qual escolher em cada dia de vento.</p></section>'''
     if i == "balcao":
         return f'''<section id="menu" class="rv"><div class="k">Na vitrine hoje</div><h2>Do forno para o balcão.</h2>{cards(m,[(1,"Folhados e croissants","Saem do forno às 7h e às 11h.")])}
 <ul class="lista" style="margin-top:8px"><li><span><b>Pão de mistura</b><small>Fermentação lenta, 800 g</small></span><span class="pr">2,20 €</span></li><li><span><b>Pastel de nata</b><small>Ainda morno de manhã</small></span><span class="pr">1,20 €</span></li><li><span><b>Bolo de aniversário</b><small>Por encomenda, 48 h antes</small></span><span class="pr">desde 18 €</span></li></ul><p class="nota" style="margin-top:8px">Preços ilustrativos, só para o modelo.</p></section>
 <section id="encomendar" class="rv" style="background:var(--c2)"><div class="k">Encomendas</div><h2>Encomende e levante à hora certa.</h2><div class="form"><div class="lbl">1 · O que quer</div><div class="chips"><span class="on">Bolo de aniversário</span><span>Salgados</span><span>Pão para festa</span></div><div class="lbl">2 · Quando levanta</div><div class="chips"><span>sex 9h</span><span class="on">sáb 11h</span><span class="x">sáb 16h</span><span>dom 10h</span></div><div class="campo">Nome e telemóvel</div><a class="btn p" href="#">Enviar encomenda</a><div class="nota">Confirmamos por WhatsApp. Pagamento ao levantar.</div></div></section>
-<section id="horario" class="rv"><div class="k">O café</div><h2>Mesa ao canto, café a sair.</h2><div class="foto" style="border-radius:var(--r);background-image:url(../{img(m,3)})"></div></section>'''
+<section id="horario" class="rv"><div class="k">O café</div><h2>Mesa ao canto, café a sair.</h2><div class="foto" style="border-radius:var(--r);background-image:url({img(m,3)})"></div></section>'''
     if i == "mesa":
         return f'''<section id="menu" class="rv"><div class="k">Menu</div><h2>Da época, feito no dia.</h2><ul class="lista"><li><span><b>Polvo à lagareiro</b><small>Batata a murro, azeite da casa</small></span><span class="pr">16 €</span></li><li><span><b>Cabrito no forno</b><small>Ao domingo, por encomenda</small></span><span class="pr">18 €</span></li><li><span><b>Petiscos para partilhar</b><small>Sexta e sábado à noite</small></span><span class="pr">desde 5 €</span></li><li><span><b>Arroz doce da avó</b><small>A sobremesa da casa</small></span><span class="pr">4 €</span></li></ul><p class="nota" style="margin-top:8px">Preços ilustrativos, só para o modelo.</p>
-<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:18px"><div class="foto rv" style="aspect-ratio:1;border-radius:var(--r);background-image:url(../{img(m,1)})"></div><div class="foto rv" style="aspect-ratio:1;border-radius:var(--r);background-image:url(../{img(m,2)})"></div></div></section>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:18px"><div class="foto rv" style="aspect-ratio:1;border-radius:var(--r);background-image:url({img(m,1)})"></div><div class="foto rv" style="aspect-ratio:1;border-radius:var(--r);background-image:url({img(m,2)})"></div></div></section>
 <section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>A sua mesa, em 30 segundos.</h2><div class="form"><div class="lbl">Dia</div><div class="chips"><span>hoje</span><span class="on">sex 13</span><span>sáb 14</span><span>dom 15</span></div><div class="lbl">Hora</div><div class="chips"><span class="x">20h00</span><span class="on">20h30</span><span>21h00</span><span>21h30</span></div><div class="lbl">Pessoas</div><div class="chips"><span>2</span><span class="on">4</span><span>6</span><span>8+</span></div><a class="btn p" href="#">Confirmar reserva</a><div class="nota">Recebe a confirmação por SMS ou WhatsApp. Grupos grandes: ligue-nos.</div></div></section>
-<section id="sala" class="rv"><div class="foto" style="border-radius:var(--r);background-image:url(../{img(m,3)})"></div><p class="lead" style="margin-top:12px">Sala para 40 e esplanada sobre o rio. Aceitamos almoços de grupo e aniversários.</p></section>'''
+<section id="sala" class="rv"><div class="foto" style="border-radius:var(--r);background-image:url({img(m,3)})"></div><p class="lead" style="margin-top:12px">Sala para 40 e esplanada sobre o rio. Aceitamos almoços de grupo e aniversários.</p></section>'''
     if i == "loja":
         prods = [(1, "Vela de soja · alecrim", "14 €"), (2, "Caixa de oferta", "28 €"), (3, "Sabonete de azeite", "6 €"), (0, "Difusor de ambiente", "22 €")]
-        g = "".join(f'<div class="card rv"><div class="foto" style="aspect-ratio:1;background-image:url(../{img(m,k)})"></div><div class="ct" style="padding:10px 12px"><span style="color:var(--tx);font-size:14.5px">{e(n)}</span><b style="font:600 15px system-ui;margin-top:2px">{p}</b></div></div>' for k, n, p in prods)
+        g = "".join(f'<div class="card rv"><div class="foto" style="aspect-ratio:1;background-image:url({img(m,k)})"></div><div class="ct" style="padding:10px 12px"><span style="color:var(--tx);font-size:14.5px">{e(n)}</span><b style="font:600 15px system-ui;margin-top:2px">{p}</b></div></div>' for k, n, p in prods)
         return f'''<section id="produtos" class="rv"><div class="k">Produtos</div><h2>Os preferidos desta semana.</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">{g}</div><p class="nota" style="margin-top:10px">Preços ilustrativos, só para o modelo.</p>
 <div class="ctas" style="grid-template-columns:1fr 1fr"><a class="btn p" href="#">Encomendar</a><a class="btn o" style="color:var(--h)" href="#">Levantar na loja</a></div></section>
 <section id="oferta" class="rv" style="background:var(--h);color:var(--bg)"><div class="k" style="color:#E6D3B3">Vales de oferta</div><h2 style="color:#fff">Não sabe o que oferecer?</h2><p style="opacity:.85">Vales de 20, 30 ou 50 €, enviados por email ou impressos na loja.</p><div class="ctas"><a class="btn" style="background:#fff;color:var(--h)" href="#">Oferecer um vale</a></div></section>
@@ -250,9 +251,9 @@ def corpo(m):
     if i == "estudio":
         return f'''<section id="servicos" class="rv"><div class="k">Serviços</div><h2>O que fazemos.</h2><ul class="lista"><li><span><b>Manicure com gel</b><small>60 min</small></span><span class="pr">25 €</span></li><li><span><b>Pedicure spa</b><small>50 min</small></span><span class="pr">28 €</span></li><li><span><b>Limpeza de pele</b><small>75 min</small></span><span class="pr">45 €</span></li><li><span><b>Massagem de relaxamento</b><small>50 min</small></span><span class="pr">40 €</span></li></ul><p class="nota" style="margin-top:8px">Preços ilustrativos, só para o modelo.</p></section>
 <section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div><div class="chips"><span class="on">Manicure com gel</span><span>Pedicure spa</span><span>Limpeza de pele</span></div><div class="lbl">Dia</div><div class="chips"><span>ter 15</span><span class="on">qua 16</span><span>qui 17</span><span>sex 18</span></div><div class="lbl">Hora</div><div class="chips"><span class="x">10h00</span><span>11h30</span><span class="on">14h30</span><span class="x">16h00</span><span>17h30</span></div><a class="btn p" href="#">Pedir marcação</a><div class="nota">Lembrete por WhatsApp na véspera.</div></div></section>
-<section id="estudio" class="rv"><div class="grid" style="grid-template-columns:1fr 1fr"><div class="foto" style="aspect-ratio:3/4;border-radius:var(--r);background-image:url(../{img(m,2)})"></div><div class="foto" style="aspect-ratio:3/4;border-radius:var(--r);background-image:url(../{img(m,3)})"></div></div><p class="lead" style="margin-top:12px">Um espaço calmo, com uma cliente de cada vez.</p></section>'''
+<section id="estudio" class="rv"><div class="grid" style="grid-template-columns:1fr 1fr"><div class="foto" style="aspect-ratio:3/4;border-radius:var(--r);background-image:url({img(m,2)})"></div><div class="foto" style="aspect-ratio:3/4;border-radius:var(--r);background-image:url({img(m,3)})"></div></div><p class="lead" style="margin-top:12px">Um espaço calmo, com uma cliente de cada vez.</p></section>'''
     if i == "obra":
-        g = "".join(f'<div class="card rv"><div class="foto" style="background-image:url(../{img(m,k)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for k, n, d in [(1, "Muro em pedra", "Marinha Grande · 3 semanas"), (2, "Pavimento exterior", "Leiria · 10 dias"), (3, "Remodelação de moradia", "Batalha · 4 meses")])
+        g = "".join(f'<div class="card rv"><div class="foto" style="background-image:url({img(m,k)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for k, n, d in [(1, "Muro em pedra", "Marinha Grande · 3 semanas"), (2, "Pavimento exterior", "Leiria · 10 dias"), (3, "Remodelação de moradia", "Batalha · 4 meses")])
         return f'''<section id="servicos" class="rv"><div class="k">Serviços</div><h2>Da fundação ao acabamento.</h2><div class="chips"><span>Remodelações</span><span>Moradias</span><span>Muros e vedações</span><span>Pavimentos</span><span>Telhados</span><span>Isolamentos</span></div></section>
 <section id="obras" class="rv" style="padding-top:0"><div class="k">Obras feitas</div><h2>Trabalhos recentes.</h2><div class="grid">{g}</div></section>
 <section id="orcamento" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:var(--a)">Orçamento</div><h2 style="color:#fff">Conte-nos a obra.</h2><div class="form" style="background:#fff;color:var(--tx)"><div class="lbl">Tipo de obra</div><div class="chips"><span class="on">Remodelação</span><span>Construção nova</span><span>Exterior</span></div><div class="campo alto">Descreva o trabalho e a localidade</div><div class="campo">{ico("cam")} Juntar fotografias (até 6)</div><a class="btn p" href="#">Pedir orçamento</a><div class="nota">Respondemos em 24 h úteis. Visita sem compromisso.</div></div></section>'''
@@ -260,13 +261,13 @@ def corpo(m):
         return f'''<section id="servicos" class="rv"><div class="k">Serviços</div><h2>Do disjuntor ao quadro novo.</h2><div class="grid" style="grid-template-columns:1fr 1fr">{"".join(f'<div class="form" style="padding:14px;gap:6px">{ico(c)}<b style="font-size:15.5px">{t}</b><span class="nota">{d}</span></div>' for c,t,d in [("alerta","Avarias","Falhas de luz e disjuntores"),("doc","Certificação","Inspeções e certificados"),("ok","Instalações","Quadros, tomadas, iluminação"),("pessoas","Condomínios","Manutenção das partes comuns")])}</div></section>
 <section id="como" class="rv" style="background:var(--c2)"><div class="k">Como funciona</div><h2>Três passos.</h2><ul class="lista"><li><span><b>1 · Diga-nos o problema</b><small>Com uma fotografia do quadro, se puder</small></span></li><li><span><b>2 · Recebe a hora da visita</b><small>No próprio dia, sempre que possível</small></span></li><li><span><b>3 · Orçamento antes de começar</b><small>Só avançamos com o seu acordo</small></span></li></ul>
 <div class="form" id="pedido" style="margin-top:18px"><div class="lbl">Pedir assistência</div><div class="chips"><span class="on">Avaria</span><span>Instalação</span><span>Certificado</span></div><div class="campo">Código postal</div><div class="campo">{ico("cam")} Fotografia (opcional)</div><a class="btn p" href="#">Enviar pedido</a></div></section>
-<section id="zonas" class="rv"><div class="k">Zonas</div><h2>Onde vamos.</h2><div class="chips"><span>Lisboa</span><span>Amadora</span><span>Oeiras</span><span>Sintra</span><span>Loures</span><span>Odivelas</span></div><div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url(../{img(m,3)})"></div></section>'''
+<section id="zonas" class="rv"><div class="k">Zonas</div><h2>Onde vamos.</h2><div class="chips"><span>Lisboa</span><span>Amadora</span><span>Oeiras</span><span>Sintra</span><span>Loures</span><span>Odivelas</span></div><div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url({img(m,3)})"></div></section>'''
     if i == "junta":
         sv = [("alerta", "Reportar ocorrência", "Buracos, iluminação, lixo"), ("doc", "Pedir atestado", "Residência e agregado"), ("cal", "Marcar atendimento", "Escolha dia e hora"), ("pessoas", "Inscrições", "Atividades e transportes")]
         return f'''<section id="servicos" class="rv"><div class="k">Serviços online</div><h2>O que precisa hoje?</h2><div class="grid" style="grid-template-columns:1fr 1fr">{"".join(f'<a class="form" href="#ocorrencia" style="padding:14px;gap:6px;text-decoration:none">{ico(c)}<b style="font-size:15.5px;color:var(--h)">{t}</b><span class="nota">{d}</span></a>' for c,t,d in sv)}</div></section>
 <section id="ocorrencia" class="rv" style="background:var(--c2)"><div class="k">Reportar ocorrência</div><h2>Em 30 segundos.</h2><div class="form"><div class="chips"><span class="on">Buraco na estrada</span><span>Iluminação</span><span>Lixo</span><span>Outro</span></div><div class="campo">{ico("pin")} Usar a minha localização</div><div class="campo">{ico("cam")} Juntar fotografia</div><a class="btn p" href="#">Enviar à junta</a><div class="nota">Recebe um número de pedido e avisamos quando estiver resolvido.</div></div></section>
 <section id="avisos" class="rv"><div class="k">Avisos</div><h2>Últimas notícias.</h2><ul class="lista"><li><span><b>Corte de água na Rua da Escola</b><small>Quinta-feira, das 9h às 13h</small></span></li><li><span><b>Feira mensal</b><small>Domingo no largo, a partir das 8h</small></span></li><li><span><b>Inscrições na ginástica sénior</b><small>Até ao fim do mês, na secretaria ou online</small></span></li></ul></section>
-<section id="executivo" class="rv" style="padding-top:0"><div class="foto" style="border-radius:var(--r);background-image:url(../{img(m,1)})"></div><p class="lead" style="margin-top:12px">Executivo, assembleia de freguesia, atas e regulamentos, sempre à mão.</p></section>'''
+<section id="executivo" class="rv" style="padding-top:0"><div class="foto" style="border-radius:var(--r);background-image:url({img(m,1)})"></div><p class="lead" style="margin-top:12px">Executivo, assembleia de freguesia, atas e regulamentos, sempre à mão.</p></section>'''
     if i == "associacao":
         at = [(1, "Escola de música", "Guitarra, bateria e coro · seg e qua"), (2, "Rancho e danças", "Ensaios à sexta · a partir dos 6 anos")]
         return f'''<section id="atividades" class="rv"><div class="k">Atividades</div><h2>Para todas as idades.</h2>{cards(m,at)}</section>
@@ -274,24 +275,29 @@ def corpo(m):
 <section id="inscricao" class="rv"><div class="k">Inscrições</div><h2>Inscreva-se online.</h2><div class="form"><div class="lbl">Atividade</div><div class="chips"><span class="on">Escola de música</span><span>Rancho</span><span>Teatro</span></div><div class="campo">Nome e idade</div><div class="campo">Telemóvel ou email</div><a class="btn p" href="#">Enviar inscrição</a><div class="nota">A direção confirma por email. A lista exporta-se para Excel.</div></div></section>
 <section id="socios" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:#E7C690">Ser sócio</div><h2 style="color:#fff">Ajude a manter a sede viva.</h2><p style="opacity:.85">Quota anual paga por transferência ou MB Way. Recebe o cartão de sócio por email.</p></section>'''
 
-# ---------- gerar ----------
-os.makedirs(RAIZ, exist_ok=True)
-for m in MODELOS:
-    d = os.path.join(RAIZ, m["id"]); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(m, m["hero"](m) + corpo(m), m["hcss"]))
+def gerar_demos():
+    # ---------- gerar ----------
+    os.makedirs(RAIZ, exist_ok=True)
+    for m in MODELOS:
+        d = os.path.join(RAIZ, m["id"]); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(m, m["hero"](m) + corpo(m), m["hcss"]))
 
-ATUAL = {"Alojamentos": ("casa-estalagem-25", "gerar.py"), "Restauração": ("o-pikas", "gerar_local.py"), "Comércio e serviços": ("selma-cosmeticos", "gerar_local.py"),
-         "Empresas": ("horebe-servicos", "gerar_local.py"), "Instituições": ("exemplo-junta", "—")}
-linhas = ""
-for t in ["Alojamentos", "Restauração", "Comércio e serviços", "Empresas", "Instituições"]:
-    ms = [m for m in MODELOS if m["tipo"] == t]; a, g = ATUAL[t]
-    cel = "".join(f'<a class="m" href="{m["id"]}/"><div class="th" style="background-image:url(img/{m["id"]}-0.jpg)"></div><b>{e(m["modelo"])}</b><span>{e(m["nome"])}</span></a>' for m in ms)
-    linhas += f'<h2>{e(t)}</h2><div class="row"><a class="m atual" href="../{a}/"><div class="th at">Atual</div><b>Modelo atual</b><span>{e(a)}</span></a>{cel}</div>'
-idx = f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>10 modelos de esboço · Postigo Digital</title><style>
-body{{font:16px/1.5 system-ui,sans-serif;background:#F3EEE3;color:#1E3227;margin:0;padding:24px 16px 60px}}main{{max-width:980px;margin:0 auto}}h1{{font:600 28px Georgia,serif;margin:0 0 6px}}p{{margin:0 0 18px;color:#4E5D53}}
-h2{{font:600 19px Georgia,serif;margin:26px 0 10px}}.row{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}.m{{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:#1E3227;border:1px solid #e2d9c6}}
-.th{{aspect-ratio:4/3;background:#ccc center/cover}}.th.at{{display:grid;place-items:center;background:#1E3227;color:#E9B25A;font:600 15px system-ui}}.m b{{display:block;padding:10px 12px 0}}.m span{{display:block;padding:0 12px 12px;font-size:13.5px;color:#6b7a70}}
-@media(max-width:600px){{.row{{grid-template-columns:1fr 1fr}}.m.atual{{grid-column:1/-1}}.m.atual .th{{aspect-ratio:6/1}}}}</style></head><body><main>
-<h1>10 modelos de esboço</h1><p>Dois modelos por tipo, ao lado do modelo atual. Negócios fictícios e fotografias livres. Escolhe quais ficam; só depois passam para os geradores. Todos têm o menu ☰ no cabeçalho.</p>{linhas}</main></body></html>'''
-open(os.path.join(RAIZ, "index.html"), "w", encoding="utf-8").write(idx)
-print("ok", len(MODELOS), "modelos")
+    ATUAL = {"Alojamentos": ("casa-estalagem-25", "gerar.py"), "Restauração": ("o-pikas", "gerar_local.py"), "Comércio e serviços": ("selma-cosmeticos", "gerar_local.py"),
+             "Empresas": ("horebe-servicos", "gerar_local.py"), "Instituições": ("exemplo-junta", "—")}
+    linhas = ""
+    for t in ["Alojamentos", "Restauração", "Comércio e serviços", "Empresas", "Instituições"]:
+        ms = [m for m in MODELOS if m["tipo"] == t]; a, g = ATUAL[t]
+        cel = "".join(f'<a class="m" href="{m["id"]}/"><div class="th" style="background-image:url(img/{m["id"]}-0.jpg)"></div><b>{e(m["modelo"])}</b><span>{e(m["nome"])}</span></a>' for m in ms)
+        linhas += f'<h2>{e(t)}</h2><div class="row"><a class="m atual" href="../{a}/"><div class="th at">Atual</div><b>Modelo atual</b><span>{e(a)}</span></a>{cel}</div>'
+    idx = f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>10 modelos de esboço · Postigo Digital</title><style>
+    body{{font:16px/1.5 system-ui,sans-serif;background:#F3EEE3;color:#1E3227;margin:0;padding:24px 16px 60px}}main{{max-width:980px;margin:0 auto}}h1{{font:600 28px Georgia,serif;margin:0 0 6px}}p{{margin:0 0 18px;color:#4E5D53}}
+    h2{{font:600 19px Georgia,serif;margin:26px 0 10px}}.row{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}.m{{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:#1E3227;border:1px solid #e2d9c6}}
+    .th{{aspect-ratio:4/3;background:#ccc center/cover}}.th.at{{display:grid;place-items:center;background:#1E3227;color:#E9B25A;font:600 15px system-ui}}.m b{{display:block;padding:10px 12px 0}}.m span{{display:block;padding:0 12px 12px;font-size:13.5px;color:#6b7a70}}
+    @media(max-width:600px){{.row{{grid-template-columns:1fr 1fr}}.m.atual{{grid-column:1/-1}}.m.atual .th{{aspect-ratio:6/1}}}}</style></head><body><main>
+    <h1>10 modelos de esboço</h1><p>Dois modelos por tipo, ao lado do modelo atual. Negócios fictícios e fotografias livres. Escolhe quais ficam; só depois passam para os geradores. Todos têm o menu ☰ no cabeçalho.</p>{linhas}</main></body></html>'''
+    open(os.path.join(RAIZ, "index.html"), "w", encoding="utf-8").write(idx)
+    print("ok", len(MODELOS), "modelos")
+
+
+if __name__ == "__main__":
+    gerar_demos()

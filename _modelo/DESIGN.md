@@ -11,10 +11,13 @@ Quem gera um esboço (pessoa ou tarefa agendada) lê isto antes. Os esboços já
 
 ## 2. Geradores
 
+Os esboços novos usam `gerar_auto.py` (10 modelos, 2 por tipo, com menu ☰). `gerar.py` e `gerar_local.py` ficam para regenerar os esboços já enviados sem mudar o aspeto.
+
 | Setor | Gerador | Dados |
 | --- | --- | --- |
 | Alojamentos | `python3 _modelo/gerar.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_unid, t_unid, unidades[{nome,desc,img}], preco, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
 | Negócios, empresas, instituições | `python3 _modelo/gerar_local.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_serv, t_serv, servicos[{nome,desc,img?}], marcacoes, t_marcar?, horario[], morada, linguas, cta1, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
+| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Escolhe um dos 2 modelos do tipo ao acaso, mas sempre o mesmo para o mesmo nome. `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) ou `--modelo <id>` na linha de comandos |
 | Imagem para a mensagem | `python3 _modelo/teaser2.py <slug> <pasta>` | gera `<slug>-email.png` e `<slug>-ig.jpg` (aprovado a 3/12, não mexer) |
 | Kit de parceiro | `_modelo/kit/gerar_kit.py` | — |
 
@@ -48,7 +51,10 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 - Verificar a 360, 390 e 1280 px antes de enviar: cabeçalho numa linha, nada a sair do ecrã, botões com 44 px de altura no mínimo.
 - Movimento: só transições curtas (≤ 250 ms) e respeitar `prefers-reduced-motion`.
 
-## 6. Modelos por tipo (pendente 56, em curso)
+## 6. Modelos por tipo (pendente 56)
+
+O Francisco gostou de todos (12/12) e decidiu usá-los aleatoriamente, para os esboços serem sempre diferentes: é o que faz `gerar_auto.py`.
+
 
 Os 10 modelos novos (2 por tipo) estão em `modelos/` (comparação em `modelos/index.html`, ao lado do modelo atual), gerados por `python3 _modelo/gerar_modelos.py`. Negócios fictícios, fotos CC0 (`modelos/creditos.txt`). O Francisco escolhe quais ficam; só depois entram nos geradores.
 
