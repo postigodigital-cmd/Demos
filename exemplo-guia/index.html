@@ -43,9 +43,10 @@ ul{padding-left:20px}li{margin-bottom:6px}
 .ver{border:0;background:var(--d);color:var(--v);border-radius:99px;padding:9px 16px;font:600 14px system-ui;cursor:pointer}
 .oculto{filter:blur(6px);user-select:none}
 .lista{list-style:none;padding:0}
-.lista li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(30,50,39,.08);margin:0}
+.lista li{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 0;border-bottom:1px solid rgba(30,50,39,.08);margin:0}
 .lista li:last-child{border-bottom:0}
-.lista span{color:var(--m);font-size:14.5px}
+.lista span{color:var(--m);font-size:15px;text-align:left}
+.voltar{display:inline-block;margin:0 0 14px;color:var(--c);font:600 14px system-ui;text-decoration:none;opacity:.9}
 .sug{display:grid;gap:10px}
 .sug div{background:var(--c2);border-radius:12px;padding:12px 14px}
 .sug b{display:block;color:var(--v)}
@@ -65,6 +66,7 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 <body class="pt">
 <div class="faixa"><span class="pt">Exemplo fictício de guia digital do hóspede · feito pela <a href="https://postigodigital.pt/#online-alojamentos">Postigo Digital</a></span><span class="en">Fictional example of a digital guest guide · made by <a href="https://postigodigital.pt/en/#online-alojamentos">Postigo Digital</a></span></div>
 <header>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-alojamentos"><span class="pt">← Voltar ao site da Postigo</span><span class="en">← Back to the Postigo site</span></a>
   <div class="top"><span class="marca">Casa do Freixo</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
   <h1><span class="pt">Bem-vindo à Casa do Freixo</span><span class="en">Welcome to Casa do Freixo</span></h1>
   <p><span class="pt">Tudo o que precisa para a estadia, no seu telemóvel.</span><span class="en">Everything you need for your stay, on your phone.</span></p>
@@ -146,6 +148,7 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </footer>
 <script>
 document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(function(x){x.classList.toggle('on',x===b)})}});
+document.getElementById("voltar").onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if(/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){document.querySelector('.lang button[data-l=en]').click()}
 document.getElementById('verpw').onclick=function(){document.getElementById('pw').classList.toggle('oculto')};
 </script>
