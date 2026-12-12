@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
+<title>Casa da Azenha · Modelo Refúgio · Postigo Digital</title><style>:root{--bg:#F6F2EA;--tx:#23261F;--h:#2C3A2E;--sv:#6A6D60;--a:#8C5A2B;--a2:#8C5A2B;--bt:#fff;--cb:#fff;--ln:#E4DCCD;--hbg:rgba(246,242,234,.94);--hc:#2C3A2E;--ft:Georgia,'Times New Roman',serif;--fb:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fm:400 21px Georgia,serif;--fw:400;--ls:0;--r:14px;--r2:10px;--c1:#EAE3D6;--c2:#F1EBDF}
+:root{color-scheme:only light}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);line-height:1.55;padding-bottom:96px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.aviso{background:#111;color:#ddd;font:12px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px}.aviso b{color:#fff}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--hbg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
+.marca{flex:1;min-width:0;font:var(--fm);color:var(--hc);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lg{font:600 12.5px system-ui,sans-serif;color:var(--hc);opacity:.8;white-space:nowrap}
+.hb{flex:none;font:600 14px system-ui,sans-serif;color:var(--bt);background:var(--a);border-radius:var(--r2);padding:9px 14px;text-decoration:none;white-space:nowrap}
+.mn{flex:none;width:40px;height:40px;border:1px solid var(--ln);border-radius:var(--r2);background:transparent;display:grid;place-items:center;cursor:pointer}
+.mn i,.mn i:before,.mn i:after{display:block;width:18px;height:1.6px;background:var(--hc);position:relative;content:""}
+.mn i:before{position:absolute;top:-6px}.mn i:after{position:absolute;top:6px}
+.gav{position:fixed;inset:0;z-index:30;overflow:hidden;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .2s}
+.gav.on{opacity:1;pointer-events:auto}
+.gav nav{position:absolute;top:0;right:0;bottom:0;width:min(82vw,320px);background:var(--bg);padding:22px;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;gap:4px}
+.gav.on nav{transform:none}
+.gav nav a{font:500 19px var(--ft);color:var(--tx);text-decoration:none;padding:12px 0;border-bottom:1px solid var(--ln)}
+.gav nav .x{align-self:flex-end;border:0;background:none;font:28px/1 system-ui;color:var(--tx);cursor:pointer;margin-bottom:8px}
+@media(max-width:420px){.lg{display:none}}
+.gav .lgd{font:600 14px system-ui,sans-serif;color:var(--sv);margin-top:14px}
+.k{font:600 11.5px system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+h1,h2,h3{font-family:var(--ft);font-weight:var(--fw);line-height:1.1;letter-spacing:var(--ls)}
+h2{font-size:30px;color:var(--h);margin:8px 0 14px}
+section{padding:44px 20px}
+.lead{color:var(--sv);max-width:36ch}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;font:600 16px system-ui,sans-serif;padding:15px 18px;border-radius:var(--r2);min-height:50px}
+.p{background:var(--a);color:var(--bt)}.o{border:1.5px solid currentColor}
+.ctas{display:grid;gap:10px;margin-top:22px}
+.card{background:var(--cb);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden}
+.foto{aspect-ratio:16/10;background:#ddd center/cover}
+.ct{padding:14px 16px}.ct b{display:block;font:var(--fw) 20px/1.2 var(--ft);color:var(--h);margin-bottom:3px}.ct span{color:var(--sv);font-size:15px}
+.grid{display:grid;gap:14px}
+.nota{font:12.5px system-ui,sans-serif;color:var(--sv)}
+.lista{list-style:none}.lista li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--ln)}
+.lista li b{font-weight:600}.lista li small{display:block;color:var(--sv);font-size:14px}.lista .pr{white-space:nowrap;font-weight:600;color:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--ln);border-radius:99px;padding:8px 13px;font:500 14px system-ui,sans-serif;background:var(--cb)}
+.chips span.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips span.x{opacity:.4;text-decoration:line-through}
+.form{background:var(--cb);border:1px solid var(--ln);border-radius:var(--r);padding:18px;display:grid;gap:12px}
+.campo{border:1px solid var(--ln);border-radius:calc(var(--r2) - 2px);padding:12px 14px;font:15px system-ui,sans-serif;color:var(--sv);background:var(--bg)}
+.campo.alto{min-height:84px}
+.lbl{font:600 12.5px system-ui,sans-serif;color:var(--sv);text-transform:uppercase;letter-spacing:.08em}
+.info{display:grid;gap:10px;font-size:15.5px}.info div{display:flex;gap:12px;align-items:flex-start}
+.ico{flex:none;width:22px;height:22px;stroke:var(--a2);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.mapa{height:150px;border-radius:var(--r);background:linear-gradient(135deg,var(--c1) 25%,transparent 25%) 0 0/24px 24px,var(--c2);border:1px solid var(--ln);display:grid;place-items:center;font:600 14px system-ui;color:var(--sv)}
+footer{padding:28px 20px 34px;text-align:center;font:13px system-ui,sans-serif;color:var(--sv)}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px 22px;background:var(--hbg);border-top:1px solid var(--ln);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}
+.barra.on{transform:none}.barra .btn{padding:12px 8px;font-size:15px;min-height:46px}.barra .w{border:1.5px solid var(--hc);color:var(--hc)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}.rv.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.gav,.gav nav,.barra{transition:none}}
+@media(min-width:760px){body{max-width:760px;margin:0 auto;box-shadow:0 0 0 1px var(--ln)}header{max-width:760px;margin:0 auto}.barra{max-width:760px;margin:0 auto}}
+.sem,.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.sem i{font:600 11px system-ui;color:var(--sv);font-style:normal}
+.dias span{font:14px system-ui;padding:8px 0;border-radius:8px;background:var(--c2)}.dias span.o{opacity:.45;text-decoration:line-through;background:transparent}.dias span.s{background:var(--a);color:var(--bt);font-weight:600}.hf{min-height:82vh;max-height:760px;color:#fff;padding:60px 20px 34px;display:flex;flex-direction:column;justify-content:flex-end;background:#333 center/cover}.hf h1{font-size:40px;margin:12px 0}.hf p{opacity:.92;font-size:17px;max-width:32ch}</style></head><body>
+<div class="aviso"><b>Modelo "Refúgio"</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b></div>
+<header><a class="marca" href="#">Casa da Azenha</a><span class="lg">PT · EN</span><a class="hb" href="#reservar">Reservar</a><button class="mn" aria-label="Menu" aria-expanded="false"><i></i></button></header>
+<div class="gav" aria-hidden="true"><nav><button class="x" aria-label="Fechar">×</button><a href="#casa">A casa</a><a href="#reservar">Reservar</a><a href="#perto">Por perto</a><a href="#contactos">Contactos</a><span class="lgd">PT · EN</span></nav></div>
+<div class="hero hf" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.45) 50%,rgba(0,0,0,.85)),url(../img/refugio-0.jpg)"><div class="k" style="color:#fff;opacity:.85">Turismo rural · Beira Interior</div><h1>Pedra, silêncio e o rio ao fundo.</h1><p>Uma casa de campo para 6 pessoas, com lareira e jardim. Reserve diretamente connosco.</p>
+<div class="ctas"><a class="btn p" href="#reservar">Ver datas e reservar →</a><a class="btn o" style="color:#fff" href="#">Falar por WhatsApp</a></div></div><section id="casa" class="rv"><div class="k">A casa</div><h2>Três quartos, uma lareira e o jardim.</h2><div class="grid"><div class="card rv"><div class="foto" style="background-image:url(../img/refugio-1.jpg)"></div><div class="ct"><b>Sala com vista</b><span>Janelas largas para o campo, lareira e mesa para 8.</span></div></div><div class="card rv"><div class="foto" style="background-image:url(../img/refugio-2.jpg)"></div><div class="ct"><b>Quartos</b><span>Dois de casal e um com camas separadas, todos com aquecimento.</span></div></div></div></section>
+<section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>Escolha as datas.</h2><div class="form cal"><div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font:var(--fw) 19px var(--ft);color:var(--h)">Disponibilidade</b><span class="nota" style="text-transform:capitalize">janeiro 2027</span></div>
+<div class="sem"><i>S</i><i>T</i><i>Q</i><i>Q</i><i>S</i><i>S</i><i>D</i></div><div class="dias"><i></i><i></i><i></i><i></i><span class="o">1</span><span class="o">2</span><span class="o">3</span><span class="">4</span><span class="">5</span><span class="">6</span><span class="">7</span><span class="">8</span><span class="s">9</span><span class="s">10</span><span class="s">11</span><span class="">12</span><span class="">13</span><span class="">14</span><span class="">15</span><span class="">16</span><span class="">17</span><span class="o">18</span><span class="o">19</span><span class="o">20</span><span class="o">21</span><span class="o">22</span><span class="">23</span><span class="">24</span><span class="">25</span><span class="o">26</span><span class="o">27</span><span class="o">28</span><span class="">29</span><span class="">30</span><span class="">31</span></div>
+<div class="nota">Livre · <s>ocupado</s> · a sua estadia. Calendário ligado ao Booking e ao Airbnb.</div>
+<a class="btn p" href="#">Pedir reserva para 9–12 jan</a><div class="nota">O pedido chega por email e WhatsApp, sem comissões. Datas ilustrativas.</div></div></section>
+<section id="perto" class="rv"><div class="k">Por perto</div><h2>Para fazer na zona.</h2><ul class="lista"><li><span><b>Praia fluvial</b><small>Águas calmas, sombra e merendas</small></span><span class="pr">8 min</span></li><li><span><b>Percurso dos moinhos</b><small>Trilho circular de 6 km</small></span><span class="pr">a pé</span></li><li><span><b>Mercado aos sábados</b><small>Queijo, mel e enchidos da região</small></span><span class="pr">15 min</span></li></ul>
+<div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url(../img/refugio-3.jpg)"></div></section>
+<section id="contactos" class="rv"><div class="k">Contactos</div><h2>Como chegar</h2><div class="info"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Aldeia da Azenha · 15 min da A23</span></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>WhatsApp e telefone</span></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Check-in a partir das 16h</span></div></div><div class="mapa" style="margin-top:16px">Mapa</div></section>
+<footer>Casa da Azenha · Beira Interior<br><span style="font-size:12px">Modelo de esboço da Postigo Digital · postigodigital.pt</span></footer>
+<div class="barra"><a class="btn p" href="#reservar">Reservar</a><a class="btn w" href="#">WhatsApp</a></div>
+<script>(function(){var g=document.querySelector('.gav'),b=document.querySelector('.mn');function t(o){g.classList.toggle('on',o);b.setAttribute('aria-expanded',o);g.setAttribute('aria-hidden',!o)}
+b.onclick=function(){t(true)};g.onclick=function(x){if(x.target===g||x.target.closest('a')||x.target.closest('.x'))t(false)};
+var br=document.querySelector('.barra'),h=document.querySelector('.hero');if('IntersectionObserver' in window){new IntersectionObserver(function(x){br.classList.toggle('on',!x[0].isIntersecting)}).observe(h);
+var io=new IntersectionObserver(function(x){x.forEach(function(y){if(y.isIntersecting){y.target.classList.add('vis');io.unobserve(y.target)}})},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(function(r){io.observe(r)})}else{br.classList.add('on');document.querySelectorAll('.rv').forEach(function(r){r.classList.add('vis')})}})()</script>
+</body></html>

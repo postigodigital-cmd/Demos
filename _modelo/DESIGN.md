@@ -1,0 +1,63 @@
+# DESIGN.md · Esboços da Postigo Digital
+
+Regras de desenho e de conteúdo para todos os esboços em `demo.postigodigital.pt/<slug>/`.
+Quem gera um esboço (pessoa ou tarefa agendada) lê isto antes. Os esboços já enviados não mudam.
+
+## 1. Para que serve um esboço
+
+- Mostrar ao prospeto, no telemóvel, como ficaria o site dele, com o nome, os serviços e os contactos verdadeiros.
+- Não é o site oficial: a faixa preta do topo diz sempre "Esboço de demonstração … não é o site oficial … tudo ajustável ao vosso gosto".
+- Antes de fazer um esboço, confirmar no Google que o prospeto não tem site (páginas de marcações contam como site).
+
+## 2. Geradores
+
+| Setor | Gerador | Dados |
+| --- | --- | --- |
+| Alojamentos | `python3 _modelo/gerar.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_unid, t_unid, unidades[{nome,desc,img}], preco, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
+| Negócios, empresas, instituições | `python3 _modelo/gerar_local.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_serv, t_serv, servicos[{nome,desc,img?}], marcacoes, t_marcar?, horario[], morada, linguas, cta1, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
+| Imagem para a mensagem | `python3 _modelo/teaser2.py <slug> <pasta>` | gera `<slug>-email.png` e `<slug>-ig.jpg` (aprovado a 3/12, não mexer) |
+| Kit de parceiro | `_modelo/kit/gerar_kit.py` | — |
+
+Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotografias das demos" grava em `<slug>/img/`. Reduzir a 1600 px no máximo. A Action salta ficheiros que já existem: apagar o antigo no git antes.
+
+## 3. Identidade visual dos esboços
+
+- **Fundo:** papel `#FBF8F2`, creme `#F4EEE3`, texto `#22261F`, texto suave `#6B6F62`.
+- **Cor e acento por cliente:** `cor` (escura: cabeçalho, títulos, botão do topo) e `acento` (botão principal, calendário, etiquetas). Tirar do logótipo, da fachada ou das fotos do cliente; contraste do botão principal com texto branco ≥ 4.5:1.
+- **Letra:** títulos em Georgia (serifa, peso normal, 38 px no topo, 29 px nas secções); interface em letra do sistema (-apple-system, Roboto). Nada de letras descarregadas nos esboços (mais rápidos).
+- **Topo:** fotografia a toda a largura com gradiente escuro em baixo, etiqueta pequena em maiúsculas espaçadas, título curto (até ~8 palavras), subtítulo de uma ou duas linhas e dois botões (principal + WhatsApp).
+- **Cartões:** cantos de 16 px, borda `#ebe3d4`, fotografia 16:10 por cima.
+- **Barra fixa em baixo** (aparece depois do topo): ação principal + WhatsApp.
+- **Cabeçalho numa só linha** a 360 px: nome (corta com reticências) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
+
+## 4. Conteúdo: o que entra e o que não entra
+
+- Nome, serviços, horário, morada e contactos: só os verdadeiros (site, ficha Google, Instagram).
+- Fotografias: as do cliente quando dão; senão, fotos livres ilustrativas com `"fotos_ilustrativas": true` (a faixa acrescenta "imagens ilustrativas") e, na mensagem, a nota "fotografias ilustrativas, trocamos pelas vossas". Nunca apresentar fotos de banco como sendo do cliente.
+- **Selos de avaliações** (`"avaliacoes": [{"fonte":"Google","nota":"4,9","total":"38"}]`): só com a nota e o número de avaliações vistos na ficha no dia do esboço. Sem número verificado, não se põe. Nunca inventar testemunhos nem notas.
+- Preços: só "desde … /noite" nos alojamentos, marcado como ilustrativo. Nunca preços da Postigo nem dos módulos (painel de reservas incluído).
+- Serviços online por setor: alojamentos = calendário e pedido de reserva direta; negócios = marcações ou encomendas; empresas = pedido de orçamento com fotografias; instituições = ocorrências, marcações, inscrições.
+- Nada do número pessoal do Francisco. Contacto da Postigo só no rodapé ("Esboço preparado pela Postigo Digital · postigodigital.pt").
+- Tom: calmo, factual, sem "garantido" nem "100%".
+
+## 5. Técnica
+
+- `noindex,nofollow` em todas as páginas; `robots.txt` bloqueia tudo.
+- Uma só página HTML, CSS embutido, sem bibliotecas. Imagens em `img/` relativas.
+- Cloudflare Web Analytics no fim da página (sabe-se quem abriu).
+- Verificar a 360, 390 e 1280 px antes de enviar: cabeçalho numa linha, nada a sair do ecrã, botões com 44 px de altura no mínimo.
+- Movimento: só transições curtas (≤ 250 ms) e respeitar `prefers-reduced-motion`.
+
+## 6. Modelos por tipo (pendente 56, em curso)
+
+Os 10 modelos novos (2 por tipo) estão em `modelos/` (comparação em `modelos/index.html`, ao lado do modelo atual), gerados por `python3 _modelo/gerar_modelos.py`. Negócios fictícios, fotos CC0 (`modelos/creditos.txt`). O Francisco escolhe quais ficam; só depois entram nos geradores.
+
+Todos têm o menu ☰ (pendente 41): gaveta lateral com as secções, PT · EN passa para a gaveta abaixo de 420 px para o nome do negócio caber. Verificados a 360 px sem nada a sair do ecrã.
+
+| Tipo | Modelo A | Modelo B |
+| --- | --- | --- |
+| Alojamentos | Refúgio (foto a toda a altura, serifa, tons de terra) | Casa luminosa (claro, letra sem serifa, botões redondos) |
+| Restauração | Balcão (bloco de cor + 3 fotos, encomendas com hora de levantamento) | Mesa (escuro e elegante, menu e reserva de mesa) |
+| Comércio e serviços | Loja (foto com cartão, grelha de produtos, vales de oferta) | Estúdio (claro, lista de serviços com duração, marcação dia/hora) |
+| Empresas | Obra (foto de obra, galeria de trabalhos, orçamento com fotos) | Serviço técnico (azul, 3 passos, pedido de assistência, zonas) |
+| Instituições | Junta (serviços online, ocorrência em 30 s, avisos) | Associação (atividades, agenda, inscrições, ser sócio) |
