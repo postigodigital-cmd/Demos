@@ -197,3 +197,13 @@ terra2-rampa wheelchair
 terra2-sala bright living room
 estud2-livros bookshelf
 estud2-cafe cafe interior
+horebe-eletricista electrician
+horebe-quadro electrical panel
+horebe-tomadas wall socket
+gjcp-pavimento paving stones
+gjcp-obra construction site
+gjcp-betao concrete
+arcm-escola music school
+arcm-guitarra guitar lesson
+arcm-concerto live band concert
+arcm-bateria drum kit
