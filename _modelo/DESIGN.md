@@ -50,12 +50,14 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 
 ## 6. Modelos por tipo (pendente 56, em curso)
 
-Os 10 modelos novos (2 por tipo) ficam em `modelos/` lado a lado com o atual. O Francisco escolhe quais ficam; só depois entram nos geradores.
+Os 10 modelos novos (2 por tipo) estão em `modelos/` (comparação em `modelos/index.html`, ao lado do modelo atual), gerados por `python3 _modelo/gerar_modelos.py`. Negócios fictícios, fotos CC0 (`modelos/creditos.txt`). O Francisco escolhe quais ficam; só depois entram nos geradores.
+
+Todos têm o menu ☰ (pendente 41): gaveta lateral com as secções, PT · EN passa para a gaveta abaixo de 420 px para o nome do negócio caber. Verificados a 360 px sem nada a sair do ecrã.
 
 | Tipo | Modelo A | Modelo B |
 | --- | --- | --- |
-| Alojamentos | Refúgio | Casa luminosa |
-| Restauração | Balcão | Mesa |
-| Comércio e serviços | Loja | Estúdio |
-| Empresas | Obra | Serviço técnico |
-| Instituições | Junta | Associação |
+| Alojamentos | Refúgio (foto a toda a altura, serifa, tons de terra) | Casa luminosa (claro, letra sem serifa, botões redondos) |
+| Restauração | Balcão (bloco de cor + 3 fotos, encomendas com hora de levantamento) | Mesa (escuro e elegante, menu e reserva de mesa) |
+| Comércio e serviços | Loja (foto com cartão, grelha de produtos, vales de oferta) | Estúdio (claro, lista de serviços com duração, marcação dia/hora) |
+| Empresas | Obra (foto de obra, galeria de trabalhos, orçamento com fotos) | Serviço técnico (azul, 3 passos, pedido de assistência, zonas) |
+| Instituições | Junta (serviços online, ocorrência em 30 s, avisos) | Associação (atividades, agenda, inscrições, ser sócio) |

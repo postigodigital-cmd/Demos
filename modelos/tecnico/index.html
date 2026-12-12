@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
+<title>Volt Assistência · Modelo Serviço técnico · Postigo Digital</title><style>:root{--bg:#F5F7FA;--tx:#17202B;--h:#0F2742;--sv:#5B6878;--a:#2F6FED;--a2:#2F6FED;--bt:#fff;--cb:#fff;--ln:#DFE5EE;--hbg:rgba(245,247,250,.95);--hc:#0F2742;--ft:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fb:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fm:800 18px system-ui,sans-serif;--fw:800;--ls:-.02em;--r:14px;--r2:10px;--c1:#E6ECF4;--c2:#EEF2F8}
+:root{color-scheme:only light}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--fb);background:var(--bg);color:var(--tx);line-height:1.55;padding-bottom:96px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.aviso{background:#111;color:#ddd;font:12px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px}.aviso b{color:#fff}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--hbg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
+.marca{flex:1;min-width:0;font:var(--fm);color:var(--hc);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lg{font:600 12.5px system-ui,sans-serif;color:var(--hc);opacity:.8;white-space:nowrap}
+.hb{flex:none;font:600 14px system-ui,sans-serif;color:var(--bt);background:var(--a);border-radius:var(--r2);padding:9px 14px;text-decoration:none;white-space:nowrap}
+.mn{flex:none;width:40px;height:40px;border:1px solid var(--ln);border-radius:var(--r2);background:transparent;display:grid;place-items:center;cursor:pointer}
+.mn i,.mn i:before,.mn i:after{display:block;width:18px;height:1.6px;background:var(--hc);position:relative;content:""}
+.mn i:before{position:absolute;top:-6px}.mn i:after{position:absolute;top:6px}
+.gav{position:fixed;inset:0;z-index:30;overflow:hidden;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .2s}
+.gav.on{opacity:1;pointer-events:auto}
+.gav nav{position:absolute;top:0;right:0;bottom:0;width:min(82vw,320px);background:var(--bg);padding:22px;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;gap:4px}
+.gav.on nav{transform:none}
+.gav nav a{font:500 19px var(--ft);color:var(--tx);text-decoration:none;padding:12px 0;border-bottom:1px solid var(--ln)}
+.gav nav .x{align-self:flex-end;border:0;background:none;font:28px/1 system-ui;color:var(--tx);cursor:pointer;margin-bottom:8px}
+@media(max-width:420px){.lg{display:none}}
+.gav .lgd{font:600 14px system-ui,sans-serif;color:var(--sv);margin-top:14px}
+.k{font:600 11.5px system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
+h1,h2,h3{font-family:var(--ft);font-weight:var(--fw);line-height:1.1;letter-spacing:var(--ls)}
+h2{font-size:30px;color:var(--h);margin:8px 0 14px}
+section{padding:44px 20px}
+.lead{color:var(--sv);max-width:36ch}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;font:600 16px system-ui,sans-serif;padding:15px 18px;border-radius:var(--r2);min-height:50px}
+.p{background:var(--a);color:var(--bt)}.o{border:1.5px solid currentColor}
+.ctas{display:grid;gap:10px;margin-top:22px}
+.card{background:var(--cb);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden}
+.foto{aspect-ratio:16/10;background:#ddd center/cover}
+.ct{padding:14px 16px}.ct b{display:block;font:var(--fw) 20px/1.2 var(--ft);color:var(--h);margin-bottom:3px}.ct span{color:var(--sv);font-size:15px}
+.grid{display:grid;gap:14px}
+.nota{font:12.5px system-ui,sans-serif;color:var(--sv)}
+.lista{list-style:none}.lista li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--ln)}
+.lista li b{font-weight:600}.lista li small{display:block;color:var(--sv);font-size:14px}.lista .pr{white-space:nowrap;font-weight:600;color:var(--h)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--ln);border-radius:99px;padding:8px 13px;font:500 14px system-ui,sans-serif;background:var(--cb)}
+.chips span.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips span.x{opacity:.4;text-decoration:line-through}
+.form{background:var(--cb);border:1px solid var(--ln);border-radius:var(--r);padding:18px;display:grid;gap:12px}
+.campo{border:1px solid var(--ln);border-radius:calc(var(--r2) - 2px);padding:12px 14px;font:15px system-ui,sans-serif;color:var(--sv);background:var(--bg)}
+.campo.alto{min-height:84px}
+.lbl{font:600 12.5px system-ui,sans-serif;color:var(--sv);text-transform:uppercase;letter-spacing:.08em}
+.info{display:grid;gap:10px;font-size:15.5px}.info div{display:flex;gap:12px;align-items:flex-start}
+.ico{flex:none;width:22px;height:22px;stroke:var(--a2);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.mapa{height:150px;border-radius:var(--r);background:linear-gradient(135deg,var(--c1) 25%,transparent 25%) 0 0/24px 24px,var(--c2);border:1px solid var(--ln);display:grid;place-items:center;font:600 14px system-ui;color:var(--sv)}
+footer{padding:28px 20px 34px;text-align:center;font:13px system-ui,sans-serif;color:var(--sv)}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px 22px;background:var(--hbg);border-top:1px solid var(--ln);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}
+.barra.on{transform:none}.barra .btn{padding:12px 8px;font-size:15px;min-height:46px}.barra .w{border:1.5px solid var(--hc);color:var(--hc)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}.rv.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.gav,.gav nav,.barra{transition:none}}
+@media(min-width:760px){body{max-width:760px;margin:0 auto;box-shadow:0 0 0 1px var(--ln)}header{max-width:760px;margin:0 auto}.barra{max-width:760px;margin:0 auto}}
+.sem,.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.sem i{font:600 11px system-ui;color:var(--sv);font-style:normal}
+.dias span{font:14px system-ui;padding:8px 0;border-radius:8px;background:var(--c2)}.dias span.o{opacity:.45;text-decoration:line-through;background:transparent}.dias span.s{background:var(--a);color:var(--bt);font-weight:600}.hb2{background:var(--h);color:var(--bg);padding:38px 20px 0}.hb2 h1{font-size:38px;margin:12px 0}.hb2 p{opacity:.85;max-width:34ch}.tira{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:28px 0 0}.tira div{aspect-ratio:3/4;background:#999 center/cover;border-radius:var(--r) var(--r) 0 0}</style></head><body>
+<div class="aviso"><b>Modelo "Serviço técnico"</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b></div>
+<header><a class="marca" href="#">Volt Assistência</a><span class="lg">PT · EN</span><a class="hb" href="#pedido">Pedir</a><button class="mn" aria-label="Menu" aria-expanded="false"><i></i></button></header>
+<div class="gav" aria-hidden="true"><nav><button class="x" aria-label="Fechar">×</button><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#zonas">Zonas</a><a href="#contactos">Contactos</a><span class="lgd">PT · EN</span></nav></div>
+<div class="hero hb2"><div class="k" style="color:var(--a)">Eletricidade · avarias e instalações</div><h1>Ficou sem luz? Resolvemos hoje.</h1><p>Eletricista certificado para casas, lojas e condomínios. Diga-nos o problema e a zona.</p>
+<div class="ctas"><a class="btn p" href="#pedido">Pedir assistência →</a></div><div class="tira"><div style="background-image:url(../img/tecnico-0.jpg)"></div><div style="background-image:url(../img/tecnico-1.jpg)"></div><div style="background-image:url(../img/tecnico-2.jpg)"></div></div></div><section id="servicos" class="rv"><div class="k">Serviços</div><h2>Do disjuntor ao quadro novo.</h2><div class="grid" style="grid-template-columns:1fr 1fr"><div class="form" style="padding:14px;gap:6px"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg><b style="font-size:15.5px">Avarias</b><span class="nota">Falhas de luz e disjuntores</span></div><div class="form" style="padding:14px;gap:6px"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><b style="font-size:15.5px">Certificação</b><span class="nota">Inspeções e certificados</span></div><div class="form" style="padding:14px;gap:6px"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><b style="font-size:15.5px">Instalações</b><span class="nota">Quadros, tomadas, iluminação</span></div><div class="form" style="padding:14px;gap:6px"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.3"/><path d="M15.5 19a4.5 4.5 0 0 1 5.5-4.3"/></svg><b style="font-size:15.5px">Condomínios</b><span class="nota">Manutenção das partes comuns</span></div></div></section>
+<section id="como" class="rv" style="background:var(--c2)"><div class="k">Como funciona</div><h2>Três passos.</h2><ul class="lista"><li><span><b>1 · Diga-nos o problema</b><small>Com uma fotografia do quadro, se puder</small></span></li><li><span><b>2 · Recebe a hora da visita</b><small>No próprio dia, sempre que possível</small></span></li><li><span><b>3 · Orçamento antes de começar</b><small>Só avançamos com o seu acordo</small></span></li></ul>
+<div class="form" id="pedido" style="margin-top:18px"><div class="lbl">Pedir assistência</div><div class="chips"><span class="on">Avaria</span><span>Instalação</span><span>Certificado</span></div><div class="campo">Código postal</div><div class="campo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> Fotografia (opcional)</div><a class="btn p" href="#">Enviar pedido</a></div></section>
+<section id="zonas" class="rv"><div class="k">Zonas</div><h2>Onde vamos.</h2><div class="chips"><span>Lisboa</span><span>Amadora</span><span>Oeiras</span><span>Sintra</span><span>Loures</span><span>Odivelas</span></div><div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url(../img/tecnico-3.jpg)"></div></section>
+<section id="contactos" class="rv"><div class="k">Contactos</div><h2>Contactos</h2><div class="info"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg><span>Lisboa, Amadora, Oeiras, Sintra e Loures</span></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Dias úteis 8h–20h · urgências ao sábado</span></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><span>Técnico certificado pela DGEG (n.º a indicar)</span></div></div><div class="mapa" style="margin-top:16px">Mapa</div></section>
+<footer>Volt Assistência · Grande Lisboa<br><span style="font-size:12px">Modelo de esboço da Postigo Digital · postigodigital.pt</span></footer>
+<div class="barra"><a class="btn p" href="#pedido">Pedir</a><a class="btn w" href="#">WhatsApp</a></div>
+<script>(function(){var g=document.querySelector('.gav'),b=document.querySelector('.mn');function t(o){g.classList.toggle('on',o);b.setAttribute('aria-expanded',o);g.setAttribute('aria-hidden',!o)}
+b.onclick=function(){t(true)};g.onclick=function(x){if(x.target===g||x.target.closest('a')||x.target.closest('.x'))t(false)};
+var br=document.querySelector('.barra'),h=document.querySelector('.hero');if('IntersectionObserver' in window){new IntersectionObserver(function(x){br.classList.toggle('on',!x[0].isIntersecting)}).observe(h);
+var io=new IntersectionObserver(function(x){x.forEach(function(y){if(y.isIntersecting){y.target.classList.add('vis');io.unobserve(y.target)}})},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(function(r){io.observe(r)})}else{br.classList.add('on');document.querySelectorAll('.rv').forEach(function(r){r.classList.add('vis')})}})()</script>
+</body></html>
