@@ -1,0 +1,25 @@
+{
+ "nome": "Horebe Serviços",
+ "local": "Pinhal Novo · Margem Sul e Lisboa",
+ "cor": "#1F2D3D",
+ "acento": "#D99A00",
+ "kicker": "Eletricidade e remodelações · Margem Sul e Lisboa",
+ "titulo": "Soluções elétricas para obras e remodelações.",
+ "sub": "Instalação, manutenção e remodelação, com eletricista certificado. Peça o seu orçamento por WhatsApp.",
+ "k_serv": "O que fazemos",
+ "t_serv": "Da instalação ao acabamento.",
+ "servicos": [
+  {"nome": "Instalação e manutenção elétrica", "desc": "Quadros, tomadas, iluminação e reparações", "img": "img/u1.jpg"},
+  {"nome": "Remodelações e obras", "desc": "Pladur, pintura, canalização e acabamentos", "img": "img/u2.jpg"}
+ ],
+ "marcacoes": false,
+ "t_dest": "Trabalho certificado, orçamento sem compromisso.",
+ "destaques": ["⚡ Eletricista certificado", "🛠️ Obras e remodelações", "💬 Orçamento por WhatsApp", "📍 Margem Sul e Lisboa"],
+ "horario": ["Orçamentos por telefone ou WhatsApp"],
+ "morada": "Pinhal Novo · Margem Sul e Lisboa",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "marca": "Horebe Serviços",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

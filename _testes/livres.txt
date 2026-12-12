@@ -207,3 +207,9 @@ arcm-escola music school
 arcm-guitarra guitar lesson
 arcm-concerto live band concert
 arcm-bateria drum kit
+arcm-guitar guitar
+arcm-micro microphone
+arcm-piano piano
+arcm-banda band stage
+arcm-musico musician
+arcm-vinil vinyl records

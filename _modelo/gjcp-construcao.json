@@ -1,0 +1,25 @@
+{
+ "nome": "GJCP Construção Civil e Pavimentos",
+ "local": "Alenquer",
+ "cor": "#2B3A42",
+ "acento": "#C8782A",
+ "kicker": "Construção civil e pavimentos · Alenquer",
+ "titulo": "Obras bem feitas, com mais de 30 anos de experiência.",
+ "sub": "Uma empresa nova no mercado, com a experiência de quem trabalha na construção há mais de três décadas.",
+ "k_serv": "O que fazemos",
+ "t_serv": "Construção e pavimentos.",
+ "servicos": [
+  {"nome": "Construção civil", "desc": "Obras novas e trabalhos de construção", "img": "img/u1.jpg"},
+  {"nome": "Pavimentos", "desc": "Pavimentação e acabamentos exteriores", "img": "img/u2.jpg"}
+ ],
+ "marcacoes": false,
+ "t_dest": "Experiência de obra, trato direto.",
+ "destaques": ["🏗️ Construção civil", "🧱 Pavimentos", "📋 Orçamento sem compromisso", "📍 Alenquer"],
+ "horario": ["Orçamentos por email, telefone ou WhatsApp"],
+ "morada": "Alenquer",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "marca": "GJCP",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
