@@ -40,5 +40,38 @@
   "🌄 Serra d'Arga e Rio Coura",
   "💬 Reserva direta"
  ],
- "fotos_ilustrativas": true
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Carlos Cunha",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponte_Rom%C3%A2nica_de_Vilar_de_Mouros_-_panoramio.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "tiago186703274",
+   "foto": "https://commons.wikimedia.org/wiki/File:Azenhas_de_Vilar_de_Mouros_-_panoramio.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Harpagornis",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vila_Nova_de_Cerveira,_Rio_Coura.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "JCNazza",
+   "foto": "https://commons.wikimedia.org/wiki/File:Espigueiros_do_Soajo_-_panoramio.jpg",
+   "licenca": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Serra_de_Arga_em_Montaria_2.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "credito_imagem": "Foto: Carlos Cunha · CC BY-SA 3.0 · Wikimedia Commons"
 }

@@ -1,14 +1,18 @@
 # Imagem do esboço (APROVADA pelo Francisco a 3/12/2026 21h: "Para os mails também. Que saiam sempre assim. Com esta qualidade!")
-# Tablet ao alto + telemóvel à frente, com barra de estado (9:41, rede, wi-fi, bateria), fundo transparente, 2x de resolução, sem texto na imagem.
+# Tablet ao alto + telemóvel à frente, com barra de estado (9:41, rede, wi-fi, bateria), fundo transparente, 2x de resolução, sem texto na imagem (exceto a linha do autor quando a licença da foto o exige).
 # Uso: python3 _modelo/teaser2.py <slug> <pasta_saida>  -> <slug>-email.png (transparente, 1000x820, no email com width="340")
 #                                                        -> <slug>-ig.jpg (1200x1200, fundo branco, para Instagram/Messenger)
 import sys,os
 from playwright.sync_api import sync_playwright
 from PIL import Image
 s=sys.argv[1]; outdir=sys.argv[2] if len(sys.argv)>2 else '.'
+import json,html as H
 import tempfile; tmp=tempfile.mkdtemp(); os.chdir(tmp)
 REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 url=f'file://{REPO}/{s}/index.html'
+# linha com o autor, só quando a foto principal o exige ("credito_imagem" no JSON do esboço)
+j=f'{REPO}/_modelo/{s}.json'; credito=json.load(open(j,encoding='utf-8')).get('credito_imagem') if os.path.exists(j) else None
+CRED=f'<div style="position:absolute;left:95px;width:530px;bottom:2px;text-align:center;font-size:18px;line-height:20px;color:#666">{H.escape(credito)}</div>' if credito else ''
 SB='''<div class="sb"><b>9:41</b><span><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.2 6.6a6.8 6.8 0 0 1 9.6 0l-1.6 1.6a4.5 4.5 0 0 0-6.4 0zM.8 4.2a10.2 10.2 0 0 1 14.4 0l-1.6 1.6a7.9 7.9 0 0 0-11.2 0z"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="17" height="8" rx="2"/><rect x="23.5" y="4" width="2" height="4" rx="1"/></svg></span></div>'''
 with sync_playwright() as p:
     b=p.chromium.launch()
@@ -30,7 +34,7 @@ with sync_playwright() as p:
 </style></head><body>
 <div class="tab"><div class="ec">{SB}<img src="tab.png" style="height:716px;object-fit:cover;object-position:top"></div></div>
 <div class="ph"><div class="ec"><div class="ilha"></div>{SB}<img src="tm.png" style="height:512px;object-fit:cover;object-position:top"></div></div>
-</body></html>'''
+{CRED}</body></html>'''
     open('t.html','w').write(html)
     pg=b.new_page(viewport={'width':1000,'height':820},device_scale_factor=2);pg.goto('file://'+os.path.abspath('t.html'));pg.wait_for_timeout(800)
     pg.screenshot(path=f'{s}.png',omit_background=True);b.close()
