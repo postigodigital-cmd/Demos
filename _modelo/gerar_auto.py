@@ -73,7 +73,7 @@ def montar(d, m0):
     m["titulo_pag"] = "Esboço"; m["rodape"] = "Esboço preparado pela Postigo Digital · postigodigital.pt"; m["beacon"] = BEACON
     if d.get("creditos"):  # fotografias CC BY / BY-SA: autor e licença no rodapé
         lk = lambda u, t: f'<a href="{e(u)}" style="color:inherit" rel="noopener">{e(t)}</a>'
-        m["rodape"] += '<br><span style="overflow-wrap:anywhere">Fotografias (reduzidas), Wikimedia Commons: ' + "; ".join(f'{lk(c["foto"], c["autor"])} ({lk(c["url"], c["licenca"])})' for c in d["creditos"]) + '</span>'
+        m["rodape"] += '<br><span style="overflow-wrap:anywhere">Fotografias (recortadas ou reduzidas), Wikimedia Commons: ' + "; ".join(f'{lk(c["foto"], c["autor"])} ({lk(c["url"], c["licenca"])})' for c in d["creditos"]) + '</span>'
     sel = "".join(f'<span class="selo"><em>★</em><b>{e(str(a["nota"]))}</b><span>{e(a["fonte"])}{(" · " + e(str(a["total"])) + " avaliações") if a.get("total") else ""}</span></span>' for a in d.get("avaliacoes", []))
     m["selos"] = f'<div class="selos">{sel}</div>' if sel else ""
     info = []
