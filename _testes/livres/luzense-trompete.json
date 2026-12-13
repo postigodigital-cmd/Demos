@@ -1,0 +1,65 @@
+{
+ "termo": "trumpet",
+ "fotos": [
+  {
+   "i": 0,
+   "url": "https://pd.w.org/2026/11/516b030d5e3e7ec3.90707101.jpeg",
+   "w": 5712,
+   "h": 4284
+  },
+  {
+   "i": 1,
+   "url": "https://pd.w.org/2026/11/516b030d5e3e7ec3.90707101-rotated.jpeg",
+   "w": 4284,
+   "h": 5712
+  },
+  {
+   "i": 2,
+   "url": "https://pd.w.org/2026/11/246b0309979e18e3.95580647.jpg",
+   "w": 3000,
+   "h": 5148
+  },
+  {
+   "i": 3,
+   "url": "https://pd.w.org/2026/11/5096afddc6eabe991.79009867.jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  {
+   "i": 4,
+   "url": "https://pd.w.org/2026/11/5096afddc6eabe991.79009867-rotated.jpg",
+   "w": 3024,
+   "h": 4032
+  },
+  {
+   "i": 5,
+   "url": "https://pd.w.org/2026/11/6536afd3fce3c0590.38869520.jpg",
+   "w": 2400,
+   "h": 3200
+  },
+  {
+   "i": 6,
+   "url": "https://pd.w.org/2026/11/6636afbe68c986b35.06546351.jpg",
+   "w": 2400,
+   "h": 3200
+  },
+  {
+   "i": 7,
+   "url": "https://pd.w.org/2026/11/9616afa8ff29aece4.11412940.jpeg",
+   "w": 3024,
+   "h": 3024
+  },
+  {
+   "i": 8,
+   "url": "https://pd.w.org/2026/11/2846af3dac0f0ff34.77004316.jpg",
+   "w": 4000,
+   "h": 3000
+  },
+  {
+   "i": 9,
+   "url": "https://pd.w.org/2026/11/2846af3dac0f0ff34.77004316-rotated.jpg",
+   "w": 3000,
+   "h": 4000
+  }
+ ]
+}
