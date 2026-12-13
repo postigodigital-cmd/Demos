@@ -14,19 +14,18 @@
  "t_serv": "Ao longo do ano.",
  "servicos": [
   {
-   "nome": "Aulas de ioga",
-   "desc": "Inscrições online",
-   "img": "img/u1.jpg"
-  },
-  {
    "nome": "Magusto",
    "desc": "Castanhas em novembro",
-   "img": "img/u2.jpg"
+   "img": "img/u1.jpg"
   },
   {
    "nome": "Concurso de sopas",
    "desc": "Em dezembro, com sorteio de Natal",
-   "img": "img/u3.jpg"
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Aulas de ioga",
+   "desc": "Inscrições online"
   }
  ],
  "marcacoes": false,

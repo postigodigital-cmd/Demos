@@ -19,14 +19,13 @@
    "img": "img/u1.jpg"
   },
   {
-   "nome": "Jacuzzi aquecido",
-   "desc": "Também nos dias frios",
+   "nome": "Celorico de Basto",
+   "desc": "Natureza à porta",
    "img": "img/u2.jpg"
   },
   {
-   "nome": "Celorico de Basto",
-   "desc": "Natureza à porta",
-   "img": "img/u3.jpg"
+   "nome": "Jacuzzi aquecido",
+   "desc": "Também nos dias frios"
   }
  ],
  "t_dest": "Reserve diretamente connosco.",
