@@ -35,5 +35,31 @@
   "🌿 Natureza e sossego",
   "💬 Reserva direta"
  ],
- "fotos_ilustrativas": true
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Ammatos0305",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ilha_das_Flores,_A%C3%A7ores.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "unukorno",
+   "foto": "https://commons.wikimedia.org/wiki/File:Hydrangea,_Flores_island_(5999457352).jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Pedro from Maia",
+   "foto": "https://commons.wikimedia.org/wiki/File:The_Flores_island_collection_CXXIV_(49165125673).jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Luisa Madruga",
+   "foto": "https://commons.wikimedia.org/wiki/File:Lagoa_Funda_e_Lagoa_Rasa,_ilha_das_Flores,_A%C3%A7ores.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
-hero.jpg https://pd.w.org/2026/10/8066adc5e40a1a495.91797813.jpg
-u1.jpg https://pd.w.org/2026/11/8866aee4b1b08c122.39967260.jpg
-u2.jpg https://pd.w.org/2026/11/2996ae926523c1017.04146989.jpg
-u3.jpg https://pd.w.org/2026/12/7146b182e9d1bb3f3.04209528.jpg
-u4.jpg https://pd.w.org/2026/11/8166b04fca881ed64.70816491.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ponte_Rom%C3%A2nica_de_Vilar_de_Mouros_-_panoramio.jpg/1920px-Ponte_Rom%C3%A2nica_de_Vilar_de_Mouros_-_panoramio.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Azenhas_de_Vilar_de_Mouros_-_panoramio.jpg/1920px-Azenhas_de_Vilar_de_Mouros_-_panoramio.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Vila_Nova_de_Cerveira%2C_Rio_Coura.jpg/1920px-Vila_Nova_de_Cerveira%2C_Rio_Coura.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Espigueiros_do_Soajo_-_panoramio.jpg/1920px-Espigueiros_do_Soajo_-_panoramio.jpg
+u4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Serra_de_Arga_em_Montaria_2.jpg/1920px-Serra_de_Arga_em_Montaria_2.jpg

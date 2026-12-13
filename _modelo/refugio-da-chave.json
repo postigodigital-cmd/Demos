@@ -25,7 +25,8 @@
   },
   {
    "nome": "Jacuzzi aquecido",
-   "desc": "Também nos dias frios"
+   "desc": "Também nos dias frios",
+   "img": "img/u3.jpg"
   }
  ],
  "t_dest": "Reserve diretamente connosco.",
@@ -42,5 +43,19 @@
    "total": "16"
   }
  ],
- "fotos_ilustrativas": true
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "FF Mira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Celorico_de_Basto_(30194579122).jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "מתניה",
+   "foto": "https://commons.wikimedia.org/wiki/File:Small_pool_with_small_Jacuzzi.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ]
 }
