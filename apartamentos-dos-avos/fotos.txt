@@ -1,4 +1,4 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ilha_das_Flores%2C_A%C3%A7ores.jpg/1920px-Ilha_das_Flores%2C_A%C3%A7ores.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Hydrangea%2C_Flores_island_%285999457352%29.jpg/1920px-Hydrangea%2C_Flores_island_%285999457352%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Flores_island_collection_CXXIV_%2849165125673%29.jpg/1920px-The_Flores_island_collection_CXXIV_%2849165125673%29.jpg
-u3.jpg https://upload.wikimedia.org/wikipedia/commons/1/1b/Lagoa_Funda_e_Lagoa_Rasa%2C_ilha_das_Flores%2C_A%C3%A7ores.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ponta_Delgada_Flores_Azores_North.jpg/1920px-Ponta_Delgada_Flores_Azores_North.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Azoren_Flores_Lajes_Leuchtturm.jpg/1920px-Azoren_Flores_Lajes_Leuchtturm.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ponta_Delgada_das_Flores_with_Corvo.jpg/1920px-Ponta_Delgada_das_Flores_with_Corvo.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Azoren_Flores_Lajes_Hafen.jpg/1920px-Azoren_Flores_Lajes_Hafen.jpg
