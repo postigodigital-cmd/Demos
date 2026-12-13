@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Preços · alternativa A (comparar à vista) · proposta</title>
+<link rel="stylesheet" href="../fontes.css">
+<style>
+:root{--bg:#1E3227;--card:#233A2D;--card2:#284334;--linha:rgba(243,238,227,.10);--linha2:rgba(243,238,227,.20);--txt:#F3EEE3;--suave:#C3C8BA;--fraco:#97A094;--luz:#E9B25A;--serif:Lora,Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--txt);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.aviso{background:#111;color:#eee;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0 96px}
+h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;letter-spacing:-.015em}
+h2{font-size:clamp(34px,5.4vw,54px);margin-bottom:16px}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--suave);margin-bottom:16px}
+.lead{font-size:18.5px;color:var(--suave);max-width:640px}
+.garantias{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;list-style:none}
+.garantias li{display:flex;align-items:center;gap:8px;font-size:14.5px;color:var(--txt);border:1px solid var(--linha2);border-radius:99px;padding:7px 14px 7px 10px}
+.garantias svg{width:18px;height:18px;flex:none}
+.ck{fill:var(--luz)}
+/* planos */
+.planos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;align-items:stretch}
+.plano{position:relative;background:var(--card);border:1px solid var(--linha2);border-radius:16px;padding:30px 28px 28px;display:flex;flex-direction:column}
+.plano.dest{border:1.5px solid var(--luz);background:var(--card2)}
+.plano .selo{position:absolute;top:-13px;left:26px;background:var(--luz);color:#1E3227;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+.plano h3{font-size:24px}
+.plano .para{color:var(--suave);font-size:15px;margin-top:6px;min-height:48px}
+.preco{display:flex;align-items:baseline;gap:12px;margin:18px 0 22px;flex-wrap:wrap}
+.preco b{font-family:var(--serif);font-size:50px;line-height:1;color:var(--luz)}
+.preco s{font-size:14.5px;color:var(--fraco)}
+.preco s span{text-decoration:none}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:auto;padding:15px 22px;border-radius:99px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--linha2);color:var(--txt)}
+.btn:hover{border-color:var(--txt)}
+.plano.dest .btn{background:var(--luz);border-color:var(--luz);color:#1E3227}
+/* tabela */
+.comparar{margin-top:28px;border:1px solid var(--linha2);border-radius:16px;overflow:hidden}
+.comparar summary{list-style:none;cursor:pointer;display:none}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:12px 16px;border-top:1px solid var(--linha);text-align:center}
+thead th{border-top:0;font-family:var(--serif);font-size:17px;padding:16px;background:rgba(0,0,0,.12)}
+thead th:first-child{text-align:left;font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:600}
+td:first-child{text-align:left;color:var(--suave)}
+td.d,th.d{background:rgba(233,178,90,.07)}
+td svg{width:20px;height:20px;margin:0 auto;display:block}
+td .val{color:var(--txt);font-weight:600}
+.no{color:var(--fraco)}
+.cu{display:none}
+/* mensal + extras */
+.duas{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:56px}
+.bloco{border:1px solid var(--linha2);border-radius:16px;padding:28px}
+.bloco h3{font-size:23px}
+.bloco>p{color:var(--suave);font-size:15px;margin:6px 0 14px}
+.linha{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--linha)}
+.linha .n{font-family:var(--serif);font-weight:700;font-size:18.5px}
+.linha .n em{font-style:normal;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--luz);color:#1E3227;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:3px}
+.linha .d{display:block;font-family:var(--sans);font-weight:400;font-size:14.5px;color:var(--suave);margin-top:2px}
+.v{font-family:var(--serif);font-weight:700;font-size:21px;color:var(--luz);white-space:nowrap}
+.v small{font-family:var(--sans);font-weight:500;font-size:13px;color:var(--suave);margin-left:2px}
+.nota{margin-top:28px;font-size:14px;color:var(--fraco);max-width:900px}
+@media(max-width:920px){
+ section{padding:64px 0 72px}
+ .wrap{padding:0 20px}
+ .lead{font-size:17px}
+ .garantias li{font-size:14px}
+ .planos{grid-template-columns:1fr;gap:16px;margin-top:36px}
+ .plano{padding:24px 22px 22px;display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:start}
+ .plano h3{font-size:22px}
+ .plano .para{grid-column:1/-1;min-height:0;margin-top:2px;font-size:14.5px}
+ .preco{grid-column:2;grid-row:1;margin:0;flex-direction:column;align-items:flex-end;gap:2px}
+ .preco b{font-size:34px}
+ .preco s{font-size:13px}
+ .btn{grid-column:1/-1;margin-top:16px;padding:13px 18px;font-size:15.5px}
+ .comparar summary{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;font-weight:600;font-size:15.5px}
+ .comparar summary::after{content:"+";font-size:22px;color:var(--luz);line-height:1}
+ .comparar[open] summary::after{content:"–"}
+ .comparar[open] summary{border-bottom:1px solid var(--linha)}
+ table{font-size:13.5px}
+ th,td{padding:10px 6px}
+ thead th{font-size:13.5px;padding:12px 4px;font-family:var(--sans);font-weight:700}
+ thead th:first-child{font-size:0;padding:0}
+ td:first-child{padding-left:14px}
+ td svg{width:18px;height:18px}
+ .lg{display:none}.cu{display:inline;font-size:11.5px;white-space:nowrap}
+ .duas{grid-template-columns:1fr;margin-top:40px}
+ .bloco{padding:22px 20px 8px}
+}
+</style>
+</head>
+<body>
+<div class="aviso">Proposta para o site · Alternativa A: comparar à vista · não publicado</div>
+<section id="precos">
+ <div class="wrap">
+  <p class="kicker">Preços</p>
+  <h2>Preço fechado. Sem surpresas.</h2>
+  <p class="lead">Escolha o site. Antes de decidir, recebe um esboço grátis feito com as suas fotografias.</p>
+  <ul class="garantias">
+   <li><svg viewBox="0 0 20 20"><circle class="ck" cx="10" cy="10" r="9"/><path d="M5.8 10.3l2.8 2.7 5.6-5.8" fill="none" stroke="#1E3227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>50% depois de aprovar o esboço, 50% na entrega</li>
+   <li><svg viewBox="0 0 20 20"><circle class="ck" cx="10" cy="10" r="9"/><path d="M5.8 10.3l2.8 2.7 5.6-5.8" fill="none" stroke="#1E3227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>IVA incluído</li>
+   <li><svg viewBox="0 0 20 20"><circle class="ck" cx="10" cy="10" r="9"/><path d="M5.8 10.3l2.8 2.7 5.6-5.8" fill="none" stroke="#1E3227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Promoção até 31 de março de 2027</li>
+  </ul>
+
+  <div class="planos">
+   <div class="plano">
+    <h3>Site Essencial</h3>
+    <div class="preco"><b>350 €</b><s>depois <span>450 €</span></s></div>
+    <p class="para">Até 5 páginas, em português e inglês.</p>
+    <a class="btn" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Site%20Essencial." target="_blank" rel="noopener">Quero este</a>
+   </div>
+   <div class="plano dest">
+    <span class="selo">Recomendado</span>
+    <h3>Site + Instagram</h3>
+    <div class="preco"><b>500 €</b><s>depois <span>650 €</span></s></div>
+    <p class="para">O Site Essencial e o Instagram redesenhado, com 9 publicações prontas.</p>
+    <a class="btn" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20pack%20Site%20%2B%20Instagram." target="_blank" rel="noopener">Quero este →</a>
+   </div>
+   <div class="plano">
+    <h3>Site Completo</h3>
+    <div class="preco"><b>600 €</b><s>depois <span>750 €</span></s></div>
+    <p class="para">Até 8 páginas e 4 línguas, com calendário de datas livres.</p>
+    <a class="btn" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Site%20Completo." target="_blank" rel="noopener">Quero este</a>
+   </div>
+  </div>
+
+  <details class="comparar" open>
+   <summary>Comparar o que inclui</summary>
+   <table>
+    <thead><tr><th>O que inclui</th><th>Essencial</th><th class="d"><span class="lg">Site + Instagram</span><span class="cu">+ Instagram</span></th><th>Completo</th></tr></thead>
+    <tbody>
+     <tr><td>Páginas, rápidas no telemóvel</td><td class="val">até 5</td><td class="d val">até 5</td><td class="val">até 8</td></tr>
+     <tr><td>Línguas</td><td class="val">PT + EN</td><td class="d val">PT + EN</td><td class="val">até 4</td></tr>
+     <tr><td>Preparado para o Google (SEO)</td><td>✓</td><td class="d">✓</td><td>✓</td></tr>
+     <tr><td>Formulário de contacto ou de reserva</td><td>✓</td><td class="d">✓</td><td>✓</td></tr>
+     <tr><td>Botões WhatsApp, telefone, Booking ou Airbnb</td><td>✓</td><td class="d">✓</td><td>✓</td></tr>
+     <tr><td>Pronto em 10 dias, com 30 dias de ajustes</td><td>✓</td><td class="d">✓</td><td>✓</td></tr>
+     <tr><td>Instagram redesenhado: foto, bio e link</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+     <tr><td>Destaques com capas a condizer</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+     <tr><td>9 publicações prontas para a grelha</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+     <tr><td>Plano de conteúdos para o 1.º mês</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+     <tr><td>Perfil Google Business criado ou melhorado</td><td class="no">—</td><td class="d no">—</td><td>✓</td></tr>
+     <tr><td>Calendário com as datas livres, sincronizado com o Booking e o Airbnb</td><td class="no">—</td><td class="d no">—</td><td>✓</td></tr>
+    </tbody>
+   </table>
+  </details>
+
+  <div class="duas">
+   <div class="bloco">
+    <h3>Gestão de Instagram</h3>
+    <p>Publicações feitas por nós a partir das suas fotografias e vídeos, todos os meses. Pode mudar de plano ou cancelar quando quiser.</p>
+    <div class="linha"><div class="n">Leve<span class="d">8 publicações (2 reels) · 4 stories · Instagram. Ideal para cafés, lojas e pequenos negócios.</span></div><span class="v">90 €<small>/mês</small></span></div>
+    <div class="linha"><div class="n">Completa<em>Recomendado</em><span class="d">12 publicações (4 reels) · 8 stories · Instagram e Facebook · relatório mensal</span></div><span class="v">150 €<small>/mês</small></span></div>
+    <div class="linha"><div class="n">Plus<span class="d">20 publicações (6 reels) · 12 stories · Instagram e Facebook · respostas a comentários · relatório mensal</span></div><span class="v">240 €<small>/mês</small></span></div>
+   </div>
+   <div class="bloco">
+    <h3>Extras</h3>
+        <div class="linha"><div class="n">Perfil Google<span class="d">Criação ou melhoria do seu perfil no Google e no Google Maps: fotografias, horário, serviços e ligação ao site e às redes sociais.</span></div><span class="v">49 €</span></div>
+    <div class="linha"><div class="n">Instagram Arranque<span class="d">Perfil refeito (foto, bio e destaques) e 9 publicações prontas para a grelha.</span></div><span class="v">150 €</span></div>
+    <div class="linha"><div class="n">Manutenção do site<span class="d">Alterações de preços, fotografias e textos, até 1 hora por mês.</span></div><span class="v">15 €<small>/mês</small></span></div>
+   </div>
+  </div>
+
+  <p class="nota">Em todos os sites: conteúdos legais obrigatórios (Livro de Reclamações, privacidade e, nos alojamentos, RNAL/RNT e páginas de financiamento). Domínio e alojamento em nome do cliente. Duas rondas de alterações incluídas.</p>
+ </div>
+</section>
+<script>if(matchMedia("(max-width:920px)").matches&&!location.hash.includes("aberto"))document.querySelector(".comparar").removeAttribute("open")</script>
+</body>
+</html>
