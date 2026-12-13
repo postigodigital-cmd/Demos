@@ -149,7 +149,7 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 <script>
 document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;document.querySelectorAll('.lang button').forEach(function(x){x.classList.toggle('on',x===b)})}});
 document.getElementById("voltar").onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
-if(/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){document.querySelector('.lang button[data-l=en]').click()}
+if((/[?&]l=en/.test(location.search)||/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search))){document.querySelector('.lang button[data-l=en]').click()}
 document.getElementById('verpw').onclick=function(){document.getElementById('pw').classList.toggle('oculto')};
 </script>
 </body>
