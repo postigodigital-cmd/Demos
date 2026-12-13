@@ -1,5 +1,5 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Viana_do_Castelo_-_VianaDoCastelo5567.jpg/1920px-Viana_do_Castelo_-_VianaDoCastelo5567.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Soajo_-_Parque_Nacional_Peneda-Ger%C3%AAs.jpg/1920px-Soajo_-_Parque_Nacional_Peneda-Ger%C3%AAs.jpg
 u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Caminha_2020_7.jpg/1920px-Caminha_2020_7.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Soajo_-_Parque_Nacional_Peneda-Ger%C3%AAs.jpg/1920px-Soajo_-_Parque_Nacional_Peneda-Ger%C3%AAs.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Viana_do_Castelo_-_VianaDoCastelo5567.jpg/1920px-Viana_do_Castelo_-_VianaDoCastelo5567.jpg
 u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Caminha_2020_5.jpg/1920px-Caminha_2020_5.jpg
 u4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Viana_do_Castelo_2019_12.jpg/1920px-Viana_do_Castelo_2019_12.jpg
