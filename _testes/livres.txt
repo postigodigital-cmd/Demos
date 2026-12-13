@@ -213,3 +213,33 @@ arcm-piano piano
 arcm-banda band stage
 arcm-musico musician
 arcm-vinil vinyl records
+chave-jacuzzi jacuzzi
+chave-montanha mountains
+chave-piscina pool
+ranhada-rio river
+ranhada-casa cottage
+ranhada-piscina villa
+avos-hortensia hydrangea
+avos-lagoa lagoon
+avos-mar ocean
+vigia-vet veterinary
+vigia-cao dog
+vigia-gato cat
+adagio-guitarra guitar
+adagio-piano piano
+adagio-violino violin
+origin-cozinha kitchen
+origin-madeira woodworking
+origin-carpinteiro carpenter
+eco-jardim garden
+eco-relva lawn
+eco-sebe hedge
+aj-soldar welding
+aj-portao gate
+aj-aco steel
+acrassa-castanhas chestnuts
+acrassa-sopa soup
+acrassa-aldeia village
+luzense-acordeao accordion
+luzense-danca dancing
+luzense-banda band
