@@ -195,9 +195,9 @@ ICS = '<link rel="icon" type="image/png" sizes="192x192" href="https://postigodi
 def pagina(slug, *, titulo, desc, modulo, setor, marca, h1, sub, ola, corpo, cta_h, cta_p, wa, js="", bi=True, foto=None):
     """bi=True: página em PT e EN (os textos usam T())."""
     anc = "#online-" + setor
-    fx = (f'<span class="pt">Exemplo fictício de {modulo[0]} · feito pela <a href="{SITE}{anc}">Postigo Digital</a></span>'
-          f'<span class="en">Fictional example of {modulo[1]} · made by <a href="{SITE}en/{anc}">Postigo Digital</a></span>') if bi else \
-         f'Exemplo fictício de {modulo[0]} · feito pela <a href="{SITE}{anc}">Postigo Digital</a>'
+    fx = (f'<span class="pt">Exemplo fictício de {modulo[0]} · por <a href="{SITE}{anc}">Postigo Digital</a></span>'
+          f'<span class="en">Fictional example of {modulo[1]} · by <a href="{SITE}en/{anc}">Postigo Digital</a></span>') if bi else \
+         f'Exemplo fictício de {modulo[0]} · por <a href="{SITE}{anc}">Postigo Digital</a>'
     lang = '<div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div>' if bi else ''
     st = f' class="foto" style="background-image:linear-gradient(rgba(20,34,26,.78),rgba(20,34,26,.9)),url(../modelos/img/{foto})"' if foto else ''
     rod = (f'<span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="{SITE}">postigodigital.pt</a></span>'
@@ -1098,7 +1098,7 @@ def indice():
     h = f"""<!doctype html>
 <html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Exemplos de serviços online · Postigo Digital</title>{ICS}<style>{CSS}</style></head>
-<body class="pt"><div class="faixa">{T("Exemplos fictícios · feitos pela","Fictional examples · made by")} <a href="{SITE}#online-alojamentos">Postigo Digital</a></div>
+<body class="pt"><div class="faixa">{T("Exemplos fictícios · por","Fictional examples · by")} <a href="{SITE}#online-alojamentos">Postigo Digital</a></div>
 <header><a class="voltar" id="voltar" href="{SITE}">{T("← Voltar ao site","← Back to the site")}</a><div class="top"><span class="marca">Postigo Digital</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
 <h1>{T("Serviços online, em exemplos","Online services, by example")}</h1><p>{T("Um exemplo fictício de cada módulo, para ver no telemóvel como funciona.","A fictional example of each module, to see on your phone how it works.")}</p></header>
 <main>{secs}</main>
