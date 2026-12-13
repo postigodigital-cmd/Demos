@@ -1,0 +1,47 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "refugio",
+ "nome": "Refúgio da Chave",
+ "marca": "Refúgio da Chave",
+ "local": "Gémeos · Celorico de Basto",
+ "cor": "#2F3B2E",
+ "acento": "#B5703A",
+ "hero": "img/hero.jpg",
+ "kicker": "Turismo rural · Celorico de Basto",
+ "titulo": "Um refúgio para abrandar.",
+ "sub": "Casa com piscina e jacuzzi aquecido, no meio da natureza de Celorico de Basto.",
+ "k_unid": "A casa",
+ "t_unid": "Tudo para uns dias sem pressa.",
+ "unidades": [
+  {
+   "nome": "Piscina",
+   "desc": "Para os dias de calor",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Jacuzzi aquecido",
+   "desc": "Também nos dias frios",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Celorico de Basto",
+   "desc": "Natureza à porta",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "💦 Piscina",
+  "♨️ Jacuzzi aquecido",
+  "🌿 Celorico de Basto",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Airbnb",
+   "nota": "4,9",
+   "total": "16"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

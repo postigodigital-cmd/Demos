@@ -1,0 +1,39 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Apartamentos dos Avós",
+ "marca": "Apartamentos dos Avós",
+ "local": "Ilha das Flores · Açores",
+ "cor": "#23405A",
+ "acento": "#5E8C61",
+ "hero": "img/hero.jpg",
+ "kicker": "Alojamento local · Ilha das Flores",
+ "titulo": "Conforto, natureza e tranquilidade.",
+ "sub": "Apartamentos T2 e T3 na Ilha das Flores, nos Açores.",
+ "k_unid": "Os apartamentos",
+ "t_unid": "Espaço para descansar.",
+ "unidades": [
+  {
+   "nome": "Apartamento T2",
+   "desc": "Para famílias e amigos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Apartamento T3",
+   "desc": "Mais espaço para todos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ilha das Flores",
+   "desc": "A natureza dos Açores",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏠 T2 e T3",
+  "🌺 Ilha das Flores",
+  "🌿 Natureza e sossego",
+  "💬 Reserva direta"
+ ],
+ "fotos_ilustrativas": true
+}

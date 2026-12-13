@@ -1,0 +1,54 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Veterinária da Vigia",
+ "marca": "Vet da Vigia",
+ "local": "Santa Cruz · Torres Vedras",
+ "cor": "#1F4E5A",
+ "acento": "#D9822B",
+ "hero": "img/hero.jpg",
+ "kicker": "Clínica veterinária · Santa Cruz",
+ "titulo": "Cuidar de quem é da família.",
+ "sub": "Consultas para animais de companhia, com a Dra. Sónia Farrim. Marcação prévia.",
+ "k_serv": "Serviços",
+ "t_serv": "Consultas com marcação.",
+ "servicos": [
+  {
+   "nome": "Consultas",
+   "desc": "Cães, gatos e outros animais de companhia",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Cuidados médico-cirúrgicos",
+   "desc": "Com a Dra. Sónia Farrim",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Marcações",
+   "desc": "Por SMS, WhatsApp ou online",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": true,
+ "horario": [
+  "Terça a sábado · 10h30–13h e 15h–19h",
+  "Marcações: 932 513 134"
+ ],
+ "morada": "R. Nossa Sra. da Graça 111, Santa Cruz",
+ "linguas": "PT · EN",
+ "cta1": "Marcar consulta",
+ "t_dest": "Marque a consulta a qualquer hora.",
+ "destaques": [
+  "🐾 Animais de companhia",
+  "📅 Marcação prévia",
+  "📍 Santa Cruz, Torres Vedras"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": "45"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

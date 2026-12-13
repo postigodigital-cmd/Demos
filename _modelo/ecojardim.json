@@ -1,0 +1,59 @@
+{
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "EcoJardim Soluções Verdes",
+ "marca": "EcoJardim",
+ "local": "Viana do Castelo",
+ "cor": "#24452F",
+ "acento": "#7FA33A",
+ "hero": "img/hero.jpg",
+ "kicker": "Jardinagem · Viana do Castelo",
+ "titulo": "Espaços verdes bem tratados.",
+ "sub": "Manutenção de jardins, limpeza de terrenos, podas técnicas e criação de jardins.",
+ "k_serv": "Serviços",
+ "t_serv": "Do jardim ao terreno.",
+ "servicos": [
+  {
+   "nome": "Manutenção de jardins",
+   "desc": "Particulares e empresas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Limpeza de terrenos",
+   "desc": "Terrenos e quintais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Podas técnicas",
+   "desc": "Árvores e sebes",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Criação de jardins",
+   "desc": "Jardins novos",
+   "img": "img/u1.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Pedidos e orçamentos: 932 110 500"
+ ],
+ "morada": "Viana do Castelo",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "t_dest": "Peça o orçamento com uma fotografia do espaço.",
+ "destaques": [
+  "🌿 Manutenção",
+  "🪵 Terrenos",
+  "🏢 Particulares, empresas e juntas",
+  "📍 Viana do Castelo"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": "2"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

@@ -1,0 +1,47 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Sociedade Recreativa Musical Luzense",
+ "marca": "SRM Luzense",
+ "local": "Luz de Tavira",
+ "cor": "#1F3557",
+ "acento": "#C9A227",
+ "hero": "img/hero.jpg",
+ "kicker": "Coletividade desde 1925 · Luz de Tavira",
+ "titulo": "Cem anos de música e convívio.",
+ "sub": "A coletividade da Luz de Tavira, fundada a 13 de maio de 1925.",
+ "k_serv": "Atividades",
+ "t_serv": "Na nossa sede.",
+ "servicos": [
+  {
+   "nome": "Bailes",
+   "desc": "Com música ao vivo",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Festas da freguesia",
+   "desc": "Luz de Tavira",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ser sócio",
+   "desc": "Pedido de sócio online",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Contactos: 281 961 533"
+ ],
+ "morada": "R. Nossa Sra. da Luz 31, Luz de Tavira",
+ "linguas": "PT · EN",
+ "cta1": "Ser sócio",
+ "t_dest": "Agenda, inscrições e pedido de sócio num só sítio.",
+ "destaques": [
+  "🎶 Desde 1925",
+  "💃 Bailes",
+  "🤝 Sócios",
+  "📍 Luz de Tavira"
+ ],
+ "fotos_ilustrativas": true
+}

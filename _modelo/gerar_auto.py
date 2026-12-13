@@ -25,6 +25,17 @@ def escolher(d, forcado=None):
     h = int(hashlib.md5(d["nome"].encode("utf-8")).hexdigest(), 16)
     return next(m for m in G.MODELOS if m["id"] == ids[h % 2])
 
+def _lum(c):
+    r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    f = lambda x: x / 12.92 if x <= .03928 else ((x + .055) / 1.055) ** 2.4
+    return .2126 * f(r) + .7152 * f(g) + .0722 * f(b)
+
+def contraste(c, alvo=4.6):
+    r, g, b = (int(c[i:i + 2], 16) for i in (1, 3, 5))
+    while 1.05 / (_lum("#%02X%02X%02X" % (r, g, b)) + .05) < alvo:
+        r, g, b = int(r * .94), int(g * .94), int(b * .94)
+    return "#%02X%02X%02X" % (r, g, b)
+
 def proximos_dias(n=4):
     x = datetime.date.today() + datetime.timedelta(days=1); out = []
     while len(out) < n:
@@ -44,6 +55,11 @@ def cartoes(m, itens, com_foto):
 
 def montar(d, m0):
     m = dict(m0)
+    if d.get("cor") or d.get("acento"):  # cores do cliente (DESIGN.md §3); acento escurecido até contraste >= 4.5 com branco
+        v = dict(m0["vars"])
+        if d.get("cor"): v["h"] = v["hc"] = d["cor"]
+        if d.get("acento"): v["a"] = v["a2"] = contraste(d["acento"]); v["bt"] = "#fff"
+        m["vars"] = v
     itens_raw = d.get("unidades") or d.get("servicos") or []
     itens = [(x["nome"], x.get("desc", ""), bool(x.get("img"))) for x in itens_raw]
     imgs = [d["hero"]] + [x["img"] for x in itens_raw if x.get("img")]

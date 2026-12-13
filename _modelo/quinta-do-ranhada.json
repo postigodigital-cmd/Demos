@@ -1,0 +1,44 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Quinta do Ranhada",
+ "marca": "Quinta do Ranhada",
+ "local": "Vilar de Mouros · Caminha",
+ "cor": "#27413A",
+ "acento": "#B9823F",
+ "hero": "img/hero.jpg",
+ "kicker": "Alojamento local · Vilar de Mouros",
+ "titulo": "Quatro casas no vale do Coura.",
+ "sub": "Casa Nascente, Casa Poente, Casa Jardim e Casa da Oliveira, cada uma com piscina privada.",
+ "k_unid": "As casas",
+ "t_unid": "Escolha a sua casa.",
+ "unidades": [
+  {
+   "nome": "Casa Nascente",
+   "desc": "Piscina privada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa Poente",
+   "desc": "Piscina privada",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Casa Jardim",
+   "desc": "Piscina privada",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Casa da Oliveira",
+   "desc": "Piscina privada",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "t_dest": "Reserve diretamente, sem intermediários.",
+ "destaques": [
+  "🏡 4 casas",
+  "💦 Piscina privada em cada casa",
+  "🌄 Serra d'Arga e Rio Coura",
+  "💬 Reserva direta"
+ ],
+ "fotos_ilustrativas": true
+}

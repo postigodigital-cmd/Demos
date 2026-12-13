@@ -1,0 +1,47 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Origin.All Carpintaria por Medida",
+ "marca": "Origin.All",
+ "local": "Barreiros · Leiria",
+ "cor": "#2E2A24",
+ "acento": "#B07A45",
+ "hero": "img/hero.jpg",
+ "kicker": "Carpintaria por medida · Leiria",
+ "titulo": "Projeto, fabrico e montagem.",
+ "sub": "Cozinhas, roupeiros e mobiliário por medida, em Leiria e em projetos por todo o país.",
+ "k_serv": "Soluções",
+ "t_serv": "Feito à medida do seu espaço.",
+ "servicos": [
+  {
+   "nome": "Cozinhas",
+   "desc": "Projeto, fabrico e montagem",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Roupeiros e mobiliário",
+   "desc": "Por medida",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ripados e balcões",
+   "desc": "Espaços comerciais e escritórios",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Orçamentos: 913 880 594 · 244 098 506"
+ ],
+ "morada": "Barreiros, Leiria",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "t_dest": "Do projeto à montagem, com a mesma equipa.",
+ "destaques": [
+  "🪵 Fabrico próprio",
+  "📐 Projeto à medida",
+  "🛠️ Montagem",
+  "📍 Leiria · todo o país"
+ ],
+ "fotos_ilustrativas": true
+}

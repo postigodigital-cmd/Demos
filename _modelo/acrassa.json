@@ -1,0 +1,48 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "ACRASSA – Associação Cultural Recreativa e Ação Social de Santana d'Azinha",
+ "marca": "ACRASSA",
+ "local": "Santana d'Azinha · Guarda",
+ "cor": "#3B2E22",
+ "acento": "#B4572E",
+ "hero": "img/hero.jpg",
+ "kicker": "Associação desde 1994 · Guarda",
+ "titulo": "A aldeia a fazer coisas juntas.",
+ "sub": "Cultura, recreio e ação social em Santana d'Azinha, na antiga escola do Sortelhão.",
+ "k_serv": "Atividades",
+ "t_serv": "Ao longo do ano.",
+ "servicos": [
+  {
+   "nome": "Aulas de ioga",
+   "desc": "Inscrições online",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Magusto",
+   "desc": "Castanhas em novembro",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Concurso de sopas",
+   "desc": "Em dezembro, com sorteio de Natal",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Contactos: 965 703 431"
+ ],
+ "morada": "Catraia do Sortelhão, Santana d'Azinha, Guarda",
+ "linguas": "PT · EN",
+ "cta1": "Inscrever",
+ "t_dest": "Inscrições e avisos para sócios no telemóvel.",
+ "destaques": [
+  "🤝 Desde 1994",
+  "🌰 Magusto",
+  "🧘 Ioga",
+  "🍲 Concurso de sopas",
+  "📍 Santana d'Azinha"
+ ],
+ "fotos_ilustrativas": true
+}

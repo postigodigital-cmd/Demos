@@ -1,0 +1,47 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Serralharia AJRamos",
+ "marca": "AJRamos",
+ "local": "Parchal · Lagoa",
+ "cor": "#22303A",
+ "acento": "#C56A2C",
+ "hero": "img/hero.jpg",
+ "kicker": "Serralharia · Parchal, Lagoa",
+ "titulo": "Serralharia mecânica e civil.",
+ "sub": "Estruturas metálicas e trabalhos de serralharia no Algarve.",
+ "k_serv": "Trabalhos",
+ "t_serv": "O que fazemos.",
+ "servicos": [
+  {
+   "nome": "Estruturas metálicas",
+   "desc": "Fabrico e montagem",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Serralharia civil",
+   "desc": "Trabalhos à medida",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Serralharia mecânica",
+   "desc": "Trabalhos à medida",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Segunda a sexta · a partir das 8h"
+ ],
+ "morada": "Urbanização José de Sousa, Lote 1 e 2, Parchal",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "t_dest": "Peça o orçamento com uma fotografia.",
+ "destaques": [
+  "🔩 Estruturas metálicas",
+  "🏗️ Serralharia civil",
+  "⚙️ Serralharia mecânica",
+  "📍 Parchal, Lagoa"
+ ],
+ "fotos_ilustrativas": true
+}

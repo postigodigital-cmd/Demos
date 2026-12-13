@@ -1,0 +1,46 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Escola de Música Adágio",
+ "marca": "Adágio",
+ "local": "Portalegre",
+ "cor": "#3A2340",
+ "acento": "#C08A2E",
+ "hero": "img/hero.jpg",
+ "kicker": "Escola de música · Portalegre",
+ "titulo": "Aprender música em Portalegre.",
+ "sub": "Cursos livres e certificados e venda de instrumentos musicais.",
+ "k_serv": "Aulas e loja",
+ "t_serv": "Aulas e instrumentos.",
+ "servicos": [
+  {
+   "nome": "Cursos livres",
+   "desc": "Ao seu ritmo",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Cursos certificados",
+   "desc": "Com diploma no fim",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Instrumentos",
+   "desc": "Venda de instrumentos musicais",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": true,
+ "horario": [
+  "Informações e inscrições: 245 202 174"
+ ],
+ "morada": "R. Guilherme Gomes Fernandes 37, Portalegre",
+ "linguas": "PT · EN",
+ "cta1": "Pedir informações",
+ "t_dest": "Peça informações sobre as aulas pelo telemóvel.",
+ "destaques": [
+  "🎓 Cursos certificados",
+  "🎼 Venda de instrumentos",
+  "📍 Portalegre"
+ ],
+ "fotos_ilustrativas": true
+}
