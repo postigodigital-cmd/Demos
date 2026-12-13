@@ -141,49 +141,49 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </style>
 </head>
 <body class="pt">
-<div class="faixa">Exemplo fictício de pedido de documentos online · feito pela <a href="https://postigodigital.pt/#online-instituicoes">Postigo Digital</a></div>
+<div class="faixa"><span class="pt">Exemplo fictício de pedido de documentos online · feito pela <a href="https://postigodigital.pt/#online-instituicoes">Postigo Digital</a></span><span class="en">Fictional example of online document requests · made by <a href="https://postigodigital.pt/en/#online-instituicoes">Postigo Digital</a></span></div>
 <header>
-  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-instituicoes">← Voltar ao site</a>
-  <div class="top"><span class="marca">Junta de Freguesia de Vale do Freixo</span></div>
-  <h1>Peça atestados e declarações online</h1>
-  <p>Veja o que precisa, faça o pedido e levante quando estiver pronto.</p>
-  <div class="ola">Escolha um documento para ver o que é preciso e experimente o pedido com dados inventados.</div>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-instituicoes"><span class="pt">← Voltar ao site</span><span class="en">← Back to the site</span></a>
+  <div class="top"><span class="marca"><span class="pt">Junta de Freguesia de Vale do Freixo</span><span class="en">Vale do Freixo Parish Council</span></span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Peça atestados e declarações online</span><span class="en">Request certificates online</span></h1>
+  <p><span class="pt">Veja o que precisa, faça o pedido e levante quando estiver pronto.</span><span class="en">See what you need, send the request and collect it when it's ready.</span></p>
+  <div class="ola"><span class="pt">Escolha um documento para ver o que é preciso e experimente o pedido com dados inventados.</span><span class="en">Pick a document to see what's needed, and try the request with made-up details.</span></div>
 </header>
 <main>
 
 <section>
-  <h2><span class="n">1</span>Que documento precisa?</h2>
-  <div class="opcoes" id="dc"><button class="opc on" data-d="0"><div><b>Atestado de residência</b></div></button><button class="opc" data-d="1"><div><b>Atestado de composição do agregado familiar</b></div></button><button class="opc" data-d="2"><div><b>Atestado de situação económica</b></div></button><button class="opc" data-d="3"><div><b>Prova de vida</b></div></button></div>
-  <div class="resumo"><b>O que vai precisar</b><ul id="req" style="margin-top:6px"></ul></div>
-  <p class="nota">A lista de documentos é ilustrativa: cada junta define a sua.</p>
+  <h2><span class="n">1</span><span class="pt">Que documento precisa?</span><span class="en">Which document do you need?</span></h2>
+  <div class="opcoes" id="dc"><button class="opc on" data-d="0"><div><b><span class="pt">Atestado de residência</span><span class="en">Proof of residence</span></b></div></button><button class="opc" data-d="1"><div><b><span class="pt">Atestado de composição do agregado familiar</span><span class="en">Household composition certificate</span></b></div></button><button class="opc" data-d="2"><div><b><span class="pt">Atestado de situação económica</span><span class="en">Financial situation certificate</span></b></div></button><button class="opc" data-d="3"><div><b><span class="pt">Prova de vida</span><span class="en">Proof of life</span></b></div></button></div>
+  <div class="resumo"><b><span class="pt">O que vai precisar</span><span class="en">What you'll need</span></b><ul class="req" data-d="0" style="margin-top:6px"><li><span class="pt">Cartão de cidadão</span><span class="en">Citizen card</span></li><li><span class="pt">Comprovativo de morada (fatura ou contrato)</span><span class="en">Proof of address (bill or contract)</span></li><li><span class="pt">Duas testemunhas eleitoras na freguesia, se a junta pedir</span><span class="en">Two witnesses registered to vote in the parish, if the council asks</span></li></ul><ul class="req" data-d="1" hidden style="margin-top:6px"><li><span class="pt">Cartão de cidadão de todos os membros</span><span class="en">Citizen cards of all members</span></li><li><span class="pt">Comprovativo de morada</span><span class="en">Proof of address</span></li></ul><ul class="req" data-d="2" hidden style="margin-top:6px"><li><span class="pt">Cartão de cidadão</span><span class="en">Citizen card</span></li><li><span class="pt">Última declaração de IRS ou comprovativo de rendimentos</span><span class="en">Latest tax return or proof of income</span></li><li><span class="pt">Comprovativo de morada</span><span class="en">Proof of address</span></li></ul><ul class="req" data-d="3" hidden style="margin-top:6px"><li><span class="pt">Cartão de cidadão</span><span class="en">Citizen card</span></li><li><span class="pt">Documento da entidade que paga a pensão</span><span class="en">Document from the pension provider</span></li></ul></div>
+  <p class="nota"><span class="pt">A lista de documentos é ilustrativa: cada junta define a sua.</span><span class="en">This list is illustrative: each council sets its own.</span></p>
 </section>
 <section>
-  <h2><span class="n">2</span>Pedido</h2>
+  <h2><span class="n">2</span><span class="pt">Pedido</span><span class="en">Request</span></h2>
   <form class="demo" id="f" data-ok="ok">
-    <label for="nm">Nome completo</label><input id="nm" required>
-    <div class="lin2"><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div><div><label for="em">Email</label><input id="em" type="email"></div></div>
-    <label for="fi">Finalidade <small>(para que entidade é)</small></label><input id="fi" placeholder="Ex.: escola, banco, Segurança Social">
-    <label class="btn lin" style="display:inline-flex;margin:12px 0 0" for="ft">📎 Juntar documentos</label><input id="ft" type="file" multiple hidden><div class="nota" id="fts"></div>
-    <label>Como quer receber?</label>
-    <div class="chips" id="rc"><button class="chip on">Levanto na junta</button><button class="chip">Por email, se possível</button></div>
-    <button class="btn cl lg">Enviar pedido</button>
+    <label for="nm"><span class="pt">Nome completo</span><span class="en">Full name</span></label><input id="nm" required>
+    <div class="lin2"><div><label for="tl"><span class="pt">Telemóvel</span><span class="en">Phone</span></label><input id="tl" type="tel" required></div><div><label for="em">Email</label><input id="em" type="email"></div></div>
+    <label for="fi"><span class="pt">Finalidade</span><span class="en">Purpose</span> <small><span class="pt">(para que entidade é)</span><span class="en">(who it's for)</span></small></label><input id="fi" placeholder="Ex.: escola, banco, Segurança Social" data-ph-pt="Ex.: escola, banco, Segurança Social" data-ph-en="E.g. school, bank, Social Security">
+    <label class="btn lin" style="display:inline-flex;margin:12px 0 0" for="ft">📎 <span class="pt">Juntar documentos</span><span class="en">Attach documents</span></label><input id="ft" type="file" multiple hidden><div class="nota" id="fts"></div>
+    <label><span class="pt">Como quer receber?</span><span class="en">How would you like to receive it?</span></label>
+    <div class="chips" id="rc"><button class="chip on" data-j="1"><span class="pt">Levanto na junta</span><span class="en">I'll collect it</span></button><button class="chip"><span class="pt">Por email, se possível</span><span class="en">By email, if possible</span></button></div>
+    <button class="btn cl lg"><span class="pt">Enviar pedido</span><span class="en">Send request</span></button>
   </form>
-  <div class="ok" id="ok"><b>Pedido recebido</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
+  <div class="ok" id="ok"><b><span class="pt">Pedido recebido</span><span class="en">Request received</span></b><span id="okt"></span><p class="nota"><span class="pt">Isto é um exemplo: nada foi enviado.</span><span class="en">This is an example: nothing was sent.</span></p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da junta</h2>
-  <p>O pedido chega com os documentos e a finalidade. Prepara-se com antecedência e avisa-se a pessoa quando está pronto, sem idas e voltas ao balcão.</p>
-  <div class="not"><small>Pedidos de hoje</small><ul class="lista"><li><b>Atestado de residência</b><span class="estado a">Em preparação</span></li><li><b>Prova de vida</b><span class="estado f">Pronto</span></li></ul></div>
-  <p class="nota">Alguns documentos exigem a presença da pessoa ou de testemunhas. A página explica isso antes do pedido.</p>
+  <h2><span class="pt">Do lado da junta</span><span class="en">On the council's side</span></h2>
+  <p><span class="pt">O pedido chega com os documentos e a finalidade. Prepara-se com antecedência e avisa-se a pessoa quando está pronto, sem idas e voltas ao balcão.</span><span class="en">The request arrives with the documents and purpose. Staff prepare it in advance and let the person know when it's ready, with no back and forth at the desk.</span></p>
+  <div class="not"><small><span class="pt">Pedidos de hoje</span><span class="en">Today's requests</span></small><ul class="lista"><li><b><span class="pt">Atestado de residência</span><span class="en">Proof of residence</span></b><span class="estado a"><span class="pt">Em preparação</span><span class="en">In progress</span></span></li><li><b><span class="pt">Prova de vida</span><span class="en">Proof of life</span></b><span class="estado f"><span class="pt">Pronto</span><span class="en">Ready</span></span></li></ul></div>
+  <p class="nota"><span class="pt">Alguns documentos exigem a presença da pessoa ou de testemunhas. A página explica isso antes do pedido.</span><span class="en">Some documents require the person or witnesses to be present. The page explains this before the request.</span></p>
 </section>
 </main>
 <footer>
   <div class="cta">
-    <h3>Quer os pedidos de documentos online na sua junta?</h3>
-    <p>Menos idas ao balcão para a população e pedidos organizados para os serviços.</p>
+    <h3><span class="pt">Quer os pedidos de documentos online na sua junta?</span><span class="en">Want online document requests for your council?</span></h3>
+    <p><span class="pt">Menos idas ao balcão para a população e pedidos organizados para os serviços.</span><span class="en">Fewer trips to the desk for residents, and organised requests for staff.</span></p>
     <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20os%20pedidos%20de%20documentos%20online." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
   </div>
-  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+  <span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative names, data and photos · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
 </footer>
 <script>
 var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
@@ -193,8 +193,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -225,11 +229,10 @@ function hashDia(d){var x=d.getFullYear()*372+d.getMonth()*31+d.getDate();x=(x*2
 /* formulários de demonstração: não enviam nada */
 $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.antes&&f.antes()===false)return;var ok=$('#'+f.dataset.ok);if(ok){ok.classList.add('on');f.depois&&f.depois(ok);ok.scrollIntoView({behavior:'smooth',block:'center'})}})});
 
-var REQ=[["Cartão de cidadão", "Comprovativo de morada (fatura ou contrato)", "Duas testemunhas eleitoras na freguesia, se a junta pedir"], ["Cartão de cidadão de todos os membros", "Comprovativo de morada"], ["Cartão de cidadão", "Última declaração de IRS ou comprovativo de rendimentos", "Comprovativo de morada"], ["Cartão de cidadão", "Documento da entidade que paga a pensão"]];
-function req(){var i=+$('#dc .on').dataset.d;$('#req').innerHTML=REQ[i].map(function(x){return '<li>'+x+'</li>'}).join('')}
-$('#dc').addEventListener('escolha',req);req();
+
+$('#dc').addEventListener('escolha',function(){var i=$('#dc .on').dataset.d;$$('.req').forEach(function(u){u.hidden=u.dataset.d!=i})});
 $('#ft').onchange=function(){$('#fts').textContent=Array.prototype.map.call(this.files,function(f){return '📄 '+f.name}).join('  ')};
-$('#f').depois=function(){$('#okt').textContent=$('#dc .on b').textContent+'. Avisamos por mensagem quando estiver pronto'+($('#rc .on').textContent.indexOf('junta')>-1?' para levantar.':'.')};
+$('#f').depois=function(){var j=$('#rc .on').dataset.j;$('#okt').textContent=vt($('#dc .on b'))+tx('. Avisamos por mensagem quando estiver pronto'+(j?' para levantar.':'.'),'. We\'ll message you when it\'s ready'+(j?' to collect.':'.'))};
 </script>
 </body>
 </html>

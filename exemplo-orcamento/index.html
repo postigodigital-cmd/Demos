@@ -141,52 +141,52 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </style>
 </head>
 <body class="pt">
-<div class="faixa">Exemplo fictício de pedido de orçamento com fotografias · feito pela <a href="https://postigodigital.pt/#online-empresas">Postigo Digital</a></div>
+<div class="faixa"><span class="pt">Exemplo fictício de pedido de orçamento com fotografias · feito pela <a href="https://postigodigital.pt/#online-empresas">Postigo Digital</a></span><span class="en">Fictional example of a quote request with photos · made by <a href="https://postigodigital.pt/en/#online-empresas">Postigo Digital</a></span></div>
 <header class="foto" style="background-image:linear-gradient(rgba(20,34,26,.78),rgba(20,34,26,.9)),url(../modelos/img/obra-0.jpg)">
-  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-empresas">← Voltar ao site</a>
-  <div class="top"><span class="marca">Remodelações Sobral</span></div>
-  <h1>Peça o seu orçamento</h1>
-  <p>Explique o trabalho e junte fotografias. Respondemos em até 2 dias úteis.</p>
-  <div class="ola">Experimente com dados inventados. Pode juntar fotografias do telemóvel: ficam só no seu ecrã.</div>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-empresas"><span class="pt">← Voltar ao site</span><span class="en">← Back to the site</span></a>
+  <div class="top"><span class="marca">Remodelações Sobral</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Peça o seu orçamento</span><span class="en">Request a quote</span></h1>
+  <p><span class="pt">Explique o trabalho e junte fotografias. Respondemos em até 2 dias úteis.</span><span class="en">Describe the job and add photos. We reply within 2 working days.</span></p>
+  <div class="ola"><span class="pt">Experimente com dados inventados. Pode juntar fotografias do telemóvel: ficam só no seu ecrã.</span><span class="en">Try it with made-up details. You can add photos from your phone: they stay on your screen.</span></div>
 </header>
 <main>
 
 <section>
   <div class="passos"><i class="on"></i><i class="on"></i><i class="on"></i></div>
   <form class="demo" id="f" data-ok="ok">
-    <h2><span class="n">1</span>Que trabalho precisa?</h2>
-    <div class="chips" id="tp"><button class="chip on">Cozinha</button><button class="chip">Casa de banho</button><button class="chip">Pintura</button><button class="chip">Telhado</button><button class="chip">Pavimentos</button><button class="chip">Outro</button></div>
-    <label for="ds">Descreva em poucas palavras</label><textarea id="ds" required placeholder="Ex.: remodelar cozinha com cerca de 10 m², trocar bancada e azulejos."></textarea>
-    <h2 style="margin-top:20px"><span class="n">2</span>Fotografias</h2>
-    <p>Fotografias do espaço ajudam a dar um orçamento mais certo, muitas vezes sem visita.</p>
-    <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 Juntar fotografias</label><input id="ft" type="file" accept="image/*" multiple hidden>
+    <h2><span class="n">1</span><span class="pt">Que trabalho precisa?</span><span class="en">What work do you need?</span></h2>
+    <div class="chips" id="tp"><button class="chip on"><span class="pt">Cozinha</span><span class="en">Kitchen</span></button><button class="chip"><span class="pt">Casa de banho</span><span class="en">Bathroom</span></button><button class="chip"><span class="pt">Pintura</span><span class="en">Painting</span></button><button class="chip"><span class="pt">Telhado</span><span class="en">Roof</span></button><button class="chip"><span class="pt">Pavimentos</span><span class="en">Flooring</span></button><button class="chip"><span class="pt">Outro</span><span class="en">Other</span></button></div>
+    <label for="ds"><span class="pt">Descreva em poucas palavras</span><span class="en">Describe it in a few words</span></label><textarea id="ds" required placeholder="Ex.: remodelar cozinha com cerca de 10 m², trocar bancada e azulejos." data-ph-pt="Ex.: remodelar cozinha com cerca de 10 m², trocar bancada e azulejos." data-ph-en="E.g. renovate a kitchen of about 10 m², replace worktop and tiles."></textarea>
+    <h2 style="margin-top:20px"><span class="n">2</span><span class="pt">Fotografias</span><span class="en">Photos</span></h2>
+    <p><span class="pt">Fotografias do espaço ajudam a dar um orçamento mais certo, muitas vezes sem visita.</span><span class="en">Photos of the space help give a more accurate quote, often without a visit.</span></p>
+    <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 <span class="pt">Juntar fotografias</span><span class="en">Add photos</span></label><input id="ft" type="file" accept="image/*" multiple hidden>
     <div class="fotos" id="fts"></div>
-    <p class="nota">As fotografias só aparecem no seu ecrã: neste exemplo, nada sai do telemóvel.</p>
-    <h2 style="margin-top:20px"><span class="n">3</span>Onde e quando</h2>
-    <div class="lin2"><div><label for="lc">Concelho</label><input id="lc" required></div>
-    <div><label for="ur">Para quando?</label><select id="ur"><option>Sem pressa</option><option>Próximo mês</option><option>Urgente</option></select></div></div>
-    <div class="lin2"><div><label for="nm">Nome</label><input id="nm" required></div><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div></div>
-    <label>Prefere que o contactemos por</label>
-    <div class="chips"><button class="chip on">Telefone</button><button class="chip">WhatsApp</button><button class="chip">Email</button></div>
-    <button class="btn cl lg">Pedir orçamento</button>
+    <p class="nota"><span class="pt">As fotografias só aparecem no seu ecrã: neste exemplo, nada sai do telemóvel.</span><span class="en">Photos only show on your screen: in this example, nothing leaves your phone.</span></p>
+    <h2 style="margin-top:20px"><span class="n">3</span><span class="pt">Onde e quando</span><span class="en">Where and when</span></h2>
+    <div class="lin2"><div><label for="lc"><span class="pt">Concelho</span><span class="en">Town</span></label><input id="lc" required></div>
+    <div><label for="ur"><span class="pt">Para quando?</span><span class="en">When for?</span></label><select id="ur"><option data-en="No rush">Sem pressa</option><option data-en="Next month">Próximo mês</option><option data-en="Urgent">Urgente</option></select></div></div>
+    <div class="lin2"><div><label for="nm"><span class="pt">Nome</span><span class="en">Name</span></label><input id="nm" required></div><div><label for="tl"><span class="pt">Telemóvel</span><span class="en">Phone</span></label><input id="tl" type="tel" required></div></div>
+    <label><span class="pt">Prefere que o contactemos por</span><span class="en">How should we contact you?</span></label>
+    <div class="chips" id="pref"><button class="chip on"><span class="pt">Telefone</span><span class="en">Phone</span></button><button class="chip">WhatsApp</button><button class="chip">Email</button></div>
+    <button class="btn cl lg"><span class="pt">Pedir orçamento</span><span class="en">Request a quote</span></button>
   </form>
-  <div class="ok" id="ok"><b>Pedido recebido</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
+  <div class="ok" id="ok"><b><span class="pt">Pedido recebido</span><span class="en">Request received</span></b><span id="okt"></span><p class="nota"><span class="pt">Isto é um exemplo: nada foi enviado.</span><span class="en">This is an example: nothing was sent.</span></p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da empresa</h2>
-  <p>O pedido chega completo: o que é, onde, para quando e com fotografias. Dá para responder logo ou marcar só as visitas que valem a pena.</p>
-  <div class="not"><small>Novo pedido de orçamento</small><b id="dt">Cozinha</b> · <span id="dl">Viseu</span> · <span id="du">Sem pressa</span><br><span id="dd" style="color:#4E5D53">Remodelar cozinha com cerca de 10 m².</span>
+  <h2><span class="pt">Do lado da empresa</span><span class="en">On the company's side</span></h2>
+  <p><span class="pt">O pedido chega completo: o que é, onde, para quando e com fotografias. Dá para responder logo ou marcar só as visitas que valem a pena.</span><span class="en">The request arrives complete: what, where, when, with photos. You can reply straight away or only book the visits worth making.</span></p>
+  <div class="not"><small><span class="pt">Novo pedido de orçamento</span><span class="en">New quote request</span></small><b id="dt"><span class="pt">Cozinha</span><span class="en">Kitchen</span></b> · <span id="dl">Viseu</span> · <span id="du"><span class="pt">Sem pressa</span><span class="en">No rush</span></span><br><span id="dd" style="color:#4E5D53"><span class="pt">Remodelar cozinha com cerca de 10 m².</span><span class="en">Renovate a kitchen of about 10 m².</span></span>
   <div class="fotos" id="dfts"><img src="../modelos/img/refugio-2.jpg" alt=""><img src="../modelos/img/luminosa-2.jpg" alt=""></div>
-  <div class="acoes"><a class="btn" href="#" onclick="return false">Ligar</a><a class="btn lin" href="#" onclick="return false">Marcar visita</a></div></div>
+  <div class="acoes"><a class="btn" href="#" onclick="return false"><span class="pt">Ligar</span><span class="en">Call</span></a><a class="btn lin" href="#" onclick="return false"><span class="pt">Marcar visita</span><span class="en">Book a visit</span></a></div></div>
 </section>
 </main>
 <footer>
   <div class="cta">
-    <h3>Quer pedidos de orçamento mais completos?</h3>
-    <p>Adaptamos as perguntas aos seus trabalhos, para chegar ao primeiro contacto com tudo o que precisa.</p>
+    <h3><span class="pt">Quer pedidos de orçamento mais completos?</span><span class="en">Want more complete quote requests?</span></h3>
+    <p><span class="pt">Adaptamos as perguntas aos seus trabalhos, para chegar ao primeiro contacto com tudo o que precisa.</span><span class="en">We tailor the questions to your work, so the first contact already has everything you need.</span></p>
     <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20o%20pedido%20de%20or%C3%A7amento%20com%20fotografias." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
   </div>
-  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+  <span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative names, data and photos · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
 </footer>
 <script>
 var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
@@ -196,8 +196,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -230,8 +234,8 @@ $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.pr
 
 
 $('#ft').onchange=function(){var h='';Array.prototype.slice.call(this.files,0,6).forEach(function(f){h+='<img src="'+URL.createObjectURL(f)+'" alt="">'});$('#fts').innerHTML=h};
-$('#f').depois=function(){$('#okt').textContent='Obrigado, '+$('#nm').value.split(' ')[0]+'. Respondemos em até 2 dias úteis, por '+$$('#f .chips')[1].querySelector('.on').textContent.toLowerCase()+'.';
- $('#dt').textContent=$('#tp .on').textContent;$('#dl').textContent=$('#lc').value;$('#du').textContent=$('#ur').value;$('#dd').textContent=$('#ds').value;if($('#fts').innerHTML)$('#dfts').innerHTML=$('#fts').innerHTML};
+$('#f').depois=function(){$('#okt').textContent=tx('Obrigado, '+pn('#nm')+'. Respondemos em até 2 dias úteis, por '+vt($('#pref .on')).toLowerCase()+'.','Thank you, '+pn('#nm')+'. We\'ll reply within 2 working days, by '+vt($('#pref .on')).toLowerCase()+'.');
+ $('#dt').textContent=vt($('#tp .on'));$('#dl').textContent=$('#lc').value;$('#du').textContent=$('#ur').value;$('#dd').textContent=$('#ds').value;if($('#fts').innerHTML)$('#dfts').innerHTML=$('#fts').innerHTML};
 </script>
 </body>
 </html>

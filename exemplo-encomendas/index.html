@@ -141,63 +141,64 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </style>
 </head>
 <body class="pt">
-<div class="faixa">Exemplo fictício de marcações e encomendas online · feito pela <a href="https://postigodigital.pt/#online-negocios">Postigo Digital</a></div>
+<div class="faixa"><span class="pt">Exemplo fictício de marcações e encomendas online · feito pela <a href="https://postigodigital.pt/#online-negocios">Postigo Digital</a></span><span class="en">Fictional example of online orders and bookings · made by <a href="https://postigodigital.pt/en/#online-negocios">Postigo Digital</a></span></div>
 <header class="foto" style="background-image:linear-gradient(rgba(20,34,26,.78),rgba(20,34,26,.9)),url(../modelos/img/balcao-1.jpg)">
-  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-negocios">← Voltar ao site</a>
-  <div class="top"><span class="marca">Trigo Velho · Glicínia</span></div>
-  <h1>Os clientes marcam e encomendam a qualquer hora</h1>
-  <p>Mesmo com a loja fechada, o pedido fica feito e chega até si.</p>
-  <div class="ola">Dois exemplos: uma padaria que recebe encomendas e um salão que recebe marcações. Experimente os dois.</div>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-negocios"><span class="pt">← Voltar ao site</span><span class="en">← Back to the site</span></a>
+  <div class="top"><span class="marca">Trigo Velho · Glicínia</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Os clientes marcam e encomendam a qualquer hora</span><span class="en">Customers book and order any time</span></h1>
+  <p><span class="pt">Mesmo com a loja fechada, o pedido fica feito e chega até si.</span><span class="en">Even when you're closed, the request is made and reaches you.</span></p>
+  <div class="ola"><span class="pt">Dois exemplos: uma padaria que recebe encomendas e um salão que recebe marcações. Experimente os dois.</span><span class="en">Two examples: a bakery taking orders and a salon taking appointments. Try both.</span></div>
 </header>
 <main>
 
 <section>
-  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="enc">Encomenda</button><button data-tab="mar">Marcação</button></div>
+  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="enc"><span class="pt">Encomenda</span><span class="en">Order</span></button><button data-tab="mar"><span class="pt">Marcação</span><span class="en">Appointment</span></button></div>
   <div class="tabp on" id="enc">
-    <h2>Padaria Trigo Velho</h2>
-    <p>Escolha o que quer levantar. A encomenda fica pronta à hora marcada.</p>
-    <ul class="lista" id="prods"><li><div><b>Pão de forma caseiro</b><br><span>Fatiado na hora, se quiser</span></div><div class="q"><button type="button" data-d="-">−</button><output>0</output><button type="button" data-d="+">+</button></div></li><li><div><b>Broa de milho</b><br><span>Cozida em forno de lenha</span></div><div class="q"><button type="button" data-d="-">−</button><output>0</output><button type="button" data-d="+">+</button></div></li><li><div><b>Caixa de 6 pastéis de nata</b><br><span>Saem do forno às 8h e às 15h</span></div><div class="q"><button type="button" data-d="-">−</button><output>0</output><button type="button" data-d="+">+</button></div></li><li><div><b>Bolo-rei</b><br><span>Só nesta época</span></div><div class="q"><button type="button" data-d="-">−</button><output>0</output><button type="button" data-d="+">+</button></div></li><li><div><b>Croissants (unidade)</b><br><span>Simples ou com fiambre e queijo</span></div><div class="q"><button type="button" data-d="-">−</button><output>0</output><button type="button" data-d="+">+</button></div></li></ul>
-    <h3>Quando levanta?</h3>
+    <h2><span class="pt">Padaria Trigo Velho</span><span class="en">Trigo Velho Bakery</span></h2>
+    <p><span class="pt">Escolha o que quer levantar. A encomenda fica pronta à hora marcada.</span><span class="en">Choose what you'd like to pick up. Your order will be ready at the time you choose.</span></p>
+    <ul class="lista" id="prods"><li><div><b><span class="pt">Pão de forma caseiro</span><span class="en">Homemade sandwich loaf</span></b><br><span><span class="pt">Fatiado na hora, se quiser</span><span class="en">Sliced to order, if you like</span></span></div><div class="q"><button type="button" data-d="-" aria-label="−">−</button><output>0</output><button type="button" data-d="+" aria-label="+">+</button></div></li><li><div><b><span class="pt">Broa de milho</span><span class="en">Corn bread</span></b><br><span><span class="pt">Cozida em forno de lenha</span><span class="en">Baked in a wood oven</span></span></div><div class="q"><button type="button" data-d="-" aria-label="−">−</button><output>0</output><button type="button" data-d="+" aria-label="+">+</button></div></li><li><div><b><span class="pt">Caixa de 6 pastéis de nata</span><span class="en">Box of 6 custard tarts</span></b><br><span><span class="pt">Saem do forno às 8h e às 15h</span><span class="en">Fresh from the oven at 8 am and 3 pm</span></span></div><div class="q"><button type="button" data-d="-" aria-label="−">−</button><output>0</output><button type="button" data-d="+" aria-label="+">+</button></div></li><li><div><b><span class="pt">Bolo-rei</span><span class="en">King cake</span></b><br><span><span class="pt">Só nesta época</span><span class="en">Seasonal only</span></span></div><div class="q"><button type="button" data-d="-" aria-label="−">−</button><output>0</output><button type="button" data-d="+" aria-label="+">+</button></div></li><li><div><b><span class="pt">Croissants (unidade)</span><span class="en">Croissants (each)</span></b><br><span><span class="pt">Simples ou com fiambre e queijo</span><span class="en">Plain or with ham and cheese</span></span></div><div class="q"><button type="button" data-d="-" aria-label="−">−</button><output>0</output><button type="button" data-d="+" aria-label="+">+</button></div></li></ul>
+    <h3><span class="pt">Quando levanta?</span><span class="en">When will you pick it up?</span></h3>
     <div class="chips" id="dia1"></div>
-    <div class="chips" style="margin-top:8px"><button class="chip">8h–10h</button><button class="chip on">10h–12h</button><button class="chip">15h–17h</button><button class="chip">17h–19h</button></div>
+    <div class="chips" id="per1" style="margin-top:8px"><button class="chip">8h–10h</button><button class="chip on">10h–12h</button><button class="chip">15h–17h</button><button class="chip">17h–19h</button></div>
     <form class="demo" id="f1" data-ok="ok1">
-      <div class="lin2"><div><label for="n1">Nome</label><input id="n1" required></div><div><label for="t1">Telemóvel</label><input id="t1" type="tel" required></div></div>
-      <div class="resumo" id="r1">Ainda não escolheu nenhum produto.</div>
-      <button class="btn cl lg">Fazer encomenda</button>
-      <p class="nota">Paga ao levantar, na loja.</p>
+      <div class="lin2"><div><label for="n1"><span class="pt">Nome</span><span class="en">Name</span></label><input id="n1" required></div><div><label for="t1"><span class="pt">Telemóvel</span><span class="en">Phone</span></label><input id="t1" type="tel" required></div></div>
+      <div class="resumo" id="r1"></div>
+      <button class="btn cl lg"><span class="pt">Fazer encomenda</span><span class="en">Place order</span></button>
+      <p class="nota"><span class="pt">Paga ao levantar, na loja.</span><span class="en">You pay when you pick it up, in the shop.</span></p>
     </form>
-    <div class="ok" id="ok1"><b>Encomenda recebida</b><span id="o1"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
+    <div class="ok" id="ok1"><b><span class="pt">Encomenda recebida</span><span class="en">Order received</span></b><span id="o1"></span><p class="nota"><span class="pt">Isto é um exemplo: nada foi enviado.</span><span class="en">This is an example: nothing was sent.</span></p></div>
   </div>
   <div class="tabp" id="mar">
-    <h2>Salão Glicínia</h2>
-    <p>Escolha o serviço, o dia e a hora. Recebe um lembrete na véspera.</p>
-    <div class="opcoes" id="sv"><button class="opc on"><div><b>Corte e brushing</b><span>45 min</span></div></button><button class="opc"><div><b>Corte masculino</b><span>30 min</span></div></button><button class="opc"><div><b>Coloração</b><span>1h30</span></div></button><button class="opc"><div><b>Manicure</b><span>45 min</span></div></button></div>
-    <h3>Dia</h3><div id="cal2"></div>
-    <h3>Hora</h3><div class="chips" id="horas"><span class="nota">Escolha primeiro o dia.</span></div>
+    <h2><span class="pt">Salão Glicínia</span><span class="en">Glicínia Salon</span></h2>
+    <p><span class="pt">Escolha o serviço, o dia e a hora. Recebe um lembrete na véspera.</span><span class="en">Choose the service, day and time. You'll get a reminder the day before.</span></p>
+    <div class="opcoes" id="sv"><button class="opc on"><div><b><span class="pt">Corte e brushing</span><span class="en">Cut and blow-dry</span></b><span>45 min</span></div></button><button class="opc"><div><b><span class="pt">Corte masculino</span><span class="en">Men's cut</span></b><span>30 min</span></div></button><button class="opc"><div><b><span class="pt">Coloração</span><span class="en">Colour</span></b><span>1h30</span></div></button><button class="opc"><div><b><span class="pt">Manicure</span><span class="en">Manicure</span></b><span>45 min</span></div></button></div>
+    <h3><span class="pt">Dia</span><span class="en">Day</span></h3><div id="cal2"></div>
+    <h3><span class="pt">Hora</span><span class="en">Time</span></h3><div class="chips" id="horas"><span class="nota"><span class="pt">Escolha primeiro o dia.</span><span class="en">Choose a day first.</span></span></div>
     <form class="demo" id="f2" data-ok="ok2">
-      <div class="lin2"><div><label for="n2">Nome</label><input id="n2" required></div><div><label for="t2">Telemóvel</label><input id="t2" type="tel" required></div></div>
-      <button class="btn cl lg">Marcar</button>
+      <div class="lin2"><div><label for="n2"><span class="pt">Nome</span><span class="en">Name</span></label><input id="n2" required></div><div><label for="t2"><span class="pt">Telemóvel</span><span class="en">Phone</span></label><input id="t2" type="tel" required></div></div>
+      <div class="resumo" id="r2"><span class="pt">Escolha o dia e a hora.</span><span class="en">Choose the day and time.</span></div>
+      <button class="btn cl lg"><span class="pt">Marcar</span><span class="en">Book</span></button>
     </form>
-    <div class="ok" id="ok2"><b>Marcação feita</b><span id="o2"></span><p class="nota">Isto é um exemplo: nada foi marcado.</p></div>
+    <div class="ok" id="ok2"><b><span class="pt">Marcação feita</span><span class="en">Appointment booked</span></b><span id="o2"></span><p class="nota"><span class="pt">Isto é um exemplo: nada foi marcado.</span><span class="en">This is an example: nothing was booked.</span></p></div>
   </div>
 </section>
 <section class="dono">
-  <h2>Do lado do negócio</h2>
-  <p>Cada pedido chega por WhatsApp ou email, e há uma lista do dia para consultar ao balcão.</p>
-  <div class="not"><small>Encomendas para levantar hoje</small>
-  <ul class="lista"><li><b>Marta S.</b><span>10h–12h · 2 broas, 1 caixa de pastéis</span></li><li><b>João P.</b><span>15h–17h · 1 bolo-rei</span></li></ul></div>
-  <div class="not"><small>Agenda de amanhã</small>
-  <ul class="lista"><li><b>9h30 · Inês R.</b><span>Corte e brushing</span></li><li><b>11h00 · Paula M.</b><span>Coloração</span></li></ul></div>
-  <p class="nota">Os dias de folga, as férias e a hora de fecho definem-se uma vez e o site já não deixa marcar nesses dias.</p>
+  <h2><span class="pt">Do lado do negócio</span><span class="en">On the business side</span></h2>
+  <p><span class="pt">Cada pedido chega por WhatsApp ou email, e há uma lista do dia para consultar ao balcão.</span><span class="en">Each request arrives by WhatsApp or email, and there's a daily list to check at the counter.</span></p>
+  <div class="not"><small><span class="pt">Encomendas para levantar hoje</span><span class="en">Orders to collect today</span></small>
+  <ul class="lista"><li><b>Marta S.</b><span><span class="pt">10h–12h · 2 broas, 1 caixa de pastéis</span><span class="en">10–12 · 2 corn breads, 1 box of tarts</span></span></li><li><b>João P.</b><span><span class="pt">15h–17h · 1 bolo-rei</span><span class="en">3–5 pm · 1 king cake</span></span></li></ul></div>
+  <div class="not"><small><span class="pt">Agenda de amanhã</span><span class="en">Tomorrow's schedule</span></small>
+  <ul class="lista"><li><b>9h30 · Inês R.</b><span><span class="pt">Corte e brushing</span><span class="en">Cut and blow-dry</span></span></li><li><b>11h00 · Paula M.</b><span><span class="pt">Coloração</span><span class="en">Colour</span></span></li></ul></div>
+  <p class="nota"><span class="pt">Os dias de folga, as férias e a hora de fecho definem-se uma vez e o site já não deixa marcar nesses dias.</span><span class="en">Days off, holidays and closing time are set once, and the site won't take bookings on those days.</span></p>
 </section>
 </main>
 <footer>
   <div class="cta">
-    <h3>Quer marcações ou encomendas no seu site?</h3>
-    <p>Adaptamos aos seus produtos ou serviços, ao horário e à forma como prefere receber os pedidos.</p>
+    <h3><span class="pt">Quer marcações ou encomendas no seu site?</span><span class="en">Want bookings or orders on your website?</span></h3>
+    <p><span class="pt">Adaptamos aos seus produtos ou serviços, ao horário e à forma como prefere receber os pedidos.</span><span class="en">We adapt it to your products or services, your opening hours and how you like to receive requests.</span></p>
     <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20marca%C3%A7%C3%B5es%20ou%20encomendas%20online." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
   </div>
-  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+  <span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative names, data and photos · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
 </footer>
 <script>
 var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
@@ -207,8 +208,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -240,14 +245,17 @@ function hashDia(d){var x=d.getFullYear()*372+d.getMonth()*31+d.getDate();x=(x*2
 $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.antes&&f.antes()===false)return;var ok=$('#'+f.dataset.ok);if(ok){ok.classList.add('on');f.depois&&f.depois(ok);ok.scrollIntoView({behavior:'smooth',block:'center'})}})});
 
 
-(function(){var h='',d=new Date();for(var i=1;i<=4;i++){var x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()==0){continue}h+='<button class="chip'+(h?'':' on')+'" data-t="'+x.getTime()+'">'+(i==1?'Amanhã':DSL.pt[x.getDay()]+' '+x.getDate())+'</button>'}$('#dia1').innerHTML=h})();
-function tot(){var it=[];$$('#prods li').forEach(function(l){var n=+$('output',l).value;if(n)it.push(n+'× '+$('b',l).textContent)});$('#r1').innerHTML=it.length?'<b>A sua encomenda:</b> '+it.join(', '):'Ainda não escolheu nenhum produto.';return it}
-$('#prods').addEventListener('muda',tot);
+function dias(){var on=$('#dia1 .on'),k=on?on.dataset.t:null,h='',d=new Date(),n=0;for(var i=1;n<4;i++){var x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()==0)continue;n++;var t=x.getTime();h+='<button class="chip'+((k?k==t:n==1)?' on':'')+'" data-t="'+t+'">'+(i==1?tx('Amanhã','Tomorrow'):(L()=='en'?DSL.en[x.getDay()]+' '+x.getDate():DSL.pt[x.getDay()]+' '+x.getDate()))+'</button>'}$('#dia1').innerHTML=h}
+dias();document.addEventListener('lang',function(){dias();tot()});
+function tot(){var it=[];$$('#prods li').forEach(function(l){var n=+$('output',l).value;if(n)it.push(n+'× '+vt($('b',l)))});$('#r1').innerHTML=it.length?'<b>'+tx('A sua encomenda:','Your order:')+'</b> '+it.join(', '):tx('Ainda não escolheu nenhum produto.','You haven\'t chosen anything yet.');return it}
+tot();$('#prods').addEventListener('muda',tot);
 $('#f1').antes=function(){if(!tot().length){$('#r1').style.outline='2px solid #E9B25A';return false}};
-$('#f1').depois=function(){$('#o1').textContent='Obrigado, '+$('#n1').value.split(' ')[0]+'. Fica pronta '+$('#dia1 .on').textContent.toLowerCase()+', no período das '+$('#dia1').nextElementSibling.querySelector('.on').textContent.replace('–',' às ')+'. Avisamos por mensagem se faltar alguma coisa.'};
-cal($('#cal2'),{modo:'single',livre:function(d){return d.getDay()!=0&&d.getDay()!=1&&hashDia(d)>.15},muda:function(s){var h='',hs=['9h30','10h15','11h00','14h30','15h15','16h00','17h30'];hs.forEach(function(x,i){var o=slotOc(s[0],i);h+='<button class="chip" '+(o?'disabled':'')+'>'+x+'</button>'});$('#horas').innerHTML=h}});
-$('#f2').antes=function(){if(!$('#cal2').sel.length||!$('#horas .on')){$('#horas').innerHTML=$('#horas .on')?$('#horas').innerHTML:'<span class="nota" style="color:#8a5a12">Escolha o dia e a hora.</span>'+($('#cal2').sel.length?$('#horas').innerHTML.replace(/<span[^>]*>.*?<\/span>/,''):'');return false}};
-$('#f2').depois=function(){$('#o2').textContent=$('#sv .on b').textContent+' · '+fd($('#cal2').sel[0])+', às '+$('#horas .on').textContent+'. Recebe um lembrete por mensagem na véspera.'};
+$('#f1').depois=function(){var p=vt($('#per1 .on')),d=vt($('#dia1 .on'));$('#o1').textContent=tx('Obrigado, '+pn('#n1')+'. Fica pronta '+d.toLowerCase()+', no período das '+p.replace('–',' às ')+'. Avisamos por mensagem se faltar alguma coisa.','Thank you, '+pn('#n1')+'. It will be ready '+(d=='Tomorrow'?'tomorrow':'on '+d)+', between '+p.replace('–',' and ')+'. We\'ll message you if anything is missing.')};
+cal($('#cal2'),{modo:'single',livre:function(d){return d.getDay()!=0&&d.getDay()!=1&&hashDia(d)>.15},muda:function(s){var h='';['9h30','10h15','11h00','14h30','15h15','16h00','17h30'].forEach(function(x,i){h+='<button class="chip" '+(slotOc(s[0],i)?'disabled':'')+'>'+x+'</button>'});$('#horas').innerHTML=h;r2()}});
+$('#horas').addEventListener('escolha',r2);$('#sv').addEventListener('escolha',r2);document.addEventListener('lang',r2);
+function r2(){var s=$('#cal2').sel,h=$('#horas .on');$('#r2').innerHTML='<b>'+vt($('#sv .on b'))+'</b>'+(s.length?' · '+fd(s[0]):'')+(h?' · '+h.textContent:'')}
+$('#f2').antes=function(){if(!$('#cal2').sel.length||!$('#horas .on')){$('#r2').style.outline='2px solid #E9B25A';return false}};
+$('#f2').depois=function(){$('#o2').textContent=vt($('#sv .on b'))+' · '+fd($('#cal2').sel[0])+tx(', às ',', at ')+$('#horas .on').textContent+tx('. Recebe um lembrete por mensagem na véspera.','. You\'ll get a reminder by message the day before.')};
 </script>
 </body>
 </html>

@@ -141,59 +141,59 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </style>
 </head>
 <body class="pt">
-<div class="faixa">Exemplo fictício de agenda de visitas técnicas · feito pela <a href="https://postigodigital.pt/#online-empresas">Postigo Digital</a></div>
+<div class="faixa"><span class="pt">Exemplo fictício de agenda de visitas técnicas · feito pela <a href="https://postigodigital.pt/#online-empresas">Postigo Digital</a></span><span class="en">Fictional example of technical visit booking · made by <a href="https://postigodigital.pt/en/#online-empresas">Postigo Digital</a></span></div>
 <header class="foto" style="background-image:linear-gradient(rgba(20,34,26,.78),rgba(20,34,26,.9)),url(../modelos/img/tecnico-1.jpg)">
-  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-empresas">← Voltar ao site</a>
-  <div class="top"><span class="marca">ClimaBeira</span></div>
-  <h1>Marque uma visita técnica</h1>
-  <p>Escolha um dia disponível. Confirmamos a hora na véspera.</p>
-  <div class="ola">Experimente: o código postal 3500-000 está dentro da zona do exemplo.</div>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-empresas"><span class="pt">← Voltar ao site</span><span class="en">← Back to the site</span></a>
+  <div class="top"><span class="marca">ClimaBeira</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Marque uma visita técnica</span><span class="en">Book a technician visit</span></h1>
+  <p><span class="pt">Escolha um dia disponível. Confirmamos a hora na véspera.</span><span class="en">Choose an available day. We confirm the time the day before.</span></p>
+  <div class="ola"><span class="pt">Experimente: o código postal 3500-000 está dentro da zona do exemplo.</span><span class="en">Try it: postcode 3500-000 is inside the example's area.</span></div>
 </header>
 <main>
 
 <section>
-  <h2><span class="n">1</span>Motivo da visita</h2>
+  <h2><span class="n">1</span><span class="pt">Motivo da visita</span><span class="en">Reason for the visit</span></h2>
   <div class="opcoes" id="mt">
-    <button class="opc on"><div><b>Avaria</b><span>Algo deixou de funcionar</span></div></button>
-    <button class="opc"><div><b>Manutenção</b><span>Limpeza e revisão anual</span></div></button>
-    <button class="opc"><div><b>Instalação nova</b><span>Ar condicionado, bomba de calor ou caldeira</span></div></button>
+    <button class="opc on"><div><b><span class="pt">Avaria</span><span class="en">Breakdown</span></b><span><span class="pt">Algo deixou de funcionar</span><span class="en">Something stopped working</span></span></div></button>
+    <button class="opc"><div><b><span class="pt">Manutenção</span><span class="en">Maintenance</span></b><span><span class="pt">Limpeza e revisão anual</span><span class="en">Annual cleaning and service</span></span></div></button>
+    <button class="opc"><div><b><span class="pt">Instalação nova</span><span class="en">New installation</span></b><span><span class="pt">Ar condicionado, bomba de calor ou caldeira</span><span class="en">Air conditioning, heat pump or boiler</span></span></div></button>
   </div>
-  <label for="cp">Código postal</label>
-  <div class="lin2"><input id="cp" inputmode="numeric" placeholder="3500-000" maxlength="8"><button class="btn lin" type="button" id="vz">Verificar zona</button></div>
+  <label for="cp"><span class="pt">Código postal</span><span class="en">Postcode</span></label>
+  <div class="lin2"><input id="cp" inputmode="numeric" placeholder="3500-000" maxlength="8"><button class="btn lin" type="button" id="vz"><span class="pt">Verificar zona</span><span class="en">Check area</span></button></div>
   <div class="nota" id="zr"></div>
 </section>
 <section>
-  <h2><span class="n">2</span>Escolha o dia</h2>
+  <h2><span class="n">2</span><span class="pt">Escolha o dia</span><span class="en">Choose a day</span></h2>
   <div id="cal"></div>
-  <div class="leg"><span><i></i>Com disponibilidade</span><span><i class="oc"></i>Sem visitas livres</span></div>
-  <label>Período</label>
-  <div class="chips" id="pr"><button class="chip on">Manhã (9h–13h)</button><button class="chip">Tarde (14h–18h)</button></div>
+  <div class="leg"><span><i></i><span class="pt">Com disponibilidade</span><span class="en">Available</span></span><span><i class="oc"></i><span class="pt">Sem visitas livres</span><span class="en">Fully booked</span></span></div>
+  <label><span class="pt">Período</span><span class="en">Time of day</span></label>
+  <div class="chips" id="pr"><button class="chip on"><span class="pt">Manhã (9h–13h)</span><span class="en">Morning (9 am–1 pm)</span></button><button class="chip"><span class="pt">Tarde (14h–18h)</span><span class="en">Afternoon (2–6 pm)</span></button></div>
 </section>
 <section>
-  <h2><span class="n">3</span>Morada e contacto</h2>
+  <h2><span class="n">3</span><span class="pt">Morada e contacto</span><span class="en">Address and contact</span></h2>
   <form class="demo" id="f" data-ok="ok">
-    <label for="mo">Morada</label><input id="mo" required autocomplete="street-address">
-    <div class="lin2"><div><label for="nm">Nome</label><input id="nm" required></div><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div></div>
-    <label for="eq">Marca e modelo do equipamento <small>(se souber)</small></label><input id="eq">
-    <div class="resumo" id="rs">Escolha um dia no calendário.</div>
-    <button class="btn cl lg">Pedir visita</button>
+    <label for="mo"><span class="pt">Morada</span><span class="en">Address</span></label><input id="mo" required autocomplete="street-address">
+    <div class="lin2"><div><label for="nm"><span class="pt">Nome</span><span class="en">Name</span></label><input id="nm" required></div><div><label for="tl"><span class="pt">Telemóvel</span><span class="en">Phone</span></label><input id="tl" type="tel" required></div></div>
+    <label for="eq"><span class="pt">Marca e modelo do equipamento</span><span class="en">Make and model of the equipment</span> <small><span class="pt">(se souber)</span><span class="en">(if you know it)</span></small></label><input id="eq">
+    <div class="resumo" id="rs"><span class="pt">Escolha um dia no calendário.</span><span class="en">Choose a day on the calendar.</span></div>
+    <button class="btn cl lg"><span class="pt">Pedir visita</span><span class="en">Request a visit</span></button>
   </form>
-  <div class="ok" id="ok"><b>Visita pedida</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi marcado.</p></div>
+  <div class="ok" id="ok"><b><span class="pt">Visita pedida</span><span class="en">Visit requested</span></b><span id="okt"></span><p class="nota"><span class="pt">Isto é um exemplo: nada foi marcado.</span><span class="en">This is an example: nothing was booked.</span></p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da empresa</h2>
-  <p>As visitas ficam numa agenda, organizadas por dia e por zona, para poupar deslocações.</p>
-  <div class="not"><small>Visitas de amanhã</small><ul class="lista"><li><b>Manhã · Viseu</b><span>Avaria · ar condicionado</span></li><li><b>Manhã · Viseu</b><span>Manutenção · caldeira</span></li><li><b>Tarde · Mangualde</b><span>Instalação nova</span></li></ul></div>
-  <p class="nota">Os dias sem técnicos livres ficam fechados no calendário, e cada técnico vê só a sua agenda.</p>
+  <h2><span class="pt">Do lado da empresa</span><span class="en">On the company's side</span></h2>
+  <p><span class="pt">As visitas ficam numa agenda, organizadas por dia e por zona, para poupar deslocações.</span><span class="en">Visits go into a schedule, sorted by day and area, to save on travel.</span></p>
+  <div class="not"><small><span class="pt">Visitas de amanhã</span><span class="en">Tomorrow's visits</span></small><ul class="lista"><li><b><span class="pt">Manhã</span><span class="en">Morning</span> · Viseu</b><span><span class="pt">Avaria · ar condicionado</span><span class="en">Breakdown · air con</span></span></li><li><b><span class="pt">Manhã</span><span class="en">Morning</span> · Viseu</b><span><span class="pt">Manutenção · caldeira</span><span class="en">Maintenance · boiler</span></span></li><li><b><span class="pt">Tarde</span><span class="en">Afternoon</span> · Mangualde</b><span><span class="pt">Instalação nova</span><span class="en">New installation</span></span></li></ul></div>
+  <p class="nota"><span class="pt">Os dias sem técnicos livres ficam fechados no calendário, e cada técnico vê só a sua agenda.</span><span class="en">Days with no free technicians are closed on the calendar, and each technician sees only their own schedule.</span></p>
 </section>
 </main>
 <footer>
   <div class="cta">
-    <h3>Quer que os clientes marquem as visitas sozinhos?</h3>
-    <p>Menos telefonemas para combinar datas e visitas organizadas por zona.</p>
+    <h3><span class="pt">Quer que os clientes marquem as visitas sozinhos?</span><span class="en">Want customers to book visits themselves?</span></h3>
+    <p><span class="pt">Menos telefonemas para combinar datas e visitas organizadas por zona.</span><span class="en">Fewer calls to agree dates, and visits organised by area.</span></p>
     <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20a%20agenda%20de%20visitas%20t%C3%A9cnicas." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
   </div>
-  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+  <span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative names, data and photos · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
 </footer>
 <script>
 var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
@@ -203,8 +203,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -237,11 +241,11 @@ $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.pr
 
 
 cal($('#cal'),{modo:'single',livre:function(d){return d.getDay()%6!=0&&hashDia(d)>.3},muda:rs});
-function rs(){var s=$('#cal').sel;if(s.length)$('#rs').innerHTML='<b>'+$('#mt .on b').textContent+'</b> · '+fd(s[0])+' · '+$('#pr .on').textContent.toLowerCase()}
-$('#pr').addEventListener('escolha',rs);$('#mt').addEventListener('escolha',rs);
-$('#vz').onclick=function(){var v=$('#cp').value.trim();$('#zr').innerHTML=/^3[45]\d\d/.test(v)?'✓ Fazemos visitas nesta zona.':/^\d{4}/.test(v)?'Esta zona fica fora da nossa área habitual. Deixe o pedido e confirmamos se é possível.':'Escreva o código postal, por exemplo 3500-000.'};
+function rs(){var s=$('#cal').sel;if(s.length)$('#rs').innerHTML='<b>'+vt($('#mt .on b'))+'</b> · '+fd(s[0])+' · '+vt($('#pr .on')).toLowerCase()}
+$('#pr').addEventListener('escolha',rs);$('#mt').addEventListener('escolha',rs);document.addEventListener('lang',rs);
+$('#vz').onclick=function(){var v=$('#cp').value.trim();$('#zr').innerHTML=/^3[45]\d\d/.test(v)?tx('✓ Fazemos visitas nesta zona.','✓ We cover this area.'):/^\d{4}/.test(v)?tx('Esta zona fica fora da nossa área habitual. Deixe o pedido e confirmamos se é possível.','This is outside our usual area. Leave your request and we\'ll confirm if we can come.'):tx('Escreva o código postal, por exemplo 3500-000.','Enter your postcode, for example 3500-000.')};
 $('#f').antes=function(){if(!$('#cal').sel.length){$('#rs').style.outline='2px solid #E9B25A';return false}};
-$('#f').depois=function(){$('#okt').textContent='Para '+fd($('#cal').sel[0])+', '+$('#pr .on').textContent.toLowerCase()+'. Confirmamos a hora exata na véspera, por mensagem.'};
+$('#f').depois=function(){$('#okt').textContent=tx('Para ','For ')+fd($('#cal').sel[0])+', '+vt($('#pr .on')).toLowerCase()+tx('. Confirmamos a hora exata na véspera, por mensagem.','. We\'ll confirm the exact time by message the day before.')};
 </script>
 </body>
 </html>

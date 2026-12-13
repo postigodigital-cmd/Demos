@@ -152,8 +152,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -188,7 +192,7 @@ $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.pr
 ICS = '<link rel="icon" type="image/png" sizes="192x192" href="https://postigodigital.pt/favicon-192.png">'
 
 
-def pagina(slug, *, titulo, desc, modulo, setor, marca, h1, sub, ola, corpo, cta_h, cta_p, wa, js="", bi=False, foto=None):
+def pagina(slug, *, titulo, desc, modulo, setor, marca, h1, sub, ola, corpo, cta_h, cta_p, wa, js="", bi=True, foto=None):
     """bi=True: página em PT e EN (os textos usam T())."""
     anc = "#online-" + setor
     fx = (f'<span class="pt">Exemplo fictício de {modulo[0]} · feito pela <a href="{SITE}{anc}">Postigo Digital</a></span>'
@@ -339,7 +343,7 @@ def checkin():
     <label for="a1">{T("Nome completo","Full name")}</label><input id="a1" required autocomplete="name">
     <div class="lin2"><div><label for="a2">{T("Data de nascimento","Date of birth")}</label><input id="a2" type="date" required></div>
     <div><label for="a3">{T("Nacionalidade","Nationality")}</label><input id="a3" required list="paises"></div></div>
-    <div class="lin2"><div><label for="a4">{T("Documento","ID document")}</label><select id="a4"><option>{T("Cartão de cidadão","ID card")}</option><option>{T("Passaporte","Passport")}</option></select></div>
+    <div class="lin2"><div><label for="a4">{T("Documento","ID document")}</label><select id="a4">{O("Cartão de cidadão","ID card")}{O("Passaporte","Passport")}</select></div>
     <div><label for="a5">{T("N.º do documento","Document no.")}</label><input id="a5" required></div></div>
     <label for="a6">{T("País de residência","Country of residence")}</label><input id="a6" required list="paises">
     <datalist id="paises"><option>Portugal</option><option>Espanha</option><option>França</option><option>Reino Unido</option><option>Alemanha</option><option>Brasil</option><option>Países Baixos</option></datalist>
@@ -445,75 +449,6 @@ if(/[?&]s=empresa/.test(location.search))$('.tabs [data-tab=em]').click();
 
 # ---------------------------------------------------------------- NEGÓCIOS
 
-def encomendas():
-    prods = [("Pão de forma caseiro", "Fatiado na hora, se quiser"), ("Broa de milho", "Cozida em forno de lenha"),
-             ("Caixa de 6 pastéis de nata", "Saem do forno às 8h e às 15h"), ("Bolo-rei", "Só nesta época"),
-             ("Croissants (unidade)", "Simples ou com fiambre e queijo")]
-    li = "".join(f'<li><div><b>{n}</b><br><span>{d}</span></div><div class="q"><button type="button" data-d="-">−</button><output>0</output><button type="button" data-d="+">+</button></div></li>' for n, d in prods)
-    serv = [("Corte e brushing", "45 min"), ("Corte masculino", "30 min"), ("Coloração", "1h30"), ("Manicure", "45 min")]
-    sv = "".join(f'<button class="opc{" on" if i == 0 else ""}"><div><b>{n}</b><span>{d}</span></div></button>' for i, (n, d) in enumerate(serv))
-    corpo = f"""
-<section>
-  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="enc">Encomenda</button><button data-tab="mar">Marcação</button></div>
-  <div class="tabp on" id="enc">
-    <h2>Padaria Trigo Velho</h2>
-    <p>Escolha o que quer levantar. A encomenda fica pronta à hora marcada.</p>
-    <ul class="lista" id="prods">{li}</ul>
-    <h3>Quando levanta?</h3>
-    <div class="chips" id="dia1"></div>
-    <div class="chips" style="margin-top:8px"><button class="chip">8h–10h</button><button class="chip on">10h–12h</button><button class="chip">15h–17h</button><button class="chip">17h–19h</button></div>
-    <form class="demo" id="f1" data-ok="ok1">
-      <div class="lin2"><div><label for="n1">Nome</label><input id="n1" required></div><div><label for="t1">Telemóvel</label><input id="t1" type="tel" required></div></div>
-      <div class="resumo" id="r1">Ainda não escolheu nenhum produto.</div>
-      <button class="btn cl lg">Fazer encomenda</button>
-      <p class="nota">Paga ao levantar, na loja.</p>
-    </form>
-    <div class="ok" id="ok1"><b>Encomenda recebida</b><span id="o1"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
-  </div>
-  <div class="tabp" id="mar">
-    <h2>Salão Glicínia</h2>
-    <p>Escolha o serviço, o dia e a hora. Recebe um lembrete na véspera.</p>
-    <div class="opcoes" id="sv">{sv}</div>
-    <h3>Dia</h3><div id="cal2"></div>
-    <h3>Hora</h3><div class="chips" id="horas"><span class="nota">Escolha primeiro o dia.</span></div>
-    <form class="demo" id="f2" data-ok="ok2">
-      <div class="lin2"><div><label for="n2">Nome</label><input id="n2" required></div><div><label for="t2">Telemóvel</label><input id="t2" type="tel" required></div></div>
-      <button class="btn cl lg">Marcar</button>
-    </form>
-    <div class="ok" id="ok2"><b>Marcação feita</b><span id="o2"></span><p class="nota">Isto é um exemplo: nada foi marcado.</p></div>
-  </div>
-</section>
-<section class="dono">
-  <h2>Do lado do negócio</h2>
-  <p>Cada pedido chega por WhatsApp ou email, e há uma lista do dia para consultar ao balcão.</p>
-  <div class="not"><small>Encomendas para levantar hoje</small>
-  <ul class="lista"><li><b>Marta S.</b><span>10h–12h · 2 broas, 1 caixa de pastéis</span></li><li><b>João P.</b><span>15h–17h · 1 bolo-rei</span></li></ul></div>
-  <div class="not"><small>Agenda de amanhã</small>
-  <ul class="lista"><li><b>9h30 · Inês R.</b><span>Corte e brushing</span></li><li><b>11h00 · Paula M.</b><span>Coloração</span></li></ul></div>
-  <p class="nota">Os dias de folga, as férias e a hora de fecho definem-se uma vez e o site já não deixa marcar nesses dias.</p>
-</section>"""
-    js = r"""
-(function(){var h='',d=new Date();for(var i=1;i<=4;i++){var x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()==0){continue}h+='<button class="chip'+(h?'':' on')+'" data-t="'+x.getTime()+'">'+(i==1?'Amanhã':DSL.pt[x.getDay()]+' '+x.getDate())+'</button>'}$('#dia1').innerHTML=h})();
-function tot(){var it=[];$$('#prods li').forEach(function(l){var n=+$('output',l).value;if(n)it.push(n+'× '+$('b',l).textContent)});$('#r1').innerHTML=it.length?'<b>A sua encomenda:</b> '+it.join(', '):'Ainda não escolheu nenhum produto.';return it}
-$('#prods').addEventListener('muda',tot);
-$('#f1').antes=function(){if(!tot().length){$('#r1').style.outline='2px solid #E9B25A';return false}};
-$('#f1').depois=function(){$('#o1').textContent='Obrigado, '+$('#n1').value.split(' ')[0]+'. Fica pronta '+$('#dia1 .on').textContent.toLowerCase()+', no período das '+$('#dia1').nextElementSibling.querySelector('.on').textContent.replace('–',' às ')+'. Avisamos por mensagem se faltar alguma coisa.'};
-cal($('#cal2'),{modo:'single',livre:function(d){return d.getDay()!=0&&d.getDay()!=1&&hashDia(d)>.15},muda:function(s){var h='',hs=['9h30','10h15','11h00','14h30','15h15','16h00','17h30'];hs.forEach(function(x,i){var o=slotOc(s[0],i);h+='<button class="chip" '+(o?'disabled':'')+'>'+x+'</button>'});$('#horas').innerHTML=h}});
-$('#f2').antes=function(){if(!$('#cal2').sel.length||!$('#horas .on')){$('#horas').innerHTML=$('#horas .on')?$('#horas').innerHTML:'<span class="nota" style="color:#8a5a12">Escolha o dia e a hora.</span>'+($('#cal2').sel.length?$('#horas').innerHTML.replace(/<span[^>]*>.*?<\/span>/,''):'');return false}};
-$('#f2').depois=function(){$('#o2').textContent=$('#sv .on b').textContent+' · '+fd($('#cal2').sel[0])+', às '+$('#horas .on').textContent+'. Recebe um lembrete por mensagem na véspera.'};
-"""
-    pagina("exemplo-encomendas", titulo="Exemplo de marcações e encomendas online",
-           desc="Exemplo fictício de encomendas e marcações online para negócios locais, feito pela Postigo Digital.",
-           modulo=("marcações e encomendas online",) * 2, setor="negocios", marca="Trigo Velho · Glicínia",
-           h1="Os clientes marcam e encomendam a qualquer hora",
-           sub="Mesmo com a loja fechada, o pedido fica feito e chega até si.",
-           ola="Dois exemplos: uma padaria que recebe encomendas e um salão que recebe marcações. Experimente os dois.",
-           corpo=corpo, js=js, foto="balcao-1.jpg",
-           cta_h="Quer marcações ou encomendas no seu site?",
-           cta_p="Adaptamos aos seus produtos ou serviços, ao horário e à forma como prefere receber os pedidos.",
-           wa=wa("Olá, gostava de saber mais sobre marcações ou encomendas online."))
-
-
 def menu():
     url = "https://demo.postigodigital.pt/exemplo-menu/"
     cats = {
@@ -537,7 +472,7 @@ def menu():
             tags = "".join(f'<span class="etq">{T("vegetariano" if t == "V" else "sem glúten", "vegetarian" if t == "V" else "gluten-free")}</span>' for t in tg.split())
             li += f'<li data-p="{p}"><div><b>{T(p, e)}</b>{tags}<br><span>{T(dp, de)}</span></div></li>'
         pans += f'<div class="tabp{" on" if i == 0 else ""}" id="{k}"><ul class="lista">{li}</ul></div>'
-    pratos = "".join(f'<button class="chip" data-p="{p}">{p}</button>' for v in cats.values() for p, *_ in v[1])
+    pratos = "".join(f'<button class="chip" data-p="{p}">{T(p, e)}</button>' for v in cats.values() for p, e, *_ in v[1])
     corpo = f"""
 <section>
   <div class="resumo" style="margin:0 0 14px"><b>{T("Prato do dia","Today's special")}</b> · {T("Cozido à portuguesa (só ao almoço)","Portuguese boiled dinner (lunch only)")}<br><span class="nota">{T("Atualizado hoje às 11h","Updated today at 11 am")}</span></div>
@@ -571,501 +506,604 @@ $('#esg').addEventListener('escolha',function(){var off=$$('#esg .on').map(funct
            wa=wa("Olá, gostava de saber mais sobre o menu ou catálogo digital com QR."))
 
 
-def vales():
-    corpo = """
+
+def O(pt, en, extra=""):
+    return f'<option data-en="{en}"{extra}>{pt}</option>'
+
+
+def PH(pt, en):
+    return f'placeholder="{pt}" data-ph-pt="{pt}" data-ph-en="{en}"'
+
+
+def encomendas():
+    prods = [(("Pão de forma caseiro", "Homemade sandwich loaf"), ("Fatiado na hora, se quiser", "Sliced to order, if you like")),
+             (("Broa de milho", "Corn bread"), ("Cozida em forno de lenha", "Baked in a wood oven")),
+             (("Caixa de 6 pastéis de nata", "Box of 6 custard tarts"), ("Saem do forno às 8h e às 15h", "Fresh from the oven at 8 am and 3 pm")),
+             (("Bolo-rei", "King cake"), ("Só nesta época", "Seasonal only")),
+             (("Croissants (unidade)", "Croissants (each)"), ("Simples ou com fiambre e queijo", "Plain or with ham and cheese"))]
+    li = "".join(f'<li><div><b>{T(*n)}</b><br><span>{T(*d)}</span></div><div class="q"><button type="button" data-d="-" aria-label="−">−</button><output>0</output><button type="button" data-d="+" aria-label="+">+</button></div></li>' for n, d in prods)
+    serv = [(("Corte e brushing", "Cut and blow-dry"), "45 min"), (("Corte masculino", "Men's cut"), "30 min"),
+            (("Coloração", "Colour"), "1h30"), (("Manicure", "Manicure"), "45 min")]
+    sv = "".join(f'<button class="opc{" on" if i == 0 else ""}"><div><b>{T(*n)}</b><span>{d}</span></div></button>' for i, (n, d) in enumerate(serv))
+    corpo = f"""
 <section>
-  <h2><span class="n">1</span>Escolha o vale</h2>
+  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="enc">{T("Encomenda","Order")}</button><button data-tab="mar">{T("Marcação","Appointment")}</button></div>
+  <div class="tabp on" id="enc">
+    <h2>{T("Padaria Trigo Velho","Trigo Velho Bakery")}</h2>
+    <p>{T("Escolha o que quer levantar. A encomenda fica pronta à hora marcada.","Choose what you'd like to pick up. Your order will be ready at the time you choose.")}</p>
+    <ul class="lista" id="prods">{li}</ul>
+    <h3>{T("Quando levanta?","When will you pick it up?")}</h3>
+    <div class="chips" id="dia1"></div>
+    <div class="chips" id="per1" style="margin-top:8px"><button class="chip">8h–10h</button><button class="chip on">10h–12h</button><button class="chip">15h–17h</button><button class="chip">17h–19h</button></div>
+    <form class="demo" id="f1" data-ok="ok1">
+      <div class="lin2"><div><label for="n1">{T("Nome","Name")}</label><input id="n1" required></div><div><label for="t1">{T("Telemóvel","Phone")}</label><input id="t1" type="tel" required></div></div>
+      <div class="resumo" id="r1"></div>
+      <button class="btn cl lg">{T("Fazer encomenda","Place order")}</button>
+      <p class="nota">{T("Paga ao levantar, na loja.","You pay when you pick it up, in the shop.")}</p>
+    </form>
+    <div class="ok" id="ok1"><b>{T("Encomenda recebida","Order received")}</b><span id="o1"></span><p class="nota">{T("Isto é um exemplo: nada foi enviado.","This is an example: nothing was sent.")}</p></div>
+  </div>
+  <div class="tabp" id="mar">
+    <h2>{T("Salão Glicínia","Glicínia Salon")}</h2>
+    <p>{T("Escolha o serviço, o dia e a hora. Recebe um lembrete na véspera.","Choose the service, day and time. You'll get a reminder the day before.")}</p>
+    <div class="opcoes" id="sv">{sv}</div>
+    <h3>{T("Dia","Day")}</h3><div id="cal2"></div>
+    <h3>{T("Hora","Time")}</h3><div class="chips" id="horas"><span class="nota">{T("Escolha primeiro o dia.","Choose a day first.")}</span></div>
+    <form class="demo" id="f2" data-ok="ok2">
+      <div class="lin2"><div><label for="n2">{T("Nome","Name")}</label><input id="n2" required></div><div><label for="t2">{T("Telemóvel","Phone")}</label><input id="t2" type="tel" required></div></div>
+      <div class="resumo" id="r2">{T("Escolha o dia e a hora.","Choose the day and time.")}</div>
+      <button class="btn cl lg">{T("Marcar","Book")}</button>
+    </form>
+    <div class="ok" id="ok2"><b>{T("Marcação feita","Appointment booked")}</b><span id="o2"></span><p class="nota">{T("Isto é um exemplo: nada foi marcado.","This is an example: nothing was booked.")}</p></div>
+  </div>
+</section>
+<section class="dono">
+  <h2>{T("Do lado do negócio","On the business side")}</h2>
+  <p>{T("Cada pedido chega por WhatsApp ou email, e há uma lista do dia para consultar ao balcão.","Each request arrives by WhatsApp or email, and there's a daily list to check at the counter.")}</p>
+  <div class="not"><small>{T("Encomendas para levantar hoje","Orders to collect today")}</small>
+  <ul class="lista"><li><b>Marta S.</b><span>{T("10h–12h · 2 broas, 1 caixa de pastéis","10–12 · 2 corn breads, 1 box of tarts")}</span></li><li><b>João P.</b><span>{T("15h–17h · 1 bolo-rei","3–5 pm · 1 king cake")}</span></li></ul></div>
+  <div class="not"><small>{T("Agenda de amanhã","Tomorrow's schedule")}</small>
+  <ul class="lista"><li><b>9h30 · Inês R.</b><span>{T("Corte e brushing","Cut and blow-dry")}</span></li><li><b>11h00 · Paula M.</b><span>{T("Coloração","Colour")}</span></li></ul></div>
+  <p class="nota">{T("Os dias de folga, as férias e a hora de fecho definem-se uma vez e o site já não deixa marcar nesses dias.","Days off, holidays and closing time are set once, and the site won't take bookings on those days.")}</p>
+</section>"""
+    js = r"""
+function dias(){var on=$('#dia1 .on'),k=on?on.dataset.t:null,h='',d=new Date(),n=0;for(var i=1;n<4;i++){var x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()==0)continue;n++;var t=x.getTime();h+='<button class="chip'+((k?k==t:n==1)?' on':'')+'" data-t="'+t+'">'+(i==1?tx('Amanhã','Tomorrow'):(L()=='en'?DSL.en[x.getDay()]+' '+x.getDate():DSL.pt[x.getDay()]+' '+x.getDate()))+'</button>'}$('#dia1').innerHTML=h}
+dias();document.addEventListener('lang',function(){dias();tot()});
+function tot(){var it=[];$$('#prods li').forEach(function(l){var n=+$('output',l).value;if(n)it.push(n+'× '+vt($('b',l)))});$('#r1').innerHTML=it.length?'<b>'+tx('A sua encomenda:','Your order:')+'</b> '+it.join(', '):tx('Ainda não escolheu nenhum produto.','You haven\'t chosen anything yet.');return it}
+tot();$('#prods').addEventListener('muda',tot);
+$('#f1').antes=function(){if(!tot().length){$('#r1').style.outline='2px solid #E9B25A';return false}};
+$('#f1').depois=function(){var p=vt($('#per1 .on')),d=vt($('#dia1 .on'));$('#o1').textContent=tx('Obrigado, '+pn('#n1')+'. Fica pronta '+d.toLowerCase()+', no período das '+p.replace('–',' às ')+'. Avisamos por mensagem se faltar alguma coisa.','Thank you, '+pn('#n1')+'. It will be ready '+(d=='Tomorrow'?'tomorrow':'on '+d)+', between '+p.replace('–',' and ')+'. We\'ll message you if anything is missing.')};
+cal($('#cal2'),{modo:'single',livre:function(d){return d.getDay()!=0&&d.getDay()!=1&&hashDia(d)>.15},muda:function(s){var h='';['9h30','10h15','11h00','14h30','15h15','16h00','17h30'].forEach(function(x,i){h+='<button class="chip" '+(slotOc(s[0],i)?'disabled':'')+'>'+x+'</button>'});$('#horas').innerHTML=h;r2()}});
+$('#horas').addEventListener('escolha',r2);$('#sv').addEventListener('escolha',r2);document.addEventListener('lang',r2);
+function r2(){var s=$('#cal2').sel,h=$('#horas .on');$('#r2').innerHTML='<b>'+vt($('#sv .on b'))+'</b>'+(s.length?' · '+fd(s[0]):'')+(h?' · '+h.textContent:'')}
+$('#f2').antes=function(){if(!$('#cal2').sel.length||!$('#horas .on')){$('#r2').style.outline='2px solid #E9B25A';return false}};
+$('#f2').depois=function(){$('#o2').textContent=vt($('#sv .on b'))+' · '+fd($('#cal2').sel[0])+tx(', às ',', at ')+$('#horas .on').textContent+tx('. Recebe um lembrete por mensagem na véspera.','. You\'ll get a reminder by message the day before.')};
+"""
+    pagina("exemplo-encomendas", titulo="Exemplo de marcações e encomendas online",
+           desc="Exemplo fictício de encomendas e marcações online para negócios locais, feito pela Postigo Digital.",
+           modulo=("marcações e encomendas online", "online orders and bookings"), setor="negocios", marca="Trigo Velho · Glicínia",
+           h1=T("Os clientes marcam e encomendam a qualquer hora", "Customers book and order any time"),
+           sub=T("Mesmo com a loja fechada, o pedido fica feito e chega até si.", "Even when you're closed, the request is made and reaches you."),
+           ola=T("Dois exemplos: uma padaria que recebe encomendas e um salão que recebe marcações. Experimente os dois.", "Two examples: a bakery taking orders and a salon taking appointments. Try both."),
+           corpo=corpo, js=js, foto="balcao-1.jpg",
+           cta_h=T("Quer marcações ou encomendas no seu site?", "Want bookings or orders on your website?"),
+           cta_p=T("Adaptamos aos seus produtos ou serviços, ao horário e à forma como prefere receber os pedidos.", "We adapt it to your products or services, your opening hours and how you like to receive requests."),
+           wa=wa("Olá, gostava de saber mais sobre marcações ou encomendas online."))
+
+
+def vales():
+    corpo = f"""
+<section>
+  <h2><span class="n">1</span>{T("Escolha o vale","Choose a voucher")}</h2>
   <div class="opcoes" id="tipo">
-    <button class="opc on" data-n="Lanche para dois"><div><b>Lanche para dois</b><span>Dois cafés ou chás e dois bolos à escolha</span></div></button>
-    <button class="opc" data-n="Bolo de aniversário"><div><b>Bolo de aniversário</b><span>Um bolo inteiro, por encomenda</span></div></button>
-    <button class="opc" data-n="Workshop de pastelaria"><div><b>Workshop de pastelaria</b><span>Uma manhã na cozinha connosco</span></div></button>
+    <button class="opc on"><div><b>{T("Lanche para dois","Afternoon tea for two")}</b><span>{T("Dois cafés ou chás e dois bolos à escolha","Two coffees or teas and two cakes of your choice")}</span></div></button>
+    <button class="opc"><div><b>{T("Bolo de aniversário","Birthday cake")}</b><span>{T("Um bolo inteiro, por encomenda","A whole cake, made to order")}</span></div></button>
+    <button class="opc"><div><b>{T("Workshop de pastelaria","Pastry workshop")}</b><span>{T("Uma manhã na cozinha connosco","A morning in the kitchen with us")}</span></div></button>
   </div>
 </section>
 <section>
-  <h2><span class="n">2</span>Personalize</h2>
+  <h2><span class="n">2</span>{T("Personalize","Personalise it")}</h2>
   <form class="demo" id="f" data-ok="ok">
-    <div class="lin2"><div><label for="pa">Para</label><input id="pa" required value="Mãe"></div><div><label for="de">De</label><input id="de" required value="Rita"></div></div>
-    <label for="me">Mensagem</label><textarea id="me">Feliz Natal! Um miminho para quando lhe apetecer.</textarea>
-    <label>Como envia?</label>
-    <div class="chips" id="env"><button class="chip on">Por WhatsApp numa data</button><button class="chip">Por email</button><button class="chip">Imprimo eu</button></div>
-    <h3>Pré-visualização</h3>
+    <div class="lin2"><div><label for="pa">{T("Para","To")}</label><input id="pa" required {PH("Mãe","Mum")}></div><div><label for="de">{T("De","From")}</label><input id="de" required {PH("Rita","Rita")}></div></div>
+    <label for="me">{T("Mensagem","Message")}</label><textarea id="me" {PH("Feliz Natal! Um miminho para quando lhe apetecer.","Merry Christmas! A little treat for whenever you like.")}></textarea>
+    <label>{T("Como envia?","How will you send it?")}</label>
+    <div class="chips" id="env"><button class="chip on">{T("Por WhatsApp numa data","By WhatsApp on a date")}</button><button class="chip">{T("Por email","By email")}</button><button class="chip">{T("Imprimo eu","I'll print it")}</button></div>
+    <h3>{T("Pré-visualização","Preview")}</h3>
     <div id="vale" style="background:linear-gradient(135deg,#1E3227,#2B4536);color:#F3EEE3;border-radius:16px;padding:20px;position:relative;overflow:hidden">
-      <div style="font:600 12px system-ui;letter-spacing:.14em;text-transform:uppercase;color:#E9B25A">Vale de oferta · Doces da Rosa</div>
-      <div id="vt" style="font:600 24px/1.2 Georgia,serif;margin:10px 0 6px">Lanche para dois</div>
+      <div style="font:600 12px system-ui;letter-spacing:.14em;text-transform:uppercase;color:#E9B25A">{T("Vale de oferta","Gift voucher")} · Doces da Rosa</div>
+      <div id="vt" style="font:600 24px/1.2 Georgia,serif;margin:10px 0 6px"></div>
       <div id="vm" style="opacity:.9;font-size:15px"></div>
       <div style="display:flex;justify-content:space-between;margin-top:16px;font-size:13px;opacity:.8"><span id="vpd"></span><span>VAL-2412-07</span></div>
     </div>
-    <button class="btn cl lg">Comprar vale</button>
-    <p class="nota">O pagamento combina-se como o negócio preferir: MB WAY, transferência ou na loja.</p>
+    <button class="btn cl lg">{T("Comprar vale","Buy voucher")}</button>
+    <p class="nota">{T("O pagamento combina-se como o negócio preferir: MB WAY, transferência ou na loja.","Payment is arranged the way the business prefers: MB WAY, bank transfer or in the shop.")}</p>
   </form>
-  <div class="ok" id="ok"><b>Vale pronto</b>Num caso real, o vale segue com um código único depois de confirmado o pagamento. Isto é um exemplo: nada foi enviado.</div>
+  <div class="ok" id="ok"><b>{T("Vale pronto","Voucher ready")}</b>{T("Num caso real, o vale segue com um código único depois de confirmado o pagamento. Isto é um exemplo: nada foi enviado.","In a real setup, the voucher is sent with a unique code once payment is confirmed. This is an example: nothing was sent.")}</div>
 </section>
 <section class="dono">
-  <h2>Do lado do negócio</h2>
-  <p>Quando o cliente aparece, confirma-se o código e o vale fica marcado como usado.</p>
-  <div class="not"><small>Validar vale</small><div class="lin2"><input id="cod" value="VAL-2412-07" aria-label="Código"><button class="btn" id="val" type="button">Confirmar</button></div><div id="vr" class="nota"></div></div>
-  <p class="nota">Vende-se mais no Natal, no Dia da Mãe e em aniversários, sem papel nem trocos.</p>
+  <h2>{T("Do lado do negócio","On the business side")}</h2>
+  <p>{T("Quando o cliente aparece, confirma-se o código e o vale fica marcado como usado.","When the customer comes in, you check the code and the voucher is marked as used.")}</p>
+  <div class="not"><small>{T("Validar vale","Check voucher")}</small><div class="lin2"><input id="cod" value="VAL-2412-07" aria-label="Código"><button class="btn" id="val" type="button">{T("Confirmar","Check")}</button></div><div id="vr" class="nota"></div></div>
+  <p class="nota">{T("Vende-se mais no Natal, no Dia da Mãe e em aniversários, sem papel nem trocos.","Popular at Christmas, on Mother's Day and for birthdays, with no paper or change.")}</p>
 </section>"""
     js = r"""
-function pv(){$('#vt').textContent=$('#tipo .on').dataset.n;$('#vm').textContent='“'+$('#me').value+'”';$('#vpd').textContent='Para '+$('#pa').value+' · de '+$('#de').value}
-['pa','de','me'].forEach(function(i){$('#'+i).oninput=pv});$('#tipo').addEventListener('escolha',pv);pv();
-var usado=false;$('#val').onclick=function(){var ok=/^VAL-2412-07$/i.test($('#cod').value.trim());$('#vr').innerHTML=!ok?'Código não encontrado.':usado?'⚠️ Este vale já foi usado.':'✓ Válido: '+$('#tipo .on').dataset.n+'. Marcado como usado.';if(ok)usado=true};
+function v(id){var e=$('#'+id);return e.value||e.placeholder}
+function pv(){$('#vt').textContent=vt($('#tipo .on b'));$('#vm').textContent='“'+v('me')+'”';$('#vpd').textContent=tx('Para ','To ')+v('pa')+tx(' · de ',' · from ')+v('de')}
+['pa','de','me'].forEach(function(i){$('#'+i).oninput=pv});$('#tipo').addEventListener('escolha',pv);document.addEventListener('lang',pv);pv();
+var usado=false;$('#val').onclick=function(){var ok=/^VAL-2412-07$/i.test($('#cod').value.trim());$('#vr').innerHTML=!ok?tx('Código não encontrado.','Code not found.'):usado?tx('⚠️ Este vale já foi usado.','⚠️ This voucher has already been used.'):tx('✓ Válido: ','✓ Valid: ')+vt($('#tipo .on b'))+tx('. Marcado como usado.','. Marked as used.');if(ok)usado=true};
 """
     pagina("exemplo-vales", titulo="Exemplo de vales de oferta",
            desc="Exemplo fictício de vales de oferta online para negócios locais, feito pela Postigo Digital.",
-           modulo=("vales de oferta",) * 2, setor="negocios", marca="Doces da Rosa",
-           h1="Ofereça um vale da Doces da Rosa", sub="Para o Natal, aniversários e datas especiais.",
-           ola="Escolha um vale, escreva a mensagem e veja como fica. Nada é comprado nem enviado.",
+           modulo=("vales de oferta", "gift vouchers"), setor="negocios", marca="Doces da Rosa",
+           h1=T("Ofereça um vale da Doces da Rosa", "Give a Doces da Rosa voucher"),
+           sub=T("Para o Natal, aniversários e datas especiais.", "For Christmas, birthdays and special days."),
+           ola=T("Escolha um vale, escreva a mensagem e veja como fica. Nada é comprado nem enviado.", "Pick a voucher, write a message and see how it looks. Nothing is bought or sent."),
            corpo=corpo, js=js, foto="balcao-3.jpg",
-           cta_h="Quer vender vales de oferta no seu site?",
-           cta_p="Os vales levam o seu nome e as suas cores, com código único para validar ao balcão.",
+           cta_h=T("Quer vender vales de oferta no seu site?", "Want to sell gift vouchers on your website?"),
+           cta_p=T("Os vales levam o seu nome e as suas cores, com código único para validar ao balcão.", "Vouchers carry your name and colours, with a unique code to check at the counter."),
            wa=wa("Olá, gostava de saber mais sobre os vales de oferta."))
 
 
 def avisos():
-    corpo = """
+    corpo = f"""
 <section>
-  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="neg">Negócio</button><button data-tab="ins">Instituição</button></div>
+  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="neg">{T("Negócio","Business")}</button><button data-tab="ins">{T("Instituição","Institution")}</button></div>
   <div class="tabp on" id="neg">
-    <h2>Quinta das Romãs · produtos da época</h2>
-    <p>Quer saber quando há morangos, compotas novas ou horários especiais? Inscreva-se e avisamos.</p>
-    <label>O que quer receber?</label>
-    <div class="chips" data-multi><button class="chip on">Produtos da época</button><button class="chip on">Promoções</button><button class="chip">Horários especiais</button></div>
-    <h3>Um aviso típico</h3>
-    <div class="tel"><div class="msg">🍓 Já há morangos da quinta! Esta semana na banca de sábado e por encomenda até sexta. Responda SAIR para deixar de receber.<small>09:15</small></div></div>
+    <h2>{T("Quinta das Romãs · produtos da época","Quinta das Romãs · seasonal produce")}</h2>
+    <p>{T("Quer saber quando há morangos, compotas novas ou horários especiais? Inscreva-se e avisamos.","Want to know when strawberries, new jams or special opening hours are on? Sign up and we'll let you know.")}</p>
+    <label>{T("O que quer receber?","What would you like to receive?")}</label>
+    <div class="chips" data-multi><button class="chip on">{T("Produtos da época","Seasonal produce")}</button><button class="chip on">{T("Promoções","Offers")}</button><button class="chip">{T("Horários especiais","Special opening hours")}</button></div>
+    <h3>{T("Um aviso típico","A typical message")}</h3>
+    <div class="tel"><div class="msg">{T("🍓 Já há morangos da quinta! Esta semana na banca de sábado e por encomenda até sexta. Responda SAIR para deixar de receber.","🍓 Our farm strawberries are in! At the Saturday stall this week, and to order until Friday. Reply STOP to unsubscribe.")}<small>09:15</small></div></div>
   </div>
   <div class="tabp" id="ins">
-    <h2>Junta de Freguesia de Vale do Freixo</h2>
-    <p>Receba os avisos importantes da freguesia no telemóvel ou no email.</p>
-    <label>O que quer receber?</label>
-    <div class="chips" data-multi><button class="chip on">Cortes de água e estradas</button><button class="chip on">Avisos importantes</button><button class="chip">Agenda cultural</button><button class="chip">Atividades seniores</button></div>
-    <h3>Um aviso típico</h3>
-    <div class="tel"><div class="msg">⚠️ Corte de água na Rua da Igreja amanhã, das 9h às 13h, para reparação da conduta. Pedimos desculpa pelo incómodo.<small>17:40</small></div></div>
+    <h2>{T("Junta de Freguesia de Vale do Freixo","Vale do Freixo Parish Council")}</h2>
+    <p>{T("Receba os avisos importantes da freguesia no telemóvel ou no email.","Get important parish notices on your phone or by email.")}</p>
+    <label>{T("O que quer receber?","What would you like to receive?")}</label>
+    <div class="chips" data-multi><button class="chip on">{T("Cortes de água e estradas","Water cuts and road works")}</button><button class="chip on">{T("Avisos importantes","Important notices")}</button><button class="chip">{T("Agenda cultural","What's on")}</button><button class="chip">{T("Atividades seniores","Activities for seniors")}</button></div>
+    <h3>{T("Um aviso típico","A typical message")}</h3>
+    <div class="tel"><div class="msg">{T("⚠️ Corte de água na Rua da Igreja amanhã, das 9h às 13h, para reparação da conduta. Pedimos desculpa pelo incómodo.","⚠️ Water will be off on Rua da Igreja tomorrow, 9 am to 1 pm, for pipe repairs. Sorry for the inconvenience.")}<small>17:40</small></div></div>
   </div>
   <form class="demo" data-ok="ok" style="margin-top:6px">
-    <div class="lin2"><div><label for="n">Nome</label><input id="n" required></div><div><label for="c">Telemóvel ou email</label><input id="c" required></div></div>
-    <label class="check" style="margin-top:12px"><input type="checkbox" required>Aceito receber avisos. Posso sair a qualquer momento.</label>
-    <button class="btn cl lg">Quero receber avisos</button>
+    <div class="lin2"><div><label for="n">{T("Nome","Name")}</label><input id="n" required></div><div><label for="c">{T("Telemóvel ou email","Phone or email")}</label><input id="c" required></div></div>
+    <label class="check" style="margin-top:12px"><input type="checkbox" required>{T("Aceito receber avisos. Posso sair a qualquer momento.","I agree to receive messages. I can unsubscribe at any time.")}</label>
+    <button class="btn cl lg">{T("Quero receber avisos","Sign me up")}</button>
   </form>
-  <div class="ok" id="ok"><b>Inscrição feita</b>Vai receber só o que escolheu, e pode sair quando quiser. Isto é um exemplo: nada foi guardado.</div>
+  <div class="ok" id="ok"><b>{T("Inscrição feita","You're signed up")}</b>{T("Vai receber só o que escolheu, e pode sair quando quiser. Isto é um exemplo: nada foi guardado.","You'll only get what you chose, and you can leave whenever you like. This is an example: nothing was saved.")}</div>
 </section>
 <section class="dono">
-  <h2>Do seu lado</h2>
+  <h2>{T("Do seu lado","On your side")}</h2>
   <ul class="lista col">
-    <li><b>Lista sempre em ordem</b><span>Quem se inscreve entra; quem sai, sai. Sem números perdidos em papéis.</span></li>
-    <li><b>Por temas</b><span>Cada aviso vai só a quem pediu aquele tema.</span></li>
-    <li><b>Com consentimento</b><span>Cada inscrição guarda a data e o que a pessoa aceitou, como pede a proteção de dados.</span></li>
+    <li><b>{T("Lista sempre em ordem","A tidy list")}</b><span>{T("Quem se inscreve entra; quem sai, sai. Sem números perdidos em papéis.","People who sign up are in; people who leave are out. No numbers lost on scraps of paper.")}</span></li>
+    <li><b>{T("Por temas","By topic")}</b><span>{T("Cada aviso vai só a quem pediu aquele tema.","Each message goes only to people who asked for that topic.")}</span></li>
+    <li><b>{T("Com consentimento","With consent")}</b><span>{T("Cada inscrição guarda a data e o que a pessoa aceitou, como pede a proteção de dados.","Each sign-up records the date and what the person agreed to, as data protection rules require.")}</span></li>
   </ul>
 </section>"""
     js = "if(/[?&]s=inst/.test(location.search))$('.tabs [data-tab=ins]').click();"
     pagina("exemplo-avisos", titulo="Exemplo de avisos por WhatsApp ou email",
            desc="Exemplo fictício de inscrição para avisos por WhatsApp ou email, para negócios e instituições. Feito pela Postigo Digital.",
-           modulo=("avisos por WhatsApp ou email",) * 2, setor="negocios", marca="Quinta das Romãs · Vale do Freixo",
-           h1="Avisos para quem os quer receber", sub="Novidades, promoções ou avisos importantes, no telemóvel.",
-           ola="Veja o exemplo para um negócio e para uma junta de freguesia nos separadores abaixo.",
+           modulo=("avisos por WhatsApp ou email", "WhatsApp or email updates"), setor="negocios", marca="Quinta das Romãs · Vale do Freixo",
+           h1=T("Avisos para quem os quer receber", "Updates for people who want them"),
+           sub=T("Novidades, promoções ou avisos importantes, no telemóvel.", "News, offers or important notices, on your phone."),
+           ola=T("Veja o exemplo para um negócio e para uma junta de freguesia nos separadores abaixo.", "See the example for a business and for a parish council in the tabs below."),
            corpo=corpo, js=js,
-           cta_h="Quer avisar os seus clientes ou a população assim?",
-           cta_p="Preparamos o formulário de inscrição no seu site e a forma simples de enviar os avisos.",
+           cta_h=T("Quer avisar os seus clientes ou a população assim?", "Want to keep your customers or residents informed like this?"),
+           cta_p=T("Preparamos o formulário de inscrição no seu site e a forma simples de enviar os avisos.", "We set up the sign-up form on your website and a simple way to send the messages."),
            wa=wa("Olá, gostava de saber mais sobre os avisos por WhatsApp ou email."))
 
 
 # ---------------------------------------------------------------- EMPRESAS
 
 def orcamento():
-    corpo = """
+    tps = [("Cozinha", "Kitchen"), ("Casa de banho", "Bathroom"), ("Pintura", "Painting"), ("Telhado", "Roof"), ("Pavimentos", "Flooring"), ("Outro", "Other")]
+    chips = "".join(f'<button class="chip{" on" if i == 0 else ""}">{T(*t)}</button>' for i, t in enumerate(tps))
+    corpo = f"""
 <section>
   <div class="passos"><i class="on"></i><i class="on"></i><i class="on"></i></div>
   <form class="demo" id="f" data-ok="ok">
-    <h2><span class="n">1</span>Que trabalho precisa?</h2>
-    <div class="chips" id="tp"><button class="chip on">Cozinha</button><button class="chip">Casa de banho</button><button class="chip">Pintura</button><button class="chip">Telhado</button><button class="chip">Pavimentos</button><button class="chip">Outro</button></div>
-    <label for="ds">Descreva em poucas palavras</label><textarea id="ds" required placeholder="Ex.: remodelar cozinha com cerca de 10 m², trocar bancada e azulejos."></textarea>
-    <h2 style="margin-top:20px"><span class="n">2</span>Fotografias</h2>
-    <p>Fotografias do espaço ajudam a dar um orçamento mais certo, muitas vezes sem visita.</p>
-    <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 Juntar fotografias</label><input id="ft" type="file" accept="image/*" multiple hidden>
+    <h2><span class="n">1</span>{T("Que trabalho precisa?","What work do you need?")}</h2>
+    <div class="chips" id="tp">{chips}</div>
+    <label for="ds">{T("Descreva em poucas palavras","Describe it in a few words")}</label><textarea id="ds" required {PH("Ex.: remodelar cozinha com cerca de 10 m², trocar bancada e azulejos.","E.g. renovate a kitchen of about 10 m², replace worktop and tiles.")}></textarea>
+    <h2 style="margin-top:20px"><span class="n">2</span>{T("Fotografias","Photos")}</h2>
+    <p>{T("Fotografias do espaço ajudam a dar um orçamento mais certo, muitas vezes sem visita.","Photos of the space help give a more accurate quote, often without a visit.")}</p>
+    <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 {T("Juntar fotografias","Add photos")}</label><input id="ft" type="file" accept="image/*" multiple hidden>
     <div class="fotos" id="fts"></div>
-    <p class="nota">As fotografias só aparecem no seu ecrã: neste exemplo, nada sai do telemóvel.</p>
-    <h2 style="margin-top:20px"><span class="n">3</span>Onde e quando</h2>
-    <div class="lin2"><div><label for="lc">Concelho</label><input id="lc" required></div>
-    <div><label for="ur">Para quando?</label><select id="ur"><option>Sem pressa</option><option>Próximo mês</option><option>Urgente</option></select></div></div>
-    <div class="lin2"><div><label for="nm">Nome</label><input id="nm" required></div><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div></div>
-    <label>Prefere que o contactemos por</label>
-    <div class="chips"><button class="chip on">Telefone</button><button class="chip">WhatsApp</button><button class="chip">Email</button></div>
-    <button class="btn cl lg">Pedir orçamento</button>
+    <p class="nota">{T("As fotografias só aparecem no seu ecrã: neste exemplo, nada sai do telemóvel.","Photos only show on your screen: in this example, nothing leaves your phone.")}</p>
+    <h2 style="margin-top:20px"><span class="n">3</span>{T("Onde e quando","Where and when")}</h2>
+    <div class="lin2"><div><label for="lc">{T("Concelho","Town")}</label><input id="lc" required></div>
+    <div><label for="ur">{T("Para quando?","When for?")}</label><select id="ur">{O("Sem pressa","No rush")}{O("Próximo mês","Next month")}{O("Urgente","Urgent")}</select></div></div>
+    <div class="lin2"><div><label for="nm">{T("Nome","Name")}</label><input id="nm" required></div><div><label for="tl">{T("Telemóvel","Phone")}</label><input id="tl" type="tel" required></div></div>
+    <label>{T("Prefere que o contactemos por","How should we contact you?")}</label>
+    <div class="chips" id="pref"><button class="chip on">{T("Telefone","Phone")}</button><button class="chip">WhatsApp</button><button class="chip">Email</button></div>
+    <button class="btn cl lg">{T("Pedir orçamento","Request a quote")}</button>
   </form>
-  <div class="ok" id="ok"><b>Pedido recebido</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
+  <div class="ok" id="ok"><b>{T("Pedido recebido","Request received")}</b><span id="okt"></span><p class="nota">{T("Isto é um exemplo: nada foi enviado.","This is an example: nothing was sent.")}</p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da empresa</h2>
-  <p>O pedido chega completo: o que é, onde, para quando e com fotografias. Dá para responder logo ou marcar só as visitas que valem a pena.</p>
-  <div class="not"><small>Novo pedido de orçamento</small><b id="dt">Cozinha</b> · <span id="dl">Viseu</span> · <span id="du">Sem pressa</span><br><span id="dd" style="color:#4E5D53">Remodelar cozinha com cerca de 10 m².</span>
+  <h2>{T("Do lado da empresa","On the company's side")}</h2>
+  <p>{T("O pedido chega completo: o que é, onde, para quando e com fotografias. Dá para responder logo ou marcar só as visitas que valem a pena.","The request arrives complete: what, where, when, with photos. You can reply straight away or only book the visits worth making.")}</p>
+  <div class="not"><small>{T("Novo pedido de orçamento","New quote request")}</small><b id="dt">{T("Cozinha","Kitchen")}</b> · <span id="dl">Viseu</span> · <span id="du">{T("Sem pressa","No rush")}</span><br><span id="dd" style="color:#4E5D53">{T("Remodelar cozinha com cerca de 10 m².","Renovate a kitchen of about 10 m².")}</span>
   <div class="fotos" id="dfts"><img src="../modelos/img/refugio-2.jpg" alt=""><img src="../modelos/img/luminosa-2.jpg" alt=""></div>
-  <div class="acoes"><a class="btn" href="#" onclick="return false">Ligar</a><a class="btn lin" href="#" onclick="return false">Marcar visita</a></div></div>
+  <div class="acoes"><a class="btn" href="#" onclick="return false">{T("Ligar","Call")}</a><a class="btn lin" href="#" onclick="return false">{T("Marcar visita","Book a visit")}</a></div></div>
 </section>"""
     js = r"""
 $('#ft').onchange=function(){var h='';Array.prototype.slice.call(this.files,0,6).forEach(function(f){h+='<img src="'+URL.createObjectURL(f)+'" alt="">'});$('#fts').innerHTML=h};
-$('#f').depois=function(){$('#okt').textContent='Obrigado, '+$('#nm').value.split(' ')[0]+'. Respondemos em até 2 dias úteis, por '+$$('#f .chips')[1].querySelector('.on').textContent.toLowerCase()+'.';
- $('#dt').textContent=$('#tp .on').textContent;$('#dl').textContent=$('#lc').value;$('#du').textContent=$('#ur').value;$('#dd').textContent=$('#ds').value;if($('#fts').innerHTML)$('#dfts').innerHTML=$('#fts').innerHTML};
+$('#f').depois=function(){$('#okt').textContent=tx('Obrigado, '+pn('#nm')+'. Respondemos em até 2 dias úteis, por '+vt($('#pref .on')).toLowerCase()+'.','Thank you, '+pn('#nm')+'. We\'ll reply within 2 working days, by '+vt($('#pref .on')).toLowerCase()+'.');
+ $('#dt').textContent=vt($('#tp .on'));$('#dl').textContent=$('#lc').value;$('#du').textContent=$('#ur').value;$('#dd').textContent=$('#ds').value;if($('#fts').innerHTML)$('#dfts').innerHTML=$('#fts').innerHTML};
 """
     pagina("exemplo-orcamento", titulo="Exemplo de pedido de orçamento com fotografias",
            desc="Exemplo fictício de pedido de orçamento com fotografias para empresas de obras e serviços, feito pela Postigo Digital.",
-           modulo=("pedido de orçamento com fotografias",) * 2, setor="empresas", marca="Remodelações Sobral",
-           h1="Peça o seu orçamento", sub="Explique o trabalho e junte fotografias. Respondemos em até 2 dias úteis.",
-           ola="Experimente com dados inventados. Pode juntar fotografias do telemóvel: ficam só no seu ecrã.",
+           modulo=("pedido de orçamento com fotografias", "a quote request with photos"), setor="empresas", marca="Remodelações Sobral",
+           h1=T("Peça o seu orçamento", "Request a quote"),
+           sub=T("Explique o trabalho e junte fotografias. Respondemos em até 2 dias úteis.", "Describe the job and add photos. We reply within 2 working days."),
+           ola=T("Experimente com dados inventados. Pode juntar fotografias do telemóvel: ficam só no seu ecrã.", "Try it with made-up details. You can add photos from your phone: they stay on your screen."),
            corpo=corpo, js=js, foto="obra-0.jpg",
-           cta_h="Quer pedidos de orçamento mais completos?",
-           cta_p="Adaptamos as perguntas aos seus trabalhos, para chegar ao primeiro contacto com tudo o que precisa.",
+           cta_h=T("Quer pedidos de orçamento mais completos?", "Want more complete quote requests?"),
+           cta_p=T("Adaptamos as perguntas aos seus trabalhos, para chegar ao primeiro contacto com tudo o que precisa.", "We tailor the questions to your work, so the first contact already has everything you need."),
            wa=wa("Olá, gostava de saber mais sobre o pedido de orçamento com fotografias."))
 
 
+TIPOS = {"Interiores": "Interiors", "Exteriores": "Outdoor", "Fachadas": "Façades"}
+
+
 def obras():
-    obs = [("Muro em pedra à vista", "Exteriores", "Viseu", "obra-1.jpg", "Reconstrução de muro de suporte com pedra da região. 3 semanas."),
-           ("Sala remodelada", "Interiores", "Mangualde", "refugio-2.jpg", "Pavimento, pintura e iluminação nova. 2 semanas."),
-           ("Moradia recuperada", "Fachadas", "Tondela", "refugio-0.jpg", "Reboco, caixilharia e pintura exterior. 6 semanas."),
-           ("Quarto com casa de banho", "Interiores", "Viseu", "luminosa-2.jpg", "Remodelação completa de quarto e casa de banho. 4 semanas."),
-           ("Varanda e caixilharia", "Fachadas", "Nelas", "luminosa-1.jpg", "Novo pavimento exterior e janelas com corte térmico. 10 dias."),
-           ("Muro de vedação", "Exteriores", "Mangualde", "obra-2.jpg", "Muro em pedra com 40 m de comprimento. 4 semanas."),
-           ("Preparação de terreno", "Exteriores", "Tondela", "obra-3.jpg", "Limpeza, terraplanagem e drenagem. 1 semana.")]
-    cards = "".join(f'<div class="card" data-t="{t}" data-z="{z}"><img src="../modelos/img/{img}" alt="{n}" loading="lazy"><div><b>{n}</b><span><span class="etq" style="margin:0 6px 0 0">{t}</span>{z} · {d}</span></div></div>' for n, t, z, img, d in obs)
+    obs = [(("Muro em pedra à vista", "Exposed stone wall"), "Exteriores", "Viseu", "obra-1.jpg", ("Reconstrução de muro de suporte com pedra da região. 3 semanas.", "Retaining wall rebuilt with local stone. 3 weeks.")),
+           (("Sala remodelada", "Living room makeover"), "Interiores", "Mangualde", "refugio-2.jpg", ("Pavimento, pintura e iluminação nova. 2 semanas.", "New flooring, paint and lighting. 2 weeks.")),
+           (("Moradia recuperada", "Restored house"), "Fachadas", "Tondela", "refugio-0.jpg", ("Reboco, caixilharia e pintura exterior. 6 semanas.", "Rendering, window frames and exterior paint. 6 weeks.")),
+           (("Quarto com casa de banho", "Bedroom with en suite"), "Interiores", "Viseu", "luminosa-2.jpg", ("Remodelação completa de quarto e casa de banho. 4 semanas.", "Full bedroom and bathroom renovation. 4 weeks.")),
+           (("Varanda e caixilharia", "Balcony and windows"), "Fachadas", "Nelas", "luminosa-1.jpg", ("Novo pavimento exterior e janelas com corte térmico. 10 dias.", "New outdoor flooring and thermal-break windows. 10 days.")),
+           (("Muro de vedação", "Boundary wall"), "Exteriores", "Mangualde", "obra-2.jpg", ("Muro em pedra com 40 m de comprimento. 4 semanas.", "40 m stone wall. 4 weeks.")),
+           (("Preparação de terreno", "Site preparation"), "Exteriores", "Tondela", "obra-3.jpg", ("Limpeza, terraplanagem e drenagem. 1 semana.", "Clearing, levelling and drainage. 1 week."))]
+    cards = "".join(f'<div class="card" data-t="{t}" data-z="{z}"><img src="../modelos/img/{img}" alt="" loading="lazy"><div><b>{T(*n)}</b><span><span class="etq" style="margin:0 6px 0 0">{T(t, TIPOS[t])}</span>{z} · {T(*d)}</span></div></div>' for n, t, z, img, d in obs)
+    ft = "".join(f'<button class="chip" data-v="{k}">{T(k, v)}</button>' for k, v in TIPOS.items())
     corpo = f"""
 <section>
-  <h2>Trabalhos feitos</h2>
-  <label>Tipo</label>
-  <div class="chips" id="ft"><button class="chip on" data-v="">Todos</button><button class="chip" data-v="Interiores">Interiores</button><button class="chip" data-v="Exteriores">Exteriores</button><button class="chip" data-v="Fachadas">Fachadas</button></div>
-  <label>Zona</label>
-  <div class="chips" id="fz"><button class="chip on" data-v="">Todas</button><button class="chip" data-v="Viseu">Viseu</button><button class="chip" data-v="Mangualde">Mangualde</button><button class="chip" data-v="Tondela">Tondela</button><button class="chip" data-v="Nelas">Nelas</button></div>
+  <h2>{T("Trabalhos feitos","Our work")}</h2>
+  <label>{T("Tipo","Type")}</label>
+  <div class="chips" id="ft"><button class="chip on" data-v="">{T("Todos","All")}</button>{ft}</div>
+  <label>{T("Zona","Area")}</label>
+  <div class="chips" id="fz"><button class="chip on" data-v="">{T("Todas","All")}</button><button class="chip" data-v="Viseu">Viseu</button><button class="chip" data-v="Mangualde">Mangualde</button><button class="chip" data-v="Tondela">Tondela</button><button class="chip" data-v="Nelas">Nelas</button></div>
   <p class="nota" id="cont"></p>
   <div class="cards" id="cards">{cards}</div>
 </section>
 <section>
-  <h2>Tem um trabalho parecido?</h2>
-  <p>Peça orçamento a partir de qualquer trabalho da galeria. O pedido já leva a referência.</p>
-  <div class="acoes"><a class="btn cl" href="../exemplo-orcamento/">Ver o pedido de orçamento</a></div>
+  <h2>{T("Tem um trabalho parecido?","Got a similar job?")}</h2>
+  <p>{T("Peça orçamento a partir de qualquer trabalho da galeria. O pedido já leva a referência.","Request a quote from any job in the gallery. The request includes the reference.")}</p>
+  <div class="acoes"><a class="btn cl" href="../exemplo-orcamento/">{T("Ver o pedido de orçamento","See the quote request")}</a></div>
 </section>
 <section class="dono">
-  <h2>Do lado da empresa</h2>
-  <p>No fim de cada obra, juntam-se 3 ou 4 fotografias, o tipo e a zona. A galeria organiza-se sozinha e quem procura um trabalho parecido encontra-o depressa.</p>
-  <p class="nota">Cada trabalho também ajuda a empresa a aparecer no Google quando alguém procura esse serviço naquela zona.</p>
+  <h2>{T("Do lado da empresa","On the company's side")}</h2>
+  <p>{T("No fim de cada obra, juntam-se 3 ou 4 fotografias, o tipo e a zona. A galeria organiza-se sozinha e quem procura um trabalho parecido encontra-o depressa.","After each job, you add 3 or 4 photos, the type and the area. The gallery sorts itself, and anyone looking for similar work finds it quickly.")}</p>
+  <p class="nota">{T("Cada trabalho também ajuda a empresa a aparecer no Google quando alguém procura esse serviço naquela zona.","Each job also helps the company show up on Google when someone searches for that service in that area.")}</p>
 </section>"""
     js = r"""
-function filtra(){var t=$('#ft .on').dataset.v,z=$('#fz .on').dataset.v,n=0;$$('#cards .card').forEach(function(c){var v=(!t||c.dataset.t==t)&&(!z||c.dataset.z==z);c.hidden=!v;if(v)n++});$('#cont').textContent=n?n+(n>1?' trabalhos':' trabalho'):'Ainda não há trabalhos com estes filtros.'}
-$('#ft').addEventListener('escolha',filtra);$('#fz').addEventListener('escolha',filtra);filtra();
+function filtra(){var t=$('#ft .on').dataset.v,z=$('#fz .on').dataset.v,n=0;$$('#cards .card').forEach(function(c){var v=(!t||c.dataset.t==t)&&(!z||c.dataset.z==z);c.hidden=!v;if(v)n++});$('#cont').textContent=n?n+(L()=='en'?(n>1?' jobs':' job'):(n>1?' trabalhos':' trabalho')):tx('Ainda não há trabalhos com estes filtros.','No jobs match these filters yet.')}
+$('#ft').addEventListener('escolha',filtra);$('#fz').addEventListener('escolha',filtra);document.addEventListener('lang',filtra);filtra();
 """
     pagina("exemplo-obras", titulo="Exemplo de galeria de obras por tipo e zona",
            desc="Exemplo fictício de galeria de obras organizada por tipo e zona, feita pela Postigo Digital.",
-           modulo=("galeria de obras por tipo e zona",) * 2, setor="empresas", marca="Remodelações Sobral",
-           h1="Obras que já fizemos", sub="Filtre por tipo de trabalho e por zona.",
-           ola="As fotografias são ilustrativas. Num site real, entram as obras da própria empresa.",
+           modulo=("galeria de obras por tipo e zona", "a project gallery by type and area"), setor="empresas", marca="Remodelações Sobral",
+           h1=T("Obras que já fizemos", "Work we've done"), sub=T("Filtre por tipo de trabalho e por zona.", "Filter by type of work and by area."),
+           ola=T("As fotografias são ilustrativas. Num site real, entram as obras da própria empresa.", "Photos are illustrative. On a real site, the company's own projects go here."),
            corpo=corpo, js=js,
-           cta_h="Quer mostrar os seus trabalhos assim?",
-           cta_p="Organizamos as suas obras por tipo e zona, com fotografias, para quem procura algo parecido.",
+           cta_h=T("Quer mostrar os seus trabalhos assim?", "Want to show your work like this?"),
+           cta_p=T("Organizamos as suas obras por tipo e zona, com fotografias, para quem procura algo parecido.", "We organise your projects by type and area, with photos, for people looking for something similar."),
            wa=wa("Olá, gostava de saber mais sobre a galeria de obras."))
 
 
 def visita():
-    corpo = """
+    corpo = f"""
 <section>
-  <h2><span class="n">1</span>Motivo da visita</h2>
+  <h2><span class="n">1</span>{T("Motivo da visita","Reason for the visit")}</h2>
   <div class="opcoes" id="mt">
-    <button class="opc on"><div><b>Avaria</b><span>Algo deixou de funcionar</span></div></button>
-    <button class="opc"><div><b>Manutenção</b><span>Limpeza e revisão anual</span></div></button>
-    <button class="opc"><div><b>Instalação nova</b><span>Ar condicionado, bomba de calor ou caldeira</span></div></button>
+    <button class="opc on"><div><b>{T("Avaria","Breakdown")}</b><span>{T("Algo deixou de funcionar","Something stopped working")}</span></div></button>
+    <button class="opc"><div><b>{T("Manutenção","Maintenance")}</b><span>{T("Limpeza e revisão anual","Annual cleaning and service")}</span></div></button>
+    <button class="opc"><div><b>{T("Instalação nova","New installation")}</b><span>{T("Ar condicionado, bomba de calor ou caldeira","Air conditioning, heat pump or boiler")}</span></div></button>
   </div>
-  <label for="cp">Código postal</label>
-  <div class="lin2"><input id="cp" inputmode="numeric" placeholder="3500-000" maxlength="8"><button class="btn lin" type="button" id="vz">Verificar zona</button></div>
+  <label for="cp">{T("Código postal","Postcode")}</label>
+  <div class="lin2"><input id="cp" inputmode="numeric" placeholder="3500-000" maxlength="8"><button class="btn lin" type="button" id="vz">{T("Verificar zona","Check area")}</button></div>
   <div class="nota" id="zr"></div>
 </section>
 <section>
-  <h2><span class="n">2</span>Escolha o dia</h2>
+  <h2><span class="n">2</span>{T("Escolha o dia","Choose a day")}</h2>
   <div id="cal"></div>
-  <div class="leg"><span><i></i>Com disponibilidade</span><span><i class="oc"></i>Sem visitas livres</span></div>
-  <label>Período</label>
-  <div class="chips" id="pr"><button class="chip on">Manhã (9h–13h)</button><button class="chip">Tarde (14h–18h)</button></div>
+  <div class="leg"><span><i></i>{T("Com disponibilidade","Available")}</span><span><i class="oc"></i>{T("Sem visitas livres","Fully booked")}</span></div>
+  <label>{T("Período","Time of day")}</label>
+  <div class="chips" id="pr"><button class="chip on">{T("Manhã (9h–13h)","Morning (9 am–1 pm)")}</button><button class="chip">{T("Tarde (14h–18h)","Afternoon (2–6 pm)")}</button></div>
 </section>
 <section>
-  <h2><span class="n">3</span>Morada e contacto</h2>
+  <h2><span class="n">3</span>{T("Morada e contacto","Address and contact")}</h2>
   <form class="demo" id="f" data-ok="ok">
-    <label for="mo">Morada</label><input id="mo" required autocomplete="street-address">
-    <div class="lin2"><div><label for="nm">Nome</label><input id="nm" required></div><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div></div>
-    <label for="eq">Marca e modelo do equipamento <small>(se souber)</small></label><input id="eq">
-    <div class="resumo" id="rs">Escolha um dia no calendário.</div>
-    <button class="btn cl lg">Pedir visita</button>
+    <label for="mo">{T("Morada","Address")}</label><input id="mo" required autocomplete="street-address">
+    <div class="lin2"><div><label for="nm">{T("Nome","Name")}</label><input id="nm" required></div><div><label for="tl">{T("Telemóvel","Phone")}</label><input id="tl" type="tel" required></div></div>
+    <label for="eq">{T("Marca e modelo do equipamento","Make and model of the equipment")} <small>{T("(se souber)","(if you know it)")}</small></label><input id="eq">
+    <div class="resumo" id="rs">{T("Escolha um dia no calendário.","Choose a day on the calendar.")}</div>
+    <button class="btn cl lg">{T("Pedir visita","Request a visit")}</button>
   </form>
-  <div class="ok" id="ok"><b>Visita pedida</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi marcado.</p></div>
+  <div class="ok" id="ok"><b>{T("Visita pedida","Visit requested")}</b><span id="okt"></span><p class="nota">{T("Isto é um exemplo: nada foi marcado.","This is an example: nothing was booked.")}</p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da empresa</h2>
-  <p>As visitas ficam numa agenda, organizadas por dia e por zona, para poupar deslocações.</p>
-  <div class="not"><small>Visitas de amanhã</small><ul class="lista"><li><b>Manhã · Viseu</b><span>Avaria · ar condicionado</span></li><li><b>Manhã · Viseu</b><span>Manutenção · caldeira</span></li><li><b>Tarde · Mangualde</b><span>Instalação nova</span></li></ul></div>
-  <p class="nota">Os dias sem técnicos livres ficam fechados no calendário, e cada técnico vê só a sua agenda.</p>
+  <h2>{T("Do lado da empresa","On the company's side")}</h2>
+  <p>{T("As visitas ficam numa agenda, organizadas por dia e por zona, para poupar deslocações.","Visits go into a schedule, sorted by day and area, to save on travel.")}</p>
+  <div class="not"><small>{T("Visitas de amanhã","Tomorrow's visits")}</small><ul class="lista"><li><b>{T("Manhã","Morning")} · Viseu</b><span>{T("Avaria · ar condicionado","Breakdown · air con")}</span></li><li><b>{T("Manhã","Morning")} · Viseu</b><span>{T("Manutenção · caldeira","Maintenance · boiler")}</span></li><li><b>{T("Tarde","Afternoon")} · Mangualde</b><span>{T("Instalação nova","New installation")}</span></li></ul></div>
+  <p class="nota">{T("Os dias sem técnicos livres ficam fechados no calendário, e cada técnico vê só a sua agenda.","Days with no free technicians are closed on the calendar, and each technician sees only their own schedule.")}</p>
 </section>"""
     js = r"""
 cal($('#cal'),{modo:'single',livre:function(d){return d.getDay()%6!=0&&hashDia(d)>.3},muda:rs});
-function rs(){var s=$('#cal').sel;if(s.length)$('#rs').innerHTML='<b>'+$('#mt .on b').textContent+'</b> · '+fd(s[0])+' · '+$('#pr .on').textContent.toLowerCase()}
-$('#pr').addEventListener('escolha',rs);$('#mt').addEventListener('escolha',rs);
-$('#vz').onclick=function(){var v=$('#cp').value.trim();$('#zr').innerHTML=/^3[45]\d\d/.test(v)?'✓ Fazemos visitas nesta zona.':/^\d{4}/.test(v)?'Esta zona fica fora da nossa área habitual. Deixe o pedido e confirmamos se é possível.':'Escreva o código postal, por exemplo 3500-000.'};
+function rs(){var s=$('#cal').sel;if(s.length)$('#rs').innerHTML='<b>'+vt($('#mt .on b'))+'</b> · '+fd(s[0])+' · '+vt($('#pr .on')).toLowerCase()}
+$('#pr').addEventListener('escolha',rs);$('#mt').addEventListener('escolha',rs);document.addEventListener('lang',rs);
+$('#vz').onclick=function(){var v=$('#cp').value.trim();$('#zr').innerHTML=/^3[45]\d\d/.test(v)?tx('✓ Fazemos visitas nesta zona.','✓ We cover this area.'):/^\d{4}/.test(v)?tx('Esta zona fica fora da nossa área habitual. Deixe o pedido e confirmamos se é possível.','This is outside our usual area. Leave your request and we\'ll confirm if we can come.'):tx('Escreva o código postal, por exemplo 3500-000.','Enter your postcode, for example 3500-000.')};
 $('#f').antes=function(){if(!$('#cal').sel.length){$('#rs').style.outline='2px solid #E9B25A';return false}};
-$('#f').depois=function(){$('#okt').textContent='Para '+fd($('#cal').sel[0])+', '+$('#pr .on').textContent.toLowerCase()+'. Confirmamos a hora exata na véspera, por mensagem.'};
+$('#f').depois=function(){$('#okt').textContent=tx('Para ','For ')+fd($('#cal').sel[0])+', '+vt($('#pr .on')).toLowerCase()+tx('. Confirmamos a hora exata na véspera, por mensagem.','. We\'ll confirm the exact time by message the day before.')};
 """
     pagina("exemplo-visita", titulo="Exemplo de agenda de visitas técnicas",
            desc="Exemplo fictício de agenda de visitas técnicas online para empresas de serviços, feita pela Postigo Digital.",
-           modulo=("agenda de visitas técnicas",) * 2, setor="empresas", marca="ClimaBeira",
-           h1="Marque uma visita técnica", sub="Escolha um dia disponível. Confirmamos a hora na véspera.",
-           ola="Experimente: o código postal 3500-000 está dentro da zona do exemplo.",
+           modulo=("agenda de visitas técnicas", "technical visit booking"), setor="empresas", marca="ClimaBeira",
+           h1=T("Marque uma visita técnica", "Book a technician visit"),
+           sub=T("Escolha um dia disponível. Confirmamos a hora na véspera.", "Choose an available day. We confirm the time the day before."),
+           ola=T("Experimente: o código postal 3500-000 está dentro da zona do exemplo.", "Try it: postcode 3500-000 is inside the example's area."),
            corpo=corpo, js=js, foto="tecnico-1.jpg",
-           cta_h="Quer que os clientes marquem as visitas sozinhos?",
-           cta_p="Menos telefonemas para combinar datas e visitas organizadas por zona.",
+           cta_h=T("Quer que os clientes marquem as visitas sozinhos?", "Want customers to book visits themselves?"),
+           cta_p=T("Menos telefonemas para combinar datas e visitas organizadas por zona.", "Fewer calls to agree dates, and visits organised by area."),
            wa=wa("Olá, gostava de saber mais sobre a agenda de visitas técnicas."))
 
 
 # ---------------------------------------------------------------- INSTITUIÇÕES
 
-JF = "Junta de Freguesia de Vale do Freixo"
+JF = T("Junta de Freguesia de Vale do Freixo", "Vale do Freixo Parish Council")
 
 
 def ocorrencias():
-    corpo = """
+    tps = [("Buraco na estrada", "Pothole"), ("Iluminação", "Street lighting"), ("Lixo e limpeza", "Rubbish and cleaning"), ("Árvores e jardins", "Trees and gardens"), ("Sinalização", "Road signs"), ("Outro", "Other")]
+    chips = "".join(f'<button class="chip{" on" if i == 0 else ""}">{T(*t)}</button>' for i, t in enumerate(tps))
+    corpo = f"""
 <section>
   <form class="demo" id="f" data-ok="ok">
-  <h2><span class="n">1</span>O que se passa?</h2>
-  <div class="chips" id="tp"><button class="chip on">Buraco na estrada</button><button class="chip">Iluminação</button><button class="chip">Lixo e limpeza</button><button class="chip">Árvores e jardins</button><button class="chip">Sinalização</button><button class="chip">Outro</button></div>
-  <h2 style="margin-top:20px"><span class="n">2</span>Onde?</h2>
-  <button type="button" class="btn lin" id="loc">📍 Usar a minha localização</button>
-  <input id="lc" required placeholder="Ou escreva a rua e um ponto de referência" style="margin-top:10px">
-  <h2 style="margin-top:20px"><span class="n">3</span>Fotografia e descrição</h2>
-  <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 Tirar ou juntar fotografia</label><input id="ft" type="file" accept="image/*" capture="environment" hidden>
+  <h2><span class="n">1</span>{T("O que se passa?","What's the problem?")}</h2>
+  <div class="chips" id="tp">{chips}</div>
+  <h2 style="margin-top:20px"><span class="n">2</span>{T("Onde?","Where?")}</h2>
+  <button type="button" class="btn lin" id="loc">📍 {T("Usar a minha localização","Use my location")}</button>
+  <input id="lc" required {PH("Ou escreva a rua e um ponto de referência","Or type the street and a landmark")} style="margin-top:10px">
+  <h2 style="margin-top:20px"><span class="n">3</span>{T("Fotografia e descrição","Photo and description")}</h2>
+  <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 {T("Tirar ou juntar fotografia","Take or add a photo")}</label><input id="ft" type="file" accept="image/*" capture="environment" hidden>
   <div class="fotos" id="fts"></div>
-  <label for="ds">Descrição <small>(opcional)</small></label><textarea id="ds"></textarea>
-  <label for="ct">Contacto para acompanhar <small>(opcional)</small></label><input id="ct" placeholder="Telemóvel ou email">
-  <button class="btn cl lg">Enviar ocorrência</button>
+  <label for="ds">{T("Descrição","Description")} <small>{T("(opcional)","(optional)")}</small></label><textarea id="ds"></textarea>
+  <label for="ct">{T("Contacto para acompanhar","Contact for updates")} <small>{T("(opcional)","(optional)")}</small></label><input id="ct" {PH("Telemóvel ou email","Phone or email")}>
+  <button class="btn cl lg">{T("Enviar ocorrência","Send report")}</button>
   </form>
-  <div class="ok" id="ok"><b>Ocorrência registada</b>N.º <span id="nr"></span>. Pode acompanhar o estado nesta página. Isto é um exemplo: nada foi enviado.
-    <ul class="lista" style="margin-top:10px"><li><b>Recebida</b><span class="estado r">agora</span></li><li><span>Em análise</span><span>–</span></li><li><span>Resolvida</span><span>–</span></li></ul></div>
+  <div class="ok" id="ok"><b>{T("Ocorrência registada","Report logged")}</b>{T("N.º","No.")} <span id="nr"></span>. {T("Pode acompanhar o estado nesta página. Isto é um exemplo: nada foi enviado.","You can follow its status on this page. This is an example: nothing was sent.")}
+    <ul class="lista" style="margin-top:10px"><li><b>{T("Recebida","Received")}</b><span class="estado r">{T("agora","now")}</span></li><li><span>{T("Em análise","Under review")}</span><span>–</span></li><li><span>{T("Resolvida","Resolved")}</span><span>–</span></li></ul></div>
 </section>
 <section>
-  <h2>Ocorrências recentes</h2>
+  <h2>{T("Ocorrências recentes","Recent reports")}</h2>
   <ul class="lista">
-    <li><div><b>Iluminação · Rua do Moinho</b><br><span>Candeeiro apagado junto ao n.º 8</span></div><span class="estado f">Resolvida</span></li>
-    <li><div><b>Buraco · Estrada da Ponte</b><br><span>Reportado por 3 pessoas</span></div><span class="estado a">Em análise</span></li>
-    <li><div><b>Lixo · Largo da Feira</b><br><span>Monos junto ao ecoponto</span></div><span class="estado r">Recebida</span></li>
+    <li><div><b>{T("Iluminação · Rua do Moinho","Lighting · Rua do Moinho")}</b><br><span>{T("Candeeiro apagado junto ao n.º 8","Street light out near no. 8")}</span></div><span class="estado f">{T("Resolvida","Resolved")}</span></li>
+    <li><div><b>{T("Buraco · Estrada da Ponte","Pothole · Estrada da Ponte")}</b><br><span>{T("Reportado por 3 pessoas","Reported by 3 people")}</span></div><span class="estado a">{T("Em análise","Under review")}</span></li>
+    <li><div><b>{T("Lixo · Largo da Feira","Rubbish · Largo da Feira")}</b><br><span>{T("Monos junto ao ecoponto","Bulky waste by the recycling point")}</span></div><span class="estado r">{T("Recebida","Received")}</span></li>
   </ul>
-  <p class="nota">Quem já reportou não precisa de voltar a ligar: o estado muda aqui.</p>
+  <p class="nota">{T("Quem já reportou não precisa de voltar a ligar: o estado muda aqui.","No need to call again after reporting: the status updates here.")}</p>
 </section>
 <section class="dono">
-  <h2>Do lado da junta</h2>
-  <p>Todas as ocorrências num só sítio, com fotografia e localização, em vez de telefonemas, mensagens e papéis.</p>
+  <h2>{T("Do lado da junta","On the council's side")}</h2>
+  <p>{T("Todas as ocorrências num só sítio, com fotografia e localização, em vez de telefonemas, mensagens e papéis.","All reports in one place, with photo and location, instead of calls, messages and paper.")}</p>
   <ul class="lista col">
-    <li><b>Por tipo e por rua</b><span>Fácil de passar à equipa certa.</span></li>
-    <li><b>Estado à vista</b><span>Recebida, em análise, resolvida.</span></li>
-    <li><b>Resumo do mês</b><span>Útil para as reuniões e para o relatório de atividades.</span></li>
+    <li><b>{T("Por tipo e por rua","By type and street")}</b><span>{T("Fácil de passar à equipa certa.","Easy to pass on to the right team.")}</span></li>
+    <li><b>{T("Estado à vista","Status at a glance")}</b><span>{T("Recebida, em análise, resolvida.","Received, under review, resolved.")}</span></li>
+    <li><b>{T("Resumo do mês","Monthly summary")}</b><span>{T("Útil para as reuniões e para o relatório de atividades.","Useful for meetings and the activity report.")}</span></li>
   </ul>
 </section>"""
     js = r"""
-$('#loc').onclick=function(){$('#lc').value='Rua da Igreja, junto ao n.º 12 (exemplo)'};
+$('#loc').onclick=function(){$('#lc').value=tx('Rua da Igreja, junto ao n.º 12 (exemplo)','Rua da Igreja, near no. 12 (example)')};
 $('#ft').onchange=function(){if(this.files[0])$('#fts').innerHTML='<img src="'+URL.createObjectURL(this.files[0])+'" alt="">'};
 $('#f').depois=function(){$('#nr').textContent=new Date().getFullYear()+'-0'+(80+Math.floor(Math.random()*19));$('#f').hidden=true};
 """
     pagina("exemplo-ocorrencias", titulo="Exemplo de reporte de ocorrências",
            desc="Exemplo fictício de reporte de ocorrências com fotografia e localização para juntas de freguesia, feito pela Postigo Digital.",
-           modulo=("reporte de ocorrências",) * 2, setor="instituicoes", marca=JF,
-           h1="Reportar uma ocorrência", sub="Buracos, iluminação ou lixo: com fotografia e localização, em 30 segundos.",
-           ola="Experimente. O botão de localização preenche uma morada de exemplo e a fotografia fica só no seu ecrã.",
+           modulo=("reporte de ocorrências", "issue reporting"), setor="instituicoes", marca=JF,
+           h1=T("Reportar uma ocorrência", "Report a problem"),
+           sub=T("Buracos, iluminação ou lixo: com fotografia e localização, em 30 segundos.", "Potholes, lighting or rubbish: with photo and location, in 30 seconds."),
+           ola=T("Experimente. O botão de localização preenche uma morada de exemplo e a fotografia fica só no seu ecrã.", "Try it. The location button fills in an example address, and the photo stays on your screen."),
            corpo=corpo, js=js, foto="junta-0.jpg",
-           cta_h="Quer as ocorrências da sua freguesia organizadas?",
-           cta_p="Um só sítio para a população reportar e para a junta acompanhar, sem instalar nenhuma app.",
+           cta_h=T("Quer as ocorrências da sua freguesia organizadas?", "Want your parish's reports organised?"),
+           cta_p=T("Um só sítio para a população reportar e para a junta acompanhar, sem instalar nenhuma app.", "One place for residents to report and the council to follow up, with no app to install."),
            wa=wa("Olá, gostava de saber mais sobre o reporte de ocorrências."))
 
 
 def marcacoes():
-    corpo = """
+    def g(itens, on=False):
+        return "".join(f'<button class="opc{" on" if on and i == 0 else ""}"><div><b>{T(*n)}</b><span>{T(*d)}</span></div></button>' for i, (n, d) in enumerate(itens))
+    at = g([(("Atestados e declarações", "Certificates and statements"), ("Balcão da junta · 15 min", "Council desk · 15 min")),
+            (("Espaço Cidadão", "Citizen's Desk"), ("Renovações e pedidos de documentos · 20 min", "Renewals and document requests · 20 min")),
+            (("Apoio social", "Social support"), ("Atendimento reservado · 30 min", "Private appointment · 30 min"))], True)
+    es = g([(("Salão polivalente", "Multi-purpose hall"), ("Até 80 pessoas · reuniões e festas", "Up to 80 people · meetings and parties")),
+            (("Pavilhão desportivo", "Sports hall"), ("Por hora", "By the hour")),
+            (("Sala de reuniões", "Meeting room"), ("Até 12 pessoas", "Up to 12 people"))])
+    eq = g([(("Mesas e cadeiras", "Tables and chairs"), ("Para eventos de associações", "For local association events")),
+            (("Tenda", "Marquee"), ("6 × 3 m, com montagem", "6 × 3 m, set up for you")),
+            (("Sistema de som", "Sound system"), ("Colunas e microfone", "Speakers and microphone"))])
+    corpo = f"""
 <section>
-  <h2><span class="n">1</span>O que quer marcar?</h2>
-  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="at">Atendimento</button><button data-tab="es">Espaços</button><button data-tab="eq">Equipamentos</button></div>
-  <div class="tabp on" id="at"><div class="opcoes g">
-    <button class="opc on"><div><b>Atestados e declarações</b><span>Balcão da junta · 15 min</span></div></button>
-    <button class="opc"><div><b>Espaço Cidadão</b><span>Renovações e pedidos de documentos · 20 min</span></div></button>
-    <button class="opc"><div><b>Apoio social</b><span>Atendimento reservado · 30 min</span></div></button></div></div>
-  <div class="tabp" id="es"><div class="opcoes g">
-    <button class="opc"><div><b>Salão polivalente</b><span>Até 80 pessoas · reuniões e festas</span></div></button>
-    <button class="opc"><div><b>Pavilhão desportivo</b><span>Por hora</span></div></button>
-    <button class="opc"><div><b>Sala de reuniões</b><span>Até 12 pessoas</span></div></button></div></div>
-  <div class="tabp" id="eq"><div class="opcoes g">
-    <button class="opc"><div><b>Mesas e cadeiras</b><span>Para eventos de associações</span></div></button>
-    <button class="opc"><div><b>Tenda</b><span>6 × 3 m, com montagem</span></div></button>
-    <button class="opc"><div><b>Sistema de som</b><span>Colunas e microfone</span></div></button></div></div>
+  <h2><span class="n">1</span>{T("O que quer marcar?","What would you like to book?")}</h2>
+  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="at">{T("Atendimento","Services")}</button><button data-tab="es">{T("Espaços","Spaces")}</button><button data-tab="eq">{T("Equipamentos","Equipment")}</button></div>
+  <div class="tabp on" id="at"><div class="opcoes g">{at}</div></div>
+  <div class="tabp" id="es"><div class="opcoes g">{es}</div></div>
+  <div class="tabp" id="eq"><div class="opcoes g">{eq}</div></div>
 </section>
 <section>
-  <h2><span class="n">2</span>Dia e hora</h2>
+  <h2><span class="n">2</span>{T("Dia e hora","Day and time")}</h2>
   <div id="cal"></div>
-  <h3>Hora</h3><div class="chips" id="hs"><span class="nota">Escolha primeiro o dia.</span></div>
+  <h3>{T("Hora","Time")}</h3><div class="chips" id="hs"><span class="nota">{T("Escolha primeiro o dia.","Choose a day first.")}</span></div>
 </section>
 <section>
-  <h2><span class="n">3</span>Os seus dados</h2>
+  <h2><span class="n">3</span>{T("Os seus dados","Your details")}</h2>
   <form class="demo" id="f" data-ok="ok">
-    <div class="lin2"><div><label for="nm">Nome</label><input id="nm" required></div><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div></div>
-    <label for="as">Assunto <small>(opcional)</small></label><input id="as">
-    <div class="resumo" id="rs">Escolha o serviço, o dia e a hora.</div>
-    <button class="btn cl lg">Marcar</button>
+    <div class="lin2"><div><label for="nm">{T("Nome","Name")}</label><input id="nm" required></div><div><label for="tl">{T("Telemóvel","Phone")}</label><input id="tl" type="tel" required></div></div>
+    <label for="as">{T("Assunto","Subject")} <small>{T("(opcional)","(optional)")}</small></label><input id="as">
+    <div class="resumo" id="rs"></div>
+    <button class="btn cl lg">{T("Marcar","Book")}</button>
   </form>
-  <div class="ok" id="ok"><b>Marcação feita</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi marcado.</p></div>
+  <div class="ok" id="ok"><b>{T("Marcação feita","Booking confirmed")}</b><span id="okt"></span><p class="nota">{T("Isto é um exemplo: nada foi marcado.","This is an example: nothing was booked.")}</p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da junta</h2>
-  <p>Uma agenda por serviço e por espaço, com os pedidos do dia à vista. Os espaços ocupados deixam de aparecer como livres.</p>
-  <div class="not"><small>Atendimento de amanhã</small><ul class="lista"><li><b>9h15</b><span>Atestado de residência</span></li><li><b>9h30</b><span>Espaço Cidadão</span></li><li><b>10h00</b><span>Apoio social</span></li></ul></div>
+  <h2>{T("Do lado da junta","On the council's side")}</h2>
+  <p>{T("Uma agenda por serviço e por espaço, com os pedidos do dia à vista. Os espaços ocupados deixam de aparecer como livres.","A schedule per service and per space, with the day's bookings at a glance. Booked spaces no longer show as free.")}</p>
+  <div class="not"><small>{T("Atendimento de amanhã","Tomorrow's appointments")}</small><ul class="lista"><li><b>9h15</b><span>{T("Atestado de residência","Proof of residence")}</span></li><li><b>9h30</b><span>{T("Espaço Cidadão","Citizen's Desk")}</span></li><li><b>10h00</b><span>{T("Apoio social","Social support")}</span></li></ul></div>
 </section>"""
     js = r"""
 $$('.opcoes.g').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.opc');if(!b)return;$$('.opcoes.g .opc').forEach(function(x){x.classList.toggle('on',x===b)});rs()})});
-cal($('#cal'),{modo:'single',livre:function(d){return d.getDay()%6!=0&&hashDia(d)>.12},muda:function(s){var h='';['9h00','9h15','9h30','10h00','10h30','11h00','14h00','14h30','15h00','16h00'].forEach(function(x,i){var o=slotOc(s[0],i);h+='<button class="chip" '+(o?'disabled':'')+'>'+x+'</button>'});$('#hs').innerHTML=h;rs()}});
-$('#hs').addEventListener('escolha',rs);
-function rs(){var s=$('#cal').sel,o=$('.opcoes.g .opc.on b'),h=$('#hs .on');$('#rs').innerHTML=(o?'<b>'+o.textContent+'</b>':'Escolha o serviço')+(s.length?' · '+fd(s[0]):'')+(h?' · '+h.textContent:'')}
+cal($('#cal'),{modo:'single',livre:function(d){return d.getDay()%6!=0&&hashDia(d)>.12},muda:function(s){var h='';['9h00','9h15','9h30','10h00','10h30','11h00','14h00','14h30','15h00','16h00'].forEach(function(x,i){h+='<button class="chip" '+(slotOc(s[0],i)?'disabled':'')+'>'+x+'</button>'});$('#hs').innerHTML=h;rs()}});
+$('#hs').addEventListener('escolha',rs);document.addEventListener('lang',rs);
+function rs(){var s=$('#cal').sel,o=$('.opcoes.g .opc.on b'),h=$('#hs .on');$('#rs').innerHTML=(o?'<b>'+vt(o)+'</b>':tx('Escolha o serviço','Choose a service'))+(s.length?' · '+fd(s[0]):'')+(h?' · '+h.textContent:'')}rs();
 $('#f').antes=function(){if(!$('#cal').sel.length||!$('#hs .on')||!$('.opcoes.g .opc.on')){$('#rs').style.outline='2px solid #E9B25A';return false}};
-$('#f').depois=function(){$('#okt').textContent=$('.opcoes.g .opc.on b').textContent+' · '+fd($('#cal').sel[0])+', às '+$('#hs .on').textContent+'. Recebe a confirmação e um lembrete por mensagem.'};
+$('#f').depois=function(){$('#okt').textContent=vt($('.opcoes.g .opc.on b'))+' · '+fd($('#cal').sel[0])+tx(', às ',', at ')+$('#hs .on').textContent+tx('. Recebe a confirmação e um lembrete por mensagem.','. You\'ll get a confirmation and a reminder by message.')};
 """
     pagina("exemplo-marcacoes", titulo="Exemplo de marcações online para instituições",
            desc="Exemplo fictício de marcações de atendimento, espaços e equipamentos para juntas de freguesia, feito pela Postigo Digital.",
-           modulo=("marcações online",) * 2, setor="instituicoes", marca=JF,
-           h1="Marque sem esperar ao telefone", sub="Atendimento, espaços e equipamentos, com dia e hora escolhidos por si.",
-           ola="Experimente: escolha um serviço, um dia e uma hora livres.",
+           modulo=("marcações online", "online booking"), setor="instituicoes", marca=JF,
+           h1=T("Marque sem esperar ao telefone", "Book without waiting on the phone"),
+           sub=T("Atendimento, espaços e equipamentos, com dia e hora escolhidos por si.", "Services, spaces and equipment, on the day and time you choose."),
+           ola=T("Experimente: escolha um serviço, um dia e uma hora livres.", "Try it: choose a service, then a free day and time."),
            corpo=corpo, js=js,
-           cta_h="Quer marcações online na sua instituição?",
-           cta_p="Menos filas e telefonemas, e a agenda de cada serviço organizada.",
+           cta_h=T("Quer marcações online na sua instituição?", "Want online booking for your institution?"),
+           cta_p=T("Menos filas e telefonemas, e a agenda de cada serviço organizada.", "Fewer queues and calls, and each service's schedule organised."),
            wa=wa("Olá, gostava de saber mais sobre as marcações online para instituições."))
 
 
 def inscricoes():
-    acts = [("Hidroginástica sénior", "Terças e quintas, 10h · Piscina municipal", 6, "associacao-0.jpg"),
-            ("Aulas de guitarra", "Sábados, 15h · Sede da associação", 3, "associacao-1.jpg"),
-            ("Caminhada da Primavera", "Domingo, 9h · Partida do Largo da Feira", 24, "junta-3.jpg"),
-            ("Teatro para crianças", "Sextas, 18h · Dos 6 aos 12 anos", 0, "associacao-2.jpg")]
+    acts = [(("Hidroginástica sénior", "Senior aqua aerobics"), ("Terças e quintas, 10h · Piscina municipal", "Tuesdays and Thursdays, 10 am · Municipal pool"), 6, "associacao-0.jpg"),
+            (("Aulas de guitarra", "Guitar lessons"), ("Sábados, 15h · Sede da associação", "Saturdays, 3 pm · Association hall"), 3, "associacao-1.jpg"),
+            (("Caminhada da Primavera", "Spring walk"), ("Domingo, 9h · Partida do Largo da Feira", "Sunday, 9 am · Starts at Largo da Feira"), 24, "junta-3.jpg"),
+            (("Teatro para crianças", "Children's theatre"), ("Sextas, 18h · Dos 6 aos 12 anos", "Fridays, 6 pm · Ages 6 to 12"), 0, "associacao-2.jpg")]
     cards = ""
     for n, d, v, img in acts:
-        bt = f'<button class="btn cl" type="button" data-a="{n}" style="margin-top:10px">Inscrever</button>' if v else '<button class="btn lin" type="button" disabled style="margin-top:10px;opacity:.6">Lista de espera</button>'
-        cards += f'<div class="card"><img src="../modelos/img/{img}" alt="" loading="lazy"><div><b>{n}</b><span>{d}</span><br><span class="vagas">{f"{v} vagas" if v else "Esgotado"}</span><br>{bt}</div></div>'
+        bt = f'<button class="btn cl" type="button" data-a="{n[0]}" style="margin-top:10px">{T("Inscrever","Sign up")}</button>' if v else f'<button class="btn lin" type="button" disabled style="margin-top:10px;opacity:.6">{T("Lista de espera","Waiting list")}</button>'
+        vg = T(f"{v} vagas", f"{v} places left") if v else T("Esgotado", "Full")
+        cards += f'<div class="card"><img src="../modelos/img/{img}" alt="" loading="lazy"><div><b>{T(*n)}</b><span>{T(*d)}</span><br><span class="vagas">{vg}</span><br>{bt}</div></div>'
     corpo = f"""
 <section>
-  <h2>Atividades com inscrições abertas</h2>
+  <h2>{T("Atividades com inscrições abertas","Activities open for sign-up")}</h2>
   <div class="cards">{cards}</div>
 </section>
 <section id="form" hidden>
-  <h2>Inscrição: <span id="an"></span></h2>
+  <h2>{T("Inscrição:","Sign-up:")} <span id="an"></span></h2>
   <form class="demo" id="f" data-ok="ok">
-    <label for="nm">Nome do participante</label><input id="nm" required>
-    <div class="lin2"><div><label for="id">Idade</label><input id="id" type="number" min="1" max="110" required></div><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div></div>
-    <label for="ob">Alguma informação importante? <small>(saúde, alergias…)</small></label><textarea id="ob"></textarea>
-    <label class="check"><input type="checkbox">Sou sócio da associação</label>
-    <label class="check" style="margin-top:8px"><input type="checkbox" required>Autorizo o uso destes dados só para esta atividade.</label>
-    <button class="btn cl lg">Confirmar inscrição</button>
+    <label for="nm">{T("Nome do participante","Participant's name")}</label><input id="nm" required>
+    <div class="lin2"><div><label for="id">{T("Idade","Age")}</label><input id="id" type="number" min="1" max="110" required></div><div><label for="tl">{T("Telemóvel","Phone")}</label><input id="tl" type="tel" required></div></div>
+    <label for="ob">{T("Alguma informação importante?","Anything we should know?")} <small>{T("(saúde, alergias…)","(health, allergies…)")}</small></label><textarea id="ob"></textarea>
+    <label class="check"><input type="checkbox">{T("Sou sócio da associação","I'm a member of the association")}</label>
+    <label class="check" style="margin-top:8px"><input type="checkbox" required>{T("Autorizo o uso destes dados só para esta atividade.","I agree to these details being used only for this activity.")}</label>
+    <button class="btn cl lg">{T("Confirmar inscrição","Confirm sign-up")}</button>
   </form>
-  <div class="ok" id="ok"><b>Inscrição feita</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
+  <div class="ok" id="ok"><b>{T("Inscrição feita","You're signed up")}</b><span id="okt"></span><p class="nota">{T("Isto é um exemplo: nada foi enviado.","This is an example: nothing was sent.")}</p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da associação</h2>
-  <p>A lista de inscritos de cada atividade fica pronta, com as vagas a descer sozinhas. Quando esgota, abre a lista de espera.</p>
-  <div class="not"><small>Inscritos · <span id="dl">Hidroginástica sénior</span></small>
-  <ul class="lista" id="ls"><li><b>Maria do Céu A.</b><span>72 anos · sócia</span></li><li><b>José F.</b><span>68 anos</span></li><li><b>Lurdes P.</b><span>75 anos · sócia</span></li></ul>
-  <div class="acoes"><button class="btn" type="button" id="xp">Exportar lista (Excel)</button></div></div>
-  <p class="nota">O botão descarrega mesmo uma lista de exemplo, para ver como fica.</p>
+  <h2>{T("Do lado da associação","On the association's side")}</h2>
+  <p>{T("A lista de inscritos de cada atividade fica pronta, com as vagas a descer sozinhas. Quando esgota, abre a lista de espera.","Each activity's sign-up list is ready, with places counting down by themselves. When it's full, the waiting list opens.")}</p>
+  <div class="not"><small>{T("Inscritos","Signed up")} · <span id="dl">{T("Hidroginástica sénior","Senior aqua aerobics")}</span></small>
+  <ul class="lista" id="ls"><li><b>Maria do Céu A.</b><span>72 · {T("sócia","member")}</span></li><li><b>José F.</b><span>68</span></li><li><b>Lurdes P.</b><span>75 · {T("sócia","member")}</span></li></ul>
+  <div class="acoes"><button class="btn" type="button" id="xp">{T("Exportar lista (Excel)","Export list (Excel)")}</button></div></div>
+  <p class="nota">{T("O botão descarrega mesmo uma lista de exemplo, para ver como fica.","The button really downloads a sample list, so you can see what it looks like.")}</p>
 </section>"""
     js = r"""
-var atv='Hidroginástica sénior';
-$$('[data-a]').forEach(function(b){b.onclick=function(){atv=b.dataset.a;$('#an').textContent=atv;$('#dl').textContent=atv;$('#form').hidden=false;$('#ok').classList.remove('on');$('#f').hidden=false;$('#form').scrollIntoView({behavior:'smooth'})}});
-$('#f').depois=function(){$('#okt').textContent=$('#nm').value.split(' ')[0]+' está inscrito em “'+atv+'”. Recebe os detalhes e um lembrete por mensagem.';
- $('#ls').insertAdjacentHTML('beforeend','<li><b>'+$('#nm').value.replace(/</g,'')+'</b><span>'+$('#id').value+' anos · agora</span></li>');$('#f').hidden=true};
-$('#xp').onclick=function(){var r=[['Atividade','Nome','Idade','Notas']];$$('#ls li').forEach(function(l){var s=$('span',l).textContent.split(' · ');r.push([atv,$('b',l).textContent,s[0].replace(' anos',''),s.slice(1).join(' ')])});
+var atv=null;
+$$('[data-a]').forEach(function(b){b.onclick=function(){atv=b.closest('.card').querySelector('b');$('#an').innerHTML=atv.innerHTML;$('#dl').innerHTML=atv.innerHTML;$('#form').hidden=false;$('#ok').classList.remove('on');$('#f').hidden=false;$('#form').scrollIntoView({behavior:'smooth'})}});
+$('#f').depois=function(){$('#okt').textContent=tx(pn('#nm')+' está inscrito em “'+vt(atv)+'”. Recebe os detalhes e um lembrete por mensagem.',pn('#nm')+' is signed up for “'+vt(atv)+'”. Details and a reminder will follow by message.');
+ $('#ls').insertAdjacentHTML('beforeend','<li><b>'+$('#nm').value.replace(/</g,'')+'</b><span>'+$('#id').value+' · '+tx('agora','now')+'</span></li>');$('#f').hidden=true};
+$('#xp').onclick=function(){var r=[tx('Atividade;Nome;Idade;Notas','Activity;Name;Age;Notes').split(';')],a=vt($('#dl'));$$('#ls li').forEach(function(l){var s=vt($('span',l)).split(' · ');r.push([a,$('b',l).textContent,s[0],s.slice(1).join(' ')])});
  var csv='﻿'+r.map(function(x){return x.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(';')}).join('\r\n');
- var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='inscritos-exemplo.csv';a.click()};
+ var e=document.createElement('a');e.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));e.download=tx('inscritos-exemplo.csv','signups-example.csv');e.click()};
 """
     pagina("exemplo-inscricoes", titulo="Exemplo de inscrições em atividades",
            desc="Exemplo fictício de inscrições online em atividades, cursos e eventos para associações e juntas, feito pela Postigo Digital.",
-           modulo=("inscrições em atividades",) * 2, setor="instituicoes", marca="Associação Cultural do Freixo",
-           h1="Inscreva-se nas nossas atividades", sub="Escolha a atividade e confirme em menos de um minuto.",
-           ola="Experimente inscrever-se numa atividade e depois exporte a lista no fim da página.",
+           modulo=("inscrições em atividades", "activity sign-ups"), setor="instituicoes", marca=T("Associação Cultural do Freixo", "Freixo Cultural Association"),
+           h1=T("Inscreva-se nas nossas atividades", "Sign up for our activities"),
+           sub=T("Escolha a atividade e confirme em menos de um minuto.", "Choose an activity and confirm in under a minute."),
+           ola=T("Experimente inscrever-se numa atividade e depois exporte a lista no fim da página.", "Try signing up for an activity, then export the list at the bottom of the page."),
            corpo=corpo, js=js, foto="associacao-0.jpg",
-           cta_h="Quer as inscrições da sua instituição online?",
-           cta_p="Formulários simples para atividades, cursos e eventos, com a lista pronta a exportar.",
+           cta_h=T("Quer as inscrições da sua instituição online?", "Want your institution's sign-ups online?"),
+           cta_p=T("Formulários simples para atividades, cursos e eventos, com a lista pronta a exportar.", "Simple forms for activities, courses and events, with the list ready to export."),
            wa=wa("Olá, gostava de saber mais sobre as inscrições em atividades."))
 
 
 def documentos():
-    docs = {
-        "Atestado de residência": ["Cartão de cidadão", "Comprovativo de morada (fatura ou contrato)", "Duas testemunhas eleitoras na freguesia, se a junta pedir"],
-        "Atestado de composição do agregado familiar": ["Cartão de cidadão de todos os membros", "Comprovativo de morada"],
-        "Atestado de situação económica": ["Cartão de cidadão", "Última declaração de IRS ou comprovativo de rendimentos", "Comprovativo de morada"],
-        "Prova de vida": ["Cartão de cidadão", "Documento da entidade que paga a pensão"],
-    }
-    ops = "".join(f'<button class="opc{" on" if i == 0 else ""}" data-d="{i}"><div><b>{n}</b></div></button>' for i, n in enumerate(docs))
-    import json
+    docs = [(("Atestado de residência", "Proof of residence"), [("Cartão de cidadão", "Citizen card"), ("Comprovativo de morada (fatura ou contrato)", "Proof of address (bill or contract)"), ("Duas testemunhas eleitoras na freguesia, se a junta pedir", "Two witnesses registered to vote in the parish, if the council asks")]),
+            (("Atestado de composição do agregado familiar", "Household composition certificate"), [("Cartão de cidadão de todos os membros", "Citizen cards of all members"), ("Comprovativo de morada", "Proof of address")]),
+            (("Atestado de situação económica", "Financial situation certificate"), [("Cartão de cidadão", "Citizen card"), ("Última declaração de IRS ou comprovativo de rendimentos", "Latest tax return or proof of income"), ("Comprovativo de morada", "Proof of address")]),
+            (("Prova de vida", "Proof of life"), [("Cartão de cidadão", "Citizen card"), ("Documento da entidade que paga a pensão", "Document from the pension provider")])]
+    ops = "".join(f'<button class="opc{" on" if i == 0 else ""}" data-d="{i}"><div><b>{T(*n)}</b></div></button>' for i, (n, _) in enumerate(docs))
+    req = "".join(f'<ul class="req" data-d="{i}"{"" if i == 0 else " hidden"} style="margin-top:6px">' + "".join(f"<li>{T(*x)}</li>" for x in r) + "</ul>" for i, (_, r) in enumerate(docs))
     corpo = f"""
 <section>
-  <h2><span class="n">1</span>Que documento precisa?</h2>
+  <h2><span class="n">1</span>{T("Que documento precisa?","Which document do you need?")}</h2>
   <div class="opcoes" id="dc">{ops}</div>
-  <div class="resumo"><b>O que vai precisar</b><ul id="req" style="margin-top:6px"></ul></div>
-  <p class="nota">A lista de documentos é ilustrativa: cada junta define a sua.</p>
+  <div class="resumo"><b>{T("O que vai precisar","What you'll need")}</b>{req}</div>
+  <p class="nota">{T("A lista de documentos é ilustrativa: cada junta define a sua.","This list is illustrative: each council sets its own.")}</p>
 </section>
 <section>
-  <h2><span class="n">2</span>Pedido</h2>
+  <h2><span class="n">2</span>{T("Pedido","Request")}</h2>
   <form class="demo" id="f" data-ok="ok">
-    <label for="nm">Nome completo</label><input id="nm" required>
-    <div class="lin2"><div><label for="tl">Telemóvel</label><input id="tl" type="tel" required></div><div><label for="em">Email</label><input id="em" type="email"></div></div>
-    <label for="fi">Finalidade <small>(para que entidade é)</small></label><input id="fi" placeholder="Ex.: escola, banco, Segurança Social">
-    <label class="btn lin" style="display:inline-flex;margin:12px 0 0" for="ft">📎 Juntar documentos</label><input id="ft" type="file" multiple hidden><div class="nota" id="fts"></div>
-    <label>Como quer receber?</label>
-    <div class="chips" id="rc"><button class="chip on">Levanto na junta</button><button class="chip">Por email, se possível</button></div>
-    <button class="btn cl lg">Enviar pedido</button>
+    <label for="nm">{T("Nome completo","Full name")}</label><input id="nm" required>
+    <div class="lin2"><div><label for="tl">{T("Telemóvel","Phone")}</label><input id="tl" type="tel" required></div><div><label for="em">Email</label><input id="em" type="email"></div></div>
+    <label for="fi">{T("Finalidade","Purpose")} <small>{T("(para que entidade é)","(who it's for)")}</small></label><input id="fi" {PH("Ex.: escola, banco, Segurança Social","E.g. school, bank, Social Security")}>
+    <label class="btn lin" style="display:inline-flex;margin:12px 0 0" for="ft">📎 {T("Juntar documentos","Attach documents")}</label><input id="ft" type="file" multiple hidden><div class="nota" id="fts"></div>
+    <label>{T("Como quer receber?","How would you like to receive it?")}</label>
+    <div class="chips" id="rc"><button class="chip on" data-j="1">{T("Levanto na junta","I'll collect it")}</button><button class="chip">{T("Por email, se possível","By email, if possible")}</button></div>
+    <button class="btn cl lg">{T("Enviar pedido","Send request")}</button>
   </form>
-  <div class="ok" id="ok"><b>Pedido recebido</b><span id="okt"></span><p class="nota">Isto é um exemplo: nada foi enviado.</p></div>
+  <div class="ok" id="ok"><b>{T("Pedido recebido","Request received")}</b><span id="okt"></span><p class="nota">{T("Isto é um exemplo: nada foi enviado.","This is an example: nothing was sent.")}</p></div>
 </section>
 <section class="dono">
-  <h2>Do lado da junta</h2>
-  <p>O pedido chega com os documentos e a finalidade. Prepara-se com antecedência e avisa-se a pessoa quando está pronto, sem idas e voltas ao balcão.</p>
-  <div class="not"><small>Pedidos de hoje</small><ul class="lista"><li><b>Atestado de residência</b><span class="estado a">Em preparação</span></li><li><b>Prova de vida</b><span class="estado f">Pronto</span></li></ul></div>
-  <p class="nota">Alguns documentos exigem a presença da pessoa ou de testemunhas. A página explica isso antes do pedido.</p>
+  <h2>{T("Do lado da junta","On the council's side")}</h2>
+  <p>{T("O pedido chega com os documentos e a finalidade. Prepara-se com antecedência e avisa-se a pessoa quando está pronto, sem idas e voltas ao balcão.","The request arrives with the documents and purpose. Staff prepare it in advance and let the person know when it's ready, with no back and forth at the desk.")}</p>
+  <div class="not"><small>{T("Pedidos de hoje","Today's requests")}</small><ul class="lista"><li><b>{T("Atestado de residência","Proof of residence")}</b><span class="estado a">{T("Em preparação","In progress")}</span></li><li><b>{T("Prova de vida","Proof of life")}</b><span class="estado f">{T("Pronto","Ready")}</span></li></ul></div>
+  <p class="nota">{T("Alguns documentos exigem a presença da pessoa ou de testemunhas. A página explica isso antes do pedido.","Some documents require the person or witnesses to be present. The page explains this before the request.")}</p>
 </section>"""
-    js = "var REQ=" + json.dumps(list(docs.values()), ensure_ascii=False) + r""";
-function req(){var i=+$('#dc .on').dataset.d;$('#req').innerHTML=REQ[i].map(function(x){return '<li>'+x+'</li>'}).join('')}
-$('#dc').addEventListener('escolha',req);req();
+    js = r"""
+$('#dc').addEventListener('escolha',function(){var i=$('#dc .on').dataset.d;$$('.req').forEach(function(u){u.hidden=u.dataset.d!=i})});
 $('#ft').onchange=function(){$('#fts').textContent=Array.prototype.map.call(this.files,function(f){return '📄 '+f.name}).join('  ')};
-$('#f').depois=function(){$('#okt').textContent=$('#dc .on b').textContent+'. Avisamos por mensagem quando estiver pronto'+($('#rc .on').textContent.indexOf('junta')>-1?' para levantar.':'.')};
+$('#f').depois=function(){var j=$('#rc .on').dataset.j;$('#okt').textContent=vt($('#dc .on b'))+tx('. Avisamos por mensagem quando estiver pronto'+(j?' para levantar.':'.'),'. We\'ll message you when it\'s ready'+(j?' to collect.':'.'))};
 """
     pagina("exemplo-documentos", titulo="Exemplo de pedido de documentos online",
            desc="Exemplo fictício de pedido de atestados e declarações online para juntas de freguesia, feito pela Postigo Digital.",
-           modulo=("pedido de documentos online",) * 2, setor="instituicoes", marca=JF,
-           h1="Peça atestados e declarações online", sub="Veja o que precisa, faça o pedido e levante quando estiver pronto.",
-           ola="Escolha um documento para ver o que é preciso e experimente o pedido com dados inventados.",
+           modulo=("pedido de documentos online", "online document requests"), setor="instituicoes", marca=JF,
+           h1=T("Peça atestados e declarações online", "Request certificates online"),
+           sub=T("Veja o que precisa, faça o pedido e levante quando estiver pronto.", "See what you need, send the request and collect it when it's ready."),
+           ola=T("Escolha um documento para ver o que é preciso e experimente o pedido com dados inventados.", "Pick a document to see what's needed, and try the request with made-up details."),
            corpo=corpo, js=js,
-           cta_h="Quer os pedidos de documentos online na sua junta?",
-           cta_p="Menos idas ao balcão para a população e pedidos organizados para os serviços.",
+           cta_h=T("Quer os pedidos de documentos online na sua junta?", "Want online document requests for your council?"),
+           cta_p=T("Menos idas ao balcão para a população e pedidos organizados para os serviços.", "Fewer trips to the desk for residents, and organised requests for staff."),
            wa=wa("Olá, gostava de saber mais sobre os pedidos de documentos online."))
 
 
 # ---------------------------------------------------------------- ÍNDICE
 
 LISTA = [
-    ("Alojamentos", "alojamentos", [("exemplo-reservas", "Calendário e reservas diretas"), ("exemplo-checkin", "Check-in online"),
-                                    ("exemplo-guia", "Guia digital do hóspede"), ("exemplo-avaliacao", "Pedido de avaliação")]),
-    ("Negócios locais", "negocios", [("exemplo-encomendas", "Marcações ou encomendas online"), ("exemplo-menu", "Menu ou catálogo digital com QR"),
-                                     ("exemplo-vales", "Vales de oferta"), ("exemplo-avisos", "Avisos de novidades por WhatsApp")]),
-    ("Empresas", "empresas", [("exemplo-orcamento", "Pedido de orçamento com fotografias"), ("exemplo-obras", "Galeria de obras por tipo e zona"),
-                              ("exemplo-visita", "Agenda de visitas técnicas"), ("exemplo-avaliacao/?s=empresa", "Pedido de avaliação no Google")]),
-    ("Instituições", "instituicoes", [("exemplo-ocorrencias", "Reportar ocorrências"), ("exemplo-marcacoes", "Marcações"),
-                                      ("exemplo-inscricoes", "Inscrições em atividades"), ("exemplo-avisos/?s=inst", "Avisos por WhatsApp ou email"),
-                                      ("exemplo-documentos", "Pedidos de documentos")]),
+    (("Alojamentos", "Accommodation"), [("exemplo-reservas", ("Calendário e reservas diretas", "Calendar and direct booking")), ("exemplo-checkin", ("Check-in online", "Online check-in")),
+                                         ("exemplo-guia", ("Guia digital do hóspede", "Digital guest guide")), ("exemplo-avaliacao", ("Pedido de avaliação", "Review request"))]),
+    (("Negócios locais", "Local businesses"), [("exemplo-encomendas", ("Marcações ou encomendas online", "Online bookings or orders")), ("exemplo-menu", ("Menu ou catálogo digital com QR", "Digital menu or catalogue with QR")),
+                                               ("exemplo-vales", ("Vales de oferta", "Gift vouchers")), ("exemplo-avisos", ("Avisos de novidades por WhatsApp", "WhatsApp updates"))]),
+    (("Empresas", "Companies"), [("exemplo-orcamento", ("Pedido de orçamento com fotografias", "Quote request with photos")), ("exemplo-obras", ("Galeria de obras por tipo e zona", "Project gallery by type and area")),
+                                 ("exemplo-visita", ("Agenda de visitas técnicas", "Technical visit booking")), ("exemplo-avaliacao/?s=empresa", ("Pedido de avaliação no Google", "Google review request"))]),
+    (("Instituições", "Institutions"), [("exemplo-ocorrencias", ("Reportar ocorrências", "Report a problem")), ("exemplo-marcacoes", ("Marcações", "Bookings")),
+                                        ("exemplo-inscricoes", ("Inscrições em atividades", "Activity sign-ups")), ("exemplo-avisos/?s=inst", ("Avisos por WhatsApp ou email", "WhatsApp or email updates")),
+                                        ("exemplo-documentos", ("Pedidos de documentos", "Document requests"))]),
 ]
 
 
 def indice():
     secs = ""
-    for nome, s, it in LISTA:
-        li = "".join(f'<a class="opc" href="../{u}{"" if "?" in u else "/"}"><div><b>{n}</b></div>→</a>' for u, n in it)
-        secs += f'<section><h2>{nome}</h2><div class="opcoes">{li}</div></section>'
+    for nome, it in LISTA:
+        li = "".join(f'<a class="opc" href="../{u}{"" if "?" in u else "/"}"><div><b>{T(*n)}</b></div>→</a>' for u, n in it)
+        secs += f'<section><h2>{T(*nome)}</h2><div class="opcoes">{li}</div></section>'
     h = f"""<!doctype html>
 <html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Exemplos de serviços online · Postigo Digital</title>{ICS}<style>{CSS}</style></head>
-<body class="pt"><div class="faixa">Exemplos fictícios · feitos pela <a href="{SITE}#online-alojamentos">Postigo Digital</a></div>
-<header><a class="voltar" href="{SITE}">← Voltar ao site</a><div class="top"><span class="marca">Postigo Digital</span></div>
-<h1>Serviços online, em exemplos</h1><p>Um exemplo fictício de cada módulo, para ver no telemóvel como funciona.</p></header>
+<body class="pt"><div class="faixa">{T("Exemplos fictícios · feitos pela","Fictional examples · made by")} <a href="{SITE}#online-alojamentos">Postigo Digital</a></div>
+<header><a class="voltar" id="voltar" href="{SITE}">{T("← Voltar ao site","← Back to the site")}</a><div class="top"><span class="marca">Postigo Digital</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+<h1>{T("Serviços online, em exemplos","Online services, by example")}</h1><p>{T("Um exemplo fictício de cada módulo, para ver no telemóvel como funciona.","A fictional example of each module, to see on your phone how it works.")}</p></header>
 <main>{secs}</main>
-<footer>Exemplos fictícios · nomes, dados e fotografias ilustrativos · <a href="{SITE}">postigodigital.pt</a></footer></body></html>
+<footer>{T("Exemplos fictícios · nomes, dados e fotografias ilustrativos","Fictional examples · illustrative names, data and photos")} · <a href="{SITE}">postigodigital.pt</a></footer>
+<script>{JS}</script></body></html>
 """
     os.makedirs(os.path.join(RAIZ, "exemplos"), exist_ok=True)
     open(os.path.join(RAIZ, "exemplos", "index.html"), "w", encoding="utf-8").write(h)

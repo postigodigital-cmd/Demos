@@ -160,7 +160,7 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
     <label for="a1"><span class="pt">Nome completo</span><span class="en">Full name</span></label><input id="a1" required autocomplete="name">
     <div class="lin2"><div><label for="a2"><span class="pt">Data de nascimento</span><span class="en">Date of birth</span></label><input id="a2" type="date" required></div>
     <div><label for="a3"><span class="pt">Nacionalidade</span><span class="en">Nationality</span></label><input id="a3" required list="paises"></div></div>
-    <div class="lin2"><div><label for="a4"><span class="pt">Documento</span><span class="en">ID document</span></label><select id="a4"><option><span class="pt">Cartão de cidadão</span><span class="en">ID card</span></option><option><span class="pt">Passaporte</span><span class="en">Passport</span></option></select></div>
+    <div class="lin2"><div><label for="a4"><span class="pt">Documento</span><span class="en">ID document</span></label><select id="a4"><option data-en="ID card">Cartão de cidadão</option><option data-en="Passport">Passaporte</option></select></div>
     <div><label for="a5"><span class="pt">N.º do documento</span><span class="en">Document no.</span></label><input id="a5" required></div></div>
     <label for="a6"><span class="pt">País de residência</span><span class="en">Country of residence</span></label><input id="a6" required list="paises">
     <datalist id="paises"><option>Portugal</option><option>Espanha</option><option>França</option><option>Reino Unido</option><option>Alemanha</option><option>Brasil</option><option>Países Baixos</option></datalist>
@@ -210,8 +210,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});

@@ -141,59 +141,59 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </style>
 </head>
 <body class="pt">
-<div class="faixa">Exemplo fictício de reporte de ocorrências · feito pela <a href="https://postigodigital.pt/#online-instituicoes">Postigo Digital</a></div>
+<div class="faixa"><span class="pt">Exemplo fictício de reporte de ocorrências · feito pela <a href="https://postigodigital.pt/#online-instituicoes">Postigo Digital</a></span><span class="en">Fictional example of issue reporting · made by <a href="https://postigodigital.pt/en/#online-instituicoes">Postigo Digital</a></span></div>
 <header class="foto" style="background-image:linear-gradient(rgba(20,34,26,.78),rgba(20,34,26,.9)),url(../modelos/img/junta-0.jpg)">
-  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-instituicoes">← Voltar ao site</a>
-  <div class="top"><span class="marca">Junta de Freguesia de Vale do Freixo</span></div>
-  <h1>Reportar uma ocorrência</h1>
-  <p>Buracos, iluminação ou lixo: com fotografia e localização, em 30 segundos.</p>
-  <div class="ola">Experimente. O botão de localização preenche uma morada de exemplo e a fotografia fica só no seu ecrã.</div>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-instituicoes"><span class="pt">← Voltar ao site</span><span class="en">← Back to the site</span></a>
+  <div class="top"><span class="marca"><span class="pt">Junta de Freguesia de Vale do Freixo</span><span class="en">Vale do Freixo Parish Council</span></span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Reportar uma ocorrência</span><span class="en">Report a problem</span></h1>
+  <p><span class="pt">Buracos, iluminação ou lixo: com fotografia e localização, em 30 segundos.</span><span class="en">Potholes, lighting or rubbish: with photo and location, in 30 seconds.</span></p>
+  <div class="ola"><span class="pt">Experimente. O botão de localização preenche uma morada de exemplo e a fotografia fica só no seu ecrã.</span><span class="en">Try it. The location button fills in an example address, and the photo stays on your screen.</span></div>
 </header>
 <main>
 
 <section>
   <form class="demo" id="f" data-ok="ok">
-  <h2><span class="n">1</span>O que se passa?</h2>
-  <div class="chips" id="tp"><button class="chip on">Buraco na estrada</button><button class="chip">Iluminação</button><button class="chip">Lixo e limpeza</button><button class="chip">Árvores e jardins</button><button class="chip">Sinalização</button><button class="chip">Outro</button></div>
-  <h2 style="margin-top:20px"><span class="n">2</span>Onde?</h2>
-  <button type="button" class="btn lin" id="loc">📍 Usar a minha localização</button>
-  <input id="lc" required placeholder="Ou escreva a rua e um ponto de referência" style="margin-top:10px">
-  <h2 style="margin-top:20px"><span class="n">3</span>Fotografia e descrição</h2>
-  <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 Tirar ou juntar fotografia</label><input id="ft" type="file" accept="image/*" capture="environment" hidden>
+  <h2><span class="n">1</span><span class="pt">O que se passa?</span><span class="en">What's the problem?</span></h2>
+  <div class="chips" id="tp"><button class="chip on"><span class="pt">Buraco na estrada</span><span class="en">Pothole</span></button><button class="chip"><span class="pt">Iluminação</span><span class="en">Street lighting</span></button><button class="chip"><span class="pt">Lixo e limpeza</span><span class="en">Rubbish and cleaning</span></button><button class="chip"><span class="pt">Árvores e jardins</span><span class="en">Trees and gardens</span></button><button class="chip"><span class="pt">Sinalização</span><span class="en">Road signs</span></button><button class="chip"><span class="pt">Outro</span><span class="en">Other</span></button></div>
+  <h2 style="margin-top:20px"><span class="n">2</span><span class="pt">Onde?</span><span class="en">Where?</span></h2>
+  <button type="button" class="btn lin" id="loc">📍 <span class="pt">Usar a minha localização</span><span class="en">Use my location</span></button>
+  <input id="lc" required placeholder="Ou escreva a rua e um ponto de referência" data-ph-pt="Ou escreva a rua e um ponto de referência" data-ph-en="Or type the street and a landmark" style="margin-top:10px">
+  <h2 style="margin-top:20px"><span class="n">3</span><span class="pt">Fotografia e descrição</span><span class="en">Photo and description</span></h2>
+  <label class="btn lin" style="display:inline-flex;margin:0" for="ft">📷 <span class="pt">Tirar ou juntar fotografia</span><span class="en">Take or add a photo</span></label><input id="ft" type="file" accept="image/*" capture="environment" hidden>
   <div class="fotos" id="fts"></div>
-  <label for="ds">Descrição <small>(opcional)</small></label><textarea id="ds"></textarea>
-  <label for="ct">Contacto para acompanhar <small>(opcional)</small></label><input id="ct" placeholder="Telemóvel ou email">
-  <button class="btn cl lg">Enviar ocorrência</button>
+  <label for="ds"><span class="pt">Descrição</span><span class="en">Description</span> <small><span class="pt">(opcional)</span><span class="en">(optional)</span></small></label><textarea id="ds"></textarea>
+  <label for="ct"><span class="pt">Contacto para acompanhar</span><span class="en">Contact for updates</span> <small><span class="pt">(opcional)</span><span class="en">(optional)</span></small></label><input id="ct" placeholder="Telemóvel ou email" data-ph-pt="Telemóvel ou email" data-ph-en="Phone or email">
+  <button class="btn cl lg"><span class="pt">Enviar ocorrência</span><span class="en">Send report</span></button>
   </form>
-  <div class="ok" id="ok"><b>Ocorrência registada</b>N.º <span id="nr"></span>. Pode acompanhar o estado nesta página. Isto é um exemplo: nada foi enviado.
-    <ul class="lista" style="margin-top:10px"><li><b>Recebida</b><span class="estado r">agora</span></li><li><span>Em análise</span><span>–</span></li><li><span>Resolvida</span><span>–</span></li></ul></div>
+  <div class="ok" id="ok"><b><span class="pt">Ocorrência registada</span><span class="en">Report logged</span></b><span class="pt">N.º</span><span class="en">No.</span> <span id="nr"></span>. <span class="pt">Pode acompanhar o estado nesta página. Isto é um exemplo: nada foi enviado.</span><span class="en">You can follow its status on this page. This is an example: nothing was sent.</span>
+    <ul class="lista" style="margin-top:10px"><li><b><span class="pt">Recebida</span><span class="en">Received</span></b><span class="estado r"><span class="pt">agora</span><span class="en">now</span></span></li><li><span><span class="pt">Em análise</span><span class="en">Under review</span></span><span>–</span></li><li><span><span class="pt">Resolvida</span><span class="en">Resolved</span></span><span>–</span></li></ul></div>
 </section>
 <section>
-  <h2>Ocorrências recentes</h2>
+  <h2><span class="pt">Ocorrências recentes</span><span class="en">Recent reports</span></h2>
   <ul class="lista">
-    <li><div><b>Iluminação · Rua do Moinho</b><br><span>Candeeiro apagado junto ao n.º 8</span></div><span class="estado f">Resolvida</span></li>
-    <li><div><b>Buraco · Estrada da Ponte</b><br><span>Reportado por 3 pessoas</span></div><span class="estado a">Em análise</span></li>
-    <li><div><b>Lixo · Largo da Feira</b><br><span>Monos junto ao ecoponto</span></div><span class="estado r">Recebida</span></li>
+    <li><div><b><span class="pt">Iluminação · Rua do Moinho</span><span class="en">Lighting · Rua do Moinho</span></b><br><span><span class="pt">Candeeiro apagado junto ao n.º 8</span><span class="en">Street light out near no. 8</span></span></div><span class="estado f"><span class="pt">Resolvida</span><span class="en">Resolved</span></span></li>
+    <li><div><b><span class="pt">Buraco · Estrada da Ponte</span><span class="en">Pothole · Estrada da Ponte</span></b><br><span><span class="pt">Reportado por 3 pessoas</span><span class="en">Reported by 3 people</span></span></div><span class="estado a"><span class="pt">Em análise</span><span class="en">Under review</span></span></li>
+    <li><div><b><span class="pt">Lixo · Largo da Feira</span><span class="en">Rubbish · Largo da Feira</span></b><br><span><span class="pt">Monos junto ao ecoponto</span><span class="en">Bulky waste by the recycling point</span></span></div><span class="estado r"><span class="pt">Recebida</span><span class="en">Received</span></span></li>
   </ul>
-  <p class="nota">Quem já reportou não precisa de voltar a ligar: o estado muda aqui.</p>
+  <p class="nota"><span class="pt">Quem já reportou não precisa de voltar a ligar: o estado muda aqui.</span><span class="en">No need to call again after reporting: the status updates here.</span></p>
 </section>
 <section class="dono">
-  <h2>Do lado da junta</h2>
-  <p>Todas as ocorrências num só sítio, com fotografia e localização, em vez de telefonemas, mensagens e papéis.</p>
+  <h2><span class="pt">Do lado da junta</span><span class="en">On the council's side</span></h2>
+  <p><span class="pt">Todas as ocorrências num só sítio, com fotografia e localização, em vez de telefonemas, mensagens e papéis.</span><span class="en">All reports in one place, with photo and location, instead of calls, messages and paper.</span></p>
   <ul class="lista col">
-    <li><b>Por tipo e por rua</b><span>Fácil de passar à equipa certa.</span></li>
-    <li><b>Estado à vista</b><span>Recebida, em análise, resolvida.</span></li>
-    <li><b>Resumo do mês</b><span>Útil para as reuniões e para o relatório de atividades.</span></li>
+    <li><b><span class="pt">Por tipo e por rua</span><span class="en">By type and street</span></b><span><span class="pt">Fácil de passar à equipa certa.</span><span class="en">Easy to pass on to the right team.</span></span></li>
+    <li><b><span class="pt">Estado à vista</span><span class="en">Status at a glance</span></b><span><span class="pt">Recebida, em análise, resolvida.</span><span class="en">Received, under review, resolved.</span></span></li>
+    <li><b><span class="pt">Resumo do mês</span><span class="en">Monthly summary</span></b><span><span class="pt">Útil para as reuniões e para o relatório de atividades.</span><span class="en">Useful for meetings and the activity report.</span></span></li>
   </ul>
 </section>
 </main>
 <footer>
   <div class="cta">
-    <h3>Quer as ocorrências da sua freguesia organizadas?</h3>
-    <p>Um só sítio para a população reportar e para a junta acompanhar, sem instalar nenhuma app.</p>
+    <h3><span class="pt">Quer as ocorrências da sua freguesia organizadas?</span><span class="en">Want your parish's reports organised?</span></h3>
+    <p><span class="pt">Um só sítio para a população reportar e para a junta acompanhar, sem instalar nenhuma app.</span><span class="en">One place for residents to report and the council to follow up, with no app to install.</span></p>
     <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20o%20reporte%20de%20ocorr%C3%AAncias." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
   </div>
-  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+  <span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative names, data and photos · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
 </footer>
 <script>
 var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
@@ -203,8 +203,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -236,7 +240,7 @@ function hashDia(d){var x=d.getFullYear()*372+d.getMonth()*31+d.getDate();x=(x*2
 $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.antes&&f.antes()===false)return;var ok=$('#'+f.dataset.ok);if(ok){ok.classList.add('on');f.depois&&f.depois(ok);ok.scrollIntoView({behavior:'smooth',block:'center'})}})});
 
 
-$('#loc').onclick=function(){$('#lc').value='Rua da Igreja, junto ao n.º 12 (exemplo)'};
+$('#loc').onclick=function(){$('#lc').value=tx('Rua da Igreja, junto ao n.º 12 (exemplo)','Rua da Igreja, near no. 12 (example)')};
 $('#ft').onchange=function(){if(this.files[0])$('#fts').innerHTML='<img src="'+URL.createObjectURL(this.files[0])+'" alt="">'};
 $('#f').depois=function(){$('#nr').textContent=new Date().getFullYear()+'-0'+(80+Math.floor(Math.random()*19));$('#f').hidden=true};
 </script>

@@ -141,57 +141,57 @@ footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
 </style>
 </head>
 <body class="pt">
-<div class="faixa">Exemplo fictício de vales de oferta · feito pela <a href="https://postigodigital.pt/#online-negocios">Postigo Digital</a></div>
+<div class="faixa"><span class="pt">Exemplo fictício de vales de oferta · feito pela <a href="https://postigodigital.pt/#online-negocios">Postigo Digital</a></span><span class="en">Fictional example of gift vouchers · made by <a href="https://postigodigital.pt/en/#online-negocios">Postigo Digital</a></span></div>
 <header class="foto" style="background-image:linear-gradient(rgba(20,34,26,.78),rgba(20,34,26,.9)),url(../modelos/img/balcao-3.jpg)">
-  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-negocios">← Voltar ao site</a>
-  <div class="top"><span class="marca">Doces da Rosa</span></div>
-  <h1>Ofereça um vale da Doces da Rosa</h1>
-  <p>Para o Natal, aniversários e datas especiais.</p>
-  <div class="ola">Escolha um vale, escreva a mensagem e veja como fica. Nada é comprado nem enviado.</div>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-negocios"><span class="pt">← Voltar ao site</span><span class="en">← Back to the site</span></a>
+  <div class="top"><span class="marca">Doces da Rosa</span><div class="lang"><button class="on" data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+  <h1><span class="pt">Ofereça um vale da Doces da Rosa</span><span class="en">Give a Doces da Rosa voucher</span></h1>
+  <p><span class="pt">Para o Natal, aniversários e datas especiais.</span><span class="en">For Christmas, birthdays and special days.</span></p>
+  <div class="ola"><span class="pt">Escolha um vale, escreva a mensagem e veja como fica. Nada é comprado nem enviado.</span><span class="en">Pick a voucher, write a message and see how it looks. Nothing is bought or sent.</span></div>
 </header>
 <main>
 
 <section>
-  <h2><span class="n">1</span>Escolha o vale</h2>
+  <h2><span class="n">1</span><span class="pt">Escolha o vale</span><span class="en">Choose a voucher</span></h2>
   <div class="opcoes" id="tipo">
-    <button class="opc on" data-n="Lanche para dois"><div><b>Lanche para dois</b><span>Dois cafés ou chás e dois bolos à escolha</span></div></button>
-    <button class="opc" data-n="Bolo de aniversário"><div><b>Bolo de aniversário</b><span>Um bolo inteiro, por encomenda</span></div></button>
-    <button class="opc" data-n="Workshop de pastelaria"><div><b>Workshop de pastelaria</b><span>Uma manhã na cozinha connosco</span></div></button>
+    <button class="opc on"><div><b><span class="pt">Lanche para dois</span><span class="en">Afternoon tea for two</span></b><span><span class="pt">Dois cafés ou chás e dois bolos à escolha</span><span class="en">Two coffees or teas and two cakes of your choice</span></span></div></button>
+    <button class="opc"><div><b><span class="pt">Bolo de aniversário</span><span class="en">Birthday cake</span></b><span><span class="pt">Um bolo inteiro, por encomenda</span><span class="en">A whole cake, made to order</span></span></div></button>
+    <button class="opc"><div><b><span class="pt">Workshop de pastelaria</span><span class="en">Pastry workshop</span></b><span><span class="pt">Uma manhã na cozinha connosco</span><span class="en">A morning in the kitchen with us</span></span></div></button>
   </div>
 </section>
 <section>
-  <h2><span class="n">2</span>Personalize</h2>
+  <h2><span class="n">2</span><span class="pt">Personalize</span><span class="en">Personalise it</span></h2>
   <form class="demo" id="f" data-ok="ok">
-    <div class="lin2"><div><label for="pa">Para</label><input id="pa" required value="Mãe"></div><div><label for="de">De</label><input id="de" required value="Rita"></div></div>
-    <label for="me">Mensagem</label><textarea id="me">Feliz Natal! Um miminho para quando lhe apetecer.</textarea>
-    <label>Como envia?</label>
-    <div class="chips" id="env"><button class="chip on">Por WhatsApp numa data</button><button class="chip">Por email</button><button class="chip">Imprimo eu</button></div>
-    <h3>Pré-visualização</h3>
+    <div class="lin2"><div><label for="pa"><span class="pt">Para</span><span class="en">To</span></label><input id="pa" required placeholder="Mãe" data-ph-pt="Mãe" data-ph-en="Mum"></div><div><label for="de"><span class="pt">De</span><span class="en">From</span></label><input id="de" required placeholder="Rita" data-ph-pt="Rita" data-ph-en="Rita"></div></div>
+    <label for="me"><span class="pt">Mensagem</span><span class="en">Message</span></label><textarea id="me" placeholder="Feliz Natal! Um miminho para quando lhe apetecer." data-ph-pt="Feliz Natal! Um miminho para quando lhe apetecer." data-ph-en="Merry Christmas! A little treat for whenever you like."></textarea>
+    <label><span class="pt">Como envia?</span><span class="en">How will you send it?</span></label>
+    <div class="chips" id="env"><button class="chip on"><span class="pt">Por WhatsApp numa data</span><span class="en">By WhatsApp on a date</span></button><button class="chip"><span class="pt">Por email</span><span class="en">By email</span></button><button class="chip"><span class="pt">Imprimo eu</span><span class="en">I'll print it</span></button></div>
+    <h3><span class="pt">Pré-visualização</span><span class="en">Preview</span></h3>
     <div id="vale" style="background:linear-gradient(135deg,#1E3227,#2B4536);color:#F3EEE3;border-radius:16px;padding:20px;position:relative;overflow:hidden">
-      <div style="font:600 12px system-ui;letter-spacing:.14em;text-transform:uppercase;color:#E9B25A">Vale de oferta · Doces da Rosa</div>
-      <div id="vt" style="font:600 24px/1.2 Georgia,serif;margin:10px 0 6px">Lanche para dois</div>
+      <div style="font:600 12px system-ui;letter-spacing:.14em;text-transform:uppercase;color:#E9B25A"><span class="pt">Vale de oferta</span><span class="en">Gift voucher</span> · Doces da Rosa</div>
+      <div id="vt" style="font:600 24px/1.2 Georgia,serif;margin:10px 0 6px"></div>
       <div id="vm" style="opacity:.9;font-size:15px"></div>
       <div style="display:flex;justify-content:space-between;margin-top:16px;font-size:13px;opacity:.8"><span id="vpd"></span><span>VAL-2412-07</span></div>
     </div>
-    <button class="btn cl lg">Comprar vale</button>
-    <p class="nota">O pagamento combina-se como o negócio preferir: MB WAY, transferência ou na loja.</p>
+    <button class="btn cl lg"><span class="pt">Comprar vale</span><span class="en">Buy voucher</span></button>
+    <p class="nota"><span class="pt">O pagamento combina-se como o negócio preferir: MB WAY, transferência ou na loja.</span><span class="en">Payment is arranged the way the business prefers: MB WAY, bank transfer or in the shop.</span></p>
   </form>
-  <div class="ok" id="ok"><b>Vale pronto</b>Num caso real, o vale segue com um código único depois de confirmado o pagamento. Isto é um exemplo: nada foi enviado.</div>
+  <div class="ok" id="ok"><b><span class="pt">Vale pronto</span><span class="en">Voucher ready</span></b><span class="pt">Num caso real, o vale segue com um código único depois de confirmado o pagamento. Isto é um exemplo: nada foi enviado.</span><span class="en">In a real setup, the voucher is sent with a unique code once payment is confirmed. This is an example: nothing was sent.</span></div>
 </section>
 <section class="dono">
-  <h2>Do lado do negócio</h2>
-  <p>Quando o cliente aparece, confirma-se o código e o vale fica marcado como usado.</p>
-  <div class="not"><small>Validar vale</small><div class="lin2"><input id="cod" value="VAL-2412-07" aria-label="Código"><button class="btn" id="val" type="button">Confirmar</button></div><div id="vr" class="nota"></div></div>
-  <p class="nota">Vende-se mais no Natal, no Dia da Mãe e em aniversários, sem papel nem trocos.</p>
+  <h2><span class="pt">Do lado do negócio</span><span class="en">On the business side</span></h2>
+  <p><span class="pt">Quando o cliente aparece, confirma-se o código e o vale fica marcado como usado.</span><span class="en">When the customer comes in, you check the code and the voucher is marked as used.</span></p>
+  <div class="not"><small><span class="pt">Validar vale</span><span class="en">Check voucher</span></small><div class="lin2"><input id="cod" value="VAL-2412-07" aria-label="Código"><button class="btn" id="val" type="button"><span class="pt">Confirmar</span><span class="en">Check</span></button></div><div id="vr" class="nota"></div></div>
+  <p class="nota"><span class="pt">Vende-se mais no Natal, no Dia da Mãe e em aniversários, sem papel nem trocos.</span><span class="en">Popular at Christmas, on Mother's Day and for birthdays, with no paper or change.</span></p>
 </section>
 </main>
 <footer>
   <div class="cta">
-    <h3>Quer vender vales de oferta no seu site?</h3>
-    <p>Os vales levam o seu nome e as suas cores, com código único para validar ao balcão.</p>
+    <h3><span class="pt">Quer vender vales de oferta no seu site?</span><span class="en">Want to sell gift vouchers on your website?</span></h3>
+    <p><span class="pt">Os vales levam o seu nome e as suas cores, com código único para validar ao balcão.</span><span class="en">Vouchers carry your name and colours, with a unique code to check at the counter.</span></p>
     <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20os%20vales%20de%20oferta." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
   </div>
-  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+  <span class="pt">Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a></span><span class="en">Fictional example · illustrative names, data and photos · <a href="https://postigodigital.pt/en/">postigodigital.pt</a></span>
 </footer>
 <script>
 var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
@@ -201,8 +201,12 @@ var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],e
 function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
 function $(s,c){return (c||document).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
-var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+function tx(pt,en){return L()=='en'?en:pt}
+function vt(e){return (e.innerText||e.textContent).trim()}
+function pn(s){return $(s).value.trim().split(' ')[0]}
+function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
 if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
@@ -234,9 +238,10 @@ function hashDia(d){var x=d.getFullYear()*372+d.getMonth()*31+d.getDate();x=(x*2
 $$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.antes&&f.antes()===false)return;var ok=$('#'+f.dataset.ok);if(ok){ok.classList.add('on');f.depois&&f.depois(ok);ok.scrollIntoView({behavior:'smooth',block:'center'})}})});
 
 
-function pv(){$('#vt').textContent=$('#tipo .on').dataset.n;$('#vm').textContent='“'+$('#me').value+'”';$('#vpd').textContent='Para '+$('#pa').value+' · de '+$('#de').value}
-['pa','de','me'].forEach(function(i){$('#'+i).oninput=pv});$('#tipo').addEventListener('escolha',pv);pv();
-var usado=false;$('#val').onclick=function(){var ok=/^VAL-2412-07$/i.test($('#cod').value.trim());$('#vr').innerHTML=!ok?'Código não encontrado.':usado?'⚠️ Este vale já foi usado.':'✓ Válido: '+$('#tipo .on').dataset.n+'. Marcado como usado.';if(ok)usado=true};
+function v(id){var e=$('#'+id);return e.value||e.placeholder}
+function pv(){$('#vt').textContent=vt($('#tipo .on b'));$('#vm').textContent='“'+v('me')+'”';$('#vpd').textContent=tx('Para ','To ')+v('pa')+tx(' · de ',' · from ')+v('de')}
+['pa','de','me'].forEach(function(i){$('#'+i).oninput=pv});$('#tipo').addEventListener('escolha',pv);document.addEventListener('lang',pv);pv();
+var usado=false;$('#val').onclick=function(){var ok=/^VAL-2412-07$/i.test($('#cod').value.trim());$('#vr').innerHTML=!ok?tx('Código não encontrado.','Code not found.'):usado?tx('⚠️ Este vale já foi usado.','⚠️ This voucher has already been used.'):tx('✓ Válido: ','✓ Valid: ')+vt($('#tipo .on b'))+tx('. Marcado como usado.','. Marked as used.');if(ok)usado=true};
 </script>
 </body>
 </html>

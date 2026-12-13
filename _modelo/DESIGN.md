@@ -73,6 +73,6 @@ Todos têm o menu ☰ (pendente 41): gaveta lateral com as secções, PT · EN p
 Um exemplo fictício por módulo da secção "Serviços online" do site, no mesmo estilo do `exemplo-guia/` (cores da Postigo, faixa "Exemplo fictício", botão "Voltar ao site", rodapé com WhatsApp do negócio). Gerados por `python3 _modelo/gerar_exemplos.py`; não editar os HTML à mão.
 
 - Índice: `exemplos/`. Páginas: `exemplo-reservas`, `exemplo-checkin`, `exemplo-avaliacao` (`?s=empresa` abre a versão empresa), `exemplo-encomendas` (padaria + salão), `exemplo-menu`, `exemplo-vales`, `exemplo-avisos` (`?s=inst` abre a versão instituição), `exemplo-orcamento`, `exemplo-obras`, `exemplo-visita`, `exemplo-ocorrencias`, `exemplo-marcacoes`, `exemplo-inscricoes`, `exemplo-documentos`.
-- Alojamentos e menu em PT e EN; os outros só em PT.
+- Todas as páginas em PT e EN (botões PT · EN; abre em EN se o telemóvel estiver em inglês).
 - Nomes inventados, fotos CC0 de `modelos/img`, nenhum preço. Os formulários não enviam nada: mostram a confirmação e o que o dono recebe ("Do lado do…").
 - Pedido de avaliação: vai para todos os clientes (o Google não permite filtrar quem avalia).
