@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="only light">
+<title>Exemplo de avisos por WhatsApp ou email · Postigo Digital</title>
+<meta name="description" content="Exemplo fictício de inscrição para avisos por WhatsApp ou email, para negócios e instituições. Feito pela Postigo Digital.">
+<link rel="icon" type="image/png" sizes="192x192" href="https://postigodigital.pt/favicon-192.png">
+<style>
+:root{--v:#1E3227;--v2:#2B4536;--c:#F3EEE3;--c2:#fff8ec;--d:#E9B25A;--d2:#B5741F;--t:#22302a;--m:#4E5D53;--l:rgba(30,50,39,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:16.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--c);color:var(--t);-webkit-font-smoothing:antialiased}
+body.pt .en,body.en .pt{display:none!important}
+.faixa{background:var(--d);color:var(--v);font-size:13.5px;text-align:center;padding:7px 14px;font-weight:600}
+.faixa a{color:var(--v)}
+header{background:var(--v);color:var(--c);padding:30px 22px 26px;background-size:cover;background-position:center}
+header.foto{padding-top:26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{font:600 13px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--d)}
+.lang{display:flex;gap:6px}
+.lang button{border:1px solid var(--d);background:none;color:var(--d);border-radius:99px;padding:5px 13px;font:600 13px system-ui;cursor:pointer;min-height:32px}
+.lang button.on{background:var(--d);color:var(--v)}
+h1{font:600 30px/1.15 Georgia,"Lora",serif;margin-top:22px}
+header p{opacity:.88;margin-top:8px;font-size:15.5px}
+.ola{margin-top:18px;background:rgba(243,238,227,.08);border:1px solid rgba(233,178,90,.35);border-radius:14px;padding:14px 16px;font-size:15px}
+.voltar{display:inline-block;margin:0 0 14px;color:var(--c);font:600 14px system-ui;text-decoration:none;opacity:.9}
+main{max-width:640px;margin:0 auto;padding:6px 0 10px}
+section{background:#fff;margin:14px 14px;padding:20px 18px;border-radius:16px;border:1px solid rgba(30,50,39,.08)}
+h2{display:flex;align-items:center;gap:10px;font:600 21px/1.2 Georgia,"Lora",serif;color:var(--v);margin-bottom:12px}
+h2 .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--d);color:var(--v);font:700 14px/28px system-ui;text-align:center}
+h3{font:600 17px/1.3 Georgia,serif;color:var(--v);margin:14px 0 8px}
+p{margin:0 0 10px}p:last-child{margin-bottom:0}
+ul{padding-left:20px}li{margin-bottom:6px}
+.nota{font-size:13.5px;color:var(--m);margin-top:10px}
+.etq{display:inline-block;font-size:12px;font-weight:600;color:var(--d2);border:1px solid var(--d);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:0;background:var(--v);color:var(--c);text-decoration:none;border-radius:99px;padding:11px 20px;font:600 15px system-ui;cursor:pointer}
+.btn.cl{background:var(--d);color:var(--v)}
+.btn.lg{width:100%;margin-top:14px}
+.btn.lin{background:none;border:1.5px solid var(--v);color:var(--v)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+/* formulários */
+label{display:block;font-size:14px;font-weight:600;color:var(--v);margin:12px 0 5px}
+label small{font-weight:400;color:var(--m)}
+input,select,textarea{width:100%;font:16px system-ui;color:var(--t);background:var(--c2);border:1px solid var(--l);border-radius:12px;padding:11px 13px;min-height:46px}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--d);border-color:transparent}
+.lin2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lin2 label{margin-top:12px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--t);font-size:14.5px}
+.check input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--v)}
+/* escolhas */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--l);background:#fff;color:var(--v);border-radius:99px;padding:9px 15px;font:500 14.5px system-ui;cursor:pointer;min-height:42px}
+.chip.on{background:var(--v);color:var(--c);border-color:var(--v)}
+.chip:disabled{opacity:.4;text-decoration:line-through;cursor:default}
+.opcoes{display:grid;gap:8px}
+.opc{text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;width:100%;border:1px solid var(--l);background:#fff;border-radius:14px;padding:13px 15px;font:15px system-ui;color:var(--t);cursor:pointer}
+.opc b{display:block;color:var(--v)}
+.opc span{color:var(--m);font-size:14px}
+.opc.on{border-color:var(--v);box-shadow:inset 0 0 0 1.5px var(--v);background:var(--c2)}
+.tabs{display:flex;gap:6px;background:var(--c);border-radius:99px;padding:4px;margin:0 0 14px}
+.tabs button{flex:1;border:0;background:none;border-radius:99px;padding:10px 4px;font:600 14.5px system-ui;color:var(--v);cursor:pointer;min-height:42px}
+.tabs button.on{background:var(--v);color:var(--c)}
+.tabp{display:none}.tabp.on{display:block}
+/* calendário */
+.cal{user-select:none}
+.cal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.cal-top b{font:600 17px Georgia,serif;color:var(--v);text-transform:capitalize}
+.cal-top button{width:40px;height:40px;border-radius:50%;border:1px solid var(--l);background:#fff;font-size:18px;color:var(--v);cursor:pointer}
+.cal-top button:disabled{opacity:.3}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal-g .ds{font-size:12px;color:var(--m);padding:4px 0}
+.cal-g button{aspect-ratio:1;border:0;border-radius:10px;background:var(--c2);font:500 15px system-ui;color:var(--t);cursor:pointer;min-height:38px}
+.cal-g button.oc{background:repeating-linear-gradient(135deg,#eee8dc 0 4px,#f6f1e7 4px 8px);color:#a9a99f;text-decoration:line-through;cursor:default}
+.cal-g button.pas{background:none;color:#c4c1b6;cursor:default}
+.cal-g button.in{background:#f1dcb2}
+.cal-g button.sel{background:var(--v);color:var(--c)}
+.cal-g button.hoje{box-shadow:inset 0 0 0 1.5px var(--d)}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--m);margin-top:10px}
+.leg i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px;background:var(--c2)}
+.leg i.oc{background:repeating-linear-gradient(135deg,#e4dccb 0 3px,#f6f1e7 3px 6px)}
+.leg i.sel{background:var(--v)}
+.sync{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--m);background:var(--c);border-radius:10px;padding:8px 12px;margin-bottom:12px}
+.sync:before{content:"";width:8px;height:8px;border-radius:50%;background:#3d9a5b;flex:none}
+.resumo{background:var(--c2);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+.resumo b{color:var(--v)}
+/* resultado e lado do dono */
+.ok{display:none;background:#eaf3ec;border:1px solid #b9d8c2;border-radius:14px;padding:16px;margin-top:14px}
+.ok.on{display:block}
+.ok b{display:block;font:600 18px Georgia,serif;color:#1f5a33;margin-bottom:4px}
+.dono{background:var(--v);color:var(--c);border:0}
+.dono h2{color:var(--c)}
+.dono .nota{color:rgba(243,238,227,.75)}
+.dono .chip.on{background:var(--d);color:var(--v);border-color:var(--d)}
+.dono .etq{color:var(--d);border-color:rgba(233,178,90,.5)}
+.not{background:#fff;color:var(--t);border-radius:14px;padding:14px 15px;margin-top:10px;font-size:15px}
+.not small{display:block;color:var(--m);font-size:12.5px;margin-bottom:4px}
+.not b{color:var(--v)}
+.not .acoes .btn{min-height:38px;padding:8px 15px;font-size:14px}
+.msg{background:#dcf5d0;color:#1d2a20;border-radius:14px 14px 14px 4px;padding:12px 14px;max-width:92%;font-size:15px;margin-top:8px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.msg small{display:block;text-align:right;color:#5d7262;font-size:11.5px;margin-top:4px}
+.msg a{color:#0a6b8a}
+.tel{background:#e9e3d6;border-radius:18px;padding:12px}
+/* listas e cartões */
+.lista{list-style:none;padding:0}
+.lista li{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid rgba(30,50,39,.08);margin:0}
+.lista li:last-child{border-bottom:0}
+.lista li>b{flex:none;max-width:60%}
+.lista.col li{flex-direction:column;gap:2px}.lista.col li>b{max-width:none}
+.dono .lista li{border-color:rgba(243,238,227,.15)}.dono>.lista b{color:var(--c)}.dono>.lista span{color:rgba(243,238,227,.78)}
+.estado{flex:none;white-space:nowrap}
+svg{max-width:100%;height:auto;display:block}
+.lista span{color:var(--m);font-size:14.5px}
+.lista .q{display:flex;align-items:center;gap:8px;flex:none}
+.q button{width:36px;height:36px;border-radius:50%;border:1px solid var(--l);background:#fff;font:600 18px system-ui;color:var(--v);cursor:pointer}
+.q output{min-width:18px;text-align:center;font-weight:600}
+.cards{display:grid;gap:12px}
+.card{border:1px solid #ebe3d4;border-radius:16px;overflow:hidden;background:#fff}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.card div{padding:12px 14px}
+.card b{display:block;font:600 17px Georgia,serif;color:var(--v)}
+.card span{font-size:14px;color:var(--m)}
+.estado{display:inline-block;font-size:12.5px;font-weight:600;border-radius:99px;padding:2px 10px}
+.estado.r{background:#fdf0d5;color:#8a5a12}.estado.a{background:#e3eefc;color:#1e4f8c}.estado.f{background:#e3f2e6;color:#1f5a33}
+.passos{display:flex;gap:6px;margin-bottom:14px}
+.passos i{flex:1;height:5px;border-radius:9px;background:var(--c)}
+.passos i.on{background:var(--d)}
+.fotos{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.fotos img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.vagas{font-size:13px;font-weight:600;color:var(--d2)}
+footer{max-width:640px;margin:0 auto;padding:22px 20px 40px;text-align:center;font-size:14px;color:var(--m)}
+footer .cta{background:var(--v);color:var(--c);border-radius:16px;padding:22px 18px;margin-bottom:18px;text-align:left}
+footer .cta h3{font:600 20px/1.25 Georgia,serif;margin:0 0 6px;color:var(--c)}
+footer .cta p{opacity:.85;font-size:15px}
+footer a{color:var(--d2)}footer .cta a.btn{color:var(--v)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="pt">
+<div class="faixa">Exemplo fictício de avisos por WhatsApp ou email · feito pela <a href="https://postigodigital.pt/#online-negocios">Postigo Digital</a></div>
+<header>
+  <a class="voltar" id="voltar" href="https://postigodigital.pt/#online-negocios">← Voltar ao site</a>
+  <div class="top"><span class="marca">Quinta das Romãs · Vale do Freixo</span></div>
+  <h1>Avisos para quem os quer receber</h1>
+  <p>Novidades, promoções ou avisos importantes, no telemóvel.</p>
+  <div class="ola">Veja o exemplo para um negócio e para uma junta de freguesia nos separadores abaixo.</div>
+</header>
+<main>
+
+<section>
+  <div class="tabs" data-grupo=".tabp"><button class="on" data-tab="neg">Negócio</button><button data-tab="ins">Instituição</button></div>
+  <div class="tabp on" id="neg">
+    <h2>Quinta das Romãs · produtos da época</h2>
+    <p>Quer saber quando há morangos, compotas novas ou horários especiais? Inscreva-se e avisamos.</p>
+    <label>O que quer receber?</label>
+    <div class="chips" data-multi><button class="chip on">Produtos da época</button><button class="chip on">Promoções</button><button class="chip">Horários especiais</button></div>
+    <h3>Um aviso típico</h3>
+    <div class="tel"><div class="msg">🍓 Já há morangos da quinta! Esta semana na banca de sábado e por encomenda até sexta. Responda SAIR para deixar de receber.<small>09:15</small></div></div>
+  </div>
+  <div class="tabp" id="ins">
+    <h2>Junta de Freguesia de Vale do Freixo</h2>
+    <p>Receba os avisos importantes da freguesia no telemóvel ou no email.</p>
+    <label>O que quer receber?</label>
+    <div class="chips" data-multi><button class="chip on">Cortes de água e estradas</button><button class="chip on">Avisos importantes</button><button class="chip">Agenda cultural</button><button class="chip">Atividades seniores</button></div>
+    <h3>Um aviso típico</h3>
+    <div class="tel"><div class="msg">⚠️ Corte de água na Rua da Igreja amanhã, das 9h às 13h, para reparação da conduta. Pedimos desculpa pelo incómodo.<small>17:40</small></div></div>
+  </div>
+  <form class="demo" data-ok="ok" style="margin-top:6px">
+    <div class="lin2"><div><label for="n">Nome</label><input id="n" required></div><div><label for="c">Telemóvel ou email</label><input id="c" required></div></div>
+    <label class="check" style="margin-top:12px"><input type="checkbox" required>Aceito receber avisos. Posso sair a qualquer momento.</label>
+    <button class="btn cl lg">Quero receber avisos</button>
+  </form>
+  <div class="ok" id="ok"><b>Inscrição feita</b>Vai receber só o que escolheu, e pode sair quando quiser. Isto é um exemplo: nada foi guardado.</div>
+</section>
+<section class="dono">
+  <h2>Do seu lado</h2>
+  <ul class="lista col">
+    <li><b>Lista sempre em ordem</b><span>Quem se inscreve entra; quem sai, sai. Sem números perdidos em papéis.</span></li>
+    <li><b>Por temas</b><span>Cada aviso vai só a quem pediu aquele tema.</span></li>
+    <li><b>Com consentimento</b><span>Cada inscrição guarda a data e o que a pessoa aceitou, como pede a proteção de dados.</span></li>
+  </ul>
+</section>
+</main>
+<footer>
+  <div class="cta">
+    <h3>Quer avisar os seus clientes ou a população assim?</h3>
+    <p>Preparamos o formulário de inscrição no seu site e a forma simples de enviar os avisos.</p>
+    <div class="acoes"><a class="btn cl" href="https://wa.me/351923225607?text=Ol%C3%A1%2C%20gostava%20de%20saber%20mais%20sobre%20os%20avisos%20por%20WhatsApp%20ou%20email." target="_blank" rel="noopener">WhatsApp 923 225 607</a></div>
+  </div>
+  Exemplo fictício · nomes, dados e fotografias ilustrativos · <a href="https://postigodigital.pt/">postigodigital.pt</a>
+</footer>
+<script>
+var L=function(){return document.body.className.indexOf('en')>-1?'en':'pt'};
+var MES={pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+var DS={pt:['S','T','Q','Q','S','S','D'],en:['M','T','W','T','F','S','S']};
+var DSL={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']};
+function fd(d,ano){var l=L();return l=='en'?(DSL.en[d.getDay()]+', '+MES.en[d.getMonth()]+' '+d.getDate()):(DSL.pt[d.getDay()]+', '+d.getDate()+' de '+MES.pt[d.getMonth()])}
+function $(s,c){return (c||document).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
+$$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
+var vt=$('#voltar');if(vt)vt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+if($('.lang')&&/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search)){$('.lang button[data-l=en]').click()}
+/* chips e opções: um grupo por contentor */
+$$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
+/* separadores */
+$$('.tabs').forEach(function(t){t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;$$('button',t).forEach(function(x){x.classList.toggle('on',x===b)});$$(t.dataset.grupo).forEach(function(p){p.classList.toggle('on',p.id===b.dataset.tab)})})});
+/* quantidades */
+$$('.q').forEach(function(q){var o=$('output',q);q.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var n=+o.value+(b.dataset.d=='+'?1:-1);o.value=Math.max(0,n);q.dispatchEvent(new Event('muda',{bubbles:true}))})});
+/* calendário: modo 'range' ou 'single'; livre(d) diz se o dia se pode escolher */
+function cal(el,o){var hoje=new Date();hoje.setHours(0,0,0,0);var m=new Date(hoje.getFullYear(),hoje.getMonth(),1);el.sel=[];
+ function r(){var l=L(),h='<div class="cal-top"><button type="button" data-m="-1" aria-label="&lt;">‹</button><b>'+MES[l][m.getMonth()]+' '+m.getFullYear()+'</b><button type="button" data-m="1" aria-label="&gt;">›</button></div><div class="cal-g">';
+  DS[l].forEach(function(x){h+='<span class="ds">'+x+'</span>'});var p=(m.getDay()+6)%7;for(var i=0;i<p;i++)h+='<span></span>';
+  var n=new Date(m.getFullYear(),m.getMonth()+1,0).getDate();
+  for(var d=1;d<=n;d++){var dt=new Date(m.getFullYear(),m.getMonth(),d),c='',t=dt.getTime();
+   if(dt<=hoje)c='pas';else if(!o.livre(dt))c='oc';
+   if(el.sel[0]&&t==el.sel[0].getTime()||el.sel[1]&&t==el.sel[1].getTime())c+=' sel';else if(el.sel[1]&&dt>el.sel[0]&&dt<el.sel[1])c+=' in';
+   if(t==hoje.getTime())c+=' hoje';
+   h+='<button type="button" class="'+c+'" data-t="'+t+'">'+d+'</button>'}
+  el.innerHTML=h+'</div>';$('[data-m="-1"]',el).disabled=m<=new Date(hoje.getFullYear(),hoje.getMonth(),1)}
+ el._r=r;el.classList.add('cal');
+ el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  if(b.dataset.m){m=new Date(m.getFullYear(),m.getMonth()+ +b.dataset.m,1);r();return}
+  if(/pas|oc/.test(b.className))return;var d=new Date(+b.dataset.t);
+  if(o.modo=='range'){if(el.sel.length!=1||d<=el.sel[0])el.sel=[d];else{for(var x=new Date(el.sel[0]);x<d;x.setDate(x.getDate()+1)){if(!o.livre(x)){el.sel=[d];r();o.muda&&o.muda(el.sel);return}}el.sel=[el.sel[0],d]}}else el.sel=[d];
+  r();o.muda&&o.muda(el.sel)});r();return el}
+/* dias ocupados fixos, iguais para todos os visitantes */
+function slotOc(d,i){return (hashDia(d)*997+i*.618)%1<.3}
+function hashDia(d){var x=d.getFullYear()*372+d.getMonth()*31+d.getDate();x=(x*2654435761)%4294967296;return x/4294967296}
+/* formulários de demonstração: não enviam nada */
+$$('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.antes&&f.antes()===false)return;var ok=$('#'+f.dataset.ok);if(ok){ok.classList.add('on');f.depois&&f.depois(ok);ok.scrollIntoView({behavior:'smooth',block:'center'})}})});
+
+if(/[?&]s=inst/.test(location.search))$('.tabs [data-tab=ins]').click();</script>
+</body>
+</html>
