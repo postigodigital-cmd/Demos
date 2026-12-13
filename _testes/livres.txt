@@ -259,3 +259,6 @@ luzense-festa party
 luzense-palco stage
 acrassa-pedra stone
 acrassa-outono autumn
+acrassa-meditacao meditation
+acrassa-castanha chestnut
+luzense-acordeao2 accordion player
