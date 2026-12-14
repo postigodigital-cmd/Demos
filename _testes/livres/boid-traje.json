@@ -1,0 +1,29 @@
+{
+ "termo": "traditional costume",
+ "fotos": [
+  {
+   "i": 0,
+   "url": "https://pd.w.org/2026/05/216a086aea6a90e6.56787608.jpg",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "i": 1,
+   "url": "https://pd.w.org/2026/05/216a086aea6a90e6.56787608-rotated.jpg",
+   "w": 3648,
+   "h": 5472
+  },
+  {
+   "i": 2,
+   "url": "https://pd.w.org/2026/04/75469d760fa0d4e16.91057225.jpg",
+   "w": 2602,
+   "h": 4013
+  },
+  {
+   "i": 3,
+   "url": "https://pd.w.org/2024/02/45765c1099b65bd92.69280539.jpg",
+   "w": 4000,
+   "h": 6000
+  }
+ ]
+}
