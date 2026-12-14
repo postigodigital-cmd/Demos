@@ -4,36 +4,47 @@
  "cor": "#5A3E2B",
  "acento": "#C0712F",
  "hero": "img/hero.jpg",
- "kicker": "Padaria · Damaia",
- "titulo": "Pão quente e pastelaria fresca, todas as manhãs.",
- "sub": "A padaria do bairro: pão, bolos e salgados acabados de fazer, e encomendas para festas.",
- "k_serv": "Do forno",
- "t_serv": "Fornadas ao longo do dia.",
+ "kicker": "Sabor do Largo · Damaia",
+ "titulo": "Do forno e da terra, no largo da Damaia.",
+ "sub": "Chouriço alentejano, queijo do Paul, bolos do Alentejo e palmiers. Encomendas por WhatsApp.",
+ "k_serv": "Em destaque",
+ "t_serv": "O que pode levar hoje.",
  "servicos": [
   {
-   "nome": "Pastelaria",
-   "desc": "Croissants, bolos e doces do dia",
-   "img": "img/u1.jpg"
+   "nome": "Chouriço alentejano",
+   "desc": "Para a mesa e para os petiscos",
+   "img": "img/chourico.jpg"
   },
   {
-   "nome": "Café e lanches",
-   "desc": "Ao balcão ou para levar",
-   "img": "img/u2.jpg"
+   "nome": "Queijo do Paul",
+   "desc": "Queijo de cabra curado",
+   "img": "img/queijo.jpg"
+  },
+  {
+   "nome": "Bolos do Alentejo",
+   "desc": "Como os esses de canela",
+   "img": "img/bolos.jpg"
+  },
+  {
+   "nome": "Palmiers",
+   "desc": "Para acompanhar o café",
+   "img": "img/palmiers.jpg"
   }
  ],
- "t_dest": "Feito no bairro, para o bairro.",
+ "t_dest": "Aqui no largo, desde cedo.",
  "destaques": [
-  "🥖 Pão do dia",
-  "🥐 Pastelaria fresca",
-  "🎂 Encomendas",
-  "☕ Café ao balcão"
+  "💬 Encomendas por WhatsApp",
+  "🕖 Aberto desde as 7h",
+  "📅 De segunda a sábado",
+  "📍 Largo Alexandre Gusmão"
  ],
  "horario": [
-  "Seg a Sáb · 7:00–20:00",
-  "Dom · 7:30–13:00"
+  "Seg a Sex · 7:00–20:00",
+  "Sáb · 7:00–19:00"
  ],
- "morada": "Damaia, Amadora",
+ "morada": "Largo Alexandre Gusmão, 12E, Damaia",
  "linguas": "PT · EN",
- "cta1": "Ver o que há hoje",
- "fotos_ilustrativas": true
+ "cta1": "Ver os produtos",
+ "fotos_ilustrativas": false,
+ "marcacoes": false
 }
