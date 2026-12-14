@@ -262,3 +262,35 @@ acrassa-outono autumn
 acrassa-meditacao meditation
 acrassa-castanha chestnut
 luzense-acordeao2 accordion player
+chama-casa stone house
+chama-quarto rustic bedroom
+chama-piscina pool countryside
+chama-tras douro landscape
+raposo-monte farmhouse
+raposo-alentejo olive trees
+raposo-jacuzzi hot tub
+raposo-alpendre porch
+antonia-jardim fruit tree
+antonia-casa whitewashed house
+antonia-cao dog garden
+antonia-tanque water tank garden
+beaba-bolo wedding cake
+beaba-sobremesa dessert
+beaba-pequeno breakfast table
+beaba-natal christmas cookies
+soly-ramo flower bouquet
+soly-loja florist
+soly-flores flowers shop
+soly-macrame macrame
+eljo-roupeiro wardrobe
+eljo-oficina woodworking workshop
+eljo-escada wooden stairs
+eljo-porta wooden door
+sfra-banda brass band
+sfra-saxofone saxophone
+sfra-clarinete clarinet
+sfra-aula music lesson
+boid-danca folk dance
+boid-traje traditional costume
+boid-concertina concertina
+boid-festa village festival
