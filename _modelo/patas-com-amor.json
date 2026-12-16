@@ -1,0 +1,50 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Patas Com Amor",
+ "marca": "Patas Com Amor",
+ "local": "Casal de São Brás · Amadora",
+ "cor": "#3B2F4A",
+ "acento": "#C2456B",
+ "hero": "img/hero.jpg",
+ "kicker": "Banhos e tosquias · Amadora",
+ "titulo": "O melhor para o seu melhor amigo.",
+ "sub": "Banhos e tosquias em Casal de São Brás, com tempo e carinho para cada patudo.",
+ "k_serv": "Serviços",
+ "t_serv": "Banho, tosquia e mimo.",
+ "servicos": [
+  {
+   "nome": "Banho",
+   "desc": "Lavagem, secagem e escovagem",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Tosquia",
+   "desc": "Corte à medida da raça e do pelo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Primeira tosquia",
+   "desc": "Com calma, para os bebés se habituarem",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": true,
+ "t_marcar": "Marque o banho ou a tosquia",
+ "t_dest": "Marcações por WhatsApp ou aqui no site.",
+ "destaques": [
+  "🐾 Banhos e tosquias",
+  "🛁 Banho e secagem",
+  "✂️ Tosquia à medida",
+  "📍 Casal de São Brás"
+ ],
+ "horario": [
+  "Seg, ter, qui e sex · 10h–19h",
+  "Sáb · 10h–17h",
+  "Quarta e domingo · fechado"
+ ],
+ "morada": "R. César de Oliveira 3B, Casal de São Brás, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Marcar banho ou tosquia",
+ "fotos_ilustrativas": true
+}
