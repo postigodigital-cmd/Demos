@@ -294,3 +294,13 @@ boid-danca folk dance
 boid-traje traditional costume
 boid-concertina concertina
 boid-festa village festival
+patas-banho dog bath
+patas-tosquia dog grooming
+patas-cao small dog
+patas-gato cat
+cm-trator tractor
+cm-pneu tyre
+cm-portao metal gate
+caleiras-telhado roof gutter
+caleiras-janela aluminium window
+caleiras-casa white house roof
