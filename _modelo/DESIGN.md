@@ -6,7 +6,7 @@ Quem gera um esboço (pessoa ou tarefa agendada) lê isto antes. Os esboços já
 ## 1. Para que serve um esboço
 
 - Mostrar ao prospeto, no telemóvel, como ficaria o site dele, com o nome, os serviços e os contactos verdadeiros.
-- Não é o site oficial: a faixa preta do topo diz sempre "Esboço de demonstração … não é o site oficial … tudo ajustável ao vosso gosto".
+- Não é o site oficial: a faixa dourada do topo (#E9B25A, letra #1E3227, "Postigo Digital" com link para postigodigital.pt) diz sempre "Esboço de demonstração … não é o site oficial … tudo ajustável ao vosso gosto".
 - Antes de fazer um esboço, confirmar no Google que o prospeto não tem site (páginas de marcações contam como site).
 
 ## 2. Geradores
@@ -17,7 +17,7 @@ Os esboços novos usam `gerar_auto.py` (10 modelos, 2 por tipo, com menu ☰). `
 | --- | --- | --- |
 | Alojamentos | `python3 _modelo/gerar.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_unid, t_unid, unidades[{nome,desc,img}], preco, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
 | Negócios, empresas, instituições | `python3 _modelo/gerar_local.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_serv, t_serv, servicos[{nome,desc,img?}], marcacoes, t_marcar?, horario[], morada, linguas, cta1, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
-| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Escolhe um dos 2 modelos do tipo ao acaso, mas sempre o mesmo para o mesmo nome. `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) ou `--modelo <id>` na linha de comandos |
+| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Alterna os 2 modelos do tipo: um prospeto novo recebe o que foi menos usado (registo em `_modelo/modelos-usados.json`; o mesmo slug dá sempre o mesmo modelo). `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) ou `--modelo <id>` na linha de comandos |
 | Imagem para a mensagem | `python3 _modelo/teaser2.py <slug> <pasta>` | gera `<slug>-email.png` e `<slug>-ig.jpg` (aprovado a 3/12, não mexer) |
 | Kit de parceiro | `_modelo/kit/gerar_kit.py` | — |
 
@@ -53,10 +53,10 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 
 ## 6. Modelos por tipo (pendente 56)
 
-O Francisco gostou de todos (12/12) e decidiu usá-los aleatoriamente, para os esboços serem sempre diferentes: é o que faz `gerar_auto.py`.
+O Francisco gostou de todos (12/12) e decidiu usá-los nos esboços novos para não serem sempre iguais. Desde 16/12 os 2 modelos de cada tipo alternam (`gerar_auto.py` escolhe o menos usado, registo em `_modelo/modelos-usados.json`). `"modelo"` no JSON ou `--modelo` forçam um.
 
 
-Os 10 modelos novos (2 por tipo) estão em `modelos/` (comparação em `modelos/index.html`, ao lado do modelo atual), gerados por `python3 _modelo/gerar_modelos.py`. Negócios fictícios, fotos CC0 (`modelos/creditos.txt`). O Francisco escolhe quais ficam; só depois entram nos geradores.
+Os 10 modelos (2 por tipo) estão em `modelos/` (comparação em `modelos/index.html`), gerados por `python3 _modelo/gerar_modelos.py`. Negócios fictícios, fotos CC0 (`modelos/creditos.txt`). Estão todos em uso desde 13/12.
 
 Todos têm o menu ☰ (pendente 41): gaveta lateral com as secções, PT · EN passa para a gaveta abaixo de 420 px para o nome do negócio caber. Verificados a 360 px sem nada a sair do ecrã.
 
