@@ -10,7 +10,7 @@
 <style>
 :root{color-scheme:only light;--verde:#24434B;--terra:#4C808C;--papel:#FAF6EE;--creme:#F1E9DA;--pedra:#E3D9C6;--tinta:#25261F;--suave:#6C6A5D;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{font-family:var(--sans);background:var(--papel);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -18,7 +18,8 @@ a{color:inherit}
 .aviso{background:#E9B25A;color:#1E3227;font-size:12px;text-align:center;padding:7px 12px}.aviso b{color:#1E3227}
 
 /* cabeçalho fixo */
-header{position:sticky;top:0;z-index:20;background:rgba(250,246,238,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #e6dccb}
+.topo{position:sticky;top:0;z-index:40}
+header{position:relative;z-index:20;background:rgba(250,246,238,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #e6dccb}
 .hin{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
 .selo{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--verde);display:grid;place-items:center;font:600 15px var(--serif);letter-spacing:.02em}
@@ -34,6 +35,14 @@ nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;
 .p-claro{border:1.5px solid rgba(255,255,255,.75);color:#fff;padding:14px 24px;font-size:16px}
 .p-verde{border:1.5px solid var(--verde);color:var(--verde);padding:14px 24px;font-size:16px}
 @media(max-width:900px){nav.menu,.lang{display:none}}
+.mbtn{display:none;width:44px;height:44px;border:1.5px solid #d6cab3;border-radius:12px;background:transparent;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.mbtn span{display:block;width:20px;height:2px;background:var(--verde);border-radius:2px;transition:transform .25s,opacity .25s}
+.mbtn[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.mbtn[aria-expanded=true] span:nth-child(2){opacity:0}.mbtn[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.menu-m{background:var(--papel);border-bottom:1px solid #e6dccb;padding:6px 22px 18px;max-height:calc(100vh - 120px);overflow:auto}
+.menu-m a{display:block;padding:13px 0;border-bottom:1px solid #eee4d3;font:400 20px var(--serif);color:var(--verde);text-decoration:none}
+.menu-m .lg{padding-top:14px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--suave)}
+@media(max-width:900px){.mbtn{display:flex}}
+@media(max-width:420px){.hact .pill{display:none}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#24434B}
@@ -157,12 +166,9 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 @media(max-width:760px){footer .fg{grid-template-columns:1fr}}
 
 /* botões fixos no telemóvel */
-.barra{display:none}
-@media(max-width:760px){.barra{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,246,238,.97);border-top:1px solid #e3d8c4}
-.barra a{justify-content:center;padding:13px 8px;font-size:15px}}
 .ie{width:30px;height:30px;display:block;margin-bottom:10px;fill:none;stroke:#9CC4CC;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.top-op .nb{color:#fff;font:700 26px var(--sans)}
-@media(max-width:760px){.hero .wrap{padding-bottom:96px}}.wa-flut{position:fixed;right:18px;bottom:22px;z-index:31;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}.wa-flut:hover{transform:scale(1.06)}.wa-flut svg{width:32px;height:32px}
-@media(max-width:760px){.wa-flut{bottom:calc(86px + env(safe-area-inset-bottom));right:14px;width:54px;height:54px}}.galeria figcaption,.inv figcaption{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.85);font-weight:500;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.45)}.cartao .ctas{flex-direction:column;align-items:stretch}.cartao .ctas .pill{width:100%;justify-content:center;text-align:center}
+.wa-flut{position:fixed;right:18px;bottom:22px;z-index:31;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}.wa-flut:hover{transform:scale(1.06)}.wa-flut svg{width:32px;height:32px}
+@media(max-width:760px){.wa-flut{bottom:calc(18px + env(safe-area-inset-bottom));right:14px;width:54px;height:54px}}.galeria figcaption,.inv figcaption{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.85);font-weight:500;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.45)}.cartao .ctas{flex-direction:column;align-items:stretch}.cartao .ctas .pill{width:100%;justify-content:center;text-align:center}
 /* preços e condições */
 .precos{background:var(--creme)}
 .pg{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px;align-items:start}
@@ -189,15 +195,18 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 </style>
 </head>
 <body>
+<div class="topo">
 <div class="aviso"><b>Esboço</b> preparado pela <a href="https://postigodigital.pt/" style="color:inherit">Postigo Digital</a> para a Quinta do Circo · versão com os dados da casa, ainda não publicada</div>
 
 <header>
   <div class="wrap hin">
     <a class="marca" href="#"><img src="img/logo.png" alt="" width="44" height="44" style="width:44px;height:44px"><span><b>Quinta do Circo</b><small>Serra da Estrela</small></span></a>
     <nav class="menu"><a href="#quinta">A Quinta</a><a href="#casa">A Casa</a><a href="#inverno">Inverno</a><a href="#ribeira">A Ribeira</a><a href="#precos">Preços</a><a href="#opinioes">Opiniões</a><a href="#chegar">Como chegar</a></nav>
-    <div class="hact"><span class="lang">PT · EN · FR · ES</span><a class="pill p-terra" href="#reservar">Reservar</a></div>
+    <div class="hact"><span class="lang">PT · EN · FR · ES</span><a class="pill p-terra" href="#reservar">Reservar</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="menu-m" aria-label="Menu"><span></span><span></span><span></span></button></div>
   </div>
 </header>
+<nav class="menu-m" id="menu-m" aria-label="Menu" hidden><a href="#quinta">A Quinta</a><a href="#casa">A Casa</a><a href="#inverno">Inverno</a><a href="#ribeira">A Ribeira</a><a href="#precos">Preços e condições</a><a href="#opinioes">Opiniões</a><a href="#reservar">Reservar</a><a href="#chegar">Como chegar</a><div class="lg">PT · EN · FR · ES</div></nav>
+</div>
 
 <div class="hero">
   <div class="bg bg1" aria-hidden="true"></div><div class="bg bg2" aria-hidden="true"></div>
@@ -365,8 +374,8 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
       <ul class="lista"><li>Resposta de quem vos recebe</li><li>Check-in a partir das 15h · check-out até às 11h</li><li>Cancelamento sem custos até 30 dias antes</li><li>Animais bem-vindos (35 €) · não podem usar a piscina</li><li>É proibido fumar dentro de casa · não são permitidas festas</li></ul>
     </div>
     <div class="rv cartao">
-      <h3>Pedido de reserva</h3>
-      <p>Reservas e informações</p>
+      <h3>Bruno Abelho</h3>
+      <p>Reservas e informações · telefone e WhatsApp</p>
       <div class="ctas"><a class="pill p-terra p-grande" href="https://wa.me/351919990379?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20a%20disponibilidade%20da%20Quinta%20do%20Circo.">Pedir disponibilidade por WhatsApp</a><a class="pill p-verde" href="tel:+351919990379">919 990 379</a></div>
       <form class="pedido" id="pedido" novalidate>
         <p>Ou preencha o pedido: respondemos com a disponibilidade.</p>
@@ -414,7 +423,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 </footer>
 
 <a class="wa-flut" href="https://wa.me/351919990379?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20a%20disponibilidade%20da%20Quinta%20do%20Circo." aria-label="Falar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
-<div class="barra"><a class="pill p-terra" href="#reservar">Reservar</a><a class="pill p-verde" href="https://wa.me/351919990379">WhatsApp</a></div><script>(function(){var b=document.querySelector('.barra'),c=document.querySelector('.hero .ctas')||document.querySelector('.hero');if(!b)return;if(!c||!('IntersectionObserver' in window)){b.classList.add('on');return}new IntersectionObserver(function(x){b.classList.toggle('on',!x[0].isIntersecting)}).observe(c)})()</script>
+
 <script>
 (function(){var els=document.querySelectorAll('.rv');
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('vis')});return}
@@ -427,6 +436,11 @@ function msg(){var d=new FormData(f);return 'Pedido de reserva - Quinta do Circo
 f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var t=msg();
 document.getElementById('pedido-wa').href='https://wa.me/351919990379?text='+encodeURIComponent(t);f.querySelector('.alt').classList.add('on');
 location.href='mailto:casadocirco@gmail.com?subject='+encodeURIComponent('Pedido de reserva - Quinta do Circo')+'&body='+encodeURIComponent(t)})})();
+</script>
+<script>
+(function(){var b=document.querySelector('.mbtn'),m=document.getElementById('menu-m');if(!b||!m)return;
+function f(o){b.setAttribute('aria-expanded',o);m.hidden=!o}
+b.addEventListener('click',function(){f(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName=='A')f(false)})})();
 </script>
 </body>
 </html>
