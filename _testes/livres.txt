@@ -321,3 +321,9 @@ maio-praia beach
 monte-traje traditional dress
 monte-milho corn
 monte-castanhas chestnuts
+gestosa-teatro theater stage
+gestosa-plateia theatre audience
+gestosa-cogumelos mushrooms
+gestosa-mercado christmas market
+gestosa-aldeia stone village
+gestosa-artesanato handmade crafts
