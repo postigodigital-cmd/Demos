@@ -4,7 +4,9 @@
 # Campos opcionais no JSON:
 #   "tipo":   alojamentos | restauracao | comercio | empresas | instituicoes   (se faltar: "unidades" => alojamentos; senão comercio)
 #   "modelo": id de um dos 10 modelos (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) para forçar
-# Sem "modelo", a escolha é aleatória entre os 2 do tipo mas FIXA por prospeto (depende só do nome): gerar outra vez dá o mesmo esboço.
+# Sem "modelo", os 2 modelos do tipo ALTERNAM (decisão do Francisco, 16/12): um prospeto novo recebe o modelo do tipo que foi
+# menos usado até agora (empate: decide o nome). O registo fica em _modelo/modelos-usados.json (slug -> modelo), por isso
+# gerar outra vez o mesmo slug dá sempre o mesmo modelo.
 # Os esboços já enviados não se regeneram: continuam a usar gerar.py / gerar_local.py.
 import json, sys, os, hashlib, html, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -16,14 +18,26 @@ POR_TIPO = {"alojamentos": ["refugio", "luminosa"], "restauracao": ["balcao", "m
 BEACON = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a3b89414fee64e46a75b1ccb7246c2ec"}'></script><!-- End Cloudflare Web Analytics -->"""
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 
-def escolher(d, forcado=None):
-    mid = forcado or d.get("modelo")
-    if mid:
-        return next(m for m in G.MODELOS if m["id"] == mid)
-    tipo = d.get("tipo") or ("alojamentos" if "unidades" in d else "comercio")
-    ids = POR_TIPO[tipo]
-    h = int(hashlib.md5(d["nome"].encode("utf-8")).hexdigest(), 16)
-    return next(m for m in G.MODELOS if m["id"] == ids[h % 2])
+REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelos-usados.json")
+
+def registo():
+    try:
+        return json.load(open(REGISTO, encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+def escolher(d, forcado=None, slug=None):
+    reg = registo()
+    mid = forcado or d.get("modelo") or (reg.get(slug) if slug else None)
+    if not mid:
+        tipo = d.get("tipo") or ("alojamentos" if "unidades" in d else "comercio")
+        ids = POR_TIPO[tipo]
+        usos = [sum(1 for v in reg.values() if v == x) for x in ids]
+        if usos[0] != usos[1]:
+            mid = ids[0] if usos[0] < usos[1] else ids[1]
+        else:
+            mid = ids[int(hashlib.md5(d["nome"].encode("utf-8")).hexdigest(), 16) % 2]
+    return next(m for m in G.MODELOS if m["id"] == mid)
 
 def _lum(c):
     r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))
@@ -69,7 +83,7 @@ def montar(d, m0):
     m["kicker"] = d.get("kicker", m["kicker"]); m["titulo"] = d.get("titulo", m["titulo"]); m["sub"] = d.get("sub", m["sub"])
     if d.get("cta1"): m["cta"] = d["cta1"]
     ilus = " · imagens ilustrativas" if d.get("fotos_ilustrativas") else ""
-    m["aviso_html"] = f'<b>Esboço de demonstração</b> preparado pela Postigo Digital para {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b>'
+    m["aviso_html"] = f'<b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/" style="color:inherit">Postigo Digital</a> para {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b>'
     m["titulo_pag"] = "Esboço"; m["rodape"] = "Esboço preparado pela Postigo Digital · postigodigital.pt"; m["beacon"] = BEACON
     if d.get("creditos"):  # fotografias CC BY / BY-SA: autor e licença no rodapé
         lk = lambda u, t: f'<a href="{e(u)}" style="color:inherit" rel="noopener">{e(t)}</a>'
@@ -135,13 +149,16 @@ def corpo(m, d, itens):
     raise SystemExit("modelo desconhecido: " + i)
 
 def gerar(d, saida, forcado=None):
-    m0 = escolher(d, forcado)
+    slug = os.path.basename(os.path.normpath(saida))
+    m0 = escolher(d, forcado, slug)
     m, itens = montar(d, m0)
     corpo_html = corpo(m, d, itens)
     m["menu"] = [(a, t) for a, t in m["menu"] if f'id="{a}"' in corpo_html]
     pag = G.pagina(m, m0["hero"](m) + corpo_html, m0["hcss"])
     os.makedirs(saida, exist_ok=True)
     open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(pag)
+    reg = registo(); reg[slug] = m0["id"]
+    json.dump(dict(sorted(reg.items())), open(REGISTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return m0["id"]
 
 if __name__ == "__main__":
