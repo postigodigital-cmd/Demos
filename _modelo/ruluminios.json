@@ -1,0 +1,52 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Ruluminios — Serralharia e Remodelações",
+ "marca": "Ruluminios",
+ "local": "Damaia · Amadora",
+ "cor": "#24323D",
+ "acento": "#1E7A9C",
+ "hero": "img/hero.jpg",
+ "kicker": "Serralharia e remodelações · Amadora",
+ "titulo": "Há mais de 45 anos a transformar casas.",
+ "sub": "Serralharia, caixilharia, estores e remodelações em Amadora e Lisboa.",
+ "k_serv": "O que fazemos",
+ "t_serv": "Serralharia, caixilharia e remodelações.",
+ "servicos": [
+  {
+   "nome": "Caixilharia",
+   "desc": "Janelas e portas à medida",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Remodelações",
+   "desc": "Cozinhas, casas de banho e interiores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Serralharia",
+   "desc": "Trabalhos em metal à medida",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Estores",
+   "desc": "Montagem e substituição"
+  }
+ ],
+ "marcacoes": false,
+ "t_dest": "Orçamento com fotografia, sem compromisso.",
+ "destaques": [
+  "🔩 +45 anos",
+  "🪟 Caixilharia e estores",
+  "🛠️ Remodelações",
+  "📍 Amadora e Lisboa"
+ ],
+ "horario": [
+  "Seg–sex · 9h–13h e 14h–18h",
+  "Orçamentos por WhatsApp"
+ ],
+ "morada": "Praceta Augusto Castilho 6, Damaia, Amadora",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "fotos_ilustrativas": true
+}

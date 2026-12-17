@@ -1,0 +1,47 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Rancho Folclórico e Cultural N.ª Sr.ª do Monte",
+ "marca": "Rancho N.ª Sr.ª do Monte",
+ "local": "Pedroso · Vila Nova de Gaia",
+ "cor": "#1F3557",
+ "acento": "#B0322E",
+ "hero": "img/hero.jpg",
+ "kicker": "Rancho folclórico desde 1985 · Pedroso",
+ "titulo": "O folclore do Douro Litoral, em Pedroso.",
+ "sub": "Rancho folclórico e cultural de Pedroso, Vila Nova de Gaia, fundado a 29 de setembro de 1985.",
+ "k_serv": "Atividades",
+ "t_serv": "Tradição ao longo do ano.",
+ "servicos": [
+  {
+   "nome": "Atuações",
+   "desc": "Festivais e festas, cá e fora",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Desfolhada",
+   "desc": "Entre castanhas e cantares tradicionais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Fazer parte do rancho",
+   "desc": "Pedido de inscrição online",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Contactos: 964 053 721"
+ ],
+ "morada": "Rua Nova de Burreles 172, 4415-275 Pedroso, V. N. de Gaia",
+ "linguas": "PT · EN",
+ "cta1": "Fazer parte do rancho",
+ "t_dest": "Agenda, atuações e inscrições num só sítio.",
+ "destaques": [
+  "💃 Desde 1985",
+  "🌽 Desfolhada",
+  "🤝 Novos elementos",
+  "📍 Pedroso · Gaia"
+ ],
+ "fotos_ilustrativas": true
+}

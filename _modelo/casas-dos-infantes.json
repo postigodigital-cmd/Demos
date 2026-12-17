@@ -1,0 +1,57 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "luminosa",
+ "nome": "Casas dos Infantes",
+ "marca": "Casas dos Infantes",
+ "local": "Infantes · Caldas da Rainha",
+ "cor": "#3E4A3A",
+ "acento": "#B5653F",
+ "hero": "img/hero.jpg",
+ "kicker": "Turismo rural · Caldas da Rainha",
+ "titulo": "Quatro casas numa aldeia tranquila.",
+ "sub": "Turismo rural nos Infantes, perto das Caldas da Rainha, com piscina e jardim.",
+ "k_unid": "As casas",
+ "t_unid": "Hortênsias, Telheiro, Eira e Celeiro.",
+ "unidades": [
+  {
+   "nome": "Casa das Hortênsias",
+   "desc": "Pedir disponibilidade",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa do Telheiro",
+   "desc": "Pedir disponibilidade",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Casa da Eira",
+   "desc": "Pedir disponibilidade",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Casa do Celeiro",
+   "desc": "Pedir disponibilidade",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "t_dest": "Reserve diretamente connosco, sem intermediários.",
+ "destaques": [
+  "🏡 4 casas",
+  "🏊 Piscina",
+  "🌳 Jardim",
+  "📍 Salir de Matos"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": "112"
+  },
+  {
+   "fonte": "Booking",
+   "nota": "9,8",
+   "total": "141"
+  }
+ ],
+ "fotos_ilustrativas": true
+}
