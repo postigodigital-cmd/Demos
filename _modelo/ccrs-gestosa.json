@@ -1,0 +1,38 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Centro Cultural, Recreativo e Social da Gestosa",
+ "marca": "CCRS Gestosa",
+ "local": "Gestosa · Santa Comba Dão",
+ "cor": "#2F3A2A",
+ "acento": "#A8562E",
+ "hero": "img/hero.jpg",
+ "kicker": "Associação desde 1980 · Santa Comba Dão",
+ "titulo": "Vamos dar vida à Gestosa.",
+ "sub": "Teatro, cogumelos, mercado de Natal e desporto: a aldeia a fazer coisas em conjunto, na sede do CCRS.",
+ "k_serv": "Atividades",
+ "t_serv": "Ao longo do ano.",
+ "servicos": [
+  {"nome": "Teatro comunitário", "desc": "\"Tempo Passado, Tempo Lembrado\", com reserva de lugar", "img": "img/u1.jpg"},
+  {"nome": "Jornada dos Cogumelos Silvestres", "desc": "Passeio e partilha em novembro", "img": "img/u2.jpg"},
+  {"nome": "Mercado de Natal", "desc": "Artesanato e tradição da terra", "img": "img/u3.jpg"},
+  {"nome": "Desporto e formação", "desc": "Corrida, BTT e formações, com inscrições online"}
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Contactos: ccrsgestosa@gmail.com",
+  "Instagram @ccrsgestosa"
+ ],
+ "morada": "Sede do CCRS, Gestosa, Santa Comba Dão",
+ "linguas": "PT · EN",
+ "cta1": "Reservar lugar",
+ "t_dest": "Agenda, reservas e inscrições num só sítio, no telemóvel.",
+ "destaques": [
+  "🤝 Desde 1980",
+  "🎭 Teatro",
+  "🍄 Cogumelos silvestres",
+  "🎄 Mercado de Natal",
+  "📍 Gestosa"
+ ],
+ "fotos_ilustrativas": true
+}
