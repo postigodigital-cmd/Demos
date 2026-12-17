@@ -304,3 +304,20 @@ cm-portao metal gate
 caleiras-telhado roof gutter
 caleiras-janela aluminium window
 caleiras-casa white house roof
+antonia-alentejo whitewashed house
+antonia-quarto bright bedroom
+antonia-quarto2 double bed bedroom
+infantes-rural rural house
+infantes-piscina swimming pool
+infantes-casa stone cottage
+infantes-animais donkey
+rulu-janela window
+rulu-cozinha kitchen renovation
+rulu-banho bathroom
+rulu-soldar welding
+maio-danca folk dance
+maio-acordeao accordion
+maio-praia beach
+monte-traje traditional dress
+monte-milho corn
+monte-castanhas chestnuts
