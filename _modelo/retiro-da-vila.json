@@ -1,0 +1,52 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Retiro da Vila",
+ "marca": "Retiro da Vila",
+ "local": "Sendim · Miranda do Douro",
+ "cor": "#2F4034",
+ "acento": "#A8623A",
+ "hero": "img/hero.jpg",
+ "kicker": "Alojamento local · Trás-os-Montes",
+ "titulo": "Um refúgio de paz e natureza.",
+ "sub": "Nove casinhas com piscina em Sendim, Miranda do Douro. Os animais são bem-vindos.",
+ "k_unid": "As casinhas",
+ "t_unid": "Nove casinhas, T1 e T2.",
+ "unidades": [
+  {
+   "nome": "Casinha T1",
+   "desc": "Um quarto e kitchenette",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casinha T2",
+   "desc": "Dois quartos, para a família",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina exterior",
+   "desc": "Para os dias quentes",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Animais bem-vindos",
+   "desc": "Traga o seu companheiro",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "t_dest": "Reserve diretamente connosco, sem intermediários.",
+ "destaques": [
+  "🏡 9 casinhas",
+  "🏊 Piscina",
+  "🐶 Pet friendly",
+  "📄 160364/AL"
+ ],
+ "morada": "Estrada Nacional 221, 60, Sendim",
+ "avaliacoes": [
+  {
+   "fonte": "Booking",
+   "nota": "9,4",
+   "total": "220"
+  }
+ ],
+ "fotos_ilustrativas": true
+}
