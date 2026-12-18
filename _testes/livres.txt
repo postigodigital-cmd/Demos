@@ -327,3 +327,11 @@ gestosa-cogumelos mushrooms
 gestosa-mercado christmas market
 gestosa-aldeia stone village
 gestosa-artesanato handmade crafts
+retiro-cabana wooden cabin
+retiro-bungalow bungalow
+retiro-campo countryside sunset
+retiro-casinha small house garden
+retiro-cao dog grass
+retiro-quarto cozy bedroom
+retiro-douro douro
+retiro-piscina pool garden
