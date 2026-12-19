@@ -76,3 +76,8 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Todas as páginas em PT e EN (botões PT · EN; abre em EN se o telemóvel estiver em inglês).
 - Nomes inventados, fotos CC0 de `modelos/img`, nenhum preço. Os formulários não enviam nada: mostram a confirmação e o que o dono recebe ("Do lado do…").
 - Pedido de avaliação: vai para todos os clientes (o Google não permite filtrar quem avalia).
+
+## Teste "Assim chega o pedido" (19/12, aprovado pelo Francisco)
+- Os esboços novos de `gerar_auto.py` mostram, logo a seguir ao formulário ilustrativo, um cartão "Assim chega o pedido / a reserva / a encomenda…" com o que o dono recebe (nome, pedido, botões Aceitar/Responder).
+- Nomes e dados são ilustrativos e dizem-no. Os botões do cartão não são links.
+- Só para esboços novos; os já enviados não se regeneram. Avaliação junto com o teste A/B da pergunta (4/1/2027).
