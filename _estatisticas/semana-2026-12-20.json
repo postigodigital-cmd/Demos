@@ -1,0 +1,150 @@
+{
+ "de": "2026-12-14",
+ "ate": "2026-12-20",
+ "sites": {
+  "horteladaribeira.pt": {
+   "visitas": 165,
+   "paginas": 233,
+   "por_pagina": {
+    "/en/index.html": 1,
+    "/piscinas-naturais.html": 2,
+    "/index.html": 4,
+    "/produtos.html": 2,
+    "/": 174,
+    "/es/": 7,
+    "/fr/": 8,
+    "/o-nome.html": 1,
+    "/en/": 10,
+    "/galeria.html": 10,
+    "/beneficios.html": 1,
+    "/rota-das-pontes.html": 1,
+    "/parque-natural.html": 1,
+    "/bouca.html": 1,
+    "/serra-da-estrela.html": 2,
+    "/operadores.html": 1,
+    "/fauna-e-flora.html": 1,
+    "/cortes-do-meio.html": 1,
+    "/en": 1,
+    "/historia.html": 2,
+    "/varanda-dos-pastores.html": 2
+   },
+   "origens": {
+    "direto": 129,
+    "horteladaribeira.pt": 0,
+    "www.google.com": 35,
+    "facebook.com": 1
+   },
+   "por_dia": {
+    "2026-12-15": 46,
+    "2026-12-16": 18,
+    "2026-12-17": 6,
+    "2026-12-18": 20,
+    "2026-12-20": 26,
+    "2026-12-19": 18,
+    "2026-12-14": 31
+   }
+  },
+  "demo.postigodigital.pt": {
+   "visitas": 145,
+   "paginas": 155,
+   "por_pagina": {
+    "/mila-bonjardim/": 2,
+    "/cm-serralharia/": 2,
+    "/pastelaria-ruivos/": 2,
+    "/xxvi-talhas/": 3,
+    "/solyflor/": 2,
+    "/quinta-do-ranhada/": 2,
+    "/sabor-do-largo/": 29,
+    "/ccrs-gestosa/": 9,
+    "/belin-paris/": 2,
+    "/barbearia-paulistana/": 2,
+    "/rancho-flores-de-maio/": 2,
+    "/ecojardim/": 2,
+    "/laundry-lounge-sagres/": 2,
+    "/cantinho-da-grace/": 2,
+    "/marquise/": 2,
+    "/casa-dona-chama/": 2,
+    "/gjcp-construcao/": 2,
+    "/retiro-da-vila/": 9,
+    "/nau-coffee/": 2,
+    "/custom-bike-lab/": 2,
+    "/our-spot-cafe/": 2,
+    "/rancho-senhora-do-monte/": 1,
+    "/beaba-dos-bolos/": 2,
+    "/eiras-do-dao/": 1,
+    "/refugio-da-chave/": 2,
+    "/gelati-roma/": 2,
+    "/acrassa/": 2,
+    "/casas-dos-infantes/": 3,
+    "/barbearia-dom-luis/": 2,
+    "/o-pikas/": 3,
+    "/konceito-r/": 2,
+    "/taberna-a-laranjinha/": 3,
+    "/artelier-by-lilly/": 2,
+    "/casa-carlota/": 2,
+    "/estudio-m/": 2,
+    "/casa-maria-antonia/": 6,
+    "/livraria-subtil/": 3,
+    "/fermata/": 2,
+    "/amavita/": 2,
+    "/escola-adagio/": 2,
+    "/ah-padaria-brasileira/": 2,
+    "/horebe-servicos/": 2,
+    "/aj-ramos/": 2,
+    "/atelier-oca/": 2,
+    "/patas-com-amor/": 2,
+    "/argila-cativa/": 2,
+    "/sociedade-luzense/": 2,
+    "/terrassi-villa/": 2,
+    "/ruluminios/": 2,
+    "/monte-do-raposo/": 2,
+    "/selma-cosmeticos/": 2,
+    "/casa-estalagem-25/": 1,
+    "/tradicoes-sem-horas/": 2,
+    "/origin-all/": 2
+   },
+   "origens": {
+    "www.facebook.com": 51,
+    "m.facebook.com": 53,
+    "demo.postigodigital.pt": 0,
+    "instagram.com": 2,
+    "direto": 33,
+    "lm.facebook.com": 2,
+    "l.facebook.com": 1,
+    "l.instagram.com": 2,
+    "com.google.android.gm": 1
+   },
+   "por_dia": {
+    "2026-12-15": 32,
+    "2026-12-17": 51,
+    "2026-12-14": 29,
+    "2026-12-16": 21,
+    "2026-12-18": 11,
+    "2026-12-19": 1
+   }
+  },
+  "postigodigital.pt": {
+   "visitas": 41,
+   "paginas": 45,
+   "por_pagina": {
+    "/": 45
+   },
+   "origens": {
+    "demo.postigodigital.pt": 6,
+    "postigodigital.pt": 0,
+    "direto": 29,
+    "www.facebook.com": 2,
+    "m.facebook.com": 4
+   },
+   "por_dia": {
+    "2026-12-18": 8,
+    "2026-12-17": 3,
+    "2026-12-16": 2,
+    "2026-12-20": 13,
+    "2026-12-14": 5,
+    "2026-12-19": 2,
+    "2026-12-15": 8
+   }
+  }
+ }
+}
