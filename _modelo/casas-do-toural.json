@@ -1,0 +1,40 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Casas do Toural",
+ "marca": "Casas do Toural",
+ "local": "Gouveia · Serra da Estrela",
+ "kicker": "Turismo de habitação · Gouveia",
+ "titulo": "Uma quinta na encosta da serra.",
+ "sub": "Antigas casas rurais numa quinta de agricultura biológica, a 700 metros de altitude.",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🌿 Agricultura biológica",
+  "⛰️ 700 m de altitude",
+  "👨‍👩‍👧 2 a 14 pessoas",
+  "📅 Todo o ano"
+ ],
+ "cor": "#2F4A36",
+ "acento": "#8C5A2B",
+ "k_unid": "As casas",
+ "t_unid": "Para dois ou para o grupo todo.",
+ "morada": "Rua Direita, 74, Gouveia",
+ "hero": "img/hero.jpg",
+ "unidades": [
+  {
+   "nome": "Casas para 2 a 4",
+   "desc": "Para casais e famílias",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casas para 6 a 8",
+   "desc": "Mais espaço para estar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Casa para grupos",
+   "desc": "Até 14 pessoas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

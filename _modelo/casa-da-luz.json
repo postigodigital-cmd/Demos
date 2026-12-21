@@ -1,0 +1,39 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Casa da Luz",
+ "marca": "Casa da Luz",
+ "local": "Longueira · Almograve",
+ "kicker": "Alojamento local · Costa Alentejana",
+ "titulo": "Uma casa alentejana perto do mar.",
+ "sub": "Casa inteira com jardim, na Longueira, junto à Rota Vicentina.",
+ "t_dest": "Reserve diretamente connosco, sem comissões.",
+ "destaques": [
+  "🏡 Casa inteira",
+  "🌿 Jardim vedado",
+  "🏖️ Praia a cerca de 2 km",
+  "🐾 Aceita animais"
+ ],
+ "cor": "#2B5270",
+ "acento": "#B0662F",
+ "k_unid": "A casa",
+ "t_unid": "Para até 6 pessoas.",
+ "hero": "img/hero.jpg",
+ "unidades": [
+  {
+   "nome": "Dois quartos",
+   "desc": "Até 6 pessoas, com sofá-cama",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Jardim",
+   "desc": "Vedado, com churrasqueira",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Praia e trilhos",
+   "desc": "Rota Vicentina por perto",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

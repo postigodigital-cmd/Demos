@@ -1,0 +1,42 @@
+{
+ "tipo": "instituicoes",
+ "nome": "Junta de Freguesia de Monsaraz",
+ "marca": "Monsaraz",
+ "local": "Monsaraz · Reguengos de Monsaraz",
+ "kicker": "Freguesia · Reguengos de Monsaraz",
+ "titulo": "Uma vila com história desde 1276.",
+ "sub": "Serviços da Junta, editais e agenda, no telemóvel.",
+ "t_dest": "",
+ "destaques": [
+  "📜 Foral de 1276",
+  "🏰 Vila histórica",
+  "🗂️ Editais e atas",
+  "📍 Praça D. Nuno Álvares Pereira"
+ ],
+ "cor": "#5C4326",
+ "acento": "#8E5B2A",
+ "k_serv": "Serviços",
+ "t_serv": "Tratar de assuntos à distância.",
+ "modelo": "junta",
+ "morada": "Praça Dom Nuno Álvares Pereira, 9, Monsaraz",
+ "hero": "img/hero.jpg",
+ "servicos": [
+  {
+   "nome": "Comunicar ocorrência",
+   "desc": "Com local e fotografia"
+  },
+  {
+   "nome": "Atestados",
+   "desc": "Pedir sem filas"
+  },
+  {
+   "nome": "Editais e atas",
+   "desc": "Tudo num só sítio"
+  },
+  {
+   "nome": "Agenda",
+   "desc": "Eventos da freguesia"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

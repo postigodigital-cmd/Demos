@@ -1,0 +1,43 @@
+{
+ "tipo": "comercio",
+ "nome": "Desafios de Inverno",
+ "marca": "Desafios de Inverno",
+ "local": "Covilhã · Serra da Estrela",
+ "kicker": "Natureza e gelo · Serra da Estrela",
+ "titulo": "A serra para viver o ano todo.",
+ "sub": "Ice Arena, canyoning, e-bike e piscina nas Penhas da Saúde.",
+ "t_dest": "",
+ "destaques": [
+  "⛸️ Pista de gelo",
+  "💦 Canyoning",
+  "🚲 E-bike",
+  "🏊 Piscina nas Penhas"
+ ],
+ "cor": "#163A56",
+ "acento": "#1F6F8B",
+ "k_serv": "Atividades",
+ "t_serv": "Escolha a sua aventura.",
+ "modelo": "estudio",
+ "morada": "Rua Marquês de Ávila e Bolama 161, Covilhã",
+ "hero": "img/hero.jpg",
+ "servicos": [
+  {
+   "nome": "Ice Arena",
+   "desc": "Patinagem, hóquei e curling",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Canyoning",
+   "desc": "Ribeira das Cortes"
+  },
+  {
+   "nome": "E-bike",
+   "desc": "Passeios na serra"
+  },
+  {
+   "nome": "Stand up paddle",
+   "desc": "Em cima da prancha"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

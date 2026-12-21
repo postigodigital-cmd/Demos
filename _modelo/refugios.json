@@ -1,0 +1,40 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Refúgios - Casa d'Avó e Casa Chão do Ribeiro",
+ "marca": "Refúgios",
+ "local": "Arcozelo da Serra · Gouveia",
+ "kicker": "Casas de campo · Gouveia",
+ "titulo": "Duas casas na Serra da Estrela.",
+ "sub": "Casa d'Avó e Casa Chão do Ribeiro, em Arcozelo da Serra.",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏡 Duas casas",
+  "⛰️ Serra da Estrela",
+  "📍 Arcozelo da Serra",
+  "💬 Reserva direta"
+ ],
+ "cor": "#3F4A35",
+ "acento": "#9A5B33",
+ "k_unid": "As casas",
+ "t_unid": "Escolha o seu refúgio.",
+ "morada": "Rua do Chão do Ribeiro, 11, Arcozelo da Serra",
+ "hero": "img/hero.jpg",
+ "unidades": [
+  {
+   "nome": "Casa d'Avó",
+   "desc": "Em Arcozelo da Serra",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa Chão do Ribeiro",
+   "desc": "Na Rua do Chão do Ribeiro",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Gouveia e a serra",
+   "desc": "Passeios à porta de casa",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

@@ -1,0 +1,41 @@
+{
+ "tipo": "comercio",
+ "nome": "Pateo do Morgado – Turismo & Vinhos",
+ "marca": "Pateo do Morgado",
+ "local": "Casa Branca · Sousel",
+ "kicker": "Turismo e vinhos · Alentejo",
+ "titulo": "De bisavós para bisnetos.",
+ "sub": "Vinhos de família e alojamento com piscina em Casa Branca, Sousel.",
+ "t_dest": "Encomende os vinhos diretamente.",
+ "destaques": [
+  "🍇 20 hectares de vinha",
+  "🍷 Vinhos de família",
+  "🏊 Piscina",
+  "🛏️ Alojamento em Casa Branca"
+ ],
+ "cor": "#5B1F24",
+ "acento": "#8A6A2F",
+ "k_serv": "Vinhos e casa",
+ "t_serv": "Provar e ficar.",
+ "modelo": "loja",
+ "morada": "Rua Miguel Bombarda 8, Casa Branca",
+ "hero": "img/hero.jpg",
+ "servicos": [
+  {
+   "nome": "Reserva Tinto",
+   "desc": "Pateo do Morgado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Rovisco Tinto",
+   "desc": "Da herança Rovisco Pais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Alojamento",
+   "desc": "Quartos e villa em Casa Branca",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

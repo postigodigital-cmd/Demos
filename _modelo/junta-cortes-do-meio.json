@@ -1,0 +1,41 @@
+{
+ "tipo": "instituicoes",
+ "nome": "Junta de Freguesia de Cortes do Meio",
+ "marca": "Cortes do Meio",
+ "local": "Cortes do Meio · Covilhã",
+ "kicker": "Freguesia · Covilhã",
+ "titulo": "A capital das piscinas naturais.",
+ "sub": "Serviços da Junta, avisos e o que há para fazer na freguesia.",
+ "t_dest": "",
+ "destaques": [
+  "💧 Piscinas naturais",
+  "⛰️ Serra da Estrela",
+  "🏘️ Bouça, Ourondinho e Penhas",
+  "🎉 Festas e eventos"
+ ],
+ "cor": "#1F4E4A",
+ "acento": "#2F6F5E",
+ "k_serv": "Serviços",
+ "t_serv": "Tratar de assuntos à distância.",
+ "modelo": "junta",
+ "hero": "img/hero.jpg",
+ "servicos": [
+  {
+   "nome": "Comunicar ocorrência",
+   "desc": "Com local e fotografia"
+  },
+  {
+   "nome": "Atestados",
+   "desc": "Pedir sem filas"
+  },
+  {
+   "nome": "Editais e atas",
+   "desc": "Tudo num só sítio"
+  },
+  {
+   "nome": "Agenda",
+   "desc": "Eventos da freguesia"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

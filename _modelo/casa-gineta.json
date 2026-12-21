@@ -1,0 +1,41 @@
+{
+ "tipo": "comercio",
+ "nome": "Casa Gineta",
+ "marca": "Casa Gineta",
+ "local": "Praça da República · Loulé",
+ "kicker": "Loja de família · Loulé",
+ "titulo": "Cerâmica pintada à mão, em Loulé.",
+ "sub": "Peças de artistas locais e artigos em cortiça, num pequeno negócio de família.",
+ "t_dest": "Pergunte-nos por uma peça.",
+ "destaques": [
+  "🎨 Pintado à mão",
+  "🌳 Cortiça",
+  "📍 Praça da República 61",
+  "🗣️ Atendemos em 6 línguas"
+ ],
+ "cor": "#24466B",
+ "acento": "#B1582F",
+ "k_serv": "Na loja",
+ "t_serv": "Feito à mão, para levar consigo.",
+ "modelo": "loja",
+ "morada": "Praça da República 61, Loulé",
+ "hero": "img/hero.jpg",
+ "servicos": [
+  {
+   "nome": "Cerâmica pintada",
+   "desc": "Peças de artistas locais",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Canecas e louça",
+   "desc": "Para o dia a dia",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cortiça",
+   "desc": "Malas, carteiras e chapéus",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

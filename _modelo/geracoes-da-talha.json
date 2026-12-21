@@ -1,0 +1,41 @@
+{
+ "tipo": "comercio",
+ "nome": "Gerações da Talha",
+ "marca": "Gerações da Talha",
+ "local": "Vila de Frades · Vidigueira",
+ "kicker": "Vinho de talha · Alentejo",
+ "titulo": "Vinho de talha, de geração em geração.",
+ "sub": "Uma adega do século XVIII em Vila de Frades, onde o vinho se faz como antigamente.",
+ "t_dest": "Marque a sua visita à adega.",
+ "destaques": [
+  "🏺 Vinho de talha",
+  "🕰️ Adega do séc. XVIII",
+  "🍷 Sala de provas",
+  "📍 Vila de Frades"
+ ],
+ "cor": "#5A2A27",
+ "acento": "#9C4A2F",
+ "k_serv": "A adega",
+ "t_serv": "Venha conhecer e provar.",
+ "modelo": "loja",
+ "morada": "Rua de Lisboa, 29A, Vila de Frades",
+ "hero": "img/hero.jpg",
+ "servicos": [
+  {
+   "nome": "Vinho de talha",
+   "desc": "Feito na nossa adega",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Provas",
+   "desc": "Na sala de provas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Visitas",
+   "desc": "À adega de Vila de Frades",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}

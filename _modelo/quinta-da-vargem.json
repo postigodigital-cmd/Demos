@@ -1,0 +1,40 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Quinta da Vargem",
+ "marca": "Quinta da Vargem",
+ "local": "Unhais da Serra · Covilhã",
+ "kicker": "Turismo rural · Unhais da Serra",
+ "titulo": "A serra à volta, a piscina à porta.",
+ "sub": "Turismo rural a 600 metros de altitude, com piscina de água salgada e campo de ténis.",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏊 Piscina de água salgada",
+  "🎾 Campo de ténis",
+  "☕ Pequeno-almoço incluído",
+  "⛰️ Serra da Estrela"
+ ],
+ "cor": "#2C4A52",
+ "acento": "#A0622D",
+ "k_unid": "A quinta",
+ "t_unid": "Quartos, piscina e ténis.",
+ "morada": "Unhais da Serra, Covilhã",
+ "hero": "img/hero.jpg",
+ "unidades": [
+  {
+   "nome": "Quartos",
+   "desc": "Com pequeno-almoço incluído",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina",
+   "desc": "Água salgada",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ar livre",
+   "desc": "Jardim e campo de ténis",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "fotos_ilustrativas": true
+}
