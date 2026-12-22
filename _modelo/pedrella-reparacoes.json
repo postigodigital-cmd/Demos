@@ -1,0 +1,52 @@
+{
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "Pedrella Reparações",
+ "marca": "Pedrella Reparações",
+ "local": "Borba · Elvas · Badajoz",
+ "cor": "#1F3A4D",
+ "acento": "#D9822B",
+ "hero": "img/hero.jpg",
+ "kicker": "Reparações e remodelações · Borba",
+ "titulo": "Damos uma nova vida à sua casa.",
+ "sub": "Pintura, canalização, eletricidade e pequenas reformas, de Borba a Elvas e Badajoz.",
+ "k_serv": "Serviços",
+ "t_serv": "Tratamos de tudo em casa.",
+ "servicos": [
+  {
+   "nome": "Pintura",
+   "desc": "Interiores e exteriores",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Canalização",
+   "desc": "Reparações e instalações",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Eletricidade",
+   "desc": "Instalações elétricas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pequenas reformas",
+   "desc": "Pladur, telhados e reparações",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Orçamentos por WhatsApp: 962 153 465"
+ ],
+ "morada": "Borba, distrito de Évora",
+ "linguas": "PT · ES",
+ "cta1": "Pedir orçamento",
+ "t_dest": "Peça o orçamento com uma fotografia.",
+ "destaques": [
+  "🎨 Pintura",
+  "🚰 Canalização",
+  "💡 Eletricidade",
+  "📍 Borba · Elvas · Badajoz"
+ ],
+ "fotos_ilustrativas": true
+}

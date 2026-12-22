@@ -1,0 +1,47 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Carpintaria Braidoti",
+ "marca": "Braidoti",
+ "local": "Odivelas · Lisboa",
+ "cor": "#3B2A1E",
+ "acento": "#B07A3B",
+ "hero": "img/hero.jpg",
+ "kicker": "Carpintaria à medida · Odivelas",
+ "titulo": "Móveis e escadas feitos à medida.",
+ "sub": "Estantes, escritórios, escadas e pisos em madeira, em Odivelas e na zona de Lisboa.",
+ "k_serv": "Serviços",
+ "t_serv": "Feito para cada casa.",
+ "servicos": [
+  {
+   "nome": "Estantes e bibliotecas",
+   "desc": "Embutidas, com arrumação",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escritórios à medida",
+   "desc": "Secretária e armários",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Escadas e pisos",
+   "desc": "Em madeira",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "horario": [
+  "Orçamentos por mensagem: 912 256 343"
+ ],
+ "morada": "Odivelas, Lisboa",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "t_dest": "Envie as medidas e uma fotografia do espaço.",
+ "destaques": [
+  "🪵 Madeira à medida",
+  "📚 Estantes",
+  "🪜 Escadas",
+  "📍 Odivelas"
+ ],
+ "fotos_ilustrativas": true
+}

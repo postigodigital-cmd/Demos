@@ -162,7 +162,22 @@ def gerar(d, saida, forcado=None):
     m0 = escolher(d, forcado, slug)
     m, itens = montar(d, m0)
     corpo_html = corpo(m, d, itens)
-    m["menu"] = [(a, t) for a, t in m["menu"] if f'id="{a}"' in corpo_html]
+    # Menu ☰ (corrigido a 22/12, pendente 115): o nome de cada entrada vem da etiqueta da própria secção do esboço
+    # (não do negócio fictício do modelo); secções sem etiqueta (só fotografia) saem do menu. "menu" no JSON força [[id, nome], ...].
+    import re
+    def etiqueta(a):
+        k = re.search(r'<section id="' + a + r'"[^>]*>\s*<div class="k"[^>]*>([^<]+)</div>', corpo_html)
+        return html.unescape(k.group(1)).strip() if k else None
+    if d.get("menu"):
+        m["menu"] = [(a, t) for a, t in d["menu"] if f'id="{a}"' in corpo_html]
+    else:
+        menu, usados = [], set()
+        for a, t in m["menu"]:
+            k = etiqueta(a) if f'id="{a}"' in corpo_html else None
+            if not k: continue
+            if k in usados: k = t  # etiqueta repetida: fica o nome do modelo
+            usados.add(k); menu.append((a, k))
+        m["menu"] = menu
     pag = G.pagina(m, m0["hero"](m) + corpo_html, m0["hcss"])
     os.makedirs(saida, exist_ok=True)
     open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(pag)

@@ -1,0 +1,52 @@
+{
+ "tipo": "comercio",
+ "modelo": "loja",
+ "nome": "Beatriz Chaves | Cake Design",
+ "marca": "Beatriz Chaves",
+ "local": "Viseu",
+ "cor": "#4A2C3D",
+ "acento": "#B85C7E",
+ "hero": "img/hero.jpg",
+ "kicker": "Cake design · Viseu",
+ "titulo": "Bolos pensados ao pormenor.",
+ "sub": "Bolos de festa e doces por encomenda, feitos em Viseu.",
+ "k_serv": "Bolos",
+ "t_serv": "Escolha o seu bolo.",
+ "servicos": [
+  {
+   "nome": "Bolos de aniversário",
+   "desc": "Por encomenda",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bolos temáticos",
+   "desc": "Desenhados para a festa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Doces de Natal",
+   "desc": "Para oferecer",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Cupcakes",
+   "desc": "Para a mesa de festa",
+   "img": "img/hero.jpg"
+  }
+ ],
+ "marcacoes": true,
+ "horario": [
+  "Encomendas com 7 dias de antecedência"
+ ],
+ "morada": "Viseu",
+ "linguas": "PT · EN",
+ "cta1": "Encomendar",
+ "t_dest": "Encomende com 7 dias de antecedência.",
+ "destaques": [
+  "🎂 Cake design",
+  "🎨 Bolos temáticos",
+  "📅 Encomendas com 7 dias",
+  "📍 Viseu"
+ ],
+ "fotos_ilustrativas": true
+}
