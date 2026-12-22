@@ -81,3 +81,8 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Os esboços novos de `gerar_auto.py` mostram, logo a seguir ao formulário ilustrativo, um cartão "Assim chega o pedido / a reserva / a encomenda…" com o que o dono recebe (nome, pedido, botões Aceitar/Responder).
 - Nomes e dados são ilustrativos e dizem-no. Os botões do cartão não são links.
 - Só para esboços novos; os já enviados não se regeneram. Avaliação junto com o teste A/B da pergunta (4/1/2027).
+
+## Reels e stories das funcionalidades (22/12)
+- `node _modelo/reels/gerar.js todos` grava os vídeos 9:16 (1080×1920, 30 fps, sem som) e as imagens claras em `ig/dez3/`. Um só: `gerar.js reel-negocios-marcacoes`; só fotogramas para rever: `--fotos 1,5,9` (saem em /tmp/reels).
+- Os roteiros estão em `_modelo/reels/roteiros.js`: página de exemplo, legendas e toques, com tempos em segundos. O palco (`palco.html`) mostra a página real dentro de um telemóvel, com "Exemplo fictício" sempre à vista.
+- Só páginas `exemplo-*`: sem preços e sem nomes de prospetos.
