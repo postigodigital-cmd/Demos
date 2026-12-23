@@ -46,4 +46,38 @@ module.exports={
   {t:6,rolar:'#dia1',folga:70,d:.7},{t:7.4,tocar:d=>d.querySelectorAll('#per1 .chip')[2]},{t:8,em:'#n1',escrever:'Marta Sousa',d:.5},{t:8.5,em:'#t1',escrever:'912 000 000',d:.4},{t:9.5,tocar:'#f1 .btn.lg'},{t:9.7,rolar:'#ok1',folga:260,d:.5},
   {t:11.2,fazer:(w,d)=>{d.querySelector('[data-tab=mar]').click()}},{t:11.21,rolar:'#mar',folga:20,d:.01},{t:12.5,tocar:texto('#sv .opc','Corte e brushing')},{t:12.9,rolar:'#cal2',folga:60,d:.6},{t:14.1,tocar:calDia('#cal2',21)},{t:14.4,rolar:'#horas',folga:300,d:.6},{t:15.7,tocar:d=>d.querySelectorAll('#horas .chip:not(:disabled)')[1]},
   {t:17,rolar:'.dono',folga:24,d:.9}]},
+
+/* Reserva para janeiro e fevereiro de 2027 */
+'story-restaurantes-menu-claro':{pasta:'ig/jan',claro:true,pagina:'/exemplo-menu/?l=pt',data:'2027-01-11',dur:14.5,tInicio:1.9,tFim:2.6,
+ inicio:{k:'Para restaurantes e cafés',t:'O menu,<br><i>sempre certo.</i>',p:'Um código QR na mesa.'},fim:FIM,
+ legendas:[{t:0,k:'O cliente',x:'Abre o menu<br><i>no telemóvel</i>'},{t:5.2,k:'Do seu lado',x:'Acabou um prato?<br><i>Um toque</i>'},{t:8.8,k:'O cliente',x:'E o menu<br><i>muda logo</i>'}],
+ acoes:[{t:1.8,rolar:'.tabs',folga:120,d:.7},{t:3.6,tocar:'[data-tab=pra]'},
+  {t:5.2,rolar:'.dono',folga:30,d:.9},{t:7.4,tocar:'#esg [data-p="Arroz de pato"]'},
+  {t:8.8,rolar:'.tabs',folga:120,d:.9}]},
+
+'reel-alojamentos-checkin':{pasta:'ig/jan',pagina:'/exemplo-checkin/?l=pt',data:'2027-05-03',dur:21,tInicio:2.1,tFim:3,
+ inicio:{k:'Para alojamentos',t:'Check-in feito<br><i>antes de chegar.</i>',p:'Menos papelada à porta.'},fim:FIM,
+ antes:(w,d)=>{for(const i of ['#a2','#b2'])d.querySelector(i).type='text'},
+ legendas:[{t:0,k:'Passo 1',x:'O hóspede preenche<br><i>os seus dados</i>'},{t:7.2,k:'Passo 2',x:'Junta quem<br><i>vem consigo</i>'},{t:10.4,k:'Passo 3',x:'E diz a que horas<br><i>vai chegar</i>'},{t:15,k:'Do seu lado',x:'A ficha chega<br><i>completa</i>'}],
+ acoes:[{t:2.3,rolar:'#p1',folga:20,d:.8},{t:3.3,em:'#a1',escrever:'Ana Martins',d:.7},{t:4.1,fazer:(w,d)=>{d.querySelector('#a2').value='12/04/1988'}},{t:4.4,em:'#a3',escrever:'Portugal',d:.4},{t:4.9,em:'#a5',escrever:'00000000',d:.4},{t:5.3,em:'#a6',escrever:'Portugal',d:.4},
+  {t:5.6,rolar:'#a6',folga:300,d:.5},{t:6.9,tocar:'#p1 [data-ir="2"]'},{t:7.1,rolar:'#f',folga:20,d:.4},
+  {t:7.8,em:'#b1',escrever:'Rui Martins',d:.6},{t:8.5,fazer:(w,d)=>{d.querySelector('#b2').value='30/09/1986'}},{t:8.7,em:'#b3',escrever:'Portugal',d:.4},{t:10.1,tocar:'#p2 [data-ir="3"]'},{t:10.3,rolar:'#f',folga:20,d:.4},
+  {t:11.8,tocar:texto('#hora .chip','18h–20h')},{t:12.5,fazer:(w,d)=>{d.querySelector('#p3 [type=checkbox]').checked=true}},{t:14,tocar:'#p3 .btn.cl'},{t:15,rolar:'.dono',folga:24,d:.8}]},
+
+'story-negocios-vales-claro':{pasta:'ig/jan',claro:true,pagina:'/exemplo-vales/?l=pt',data:'2027-02-01',dur:14.5,tInicio:1.9,tFim:2.6,
+ inicio:{k:'Para negócios locais',t:'Vales de oferta<br><i>no seu site.</i>',p:'Dia dos Namorados, aniversários, todo o ano.'},fim:FIM,
+ antes:(w,d)=>{const m=d.querySelector('#me');m.placeholder='Escreva aqui a sua mensagem.';m.dispatchEvent(new w.Event('input',{bubbles:true}))},
+ legendas:[{t:0,k:'Passo 1',x:'O cliente escolhe<br><i>o vale</i>'},{t:4.3,k:'Passo 2',x:'Escreve<br><i>a mensagem</i>'},{t:8,k:'Passo 3',x:'E o vale<br><i>fica pronto</i>'}],
+ acoes:[{t:1.8,rolar:'#tipo',folga:70,d:.7},{t:3.4,tocar:texto('#tipo .opc','Workshop')},
+  {t:4.3,rolar:'#f',folga:60,d:.7},{t:5.2,em:'#pa',escrever:'Inês',d:.3},{t:5.6,em:'#de',escrever:'Tiago',d:.3},{t:6,em:'#me',escrever:'Feliz Dia dos Namorados!',d:1},
+  {t:7.2,fazer:(w,d)=>{for(const s of ['#pa','#de','#me'])d.querySelector(s).dispatchEvent(new w.Event('input',{bubbles:true}))}},
+  {t:8,rolar:'#vale',folga:60,d:.8},{t:10.6,tocar:'#f .btn.lg'}]},
+
+'story-empresas-orcamento':{pasta:'ig/jan',pagina:'/exemplo-orcamento/?l=pt',data:'2027-01-11',dur:14.5,tInicio:1.9,tFim:2.6,
+ inicio:{k:'Para empresas e ofícios',t:'Pedidos de orçamento<br><i>completos.</i>',p:'O que é, onde e para quando.'},fim:FIM,
+ antes:(w,d)=>{d.querySelector('#dfts').style.display='none'},
+ legendas:[{t:0,k:'Passo 1',x:'O cliente escolhe<br><i>o trabalho</i>'},{t:4.2,k:'Passo 2',x:'Diz onde<br><i>e quando</i>'},{t:9.2,k:'Do seu lado',x:'O pedido chega<br><i>organizado</i>'}],
+ acoes:[{t:1.8,rolar:'#f',folga:20,d:.6},{t:2.9,tocar:texto('#tp .chip','Pintura')},{t:3.3,em:'#ds',escrever:'Pintar a sala e um quarto.',d:.8},
+  {t:4.3,rolar:'#lc',folga:90,d:.8},{t:5.3,em:'#lc',escrever:'Viseu',d:.4},{t:5.7,fazer:(w,d)=>{d.querySelector('#ur').selectedIndex=1}},{t:6.1,em:'#nm',escrever:'Carlos Dias',d:.5},{t:6.6,em:'#tl',escrever:'912 000 000',d:.4},
+  {t:8.4,tocar:'#f .btn.lg'},{t:9.2,rolar:'.dono',folga:24,d:.8}]},
 };
