@@ -1,0 +1,52 @@
+{
+ "tipo": "comercio",
+ "modelo": "balcao",
+ "nome": "Jasmim Design Floral",
+ "marca": "Jasmim Design Floral",
+ "local": "Braga",
+ "cor": "#3E3A2E",
+ "acento": "#B4566E",
+ "hero": "img/hero.jpg",
+ "kicker": "Arranjos e decoração · Braga",
+ "titulo": "Amor e afeto em forma de flores.",
+ "sub": "Arranjos para cada ocasião e decoração floral de casamentos, feitos em Braga.",
+ "k_serv": "Por ocasião",
+ "t_serv": "Escolha a ocasião.",
+ "servicos": [
+  {
+   "nome": "Natal",
+   "desc": "Coroas, centros de mesa e pinheirinhos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Oferta",
+   "desc": "Ramos e arranjos para oferecer",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casamentos",
+   "desc": "Bouquet, cerimónia e copo-de-água",
+   "img": "img/hero.jpg"
+  },
+  {
+   "nome": "Casa",
+   "desc": "Plantas e arranjos para decorar",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marcacoes": true,
+ "horario": [
+  "Encomendas por WhatsApp ou aqui no site"
+ ],
+ "morada": "Rua Conselheiro Bento Miguel, 70 · Braga",
+ "linguas": "PT · EN",
+ "cta1": "Encomendar",
+ "t_dest": "Escolha o arranjo e o dia de levantamento.",
+ "destaques": [
+  "💐 Arranjos por ocasião",
+  "🎄 Natal",
+  "💍 Casamentos",
+  "📍 Braga"
+ ],
+ "fotos_ilustrativas": true
+}

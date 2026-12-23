@@ -1,0 +1,57 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Georgina Beauty Clinic",
+ "marca": "Georgina",
+ "local": "Portimão",
+ "cor": "#3B3236",
+ "acento": "#A86A6E",
+ "hero": "img/hero.jpg",
+ "kicker": "Estética facial · Portimão",
+ "titulo": "Cuidados de pele, à sua medida.",
+ "sub": "Estética facial e cuidados personalizados: pele, sobrancelhas e pestanas.",
+ "k_serv": "Tratamentos",
+ "t_serv": "Escolha o tratamento.",
+ "servicos": [
+  {
+   "nome": "Cuidados de pele",
+   "desc": "Tratamentos de rosto personalizados",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Fototerapia LED",
+   "desc": "A novidade nos cuidados de pele"
+  },
+  {
+   "nome": "Brow lamination",
+   "desc": "Sobrancelhas com forma e definição"
+  },
+  {
+   "nome": "Spa das Sobrancelhas",
+   "desc": "Muito mais do que manutenção"
+  },
+  {
+   "nome": "Design com henna",
+   "desc": "Sobrancelhas preenchidas"
+  },
+  {
+   "nome": "Lash lifting",
+   "desc": "Pestanas realçadas"
+  }
+ ],
+ "marcacoes": true,
+ "horario": [
+  "Marcações com dia e hora à escolha"
+ ],
+ "morada": "Portimão · Algarve",
+ "linguas": "PT · EN",
+ "cta1": "Marcar",
+ "t_dest": "Marque o tratamento e o dia preferido.",
+ "destaques": [
+  "✨ Estética facial",
+  "💡 Fototerapia LED",
+  "👁️ Sobrancelhas e pestanas",
+  "📍 Portimão"
+ ],
+ "fotos_ilustrativas": true
+}

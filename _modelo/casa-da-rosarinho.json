@@ -1,0 +1,46 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Casa da Rosarinho",
+ "marca": "Casa da Rosarinho",
+ "local": "Arcos de Valdevez",
+ "cor": "#2F4A3A",
+ "acento": "#B0703E",
+ "hero": "img/hero.jpg",
+ "kicker": "Casa de campo · Arcos de Valdevez",
+ "titulo": "Uma casa inteira no campo minhoto.",
+ "sub": "Totalmente equipada, com piscina e churrasqueira, para até 10 pessoas. Animais bem-vindos.",
+ "k_unid": "A casa",
+ "t_unid": "Espaço para a família e os amigos.",
+ "unidades": [
+  {
+   "nome": "Casa inteira",
+   "desc": "Até 10 pessoas, totalmente equipada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina e churrasqueira",
+   "desc": "Para os dias longos de verão",
+   "img": "img/hero.jpg"
+  },
+  {
+   "nome": "Natureza à volta",
+   "desc": "Ar livre para as crianças brincarem",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pet friendly",
+   "desc": "O seu cão também vem",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "cta1": "Reservar",
+ "t_dest": "Peça a reserva diretamente, com as datas, sem comissões.",
+ "destaques": [
+  "🏊 Piscina",
+  "🔥 Churrasqueira",
+  "👨‍👩‍👧‍👦 Até 10 pessoas",
+  "🐾 Pet friendly",
+  "📋 RNT 9808/CC"
+ ],
+ "fotos_ilustrativas": true
+}
