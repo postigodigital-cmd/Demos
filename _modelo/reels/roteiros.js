@@ -107,4 +107,31 @@ module.exports={
   {t:6.6,rolar:'#cal',folga:60,d:.7},{t:8.2,tocar:d=>[...d.querySelectorAll('#cal .cal-g button')].filter(b=>!/pas|oc/.test(b.className))[4]},{t:8.6,rolar:'#pr',folga:300,d:.6},{t:9.8,tocar:texto('#pr .chip','Tarde')},
   {t:10.7,rolar:'#f',folga:60,d:.7},{t:11.5,em:'#mo',escrever:'Rua do Exemplo, 12',d:.6},{t:12.1,em:'#nm',escrever:'Rui Costa',d:.4},{t:12.5,em:'#tl',escrever:'912 000 000',d:.4},{t:13.9,tocar:'#f .btn.lg'},
   {t:14.8,rolar:'.dono',folga:24,d:.8}]},
+
+/* Só texto (cartoes.html): dicas, perguntas e forma de trabalhar */
+'reel-dicas-google':{pasta:'ig/jan',data:'2027-01-11',dur:17.5,cartoes:[
+ {em:0,k:'Dica de 5 minutos',t:'O seu perfil<br>do Google<br><i>está certo?</i>',p:'Três coisas para ver hoje.'},
+ {em:3,num:1,t:'O horário,<br><i>com feriados</i>',p:'Confirme também os dias em que fecha.'},
+ {em:6.8,num:2,t:'O telefone<br><i>e o site</i>',p:'Toque em cada um no telemóvel e veja se abrem.'},
+ {em:10.4,num:3,t:'Fotografias<br><i>recentes</i>',p:'Junte uma ou duas por mês, com luz natural.'},
+ {em:14,fim:1,t:'Guarde<br><i>para depois.</i>',p:'E envie a quem precisa.'}]},
+
+'story-pergunta-servicos-claro':{pasta:'ig/jan',claro:true,data:'2027-01-11',dur:12,cartoes:[
+ {em:0,k:'Uma pergunta',t:'O que lhe<br>poupava<br><i>mais tempo?</i>'},
+ {em:2.6,k:'Escolha uma',t:'No seu site,<br><i>o que faria falta?</i>',itens:['Reservas','Marcações','Pedidos de orçamento','Avisos aos clientes'],p:''},
+ {em:9,t:'Responda<br><i>a esta story.</i>',p:'Diga-nos a letra. Lemos todas as respostas.'}]},
+
+'reel-perguntas-frequentes':{pasta:'ig/jan',data:'2027-01-11',dur:18,cartoes:[
+ {em:0,k:'Perguntas frequentes',t:'Antes de pedir<br><i>um site</i>',p:'Três respostas diretas.'},
+ {em:3,num:1,t:'O site<br><i>fica meu?</i>',p:'Fica. O site e o domínio ficam em seu nome.'},
+ {em:6.8,num:2,t:'Há<br><i>mensalidades?</i>',p:'Não. O preço do site é fechado e sabe-o antes de avançar.'},
+ {em:10.7,num:3,t:'E se não gostar<br><i>do esboço?</i>',p:'Não avança e não paga nada.'},
+ {em:14.6,fim:1,t:'Tem outra<br><i>pergunta?</i>',p:'Escreva-nos nos comentários.'}]},
+
+'story-dicas-fotografias-claro':{pasta:'ig/jan',claro:true,data:'2027-01-11',dur:14.8,cartoes:[
+ {em:0,k:'Dica para alojamentos',t:'Três fotografias<br><i>que não podem faltar</i>'},
+ {em:2.6,num:1,t:'O quarto,<br><i>de manhã</i>',p:'Cortinas abertas, cama feita, sem flash.'},
+ {em:5.6,num:2,t:'A chegada',p:'A porta ou a rua, para o hóspede reconhecer a casa.'},
+ {em:8.6,num:3,t:'Um pormenor<br><i>só seu</i>',p:'A lareira, a mesa posta, o pão da manhã.'},
+ {em:11.8,fim:1,t:'Bastam<br><i>três boas.</i>',p:'Um telemóvel chega.'}]},
 };

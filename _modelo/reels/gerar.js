@@ -15,7 +15,7 @@ async function um(b,porta,nome,fotos){
   pg.on('pageerror',e=>console.error(nome,'ERRO',e.message));
   await pg.route(u=>u.hostname!='127.0.0.1',x=>x.abort());
   await pg.clock.setFixedTime(new Date(r.data+'T10:00:00'));
-  await pg.goto(`http://127.0.0.1:${porta}/_modelo/reels/palco.html`);
+  await pg.goto(`http://127.0.0.1:${porta}/_modelo/reels/${r.cartoes?'cartoes':'palco'}.html`);
   await pg.addScriptTag({content:AJUDAS});
   await pg.evaluate(async n=>{await preparar(ROTEIROS[n]);if(R.antes)R.antes(W,D)},nome);
   const tot=Math.round(r.dur*FPS);let ff,fim;
