@@ -1,0 +1,24 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Quinta de VillaSete",
+ "marca": "Quinta de VillaSete",
+ "local": "Alpendorada · Marco de Canaveses",
+ "cor": "#3A3A26",
+ "acento": "#B5652D",
+ "hero": "img/hero.jpg",
+ "kicker": "Turismo rural e eventos · Douro",
+ "titulo": "Um refúgio no Douro para relaxar e celebrar.",
+ "sub": "Estadias e pequenos eventos em Alpendorada, entre a natureza, a tranquilidade e a tradição.",
+ "k_unid": "Estadias",
+ "t_unid": "Quartos, suite e a casa inteira.",
+ "unidades": [
+  {"nome": "Quarto Superior", "desc": "Duplo ou duplo twin, com vista para a serra", "img": "img/u1.jpg"},
+  {"nome": "Suite Deluxe", "desc": "Com banheira de hidromassagem", "img": "img/u2.jpg"},
+  {"nome": "Casa de 5 quartos", "desc": "Para famílias e grupos grandes", "img": "img/u3.jpg"},
+  {"nome": "Pequenos eventos", "desc": "Celebrações no jardim e nos espaços da quinta", "img": "img/u4.jpg"}
+ ],
+ "cta1": "Reservar",
+ "t_dest": "Peça a reserva diretamente, com as datas, sem comissões.",
+ "destaques": ["🍳 Pequeno-almoço caseiro", "🌿 Jardim e terraço", "🎉 Pequenos eventos", "🅿️ Estacionamento gratuito", "📍 Perto da Albufeira do Torrão"],
+ "fotos_ilustrativas": true
+}

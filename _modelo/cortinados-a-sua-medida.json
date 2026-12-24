@@ -1,0 +1,53 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Cortinados à Sua Medida",
+ "marca": "Cortinados à Sua Medida",
+ "local": "Porto · Braga · Viana do Castelo",
+ "cor": "#3B3330",
+ "acento": "#A0603A",
+ "hero": "img/hero.jpg",
+ "kicker": "Cortinados por medida · Porto, Braga e Viana",
+ "titulo": "Cortinados feitos à medida da sua casa.",
+ "sub": "Do clássico ao moderno, com visita e montagem incluídas, no Porto, em Braga e em Viana do Castelo.",
+ "k_serv": "O que fazemos",
+ "t_serv": "Luz, privacidade e conforto.",
+ "servicos": [
+  {
+   "nome": "Cortinados por medida",
+   "desc": "Feitos para cada janela e cada calha",
+   "img": "img/u4.jpg"
+  },
+  {
+   "nome": "Salas e quartos",
+   "desc": "Do clássico ao moderno",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Escolha de tecidos",
+   "desc": "Textura, cor e luz no equilíbrio certo",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Visita e montagem",
+   "desc": "Incluídas no Porto, em Braga e em Viana",
+   "img": "img/hero.jpg"
+  }
+ ],
+ "marcacoes": false,
+ "t_dest": "Visita e montagem incluídas.",
+ "destaques": [
+  "🪡 Feitos por medida",
+  "🏠 Visita incluída",
+  "🔧 Montagem incluída",
+  "📍 Porto · Braga · Viana",
+  "📩 Orçamento sem compromisso"
+ ],
+ "horario": [
+  "Orçamentos por mensagem ou telefone"
+ ],
+ "morada": "Porto · Braga · Viana do Castelo",
+ "linguas": "PT · EN",
+ "cta1": "Pedir orçamento",
+ "fotos_ilustrativas": true
+}
