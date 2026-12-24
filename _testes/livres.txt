@@ -335,3 +335,10 @@ retiro-cao dog grass
 retiro-quarto cozy bedroom
 retiro-douro douro
 retiro-piscina pool garden
+cort-cortinado curtains
+cort-sala living room curtains
+cort-janela window curtain
+cort-tecido fabric
+cort-quarto bedroom curtains
+villa-vinha douro vineyard
+villa-pequeno breakfast table
