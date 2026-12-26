@@ -1,0 +1,16 @@
+{
+ "site": "https://www.tutivete.pt/",
+ "data": "2026-12-26T17:52:29.005Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 29,
+ "boas_praticas": 86,
+ "seo": 85,
+ "primeiro_conteudo": "3.9 s",
+ "maior_conteudo": "15.3 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

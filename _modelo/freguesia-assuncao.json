@@ -1,0 +1,63 @@
+{
+ "icos": [
+  "alerta",
+  "doc",
+  "pessoas",
+  "cal"
+ ],
+ "tipo": "instituicoes",
+ "modelo": "junta",
+ "nome": "Junta de Freguesia de Assunção, Arronches",
+ "marca": "Freguesia de Assunção",
+ "local": "Arronches · Alentejo",
+ "cor": "#24405C",
+ "acento": "#A06A1E",
+ "kicker": "Freguesia · Arronches",
+ "titulo": "A Junta de Assunção, sempre à mão.",
+ "sub": "Requerimentos, editais, ajudas técnicas e eventos da vila, no telemóvel.",
+ "k_serv": "Serviços",
+ "t_serv": "Tratar de assuntos à distância.",
+ "servicos": [
+  {
+   "nome": "Comunicar ocorrência",
+   "desc": "Com local e fotografia"
+  },
+  {
+   "nome": "Requerimentos",
+   "desc": "Pedir e enviar em casa"
+  },
+  {
+   "nome": "Ajudas técnicas",
+   "desc": "Pedir equipamento de apoio"
+  },
+  {
+   "nome": "Eventos e avisos",
+   "desc": "O que se passa na vila"
+  }
+ ],
+ "horario": [
+  "Dias úteis, 9h00–13h00 e 14h00–17h00",
+  "Telefone: 245 583 239"
+ ],
+ "morada": "Rua de Olivença 17, Arronches",
+ "t_dest": "",
+ "cta1": "Comunicar ocorrência",
+ "destaques": [
+  "📝 Requerimentos",
+  "♿ Ajudas técnicas",
+  "📣 Editais e avisos",
+  "📍 Arronches"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Arronches_-_Portugal_%287807444812%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

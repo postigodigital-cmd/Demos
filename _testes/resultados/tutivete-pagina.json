@@ -1,0 +1,21 @@
+{
+ "site": "https://www.tutivete.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.tutivete.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": null,
+ "feito_com": null,
+ "imagens": [],
+ "viewport_telemovel": false
+}

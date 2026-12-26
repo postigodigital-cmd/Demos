@@ -103,8 +103,9 @@ def montar(d, m0):
     m["selos"] = f'<div class="selos">{sel}</div>' if sel else ""
     info = []
     if d.get("morada") or d.get("local"): info.append(("pin", d.get("morada") or d["local"]))
-    for h in d.get("horario", []): info.append(("rel", h))
-    info.append(("tel", "WhatsApp e telefone"))
+    linhas = d.get("horario", []); fone = [h for h in linhas if h.startswith("Telefone")]
+    info += [("rel", h) for h in linhas if h not in fone] + [("tel", h) for h in fone]
+    info.append(("msg", "WhatsApp") if fone else ("tel", "WhatsApp e telefone"))
     m["info"] = info[:5]
     return m, itens
 
@@ -146,7 +147,7 @@ def corpo(m, d, itens):
     if i == "estudio":
         lista = "".join(f'<li><span><b>{e(n)}</b><small>{e(ds)}</small></span></li>' for n, ds, _ in itens)
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><ul class="lista">{lista}</ul>{dest}</section>{promo}
-<section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div>{chips(nomes[:4])}<div class="lbl">Dia</div>{chips(dchips, 1)}<div class="lbl">Hora</div>{chips(["10h00", "11h30", "14h30", "16h00"], 2, (0,))}<a class="btn p" href="#">Pedir marcação</a>{ilu}</div>{chega("Nova marcação", "Sofia Lopes · " + n0, dchips[2] + " · 10h00", "a marcação")}</section>
+<section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div>{chips(nomes[:4])}<div class="lbl">Dia</div>{chips(dchips, 1)}<div class="lbl">Hora</div>{chips(["10h00", "11h30", "14h30", "16h00"], 2, (0,))}<a class="btn p" href="#">Pedir marcação</a>{ilu}</div>{chega("Nova marcação", "Sofia Lopes · " + n0, dchips[1] + " · 14h30", "a marcação")}</section>
 <section id="estudio" class="rv"><div class="foto" style="border-radius:var(--r);background-image:url({G.img(m, 1)})"></div></section>'''
     if i == "obra":
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2>{chips(nomes, -1)}</section>
@@ -154,10 +155,16 @@ def corpo(m, d, itens):
 <section id="orcamento" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:var(--ae,var(--a))">Orçamento</div><h2 style="color:#fff">Conte-nos o trabalho.</h2><div class="form" style="background:#fff;color:var(--tx)"><div class="lbl">Tipo de trabalho</div>{chips(nomes[:3])}<div class="campo alto">Descreva o trabalho e a localidade</div><div class="campo">{G.ico("cam")} Juntar fotografias</div><a class="btn p" href="#">Pedir orçamento</a>{ilu}</div>{chega("Novo pedido de orçamento", "Pedro Alves · " + n0, (loc + " · " if loc else "") + "2 fotografias juntas", "o pedido")}</section>'''
     if i == "tecnico":
         icos = d.get("icos") or ["alerta", "doc", "ok", "pessoas"]  # "icos" no JSON: nomes de gerar_modelos.ICO
+        # "passos" e "pedido" no JSON (opcionais) adaptam os textos a serviços sem fotografia, por exemplo contabilidade ou aulas
+        passos = "".join(f'<li><span><b>{k + 1} · {e(t)}</b><small>{e(x)}</small></span></li>' for k, (t, x) in enumerate(d.get("passos") or [
+            ("Diga-nos o que precisa", "Com uma fotografia, se puder"), ("Combinamos o dia e a hora", "Por WhatsApp ou telefone"),
+            ("Orçamento antes de começar", "Só avançamos com o seu acordo")]))
+        q = {"lbl": "Fazer um pedido", "campo": "Localidade", "ico": "cam", "anexo": "Fotografia (opcional)", "b": "Enviar pedido",
+             "chega": "Novo pedido", "linha2": "", "dono": "o pedido", **d.get("pedido", {})}
         gr = "".join(f'<div class="form" style="padding:14px;gap:6px">{G.ico(icos[k % 4])}<b style="font-size:15.5px">{e(n)}</b><span class="nota">{e(ds)}</span></div>' for k, (n, ds, _) in enumerate(itens))
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><div class="grid" style="grid-template-columns:1fr 1fr">{gr}</div>{dest}</section>{promo}
-<section id="como" class="rv" style="background:var(--c2)"><div class="k">Como funciona</div><h2>Três passos.</h2><ul class="lista"><li><span><b>1 · Diga-nos o que precisa</b><small>Com uma fotografia, se puder</small></span></li><li><span><b>2 · Combinamos o dia e a hora</b><small>Por WhatsApp ou telefone</small></span></li><li><span><b>3 · Orçamento antes de começar</b><small>Só avançamos com o seu acordo</small></span></li></ul>
-<div class="form" id="pedido" style="margin-top:18px"><div class="lbl">Fazer um pedido</div>{chips(nomes[:3])}<div class="campo">Localidade</div><div class="campo">{G.ico("cam")} Fotografia (opcional)</div><a class="btn p" href="#">Enviar pedido</a>{ilu}</div>{chega("Novo pedido", "Carla Dias · " + n0, (loc + " · " if loc else "") + "com fotografia", "o pedido")}</section>'''
+<section id="como" class="rv" style="background:var(--c2)"><div class="k">Como funciona</div><h2>Três passos.</h2><ul class="lista">{passos}</ul>
+<div class="form" id="pedido" style="margin-top:18px"><div class="lbl">{e(q["lbl"])}</div>{chips(nomes[:3])}<div class="campo">{e(q["campo"])}</div><div class="campo">{G.ico(q["ico"])} {e(q["anexo"])}</div><a class="btn p" href="#">{e(q["b"])}</a>{ilu}</div>{chega(q["chega"], "Carla Dias · " + n0, q["linha2"] or (loc + " · " if loc else "") + "com fotografia", q["dono"])}</section>'''
     if i == "junta":
         icos = d.get("icos") or ["alerta", "doc", "cal", "pessoas"]
         gr = "".join(f'<a class="form" href="#pedido" style="padding:14px;gap:6px;text-decoration:none">{G.ico(icos[k % 4])}<b style="font-size:15.5px;color:var(--h)">{e(n)}</b><span class="nota">{e(ds)}</span></a>' for k, (n, ds, _) in enumerate(itens))

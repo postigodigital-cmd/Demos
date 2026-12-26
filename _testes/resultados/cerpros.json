@@ -1,0 +1,16 @@
+{
+ "site": "https://cerpros.pt/",
+ "data": "2026-12-26T17:51:21.197Z",
+ "modo": "telemóvel",
+ "velocidade": 50,
+ "acessibilidade": 91,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "11.8 s",
+ "maior_conteudo": "18.4 s",
+ "tempo_total_bloqueio": "260 ms",
+ "estabilidade_cls": "0.022",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

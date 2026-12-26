@@ -1,0 +1,16 @@
+{
+ "site": "https://moreiracarpintaria.pt/",
+ "data": "2026-12-26T18:10:51.454Z",
+ "modo": "telemóvel",
+ "velocidade": 38,
+ "acessibilidade": 80,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "6.1 s",
+ "maior_conteudo": "25.3 s",
+ "tempo_total_bloqueio": "710 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

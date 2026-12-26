@@ -1,0 +1,51 @@
+{
+ "site": "https://www.exzellenz.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.exzellenz.pt/",
+ "emails": [
+  "contato@exemplo.pt",
+  "exzellenz.nautica@gmail.com"
+ ],
+ "telefones": [
+  "200000306",
+  "200023115",
+  "200023174",
+  "289 011 468",
+  "936 399 310"
+ ],
+ "instagram": [
+  "https://www.instagram.com/exzellenz.nautica",
+  "https://www.instagram.com/exzellenz.nautica/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Exzellenz.boat.tours",
+  "https://www.facebook.com/Exzellenz.boat.tours/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2023,
+ "titulo": "Embarque nesta aventura!",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200001333-156c1156c3/700/DSC09767-Aprimorado-RD.jpeg?ph=d264787ea6",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200001365-a5e7ca5e7f/Armona.jpeg",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200001333-156c1156c3/DSC09767-Aprimorado-RD.jpeg",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200001351-144371443a/DSC00168-Aprimorado-RD.jpeg",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200000228-e2de7e3d8b/PHO_6764.JPG",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200000924-930da930dd/20210517_111514.jpg",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200000796-0015500157/20190125_171116-0.jpg",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200000737-dd3d1dd3d3/TDP_A-S_Print_Original-2.jpg",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200000912-de1cbde1cd/untitled-1_224.png",
+  "https://d264787ea6.clvaw-cdnwnd.com/40f017b9839d1151dc4657c39957a335/200000927-f1753f1755/20210520_120647.jpg"
+ ],
+ "viewport_telemovel": true
+}

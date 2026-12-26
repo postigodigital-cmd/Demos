@@ -1,0 +1,16 @@
+{
+ "site": "https://www.barcocasa.pt/",
+ "data": "2026-12-26T17:58:02.502Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 90,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "7.7 s",
+ "maior_conteudo": "17.5 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

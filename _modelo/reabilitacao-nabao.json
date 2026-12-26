@@ -1,0 +1,49 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Centro de Reabilitação do Nabão",
+ "marca": "Reabilitação do Nabão",
+ "local": "Tomar",
+ "cor": "#17424A",
+ "acento": "#A65E2E",
+ "kicker": "Fisioterapia e reabilitação · Tomar",
+ "titulo": "Voltar ao seu ritmo.",
+ "sub": "Ortopedia, fisioterapia e medicina física e de reabilitação, em Tomar, desde 1997.",
+ "k_serv": "Especialidades",
+ "t_serv": "Uma equipa, várias áreas.",
+ "servicos": [
+  {
+   "nome": "Fisioterapia",
+   "desc": "Recuperação acompanhada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Medicina física",
+   "desc": "Avaliação e plano de reabilitação"
+  },
+  {
+   "nome": "Ortopedia",
+   "desc": "Consulta da especialidade"
+  },
+  {
+   "nome": "Terapia da fala",
+   "desc": "E outras especialidades"
+  }
+ ],
+ "horario": [
+  "Segunda a sexta, 8h30–20h00",
+  "Telefone: 249 322 267"
+ ],
+ "morada": "Largo José Gonçalves Ribeiro, Lote A, Tomar",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🏃 Fisioterapia",
+  "🩺 Desde 1997",
+  "👥 Equipa multidisciplinar",
+  "📍 Tomar"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

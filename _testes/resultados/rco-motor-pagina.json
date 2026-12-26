@@ -1,0 +1,7 @@
+{
+ "site": "https://rcomotor.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://rcomotor.pt/",
+ "erro": "<urlopen error [Errno -5] No address associated with hostname>"
+}

@@ -1,0 +1,45 @@
+{
+ "site": "https://www.mestreandre.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.mestreandre.pt/",
+ "emails": [
+  "geral@mestreandre.pt"
+ ],
+ "telefones": [
+  "+351 291 222 398",
+  "+351291222398"
+ ],
+ "instagram": [
+  "https://www.instagram.com/mestreandrereparacoes/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/mestreandrereparacoes"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/962916383"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Mestre André - Caixilharia e Manutenções no Funchal",
+ "feito_com": null,
+ "imagens": [
+  "https://mestreandre.pt/assets/equipa.png",
+  "https://www.mestreandre.pt/assets/hero.webp",
+  "https://www.mestreandre.pt/storage/projects/01M3SKSMS2DTQQRETW82P69CTC.jpg",
+  "https://www.mestreandre.pt/storage/projects/01M3SKTR8B4D0F5NB6HGAVPY35.jpg",
+  "https://www.mestreandre.pt/storage/projects/01M8PJ6GQ2QYVDT7T0VMEPFTSF.jpg",
+  "https://www.mestreandre.pt/storage/projects/1.png",
+  "https://www.mestreandre.pt/storage/projects/2.png",
+  "https://www.mestreandre.pt/storage/projects/3.png",
+  "https://www.mestreandre.pt/storage/projects/4.png",
+  "https://www.mestreandre.pt/storage/projects/5.png",
+  "https://www.mestreandre.pt/storage/projects/6.png",
+  "https://www.mestreandre.pt/storage/projects/8.png"
+ ],
+ "viewport_telemovel": true
+}

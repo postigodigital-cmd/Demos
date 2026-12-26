@@ -1,0 +1,16 @@
+{
+ "site": "https://www.irmaoscaldeira.com/",
+ "data": "2026-12-26T17:54:43.634Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 78,
+ "boas_praticas": 86,
+ "seo": 92,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "11.6 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.059",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

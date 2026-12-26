@@ -1,0 +1,44 @@
+{
+ "site": "https://www.clinicaveterinariadealmeirim.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.clinicaveterinariadealmeirim.pt/",
+ "emails": [
+  "ana-rodrigues-3@hotmail.com",
+  "wght@100..900"
+ ],
+ "telefones": [
+  "243 593 756",
+  "253119191",
+  "912386848",
+  "960306697",
+  "966 515 480",
+  "966515480"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Urgências 24h - Serviço ao Domicílio | Clínica Veterinária de Almeirim",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1imagem-30c9b6bf-1920w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309549206-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/thumbnail_1712309515096-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/thumbnail_1712309515104-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/thumbnail_1712309515111-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309549197-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309549190-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309533012-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309549183-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309533002-640w.jpg",
+  "https://le-de.cdn-website.com/2302b30bb77044aabf748d6c777bba1b/dms3rep/multi/opt/1712309532994-640w.jpg",
+  "https://irt-cdn.multiscreensite.com/md/dmtmpl/dms3rep/multi/transparent_background.png"
+ ],
+ "viewport_telemovel": true
+}

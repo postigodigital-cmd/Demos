@@ -1,0 +1,53 @@
+{
+ "site": "https://www.centrosocialcepos.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.centrosocialcepos.pt/",
+ "emails": [
+  "arganil@milleniumbcp.pt",
+  "arganiltc@tribunais.org.pt",
+  "cn.arganil@sapo.pt",
+  "cs05@srscoimbra.min.saude.pt",
+  "csfdc@sapo.pt",
+  "edponline@edp.pt",
+  "geral@acomarcadearganil.pt",
+  "geral@cm-arganil.pt",
+  "rf0701@dgci.min-financas.pt"
+ ],
+ "telefones": [
+  "+351 210 016 384",
+  "+351 220 024 004",
+  "+351 235 001 000",
+  "+351 235 200 100",
+  "+351 235 200 120",
+  "+351 235 200 122"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/pg/cmfcepos/about/?ref=page_internal"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2018,
+ "titulo": "Centro Social da Freguesia de Cepos",
+ "feito_com": null,
+ "imagens": [
+  "https://www.centrosocialcepos.pt/images/organograma.png",
+  "https://www.centrosocialcepos.pt/images/foto_temp.jpg",
+  "https://www.centrosocialcepos.pt/images/globe.png",
+  "https://www.centrosocialcepos.pt/images/phone.png",
+  "https://www.centrosocialcepos.pt/images/email.png",
+  "https://www.centrosocialcepos.pt/images/fax.png",
+  "https://www.centrosocialcepos.pt/images/location.png",
+  "https://www.centrosocialcepos.pt/images/partner1.jpg",
+  "https://www.centrosocialcepos.pt/images/partner2.jpg",
+  "https://www.centrosocialcepos.pt/images/partner2_.jpg",
+  "https://www.centrosocialcepos.pt/images/partner3.jpg",
+  "https://www.centrosocialcepos.pt/images/comissao_cepos.png"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,31 @@
+{
+ "site": "https://www.irmaoscaldeira.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.irmaoscaldeira.com/",
+ "emails": [
+  "claudiocl@sapo.pt"
+ ],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/irmaos.caldeira?fref=ts"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2016,
+ "titulo": "INICIO",
+ "feito_com": "Joomla! - Open Source Content Management",
+ "imagens": [
+  "https://www.irmaoscaldeira.com/images/images/destaques/destaque3.jpg",
+  "https://www.irmaoscaldeira.com/images/images/destaques/destaque6.jpg",
+  "https://www.irmaoscaldeira.com/images/images/contactos(1).png",
+  "https://www.irmaoscaldeira.com/images/images/marcacaoce.jpg",
+  "https://www.irmaoscaldeira.com/images/images/pedorcamentos.jpg"
+ ],
+ "viewport_telemovel": false
+}

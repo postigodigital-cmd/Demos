@@ -1,0 +1,44 @@
+{
+ "site": "https://www.barcocasa.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.barcocasa.pt/pt-pt/",
+ "emails": [
+  "info@barcocasa.pt"
+ ],
+ "telefones": [
+  "+351 962 156 922",
+  "214.307692",
+  "230.461538",
+  "283610605",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/barcocasa/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/BarcoCasa/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-us",
+  "es-es",
+  "fr-fr",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Barco Casa na Fuzeta - Ria Formosa, Algarve - Mais que uma experiência",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.barcocasa.pt/wp-content/uploads/2017/11/barco-casa-home-6-min.jpg",
+  "https://www.barcocasa.pt/wp-content/uploads/2017/11/praia-fuseta-min.jpg",
+  "https://www.barcocasa.pt/wp-content/uploads/2017/11/barco-casa-ria.jpg",
+  "https://www.barcocasa.pt/wp-content/uploads/2017/11/ria-formosa.jpg"
+ ],
+ "viewport_telemovel": true
+}

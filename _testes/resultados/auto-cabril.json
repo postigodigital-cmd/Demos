@@ -1,0 +1,16 @@
+{
+ "site": "http://www.autocabril.pt/",
+ "data": "2026-12-26T18:01:04.442Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 61,
+ "boas_praticas": 76,
+ "seo": 83,
+ "primeiro_conteudo": "3.5 s",
+ "maior_conteudo": "5.7 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

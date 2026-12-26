@@ -1,0 +1,46 @@
+{
+ "cta_curto": "Inscrever",
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Filarmónica de Chãs",
+ "marca": "Filarmónica de Chãs",
+ "local": "Regueira de Pontes · Leiria",
+ "cor": "#1F3350",
+ "acento": "#A8652B",
+ "kicker": "Banda e escola de música · desde 1896",
+ "titulo": "A música de Chãs, de geração em geração.",
+ "sub": "Banda, escola de música e auditório próprio, em Regueira de Pontes, Leiria.",
+ "k_serv": "Atividades",
+ "t_serv": "Aprender, tocar, assistir.",
+ "servicos": [
+  {
+   "nome": "Escola de música",
+   "desc": "Aulas de instrumento e classe de cavaquinho",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Banda filarmónica",
+   "desc": "Fundada em 1896",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Auditório",
+   "desc": "Concertos, audições e masterclasses",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 244 841 511"
+ ],
+ "morada": "Rua da Filarmónica 110, Regueira de Pontes, Leiria",
+ "cta1": "Inscrever-me",
+ "destaques": [
+  "🎶 Desde 1896",
+  "🎻 Escola de música",
+  "🎭 Auditório",
+  "📍 Leiria"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

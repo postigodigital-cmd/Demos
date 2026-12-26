@@ -1,0 +1,16 @@
+{
+ "site": "https://www.alumibatista.com/",
+ "data": "2026-12-26T17:55:31.421Z",
+ "modo": "telemóvel",
+ "velocidade": 74,
+ "acessibilidade": 78,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "3.9 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

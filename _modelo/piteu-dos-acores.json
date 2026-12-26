@@ -1,0 +1,48 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "Restaurante Pitéu dos Açores",
+ "marca": "Pitéu dos Açores",
+ "local": "Ponta Delgada",
+ "cor": "#16323A",
+ "acento": "#B4763A",
+ "kicker": "Restaurante · Ponta Delgada",
+ "titulo": "Sabores dos Açores, à sua mesa.",
+ "sub": "Peixe, carne e vinhos na Travessa do Arco, no centro de Ponta Delgada.",
+ "k_serv": "Menu",
+ "t_serv": "Do mar e da terra.",
+ "servicos": [
+  {
+   "nome": "Peixe e marisco",
+   "desc": "Polvo grelhado e atum",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Carne",
+   "desc": "Bife e outros pratos"
+  },
+  {
+   "nome": "Buffet livre",
+   "desc": "Ao almoço e ao jantar"
+  },
+  {
+   "nome": "Vinhos",
+   "desc": "Para acompanhar"
+  }
+ ],
+ "horario": [
+  "12h00–15h00 · 18h30–23h00",
+  "Encerra à quarta-feira"
+ ],
+ "morada": "Travessa do Arco 9, Ponta Delgada",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🐙 Polvo grelhado",
+  "🐟 Atum",
+  "🍷 Vinhos",
+  "📍 Ponta Delgada"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

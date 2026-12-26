@@ -1,0 +1,16 @@
+{
+ "site": "https://ani-vet-santarem.pt/",
+ "data": "2026-12-26T17:53:06.386Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "4.7 s",
+ "tempo_total_bloqueio": "130 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

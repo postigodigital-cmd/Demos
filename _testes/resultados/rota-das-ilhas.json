@@ -1,0 +1,16 @@
+{
+ "site": "https://www.rotadasilhas.com/",
+ "data": "2026-12-26T17:56:12.275Z",
+ "modo": "telemóvel",
+ "velocidade": 79,
+ "acessibilidade": 81,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "5.4 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0.009",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

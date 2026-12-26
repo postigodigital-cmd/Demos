@@ -1,0 +1,16 @@
+{
+ "site": "https://www.culatratours.pt/",
+ "data": "2026-12-26T17:57:15.340Z",
+ "modo": "telemóvel",
+ "velocidade": 80,
+ "acessibilidade": 82,
+ "boas_praticas": 75,
+ "seo": 83,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "4.0 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0.008",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

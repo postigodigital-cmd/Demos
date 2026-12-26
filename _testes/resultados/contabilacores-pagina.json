@@ -1,0 +1,35 @@
+{
+ "site": "http://www.contabilacores.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.contabilacores.pt/",
+ "emails": [
+  "geral@contabilacores.pt"
+ ],
+ "telefones": [
+  "296 305 120",
+  "296 305 128",
+  "296 630 360",
+  "296 630 369"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": ".: Contabilaçores, Lda. :.",
+ "feito_com": null,
+ "imagens": [
+  "http://www.contabilacores.pt/imagens/navbtn_r1_c1.jpg",
+  "http://www.contabilacores.pt/imagens/navbtn_r1_c2.jpg",
+  "http://www.contabilacores.pt/imagens/navbtn_r1_c3.jpg",
+  "http://www.contabilacores.pt/imagens/navbtn_r1_c4.jpg",
+  "http://www.contabilacores.pt/imagens/contactbanner.jpg",
+  "http://www.contabilacores.pt/imagens/map.jpg"
+ ],
+ "viewport_telemovel": false
+}
