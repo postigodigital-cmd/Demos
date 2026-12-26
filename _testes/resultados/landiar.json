@@ -1,0 +1,16 @@
+{
+ "site": "https://www.landiar.pt/",
+ "data": "2026-12-26T02:20:36.898Z",
+ "modo": "telemóvel",
+ "velocidade": 74,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.7 s",
+ "maior_conteudo": "11.5 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

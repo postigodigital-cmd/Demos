@@ -1,0 +1,16 @@
+{
+ "site": "https://jfvinhais.pt/",
+ "data": "2026-12-26T02:21:14.562Z",
+ "modo": "telemóvel",
+ "velocidade": 41,
+ "acessibilidade": 88,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "14.1 s",
+ "maior_conteudo": "28.0 s",
+ "tempo_total_bloqueio": "230 ms",
+ "estabilidade_cls": "0.209",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

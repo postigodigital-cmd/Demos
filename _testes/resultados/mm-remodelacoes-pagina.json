@@ -1,0 +1,37 @@
+{
+ "site": "https://mm-remodelacoes--jardins-4.webnode.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://mm-remodelacoes--jardins-4.webnode.pt/",
+ "emails": [
+  "contato@exemplo.pt",
+  "marcocoutinhoremodelacoes@gmail.com"
+ ],
+ "telefones": [
+  "200000003",
+  "200000049",
+  "200000060",
+  "208017513",
+  "209917513",
+  "217513525"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "M&M REMODELAÇÕES & JARDINS",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://1d8f640a94.cbaul-cdnwnd.com/f6505f752dcb2f6aea160b0b4e46d01d/200000001-38cb038cb2/700/images-pexels-com-photos-32793883-pexels-photo-32793883-auto-compress-cs-tinysrgb-dpr-2-h-650-w-940.jpeg?ph=1d8f640a94",
+  "https://1d8f640a94.cbaul-cdnwnd.com/f6505f752dcb2f6aea160b0b4e46d01d/200000001-38cb038cb2/images-pexels-com-photos-32793883-pexels-photo-32793883-auto-compress-cs-tinysrgb-dpr-2-h-650-w-940.jpeg",
+  "https://1d8f640a94.cbaul-cdnwnd.com/f6505f752dcb2f6aea160b0b4e46d01d/200000009-6681a6681c/images-pexels-com-photos-32801659-pexels-photo-32801659-auto-compress-cs-tinysrgb-dpr-2-h-650-w-940.jpeg",
+  "https://1d8f640a94.cbaul-cdnwnd.com/f6505f752dcb2f6aea160b0b4e46d01d/200000010-ddafdddafe/images-pexels-com-photos-32796000-pexels-photo-32796000-auto-compress-cs-tinysrgb-dpr-2-h-650-w-940.jpeg",
+  "https://1d8f640a94.cbaul-cdnwnd.com/f6505f752dcb2f6aea160b0b4e46d01d/200000011-391b9391bc/images-pexels-com-photos-32793896-pexels-photo-32793896-auto-compress-cs-tinysrgb-dpr-2-h-650-w-940.jpeg"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,7 @@
+{
+ "site": "https://www.fut.com.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.fut.com.pt/",
+ "erro": "Remote end closed connection without response"
+}
