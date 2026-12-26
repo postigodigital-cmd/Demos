@@ -1,0 +1,33 @@
+{
+ "site": "https://freguesia-faial.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://freguesia-faial.pt/",
+ "emails": [
+  "geral@freguesia-faial.pt"
+ ],
+ "telefones": [
+  "291 572 444"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Bem-vindo à Junta de Freguesia do Faial - Junta de Freguesia do Faial",
+ "feito_com": "WordPress 6.6.12",
+ "imagens": [
+  "https://freguesia-faial.pt/wp-content/uploads/2025/02/Freguesia-do-Faial-475-aniversario.jpg",
+  "https://freguesia-faial.pt/wp-content/uploads/2022/10/Miradouro-do-Guindaste-Faial-4-300x157.jpg",
+  "https://freguesia-faial.pt/wp-content/uploads/2022/11/Museu-Familia-Teixeira-Faial-1-150x150.jpg",
+  "https://freguesia-faial.pt/wp-content/uploads/2022/11/Capela-de-Nossa-Senhora-da-Penha-de-Franca-Faial-2-150x150.jpg",
+  "https://freguesia-faial.pt/wp-content/uploads/2022/10/Cais-do-Faial-Faja-do-Mar-1-150x150.jpg",
+  "https://freguesia-faial.pt/wp-content/uploads/2022/10/Ponte-Velha-do-Faial-1-150x150.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

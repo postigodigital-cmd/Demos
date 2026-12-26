@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-proencavelha.pt/",
+ "data": "2026-12-26T18:46:45.811Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 65,
+ "boas_praticas": 61,
+ "seo": 91,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "16.5 s",
+ "tempo_total_bloqueio": "260 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}

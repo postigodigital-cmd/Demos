@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-saomartinhodasamoreiras.pt/",
+ "data": "2026-12-26T18:48:39.841Z",
+ "modo": "telemóvel",
+ "velocidade": 24,
+ "acessibilidade": 94,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "8.7 s",
+ "maior_conteudo": "46.5 s",
+ "tempo_total_bloqueio": "600 ms",
+ "estabilidade_cls": "0.357",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
