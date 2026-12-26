@@ -38,5 +38,25 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Montargil_Reservoir_waterline_in_the_early_morning%2C_Montargil_Reservoir%2C_Portugal_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Steve Daniels",
+   "foto": "https://commons.wikimedia.org/wiki/File:The_swimming_pool_at_Upton_House_-_geograph.org.uk_-_4590216.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponte_Nova_%28New_Bridge%29%2C_Montargil_reservoir%2C_Montargil%2C_Portugal_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

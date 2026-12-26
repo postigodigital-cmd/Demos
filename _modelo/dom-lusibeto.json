@@ -19,18 +19,15 @@
   },
   {
    "nome": "Peixe",
-   "desc": "Pratos tradicionais com toque gourmet",
-   "img": "img/u2.jpg"
+   "desc": "Pratos tradicionais com toque gourmet"
   },
   {
    "nome": "Carne",
-   "desc": "Pratos tradicionais com toque gourmet",
-   "img": "img/u3.jpg"
+   "desc": "Pratos tradicionais com toque gourmet"
   },
   {
    "nome": "Encomendas",
-   "desc": "Para levar para casa",
-   "img": "img/u4.jpg"
+   "desc": "Para levar para casa"
   }
  ],
  "horario": [],

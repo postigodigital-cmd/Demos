@@ -1,0 +1,5 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Furnished_living_room._%28Unsplash%29.jpg/1920px-Furnished_living_room._%28Unsplash%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Handmade_Terracotta_Ceramics_%28Unsplash%29.jpg/1920px-Handmade_Terracotta_Ceramics_%28Unsplash%29.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tray_with_teacups_and_cookies_%28Unsplash%29.jpg/1920px-Tray_with_teacups_and_cookies_%28Unsplash%29.jpg
+u3.jpg https://pd.w.org/2022/10/43635d16d04e4729.02330006.jpg
+u4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Rural_bouquet_%28Unsplash%29.jpg/1920px-Rural_bouquet_%28Unsplash%29.jpg

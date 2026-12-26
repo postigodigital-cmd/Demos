@@ -38,5 +38,19 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Alvesgaspar",
+   "foto": "https://commons.wikimedia.org/wiki/File:Estrela_Mar%C3%A7o_2010-10.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Gouveia_-_Portugal_%284418203156%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ]
 }

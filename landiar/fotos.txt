@@ -1,0 +1,3 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Laptop_on_a_living_room_table_%28Unsplash%29.jpg/1920px-Laptop_on_a_living_room_table_%28Unsplash%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/A_modern_heat_pump_unit_is_installed_outside_a_house%2C_set_on_a_wooden_platform.jpg/1920px-A_modern_heat_pump_unit_is_installed_outside_a_house%2C_set_on_a_wooden_platform.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT.jpg/1920px-McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT.jpg

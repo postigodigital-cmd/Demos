@@ -41,5 +41,25 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_06.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_05.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_02.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ]
 }

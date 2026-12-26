@@ -47,5 +47,19 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "James Petts",
+   "foto": "https://commons.wikimedia.org/wiki/File:Birthday_cake_%288973426160%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "JIP",
+   "foto": "https://commons.wikimedia.org/wiki/File:Finnish_chocolate_pralines.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

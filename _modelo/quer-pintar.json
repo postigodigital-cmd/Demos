@@ -46,5 +46,31 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Lukeroberts",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern-Trade-Painter.jpg",
+   "licenca": "CC BY-SA 2.5",
+   "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  {
+   "autor": "Michael Cory",
+   "foto": "https://commons.wikimedia.org/wiki/File:Paint_roller_4.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Erik bij de Vaate",
+   "foto": "https://commons.wikimedia.org/wiki/File:Paint_roller_3.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Bextrel",
+   "foto": "https://commons.wikimedia.org/wiki/File:Casa_de_Pedro_Paulo_Mascarenhas_J%C3%BAdice_-_Silves%2C_Algarve_-_Portugal._16.06.2020.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

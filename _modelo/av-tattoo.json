@@ -40,5 +40,25 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Tony Alter",
+   "foto": "https://commons.wikimedia.org/wiki/File:Matt_%2820363131853%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Matt Borowick",
+   "foto": "https://commons.wikimedia.org/wiki/File:Tattoo_needle.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Myotus",
+   "foto": "https://commons.wikimedia.org/wiki/File:19-Loading_rotary_tattoo_machine_needle_tip_with_ink.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

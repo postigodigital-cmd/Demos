@@ -1,0 +1,3 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Heat_pump_on_a_wall.jpg/1920px-Heat_pump_on_a_wall.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/McQuay_AIR_CONDITIONING_AIR_CONDITIONER_INDOOR_UNIT_%282%29.jpg/1920px-McQuay_AIR_CONDITIONING_AIR_CONDITIONER_INDOOR_UNIT_%282%29.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/DAIKIN_AIR_CONDITIONER_OUTDOOR_UNIT_%26_McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT_%282%29.jpg/1920px-DAIKIN_AIR_CONDITIONER_OUTDOOR_UNIT_%26_McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT_%282%29.jpg

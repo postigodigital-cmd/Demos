@@ -24,13 +24,11 @@
   },
   {
    "nome": "Eletrodomésticos",
-   "desc": "Instalação de equipamento",
-   "img": "img/u3.jpg"
+   "desc": "Instalação de equipamento"
   },
   {
    "nome": "Obras",
-   "desc": "Pequenos trabalhos",
-   "img": "img/u4.jpg"
+   "desc": "Pequenos trabalhos"
   }
  ],
  "horario": [],
@@ -44,5 +42,13 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_AIR_CONDITIONER_OUTDOOR_UNIT_%28388%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

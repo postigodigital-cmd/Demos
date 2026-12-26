@@ -24,13 +24,11 @@
   },
   {
    "nome": "Termoacumuladores",
-   "desc": "Instalação e substituição",
-   "img": "img/u3.jpg"
+   "desc": "Instalação e substituição"
   },
   {
    "nome": "Manutenção",
-   "desc": "Limpeza, revisão e assistência",
-   "img": "img/u4.jpg"
+   "desc": "Limpeza, revisão e assistência"
   }
  ],
  "horario": [
@@ -46,5 +44,19 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:A_modern_heat_pump_unit_is_installed_outside_a_house%2C_set_on_a_wooden_platform.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

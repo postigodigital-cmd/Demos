@@ -1,0 +1,4 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/M%C3%A9rtola_by_the_Guadiana_River%2C_Portugal_%2834120222416%29.jpg/1920px-M%C3%A9rtola_by_the_Guadiana_River%2C_Portugal_%2834120222416%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Hotel_bedroom_windows_%28Unsplash%29.jpg/1920px-Hotel_bedroom_windows_%28Unsplash%29.jpg
+u2.jpg https://pd.w.org/2026/03/16769bac229cc2ad6.16202687.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/M%C3%A9rtola_vista_a_partir_do_castelo.jpg/1920px-M%C3%A9rtola_vista_a_partir_do_castelo.jpg

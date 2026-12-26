@@ -19,13 +19,11 @@
   },
   {
    "nome": "Correções",
-   "desc": "Para acertar um trabalho anterior",
-   "img": "img/u2.jpg"
+   "desc": "Para acertar um trabalho anterior"
   },
   {
    "nome": "Unhas",
-   "desc": "Mãos cuidadas",
-   "img": "img/u3.jpg"
+   "desc": "Mãos cuidadas"
   }
  ],
  "horario": [
@@ -40,5 +38,13 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Theknowhau",
+   "foto": "https://commons.wikimedia.org/wiki/File:French_Manicure_with_Glitter_nail_art_on_ring_finger.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

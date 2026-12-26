@@ -24,13 +24,11 @@
   },
   {
    "nome": "Casas",
-   "desc": "Climatização residencial",
-   "img": "img/u3.jpg"
+   "desc": "Climatização residencial"
   },
   {
    "nome": "Empresas",
-   "desc": "Climatização comercial",
-   "img": "img/u4.jpg"
+   "desc": "Climatização comercial"
   }
  ],
  "horario": [
@@ -46,5 +44,25 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Alexarje",
+   "foto": "https://commons.wikimedia.org/wiki/File:Heat_pump_on_a_wall.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:McQuay_AIR_CONDITIONING_AIR_CONDITIONER_INDOOR_UNIT_%282%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:DAIKIN_AIR_CONDITIONER_OUTDOOR_UNIT_%26_McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT_%282%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

@@ -19,18 +19,15 @@
   },
   {
    "nome": "Peixe",
-   "desc": "Pratos tradicionais",
-   "img": "img/u2.jpg"
+   "desc": "Pratos tradicionais"
   },
   {
    "nome": "Carne",
-   "desc": "Sabores do Alentejo",
-   "img": "img/u3.jpg"
+   "desc": "Sabores do Alentejo"
   },
   {
    "nome": "Sobremesas",
-   "desc": "Para fechar a refeição",
-   "img": "img/u4.jpg"
+   "desc": "Para fechar a refeição"
   }
  ],
  "horario": [

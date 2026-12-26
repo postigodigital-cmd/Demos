@@ -44,5 +44,25 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Minja Klarić",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wrought-iron_courtyard_gate_in_Adema_Bu%C4%87a_Street%2C_Cernica%2C_Mostar_%282026%29-bs.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Metal_spiral_staircase_on_the_side_of_a_warehouse%2C_Segeltorp%2C_Stockholm%2C_Sweden_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "KishanMalaviyaatCHETAK ELECTRICALS",
+   "foto": "https://commons.wikimedia.org/wiki/File:Openwell_Monoset_Pump.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }

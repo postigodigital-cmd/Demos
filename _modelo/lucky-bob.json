@@ -19,13 +19,11 @@
   },
   {
    "nome": "Barba",
-   "desc": "Aparar e acertar",
-   "img": "img/u2.jpg"
+   "desc": "Aparar e acertar"
   },
   {
    "nome": "Combo",
-   "desc": "Cabelo e barba na mesma visita",
-   "img": "img/u3.jpg"
+   "desc": "Cabelo e barba na mesma visita"
   }
  ],
  "horario": [
@@ -40,5 +38,19 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Mostafameraji",
+   "foto": "https://commons.wikimedia.org/wiki/File:Barber_shop_iran.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Mostafameraji",
+   "foto": "https://commons.wikimedia.org/wiki/File:Barber_shop_from_Iran_18.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
 }
