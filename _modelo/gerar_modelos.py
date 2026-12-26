@@ -13,23 +13,25 @@ body{font-family:var(--fb);background:var(--bg);color:var(--tx);line-height:1.55
 img{display:block;max-width:100%}
 a{color:inherit}
 .aviso{background:#E9B25A;color:#1E3227;font:12px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px}.aviso b{color:#1E3227}
-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--hbg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--hbg);border-bottom:1px solid var(--ln);backdrop-filter:blur(8px)}
 .marca{flex:1;min-width:0;font:var(--fm);color:var(--hc);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.marca.cp{font-size:15.5px;line-height:1.2;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .lg{font:600 12.5px system-ui,sans-serif;color:var(--hc);opacity:.8;white-space:nowrap}
-.hb{flex:none;font:600 14px system-ui,sans-serif;color:var(--bt);background:var(--a);border-radius:var(--r2);padding:9px 14px;text-decoration:none;white-space:nowrap}
+.hb{flex:none;display:inline-flex;align-items:center;min-height:44px;font:600 14px system-ui,sans-serif;color:var(--bt);background:var(--a);border-radius:var(--r2);padding:0 14px;text-decoration:none;white-space:nowrap}
 .mn{flex:none;width:44px;height:44px;border:1px solid var(--ln);border-radius:var(--r2);background:transparent;display:grid;place-items:center;cursor:pointer}
 .mn i,.mn i:before,.mn i:after{display:block;width:18px;height:1.6px;background:var(--hc);position:relative;content:""}
 .mn i:before{position:absolute;top:-6px}.mn i:after{position:absolute;top:6px}
-.gav{position:fixed;inset:0;z-index:30;overflow:hidden;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .2s}
-.gav.on{opacity:1;pointer-events:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--a2);outline-offset:2px}
+.gav{position:fixed;inset:0;z-index:30;overflow:hidden;background:rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.gav.on{opacity:1;visibility:visible}
 .gav nav{position:absolute;top:0;right:0;bottom:0;width:min(82vw,320px);background:var(--bg);padding:22px;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;gap:4px}
 .gav.on nav{transform:none}
 .gav nav a{font:500 19px var(--ft);color:var(--tx);text-decoration:none;padding:12px 0;border-bottom:1px solid var(--ln)}
-.gav nav .x{align-self:flex-end;border:0;background:none;font:28px/1 system-ui;color:var(--tx);cursor:pointer;margin-bottom:8px}
+.gav nav .x{align-self:flex-end;width:44px;height:44px;margin-right:-10px;border:0;background:none;font:28px/1 system-ui;color:var(--tx);cursor:pointer;margin-bottom:8px}
 @media(max-width:420px){.lg{display:none}}
 .gav .lgd{font:600 14px system-ui,sans-serif;color:var(--sv);margin-top:14px}
 .k{font:600 11.5px system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--a2)}
-h1,h2,h3{font-family:var(--ft);font-weight:var(--fw);line-height:1.1;letter-spacing:var(--ls)}
+h1,h2,h3{font-family:var(--ft);font-weight:var(--fw);line-height:1.1;letter-spacing:var(--ls);text-wrap:balance}
 h2{font-size:30px;color:var(--h);margin:8px 0 14px}
 section{padding:44px 20px}
 .lead{color:var(--sv);max-width:36ch}
@@ -47,11 +49,12 @@ section{padding:44px 20px}
 .chips span.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips span.x{opacity:.4;text-decoration:line-through}
 .form{background:var(--cb);border:1px solid var(--ln);border-radius:var(--r);padding:18px;display:grid;gap:12px}
 .campo{border:1px solid var(--ln);border-radius:calc(var(--r2) - 2px);padding:12px 14px;font:15px system-ui,sans-serif;color:var(--sv);background:var(--bg)}
-.campo.alto{min-height:84px}
+.campo.alto{min-height:84px}.campo .ico{display:inline-block;vertical-align:middle;margin:-3px 6px 0 0}
+a.form,.grid>.form{align-content:start}
 .lbl{font:600 12.5px system-ui,sans-serif;color:var(--sv);text-transform:uppercase;letter-spacing:.08em}
 .info{display:grid;gap:10px;font-size:15.5px}.info div{display:flex;gap:12px;align-items:flex-start}
 .ico{flex:none;width:22px;height:22px;stroke:var(--a2);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
-.mapa{height:150px;border-radius:var(--r);background:linear-gradient(135deg,var(--c1) 25%,transparent 25%) 0 0/24px 24px,var(--c2);border:1px solid var(--ln);display:grid;place-items:center;font:600 14px system-ui;color:var(--sv)}
+.mapa{position:relative;height:160px;border-radius:var(--r);overflow:hidden;background:var(--c1);border:1px solid var(--ln)}.mapa svg{display:block;width:100%;height:100%}.mapa span{position:absolute;left:12px;bottom:12px;background:var(--cb);color:var(--tx);border:1px solid var(--ln);border-radius:99px;padding:6px 12px;font:600 13px system-ui,sans-serif}
 footer{padding:28px 20px 34px;text-align:center;font:13px system-ui,sans-serif;color:var(--sv)}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px 22px;background:var(--hbg);border-top:1px solid var(--ln);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}
 .barra.on{transform:none}.barra .btn{padding:12px 8px;font-size:15px;min-height:46px}.barra .w{border:1.5px solid var(--hc);color:var(--hc)}
@@ -82,6 +85,9 @@ ICO = {
 }
 def ico(n): return f'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{ICO[n]}</svg>'
 
+# Mapa desenhado (sem serviços externos): ruas, um jardim, um rio e o marcador, nas cores do modelo
+MAPA = '<div class="mapa" style="margin-top:16px"><svg viewBox="0 0 360 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-10 128c70-26 120 18 190-4s120-34 190-14v60H-10z" fill="#9CC3D5" opacity=".45"/><rect x="28" y="18" width="78" height="46" rx="8" fill="#9DB88A" opacity=".45"/><g fill="none" stroke="var(--cb)" stroke-linecap="round"><path d="M-10 84c90-12 150 16 380-26" stroke-width="11"/><path d="M132-10l22 180M262-10l-16 180" stroke-width="8"/><path d="M-10 34l150-14M154 34l120-20 100 12M200 74l12 60M60 84l-10 60M310 62l14 60" stroke-width="5"/></g><g transform="translate(196 72)"><ellipse cy="2" rx="9" ry="3" opacity=".25"/><path d="M0 0s-14-13-14-25a14 14 0 0 1 28 0C14-13 0 0 0 0z" fill="var(--a2)"/><circle cy="-25" r="5" fill="#fff"/></g></svg><span>Mapa ilustrativo</span></div>'
+
 def info(m):
     return f'''<div class="info">{''.join(f"<div>{ico(i)}<span>{e(t)}</span></div>" for i,t in m["info"])}</div>'''
 
@@ -97,33 +103,49 @@ def calendario(seed):
     for d in range(1, dias + 1):
         c = "o" if d in oc else ("s" if ini <= d < ini + 3 else "")
         cel += f'<span class="{c}">{d}</span>'
-    return f'''<div class="form cal"><div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font:var(--fw) 19px var(--ft);color:var(--h)">Disponibilidade</b><span class="nota" style="text-transform:capitalize">{MES[m.month-1]} {m.year}</span></div>
+    return f'''<div class="form cal" data-mes="{m.year}-{m.month}" data-ini="{ini}"><div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font:var(--fw) 19px var(--ft);color:var(--h)">Disponibilidade</b><span class="nota" style="text-transform:capitalize">{MES[m.month-1]} {m.year}</span></div>
 <div class="sem"><i>S</i><i>T</i><i>Q</i><i>Q</i><i>S</i><i>S</i><i>D</i></div><div class="dias">{cel}</div>
 <div class="nota">Livre · <s>ocupado</s> · a sua estadia. Calendário ligado ao Booking e ao Airbnb.</div>
 <a class="btn p" href="#">Pedir reserva para {ini}–{ini+3} {MES[m.month-1][:3]}</a><div class="nota">O pedido chega por email e WhatsApp, sem comissões. Datas ilustrativas.</div></div>'''
+# Esboço aberto meses depois: se o mês do calendário já passou, redesenha-o para o mês seguinte ao de hoje (datas ilustrativas)
+CAL_JS = """
+<script>(function(){var c=document.querySelector('.cal[data-mes]'),h=new Date(),q=c.dataset.mes.split('-');if(new Date(+q[0],+q[1],1)>h)return;
+var M=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],p=new Date(h.getFullYear(),h.getMonth()+1,1),n=new Date(p.getFullYear(),p.getMonth()+1,0).getDate(),i=+c.dataset.ini,v=(p.getDay()+6)%7,o='',d,k;
+var cl=[].map.call(c.querySelectorAll('.dias span'),function(x){return x.className});
+for(k=0;k<v;k++)o+='<i></i>';for(d=1;d<=n;d++)o+='<span class="'+(cl[d-1]||'')+'">'+d+'</span>';
+c.querySelector('.dias').innerHTML=o;c.querySelector('.nota').textContent=M[p.getMonth()]+' '+p.getFullYear();
+c.querySelector('.btn').textContent='Pedir reserva para '+i+'–'+(i+3)+' '+M[p.getMonth()].slice(0,3)})()</script>"""
 CAL_CSS = """.sem,.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.sem i{font:600 11px system-ui;color:var(--sv);font-style:normal}
-.dias span{font:14px system-ui;padding:8px 0;border-radius:8px;background:var(--c2)}.dias span.o{opacity:.45;text-decoration:line-through;background:transparent}.dias span.s{background:var(--a);color:var(--bt);font-weight:600}"""
+.dias span{font:14px system-ui;padding:8px 0;border-radius:8px;background:var(--c2)}.dias span.o{border:0;opacity:.45;text-decoration:line-through;background:transparent}.dias span.s{background:var(--a);color:var(--bt);font-weight:600}"""
 
 def pagina(m, corpo, css_extra=""):
     v = m["vars"]
     varcss = ":root{" + ";".join(f"--{k}:{x}" for k, x in v.items()) + "}"
     menu = "".join(f'<a href="#{i}">{e(t)}</a>' for i, t in m["menu"])
     return f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
+<meta name="description" content="{e(m["sub"])}">
+<link rel="preload" as="image" href="{img(m,0)}" fetchpriority="high">
 <title>{e(m["nome"])} · {m.get("titulo_pag") or ("Modelo "+e(m["modelo"]))} · Postigo Digital</title><style>{varcss}{BASE}{CAL_CSS}{css_extra}</style></head><body>
 <div class="aviso">{m.get("aviso_html") or ('<b>Modelo "'+e(m["modelo"])+'"</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b>')}</div>
-<header><a class="marca" href="#">{e(m["nome"])}</a><span class="lg">PT · EN</span><a class="hb" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><button class="mn" aria-label="Menu" aria-expanded="false"><i></i></button></header>
-<div class="gav" aria-hidden="true"><nav><button class="x" aria-label="Fechar">×</button>{menu}<a href="#contactos">Contactos</a><span class="lgd">PT · EN</span></nav></div>
+<header><a class="marca{" cp" if len(m["nome"]) > 19 else ""}" href="#">{e(m["nome"])}</a><span class="lg">PT · EN</span><a class="hb" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false"><i></i></button></header>
+<div class="gav" inert><nav aria-label="Secções"><button class="x" type="button" aria-label="Fechar">×</button>{menu}<a href="#contactos">Contactos</a><span class="lgd">PT · EN</span></nav></div>
+<main>
 {corpo}
-<section id="contactos" class="rv"><div class="k">Contactos</div><h2>{e(m["t_contactos"])}</h2>{info(m)}<div class="mapa" style="margin-top:16px">Mapa</div></section>
+<section id="contactos" class="rv"><div class="k">Contactos</div><h2>{e(m["t_contactos"])}</h2>{info(m)}{MAPA}</section>
+</main>
 <footer>{e(m["nome"])} · {e(m["local"])}<br><span style="font-size:12px">{m.get("rodape") or "Modelo de esboço da Postigo Digital · postigodigital.pt"}</span></footer>{m.get("beacon","")}
 <div class="barra"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><a class="btn w" href="#">WhatsApp</a></div>
-<script>(function(){{var g=document.querySelector('.gav'),b=document.querySelector('.mn');function t(o){{g.classList.toggle('on',o);b.setAttribute('aria-expanded',o);g.setAttribute('aria-hidden',!o)}}
-b.onclick=function(){{t(true)}};g.onclick=function(x){{if(x.target===g||x.target.closest('a')||x.target.closest('.x'))t(false)}};
+<script>(function(){{var g=document.querySelector('.gav'),b=document.querySelector('.mn');function t(o){{g.classList.toggle('on',o);b.setAttribute('aria-expanded',o);g.inert=!o;if(o)g.querySelector('.x').focus();else b.focus({{preventScroll:true}})}}
+b.onclick=function(){{t(true)}};document.addEventListener('keydown',function(x){{if(x.key==='Escape'&&g.classList.contains('on'))t(false)}});g.onclick=function(x){{if(x.target===g||x.target.closest('a')||x.target.closest('.x'))t(false)}};
 var br=document.querySelector('.barra'),h=document.querySelector('.hero');if('IntersectionObserver' in window){{new IntersectionObserver(function(x){{br.classList.toggle('on',!x[0].isIntersecting)}}).observe(h);
-var io=new IntersectionObserver(function(x){{x.forEach(function(y){{if(y.isIntersecting){{y.target.classList.add('vis');io.unobserve(y.target)}}}})}},{{rootMargin:'0px 0px -8% 0px'}});document.querySelectorAll('.rv').forEach(function(r){{io.observe(r)}})}}else{{br.classList.add('on');document.querySelectorAll('.rv').forEach(function(r){{r.classList.add('vis')}})}}}})()</script>
+var io=new IntersectionObserver(function(x){{x.forEach(function(y){{if(y.isIntersecting){{y.target.classList.add('vis');io.unobserve(y.target)}}}})}},{{rootMargin:'0px 0px -8% 0px'}});document.querySelectorAll('.rv').forEach(function(r){{io.observe(r)}})}}else{{br.classList.add('on');document.querySelectorAll('.rv').forEach(function(r){{r.classList.add('vis')}})}}}})()</script>{CAL_JS if "form cal" in corpo else ""}
 </body></html>'''
 
-def img(m, i): return m["imgs"][i % len(m["imgs"])] if m.get("imgs") else f"../img/{m['id']}-{i}.jpg"
+# Fotografias escolhidas a 26/12 para os modelos; as antigas (sem "b") continuam nas páginas exemplo-*
+NOVAS = {"refugio-0", "refugio-1", "refugio-2", "luminosa-0", "loja-2", "loja-3", "estudio-0", "obra-2", "obra-3", "tecnico-3", "junta-0", "junta-1", "associacao-2"}
+def img(m, i):
+    if m.get("imgs"): return m["imgs"][i % len(m["imgs"])]
+    n = f"{m['id']}-{i}"; return f"../img/{n}{'b' if n in NOVAS else ''}.jpg"
 def cards(m, itens):
     return '<div class="grid">' + "".join(f'<div class="card rv"><div class="foto" style="background-image:url({img(m,i)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for i, n, d in itens) + "</div>"
 
@@ -131,7 +153,7 @@ def cards(m, itens):
 def hero_full(m):  # fotografia a toda a altura, texto em baixo (escuro)
     return f'''<div class="hero hf" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.45) 50%,rgba(0,0,0,.85)),url({img(m,0)})"><div class="k" style="color:#fff;opacity:.85">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])} →</a><a class="btn o" style="color:#fff" href="#">Falar por WhatsApp</a></div></div>'''
-HF = ".hf{min-height:82vh;max-height:760px;color:#fff;padding:60px 20px 34px;display:flex;flex-direction:column;justify-content:flex-end;background:#333 center/cover}.hf h1{font-size:40px;margin:12px 0}.hf p{opacity:.92;font-size:17px;max-width:32ch}"
+HF = ".hf{min-height:min(82vh,760px);min-height:min(82svh,760px);color:#fff;padding:60px 20px 34px;display:flex;flex-direction:column;justify-content:flex-end;background:#333 center/cover}.hf h1{font-size:40px;margin:12px 0}.hf p{opacity:.92;font-size:17px;max-width:32ch}"
 
 def hero_split(m):  # texto em fundo claro, fotografia arredondada por baixo
     return f'''<div class="hero hs"><div class="k">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p class="lead">{e(m["sub"])}</p>{m.get("selos","")}
@@ -143,7 +165,7 @@ def hero_bloco(m):  # bloco de cor com texto e faixa de 3 fotografias
     fs = "".join(f'<div style="background-image:url({img(m,i)})"></div>' for i in (0, 1, 2))
     return f'''<div class="hero hb2"><div class="k" style="color:var(--ae,var(--a))">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])} →</a></div><div class="tira">{fs}</div></div>'''
-HB = ".hb2{background:var(--h);color:var(--bg);padding:38px 20px 0}.hb2 h1{font-size:38px;margin:12px 0}.hb2 p{opacity:.85;max-width:34ch}.tira{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:28px 0 0}.tira div{aspect-ratio:3/4;background:#999 center/cover;border-radius:var(--r) var(--r) 0 0}"
+HB = ".hb2{background:var(--h);color:var(--bg);padding:38px 20px 0}.hb2 h1{font-size:38px;margin:12px 0}.hb2 p{opacity:.85;max-width:34ch}.tira{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:28px 0 0}.tira div{height:clamp(150px,44vw,300px);background:#999 center/cover;border-radius:var(--r) var(--r) 0 0}"
 
 def hero_cartao(m):  # fotografia com cartão de informação por cima
     return f'''<div class="hero hc"><div class="hcf" style="background-image:url({img(m,0)})"></div><div class="hcc"><div class="k">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p class="lead">{e(m["sub"])}</p>{m.get("selos","")}
@@ -157,21 +179,21 @@ def modelo(**k): MODELOS.append(k); return k
 modelo(id="refugio", tipo="Alojamentos", modelo="Refúgio", nome="Casa da Azenha", local="Beira Interior", kicker="Turismo rural · Beira Interior",
   titulo="Pedra, silêncio e o rio ao fundo.", sub="Uma casa de campo para 6 pessoas, com lareira e jardim. Reserve diretamente connosco.",
   cta="Ver datas e reservar", cta_curto="Reservar", cta_id="reservar", hero=hero_full, hcss=HF,
-  vars=dict(bg="#F6F2EA", tx="#23261F", h="#2C3A2E", sv="#6A6D60", a="#8C5A2B", a2="#8C5A2B", bt="#fff", cb="#fff", ln="#E4DCCD", hbg="rgba(246,242,234,.94)", hc="#2C3A2E",
+  vars=dict(bg="#F6F2EA", tx="#23261F", h="#2C3A2E", sv="#65685B", a="#8C5A2B", a2="#8C5A2B", bt="#fff", cb="#fff", ln="#E4DCCD", hbg="rgba(246,242,234,.94)", hc="#2C3A2E",
     ft="Georgia,'Times New Roman',serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="400 21px Georgia,serif", fw="400", ls="0", r="14px", r2="10px", c1="#EAE3D6", c2="#F1EBDF"),
   menu=[("casa","A casa"),("reservar","Reservar"),("perto","Por perto")], t_contactos="Como chegar",
   info=[("pin","Aldeia da Azenha · 15 min da A23"),("tel","WhatsApp e telefone"),("rel","Check-in a partir das 16h")])
 modelo(id="luminosa", tipo="Alojamentos", modelo="Casa luminosa", nome="Casa Maré", local="Algarve", kicker="Alojamento local · a 5 min da praia",
   titulo="Luz, mar e tudo à mão.", sub="Dois apartamentos claros, com varanda, a cinco minutos a pé da praia.",
   cta="Reservar", cta_curto="Reservar", cta_id="reservar", hero=hero_split, hcss=HS,
-  vars=dict(bg="#FFFFFF", tx="#1F2A33", h="#14365A", sv="#5E6B76", a="#E07A4F", a2="#2F7FA8", bt="#fff", cb="#F5F8FA", ln="#E3EAF0", hbg="rgba(255,255,255,.94)", hc="#14365A",
+  vars=dict(bg="#FFFFFF", tx="#1F2A33", h="#14365A", sv="#5E6B76", a="#BF5529", a2="#266D92", bt="#fff", cb="#F5F8FA", ln="#E3EAF0", hbg="rgba(255,255,255,.94)", hc="#14365A",
     ft="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="700 19px system-ui,sans-serif", fw="700", ls="-.02em", r="22px", r2="99px", c1="#E7F0F6", c2="#F3F8FB"),
   menu=[("casa","Apartamentos"),("reservar","Reservar"),("perto","Praias")], t_contactos="Estamos aqui",
   info=[("pin","Rua do Mar · 5 min a pé da praia"),("tel","WhatsApp · respondemos em português, inglês e francês"),("rel","Check-in autónomo a partir das 15h")])
 modelo(id="balcao", tipo="Restauração", modelo="Balcão", nome="Padaria Forno Velho", local="Centro da vila", kicker="Padaria e pastelaria · desde 1986",
   titulo="Pão quente às 7h. Bolos o dia todo.", sub="Encomende bolos de aniversário e salgados para festas, e levante à hora marcada.",
   cta="Encomendar", cta_curto="Encomendar", cta_id="encomendar", hero=hero_bloco, hcss=HB,
-  vars=dict(bg="#FFF9F0", tx="#2B211A", h="#5A2E1A", sv="#7A685A", a="#E8A33D", a2="#B5651D", bt="#2B211A", cb="#fff", ln="#F0E3CF", hbg="rgba(255,249,240,.95)", hc="#5A2E1A",
+  vars=dict(bg="#FFF9F0", tx="#2B211A", h="#5A2E1A", sv="#7A685A", a="#E8A33D", a2="#9A5315", bt="#2B211A", cb="#fff", ln="#F0E3CF", hbg="rgba(255,249,240,.95)", hc="#5A2E1A",
     ft="Georgia,serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="700 19px Georgia,serif", fw="700", ls="-.01em", r="16px", r2="12px", c1="#F6EAD6", c2="#FBF3E6"),
   menu=[("menu","Vitrine"),("encomendar","Encomendar"),("horario","Horário")], t_contactos="Venha ao balcão",
   info=[("pin","Rua Direita, 12 · centro da vila"),("rel","Todos os dias, 7h–19h30 · domingo até às 13h"),("tel","Encomendas por WhatsApp ou aqui no site")])
@@ -185,42 +207,42 @@ modelo(id="mesa", tipo="Restauração", modelo="Mesa", nome="Taberna da Ponte", 
 modelo(id="loja", tipo="Comércio e serviços", modelo="Loja", nome="Loja Alecrim", local="Rua do comércio", kicker="Velas, sabonetes e cosmética natural",
   titulo="Feito à mão, com calma.", sub="Escolha online, levante na loja ou receba em casa. Embrulho para oferta incluído.",
   cta="Ver produtos", cta_curto="Produtos", cta_id="produtos", hero=hero_cartao, hcss=HC,
-  vars=dict(bg="#F4F1EC", tx="#2A2A28", h="#3E4A3D", sv="#76786F", a="#3E4A3D", a2="#9A7B4F", bt="#fff", cb="#fff", ln="#E3DED5", hbg="rgba(244,241,236,.94)", hc="#3E4A3D",
+  vars=dict(bg="#F4F1EC", tx="#2A2A28", h="#3E4A3D", sv="#65675E", a="#3E4A3D", a2="#80643B", bt="#fff", cb="#fff", ln="#E3DED5", hbg="rgba(244,241,236,.94)", hc="#3E4A3D",
     ft="Georgia,serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="italic 400 21px Georgia,serif", fw="400", ls="0", r="4px", r2="4px", c1="#E9E4DA", c2="#F1EDE6"),
   menu=[("produtos","Produtos"),("oferta","Vales de oferta"),("loja","A loja")], t_contactos="Visite a loja",
   info=[("pin","Rua do Comércio, 41"),("rel","Seg–sáb 10h–19h"),("tel","Encomendas por WhatsApp · envio para todo o país")])
 modelo(id="estudio", tipo="Comércio e serviços", modelo="Estúdio", nome="Estúdio Lírio", local="Bairro novo", kicker="Unhas e estética",
   titulo="O seu momento, marcado em 1 minuto.", sub="Escolha o serviço, o dia e a hora. Recebe a confirmação por WhatsApp.",
   cta="Marcar agora", cta_curto="Marcar", cta_id="marcar", hero=hero_split, hcss=HS,
-  vars=dict(bg="#FBF7F6", tx="#2E2427", h="#4A2B35", sv="#86737A", a="#B85C76", a2="#B85C76", bt="#fff", cb="#fff", ln="#EFE3E4", hbg="rgba(251,247,246,.94)", hc="#4A2B35",
+  vars=dict(bg="#FBF7F6", tx="#2E2427", h="#4A2B35", sv="#75636A", a="#A94D68", a2="#A94D68", bt="#fff", cb="#fff", ln="#EFE3E4", hbg="rgba(251,247,246,.94)", hc="#4A2B35",
     ft="Georgia,serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="400 21px Georgia,serif", fw="400", ls="0", r="20px", r2="99px", c1="#F4E9EA", c2="#FAF2F2"),
   menu=[("servicos","Serviços"),("marcar","Marcar"),("estudio","O estúdio")], t_contactos="Onde estamos",
   info=[("pin","Avenida Central, 88 · loja 3"),("rel","Ter–sáb 9h30–19h30"),("tel","Marcações online, WhatsApp ou telefone")])
 modelo(id="obra", tipo="Empresas", modelo="Obra", nome="Construções Pedra Firme", local="Distrito de Leiria", kicker="Construção e remodelação · desde 2004",
   titulo="Obras bem feitas, no prazo combinado.", sub="Remodelações, muros, pavimentos e moradias. Peça o orçamento com fotografias da obra.",
   cta="Pedir orçamento", cta_curto="Orçamento", cta_id="orcamento", hero=hero_full, hcss=HF,
-  vars=dict(bg="#F3F3F1", tx="#1E2124", h="#1E2B38", sv="#5F666C", a="#F2B705", a2="#B98900", bt="#1E2124", cb="#fff", ln="#DEDFDC", hbg="rgba(243,243,241,.95)", hc="#1E2B38",
+  vars=dict(bg="#F3F3F1", tx="#1E2124", h="#1E2B38", sv="#5F666C", a="#F2B705", a2="#806000", bt="#1E2124", cb="#fff", ln="#DEDFDC", hbg="rgba(243,243,241,.95)", hc="#1E2B38",
     ft="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="800 18px system-ui,sans-serif", fw="800", ls="-.02em", r="6px", r2="6px", c1="#E6E6E3", c2="#EEEEEB"),
   menu=[("servicos","Serviços"),("obras","Obras feitas"),("orcamento","Orçamento")], t_contactos="Fale connosco",
   info=[("pin","Sede em Leiria · trabalhamos em todo o distrito"),("doc","Alvará de construção n.º (a indicar)"),("tel","Telefone e WhatsApp · resposta em 24 h úteis")])
 modelo(id="tecnico", tipo="Empresas", modelo="Serviço técnico", nome="Volt Assistência", local="Grande Lisboa", kicker="Eletricidade · avarias e instalações",
   titulo="Ficou sem luz? Resolvemos hoje.", sub="Eletricista certificado para casas, lojas e condomínios. Diga-nos o problema e a zona.",
   cta="Pedir assistência", cta_curto="Pedir", cta_id="pedido", hero=hero_bloco, hcss=HB,
-  vars=dict(bg="#F5F7FA", tx="#17202B", h="#0F2742", sv="#5B6878", a="#2F6FED", a2="#2F6FED", bt="#fff", cb="#fff", ln="#DFE5EE", hbg="rgba(245,247,250,.95)", hc="#0F2742",
+  vars=dict(bg="#F5F7FA", tx="#17202B", h="#0F2742", sv="#5B6878", a="#2A66DD", a2="#2460D6", ae="#86ABF8", bt="#fff", cb="#fff", ln="#DFE5EE", hbg="rgba(245,247,250,.95)", hc="#0F2742",
     ft="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="800 18px system-ui,sans-serif", fw="800", ls="-.02em", r="14px", r2="10px", c1="#E6ECF4", c2="#EEF2F8"),
   menu=[("servicos","Serviços"),("como","Como funciona"),("zonas","Zonas")], t_contactos="Contactos",
   info=[("pin","Lisboa, Amadora, Oeiras, Sintra e Loures"),("rel","Dias úteis 8h–20h · urgências ao sábado"),("doc","Técnico certificado pela DGEG (n.º a indicar)")])
 modelo(id="junta", tipo="Instituições", modelo="Junta", nome="Junta de Freguesia de Vale do Freixo", local="Vale do Freixo", kicker="Junta de Freguesia",
   titulo="A junta, aberta a qualquer hora.", sub="Reporte uma ocorrência, peça um atestado ou marque atendimento sem sair de casa.",
   cta="Reportar ocorrência", cta_curto="Serviços", cta_id="servicos", hero=hero_cartao, hcss=HC,
-  vars=dict(bg="#F4F6F4", tx="#1F2622", h="#1F4D3A", sv="#5D6A62", a="#1F4D3A", a2="#2E7D5B", bt="#fff", cb="#fff", ln="#DCE3DE", hbg="rgba(244,246,244,.95)", hc="#1F4D3A",
+  vars=dict(bg="#F4F6F4", tx="#1F2622", h="#1F4D3A", sv="#5D6A62", a="#1F4D3A", a2="#29724F", bt="#fff", cb="#fff", ln="#DCE3DE", hbg="rgba(244,246,244,.95)", hc="#1F4D3A",
     ft="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="700 17px system-ui,sans-serif", fw="700", ls="-.01em", r="12px", r2="10px", c1="#E4EAE6", c2="#EDF2EE"),
   menu=[("servicos","Serviços online"),("avisos","Avisos"),("executivo","Executivo")], t_contactos="Atendimento",
   info=[("pin","Largo da Junta, 1 · Vale do Freixo"),("rel","Seg–sex 9h–12h30 e 14h–17h30"),("tel","Telefone, email ou atendimento marcado")])
 modelo(id="associacao", tipo="Instituições", modelo="Associação", nome="Grupo Recreativo do Outeiro", local="Outeiro", kicker="Associação cultural e recreativa · fundada em 1952",
   titulo="Música, dança e convívio, para todas as idades.", sub="Aulas, ensaios e eventos abertos à comunidade. Inscreva-se online.",
   cta="Inscrever-me", cta_curto="Inscrever", cta_id="inscricao", hero=hero_full, hcss=HF,
-  vars=dict(bg="#FAF7F2", tx="#24211D", h="#5B1F2E", sv="#73695F", a="#5B1F2E", a2="#A2702C", bt="#fff", cb="#fff", ln="#E8E0D4", hbg="rgba(250,247,242,.95)", hc="#5B1F2E",
+  vars=dict(bg="#FAF7F2", tx="#24211D", h="#5B1F2E", sv="#73695F", a="#5B1F2E", a2="#8A5C1F", bt="#fff", cb="#fff", ln="#E8E0D4", hbg="rgba(250,247,242,.95)", hc="#5B1F2E",
     ft="Georgia,serif", fb="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", fm="700 19px Georgia,serif", fw="700", ls="0", r="14px", r2="10px", c1="#EFE7DB", c2="#F6F0E7"),
   menu=[("atividades","Atividades"),("agenda","Agenda"),("socios","Ser sócio")], t_contactos="A nossa sede",
   info=[("pin","Rua da Sociedade, 7 · Outeiro"),("rel","Secretaria: ter e qui 18h–20h"),("tel","Email e WhatsApp da direção")])
@@ -229,7 +251,7 @@ modelo(id="associacao", tipo="Instituições", modelo="Associação", nome="Grup
 def corpo(m):
     i = m["id"]
     if i == "refugio":
-        return f'''<section id="casa" class="rv"><div class="k">A casa</div><h2>Três quartos, uma lareira e o jardim.</h2>{cards(m,[(1,"Sala com vista","Janelas largas para o campo, lareira e mesa para 8."),(2,"Quartos","Dois de casal e um com camas separadas, todos com aquecimento.")])}</section>
+        return f'''<section id="casa" class="rv"><div class="k">A casa</div><h2>Três quartos, uma lareira e o jardim.</h2>{cards(m,[(1,"Sala com vista","Janelas a toda a volta, lareira e mesa para 8."),(2,"Quartos","Dois de casal e um com camas separadas, todos com aquecimento.")])}</section>
 <section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>Escolha as datas.</h2>{calendario(m["nome"])}</section>
 <section id="perto" class="rv"><div class="k">Por perto</div><h2>Para fazer na zona.</h2><ul class="lista"><li><span><b>Praia fluvial</b><small>Águas calmas, sombra e merendas</small></span><span class="pr">8 min</span></li><li><span><b>Percurso dos moinhos</b><small>Trilho circular de 6 km</small></span><span class="pr">a pé</span></li><li><span><b>Mercado aos sábados</b><small>Queijo, mel e enchidos da região</small></span><span class="pr">15 min</span></li></ul>
 <div class="foto" style="margin-top:16px;border-radius:var(--r);background-image:url({img(m,3)})"></div></section>'''
@@ -246,10 +268,10 @@ def corpo(m):
     if i == "mesa":
         return f'''<section id="menu" class="rv"><div class="k">Menu</div><h2>Da época, feito no dia.</h2><ul class="lista"><li><span><b>Polvo à lagareiro</b><small>Batata a murro, azeite da casa</small></span><span class="pr">16 €</span></li><li><span><b>Cabrito no forno</b><small>Ao domingo, por encomenda</small></span><span class="pr">18 €</span></li><li><span><b>Petiscos para partilhar</b><small>Sexta e sábado à noite</small></span><span class="pr">desde 5 €</span></li><li><span><b>Arroz doce da avó</b><small>A sobremesa da casa</small></span><span class="pr">4 €</span></li></ul><p class="nota" style="margin-top:8px">Preços ilustrativos, só para o modelo.</p>
 <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:18px"><div class="foto rv" style="aspect-ratio:1;border-radius:var(--r);background-image:url({img(m,1)})"></div><div class="foto rv" style="aspect-ratio:1;border-radius:var(--r);background-image:url({img(m,2)})"></div></div></section>
-<section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>A sua mesa, em 30 segundos.</h2><div class="form"><div class="lbl">Dia</div><div class="chips"><span>hoje</span><span class="on">sex 13</span><span>sáb 14</span><span>dom 15</span></div><div class="lbl">Hora</div><div class="chips"><span class="x">20h00</span><span class="on">20h30</span><span>21h00</span><span>21h30</span></div><div class="lbl">Pessoas</div><div class="chips"><span>2</span><span class="on">4</span><span>6</span><span>8+</span></div><a class="btn p" href="#">Confirmar reserva</a><div class="nota">Recebe a confirmação por SMS ou WhatsApp. Grupos grandes: ligue-nos.</div></div></section>
+<section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>A sua mesa, em 30 segundos.</h2><div class="form"><div class="lbl">Dia</div><div class="chips"><span>hoje</span><span class="on">sexta</span><span>sábado</span><span>domingo</span></div><div class="lbl">Hora</div><div class="chips"><span class="x">20h00</span><span class="on">20h30</span><span>21h00</span><span>21h30</span></div><div class="lbl">Pessoas</div><div class="chips"><span>2</span><span class="on">4</span><span>6</span><span>8+</span></div><a class="btn p" href="#">Confirmar reserva</a><div class="nota">Recebe a confirmação por SMS ou WhatsApp. Grupos grandes: ligue-nos.</div></div></section>
 <section id="sala" class="rv"><div class="foto" style="border-radius:var(--r);background-image:url({img(m,3)})"></div><p class="lead" style="margin-top:12px">Sala para 40 e esplanada sobre o rio. Aceitamos almoços de grupo e aniversários.</p></section>'''
     if i == "loja":
-        prods = [(1, "Vela de soja · alecrim", "14 €"), (2, "Caixa de oferta", "28 €"), (3, "Sabonete de azeite", "6 €"), (0, "Difusor de ambiente", "22 €")]
+        prods = [(1, "Vela de soja · alecrim", "14 €"), (2, "Arranjo com velas", "28 €"), (3, "Conjunto de velas", "16 €"), (0, "Difusor de ambiente", "22 €")]
         g = "".join(f'<div class="card rv"><div class="foto" style="aspect-ratio:1;background-image:url({img(m,k)})"></div><div class="ct" style="padding:10px 12px"><span style="color:var(--tx);font-size:14.5px">{e(n)}</span><b style="font:600 15px system-ui;margin-top:2px">{p}</b></div></div>' for k, n, p in prods)
         return f'''<section id="produtos" class="rv"><div class="k">Produtos</div><h2>Os preferidos desta semana.</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">{g}</div><p class="nota" style="margin-top:10px">Preços ilustrativos, só para o modelo.</p>
 <div class="ctas" style="grid-template-columns:1fr 1fr"><a class="btn p" href="#">Encomendar</a><a class="btn o" style="color:var(--h)" href="#">Levantar na loja</a></div></section>
@@ -257,10 +279,10 @@ def corpo(m):
 <section id="loja" class="rv"><div class="k">A loja</div><h2>Tudo feito aqui, em pequenas quantidades.</h2><p class="lead">Velas de soja, sabonetes de azeite e óleos de massagem, com ingredientes de produtores portugueses.</p></section>'''
     if i == "estudio":
         return f'''<section id="servicos" class="rv"><div class="k">Serviços</div><h2>O que fazemos.</h2><ul class="lista"><li><span><b>Manicure com gel</b><small>60 min</small></span><span class="pr">25 €</span></li><li><span><b>Pedicure spa</b><small>50 min</small></span><span class="pr">28 €</span></li><li><span><b>Limpeza de pele</b><small>75 min</small></span><span class="pr">45 €</span></li><li><span><b>Massagem de relaxamento</b><small>50 min</small></span><span class="pr">40 €</span></li></ul><p class="nota" style="margin-top:8px">Preços ilustrativos, só para o modelo.</p></section>
-<section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div><div class="chips"><span class="on">Manicure com gel</span><span>Pedicure spa</span><span>Limpeza de pele</span></div><div class="lbl">Dia</div><div class="chips"><span>ter 15</span><span class="on">qua 16</span><span>qui 17</span><span>sex 18</span></div><div class="lbl">Hora</div><div class="chips"><span class="x">10h00</span><span>11h30</span><span class="on">14h30</span><span class="x">16h00</span><span>17h30</span></div><a class="btn p" href="#">Pedir marcação</a><div class="nota">Lembrete por WhatsApp na véspera.</div></div></section>
+<section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div><div class="chips"><span class="on">Manicure com gel</span><span>Pedicure spa</span><span>Limpeza de pele</span></div><div class="lbl">Dia</div><div class="chips"><span>terça</span><span class="on">quarta</span><span>quinta</span><span>sexta</span></div><div class="lbl">Hora</div><div class="chips"><span class="x">10h00</span><span>11h30</span><span class="on">14h30</span><span class="x">16h00</span><span>17h30</span></div><a class="btn p" href="#">Pedir marcação</a><div class="nota">Lembrete por WhatsApp na véspera.</div></div></section>
 <section id="estudio" class="rv"><div class="grid" style="grid-template-columns:1fr 1fr"><div class="foto" style="aspect-ratio:3/4;border-radius:var(--r);background-image:url({img(m,2)})"></div><div class="foto" style="aspect-ratio:3/4;border-radius:var(--r);background-image:url({img(m,3)})"></div></div><p class="lead" style="margin-top:12px">Um espaço calmo, com uma cliente de cada vez.</p></section>'''
     if i == "obra":
-        g = "".join(f'<div class="card rv"><div class="foto" style="background-image:url({img(m,k)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for k, n, d in [(1, "Muro em pedra", "Marinha Grande · 3 semanas"), (2, "Pavimento exterior", "Leiria · 10 dias"), (3, "Remodelação de moradia", "Batalha · 4 meses")])
+        g = "".join(f'<div class="card rv"><div class="foto" style="background-image:url({img(m,k)})"></div><div class="ct"><b>{e(n)}</b><span>{e(d)}</span></div></div>' for k, n, d in [(1, "Muro em pedra", "Marinha Grande · 3 semanas"), (2, "Pavimento exterior", "Leiria · 10 dias"), (3, "Escavação para moradia", "Batalha · 2 semanas")])
         return f'''<section id="servicos" class="rv"><div class="k">Serviços</div><h2>Da fundação ao acabamento.</h2><div class="chips"><span>Remodelações</span><span>Moradias</span><span>Muros e vedações</span><span>Pavimentos</span><span>Telhados</span><span>Isolamentos</span></div></section>
 <section id="obras" class="rv" style="padding-top:0"><div class="k">Obras feitas</div><h2>Trabalhos recentes.</h2><div class="grid">{g}</div></section>
 <section id="orcamento" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:var(--a)">Orçamento</div><h2 style="color:#fff">Conte-nos a obra.</h2><div class="form" style="background:#fff;color:var(--tx)"><div class="lbl">Tipo de obra</div><div class="chips"><span class="on">Remodelação</span><span>Construção nova</span><span>Exterior</span></div><div class="campo alto">Descreva o trabalho e a localidade</div><div class="campo">{ico("cam")} Juntar fotografias (até 6)</div><a class="btn p" href="#">Pedir orçamento</a><div class="nota">Respondemos em 24 h úteis. Visita sem compromisso.</div></div></section>'''
@@ -278,7 +300,7 @@ def corpo(m):
     if i == "associacao":
         at = [(1, "Escola de música", "Guitarra, bateria e coro · seg e qua"), (2, "Rancho e danças", "Ensaios à sexta · a partir dos 6 anos")]
         return f'''<section id="atividades" class="rv"><div class="k">Atividades</div><h2>Para todas as idades.</h2>{cards(m,at)}</section>
-<section id="agenda" class="rv" style="background:var(--c2)"><div class="k">Agenda</div><h2>Próximos eventos.</h2><ul class="lista"><li><span><b>Concerto de Natal</b><small>Salão da sede · entrada livre</small></span><span class="pr">20 dez</span></li><li><span><b>Magusto e baile</b><small>Para sócios e famílias</small></span><span class="pr">nov</span></li><li><span><b>Festa de verão</b><small>Arraial no largo</small></span><span class="pr">ago</span></li></ul></section>
+<section id="agenda" class="rv" style="background:var(--c2)"><div class="k">Agenda</div><h2>Próximos eventos.</h2><ul class="lista"><li><span><b>Concerto da primavera</b><small>Salão da sede · entrada livre</small></span><span class="pr">abr</span></li><li><span><b>Festa de verão</b><small>Arraial no largo</small></span><span class="pr">ago</span></li><li><span><b>Magusto e baile</b><small>Para sócios e famílias</small></span><span class="pr">nov</span></li></ul></section>
 <section id="inscricao" class="rv"><div class="k">Inscrições</div><h2>Inscreva-se online.</h2><div class="form"><div class="lbl">Atividade</div><div class="chips"><span class="on">Escola de música</span><span>Rancho</span><span>Teatro</span></div><div class="campo">Nome e idade</div><div class="campo">Telemóvel ou email</div><a class="btn p" href="#">Enviar inscrição</a><div class="nota">A direção confirma por email. A lista exporta-se para Excel.</div></div></section>
 <section id="socios" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:#E7C690">Ser sócio</div><h2 style="color:#fff">Ajude a manter a sede viva.</h2><p style="opacity:.85">Quota anual paga por transferência ou MB Way. Recebe o cartão de sócio por email.</p></section>'''
 

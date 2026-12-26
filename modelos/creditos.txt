@@ -40,3 +40,16 @@ img/associacao-0.jpg https://pd.w.org/2025/01/495679b10266e7503.21154455.jpg
 img/associacao-1.jpg https://pd.w.org/2025/01/375678e0ba411a6d6.32013871.jpg
 img/associacao-2.jpg https://pd.w.org/2026/08/5516a90fbdc4f4a77.41742555.jpeg
 img/associacao-3.jpg https://pd.w.org/2025/09/31268c59ac0ad0ba9.11127705.jpeg
+img/refugio-0b.jpg https://pd.w.org/2024/04/3696622bddf6310b9.40361487.jpg
+img/refugio-1b.jpg https://pd.w.org/2025/10/73768e6b19bcddad2.74374366.jpeg
+img/refugio-2b.jpg https://pd.w.org/2025/08/5568af87675e9697.13706324.jpeg
+img/luminosa-0b.jpg https://pd.w.org/2026/07/5616a682af317a203.25296981-rotated.jpeg
+img/loja-2b.jpg https://pd.w.org/2026/08/396a86ef8f6cba32.16552399-rotated.jpg
+img/loja-3b.jpg https://pd.w.org/2024/02/53165bde66f188f79.65810586.jpeg
+img/estudio-0b.jpg https://pd.w.org/2026/05/7606a14304ca435a1.83963226.jpeg
+img/obra-2b.jpg https://pd.w.org/2025/10/98668ede89d916886.01223715.jpg
+img/obra-3b.jpg https://pd.w.org/2026/09/9496aa95be89e8d63.62027432-rotated.jpeg
+img/tecnico-3b.jpg https://pd.w.org/2025/03/17567dd65b44168e0.09537889.jpg
+img/junta-0b.jpg https://pd.w.org/2022/08/71562f6292f015107.77823272.jpg
+img/junta-1b.jpg https://pd.w.org/2025/06/687685d279b229932.26747467-rotated.jpg
+img/associacao-2b.jpg https://pd.w.org/2026/06/6506a216af50e08c5.49675466.jpg
