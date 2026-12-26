@@ -1,0 +1,16 @@
+{
+ "site": "https://www.crntomar.com/",
+ "data": "2026-12-26T02:45:02.769Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 79,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "4.1 s",
+ "maior_conteudo": "17.0 s",
+ "tempo_total_bloqueio": "180 ms",
+ "estabilidade_cls": "0.011",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

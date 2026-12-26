@@ -1,0 +1,16 @@
+{
+ "site": "https://restauranteaasm.com/",
+ "data": "2026-12-26T02:44:14.101Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 91,
+ "boas_praticas": 89,
+ "seo": 100,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "10.3 s",
+ "tempo_total_bloqueio": "180 ms",
+ "estabilidade_cls": "0.006",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

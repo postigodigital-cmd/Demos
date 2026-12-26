@@ -1,0 +1,7 @@
+{
+ "site": "https://www.casasdemertola.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.casasdemertola.pt/",
+ "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.casasdemertola.pt'. (_ssl.c:1081)>"
+}

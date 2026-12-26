@@ -1,0 +1,68 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "HydroMetal Vicente & Filhos",
+ "marca": "HydroMetal",
+ "local": "Olhão",
+ "cor": "#1F2F3A",
+ "acento": "#B4552D",
+ "kicker": "Serralharia · Olhão",
+ "titulo": "Ferro e inox, feitos à medida.",
+ "sub": "Portões, grades, escadas em caracol e estruturas metálicas, no Algarve.",
+ "k_serv": "Serviços",
+ "t_serv": "Da medida à montagem.",
+ "servicos": [
+  {
+   "nome": "Portões e grades",
+   "desc": "Em ferro ou inox",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escadas em caracol",
+   "desc": "À medida do espaço",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Estruturas metálicas",
+   "desc": "Trabalhos em ferro e inox",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Bombas submersíveis",
+   "desc": "Para furos e poços",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [],
+ "morada": "Olhão, Algarve",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🔩 Ferro e inox",
+  "🌀 Escadas em caracol",
+  "👨‍👦 Vicente & Filhos",
+  "📍 Olhão"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Minja Klarić",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wrought-iron_courtyard_gate_in_Adema_Bu%C4%87a_Street%2C_Cernica%2C_Mostar_%282026%29-bs.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Metal_spiral_staircase_on_the_side_of_a_warehouse%2C_Segeltorp%2C_Stockholm%2C_Sweden_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "KishanMalaviya at CHETAK ELECTRICALS",
+   "foto": "https://commons.wikimedia.org/wiki/File:Openwell_Monoset_Pump.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

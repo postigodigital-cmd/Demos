@@ -1,0 +1,39 @@
+{
+ "site": "https://www.olariapirraca.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.olariapirraca.pt/",
+ "emails": [
+  "pirraca.olaria@gmail.com"
+ ],
+ "telefones": [
+  "240006351",
+  "256484149",
+  "266 909 797",
+  "266909797",
+  "291071428"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Olaria Pirraça Cerâmica Artesanato Handicraft | Redondo | HOME",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/677-11eb8259-640w.jpg",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/031-640w.png",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/031-bb4aa322-640w.png",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/882-640w.jpg",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/885-640w.jpg",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/897-640w.jpg",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/883-640w.jpg",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/689-640w.jpg",
+  "https://le-de.cdn-website.com/f7bb8412c8094ec7aa426083f708a289/dms3rep/multi/opt/white-640w.png"
+ ],
+ "viewport_telemovel": true
+}

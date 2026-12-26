@@ -1,0 +1,16 @@
+{
+ "site": "https://jf-monchique.pt/",
+ "data": "2026-12-26T02:40:27.325Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 82,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "4.8 s",
+ "maior_conteudo": "17.5 s",
+ "tempo_total_bloqueio": "110 ms",
+ "estabilidade_cls": "0.014",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

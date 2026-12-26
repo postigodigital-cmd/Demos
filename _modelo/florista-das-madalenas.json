@@ -1,0 +1,51 @@
+{
+ "msg_chega": "Olá! Fazem um ramo para sábado? Posso levantar de manhã?",
+ "tipo": "comercio",
+ "modelo": "loja",
+ "nome": "Florista das Madalenas",
+ "marca": "Florista das Madalenas",
+ "local": "Funchal · Madeira",
+ "cor": "#2E4A36",
+ "acento": "#B24C63",
+ "kicker": "Florista · Funchal, Madeira",
+ "titulo": "Flores para todos os momentos.",
+ "sub": "Arranjos naturais e artificiais, plantas e decoração de eventos, na Avenida das Madalenas.",
+ "k_serv": "Na loja",
+ "t_serv": "Do ramo ao grande dia.",
+ "servicos": [
+  {
+   "nome": "Arranjos naturais",
+   "desc": "Feitos por encomenda",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Arranjos artificiais",
+   "desc": "Para a casa todo o ano",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Plantas",
+   "desc": "Para casa e para oferecer",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Decoração de eventos",
+   "desc": "Casamentos e batizados",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Loja: 291 638 942"
+ ],
+ "morada": "Avenida das Madalenas 99, loja F, Funchal",
+ "t_dest": "Diga-nos a ocasião e a data.",
+ "destaques": [
+  "💐 Arranjos florais",
+  "🪴 Plantas",
+  "💍 Eventos",
+  "📍 Funchal"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

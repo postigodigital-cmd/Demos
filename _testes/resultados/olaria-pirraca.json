@@ -1,0 +1,16 @@
+{
+ "site": "https://www.olariapirraca.pt/",
+ "data": "2026-12-26T02:41:31.511Z",
+ "modo": "telemóvel",
+ "velocidade": 81,
+ "acessibilidade": 93,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "3.9 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

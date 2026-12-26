@@ -1,0 +1,66 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Sociedade Filarmónica Recreativa de Ferreira do Alentejo",
+ "marca": "Filarmónica de Ferreira",
+ "local": "Ferreira do Alentejo",
+ "cor": "#3B1F2B",
+ "acento": "#A9762B",
+ "kicker": "Banda e escola de música · desde 1925",
+ "titulo": "Mais de cem anos a fazer música.",
+ "sub": "Banda filarmónica, Banda Juvenil e escola de música, dos 8 aos 80 anos.",
+ "k_serv": "Atividades",
+ "t_serv": "Aprender, ensaiar, tocar.",
+ "servicos": [
+  {
+   "nome": "Escola de música",
+   "desc": "Dos 8 aos 80 anos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Banda Juvenil",
+   "desc": "Os músicos mais novos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Banda filarmónica",
+   "desc": "Ensaios e concertos na Casa do Povo",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Fundada a 8 de maio de 1925"
+ ],
+ "morada": "Casa do Povo, Ferreira do Alentejo",
+ "cta1": "Inscrever-me",
+ "destaques": [
+  "🎶 Desde 1925",
+  "🎷 Escola de música",
+  "👧 Banda Juvenil",
+  "📍 Ferreira do Alentejo"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_06.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_05.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Concerto_de_Bandas_Filarm%C3%B3nicas_2026_02.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Joseolgon, CC BY 4.0 · Wikimedia Commons"
+}

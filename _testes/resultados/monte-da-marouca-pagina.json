@@ -1,0 +1,36 @@
+{
+ "site": "https://www.montedamarouca.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.montedamarouca.com/",
+ "emails": [
+  "montedamaroucamontargil@gmail.com"
+ ],
+ "telefones": [
+  "919834634"
+ ],
+ "instagram": [
+  "https://www.instagram.com/monte_da_marouca_montargil_/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/montedamourcamontargil"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351919834634"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Monte da Marouca-Montargil",
+ "feito_com": null,
+ "imagens": [
+  "https://files.cdn-files-a.com/uploads/6905660/800_6a81d33db1871.jpg",
+  "https://files.cdn-files-a.com/uploads/6905660/400_filter_nobg_6a60fa5dd1388.png",
+  "https://files.cdn-files-a.com/uploads/6905660/800_6a832d5442c79.jpg",
+  "https://files.cdn-files-a.com/uploads/6905660/800_6a8327932874c.jpg"
+ ],
+ "viewport_telemovel": true
+}

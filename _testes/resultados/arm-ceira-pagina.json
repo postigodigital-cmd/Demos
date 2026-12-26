@@ -1,0 +1,34 @@
+{
+ "site": "https://www.armceira.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.armceira.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [
+  "https://www.instagram.com/armceira/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61558574669568"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Associação Recreativa e Musical de Ceira - Associação Recreativa e Musical de Ceira",
+ "feito_com": null,
+ "imagens": [
+  "https://www.associapro.com/fotos/noticiasm6976.jpg",
+  "https://www.associapro.com/fotos/noticiasm6975.jpg",
+  "https://www.associapro.com/fotos/noticiasm6954.jpg",
+  "https://www.associapro.com/fotos/noticiasm6953.jpg",
+  "https://www.associapro.com/fotos/noticiasm6932.jpg",
+  "https://www.associapro.com/fotos/noticiasm6927.jpg",
+  "https://www.associapro.com/fotos/banner714.jpg",
+  "https://www.associapro.com/fotos/banner715.jpg"
+ ],
+ "viewport_telemovel": true
+}

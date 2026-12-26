@@ -1,0 +1,52 @@
+{
+ "site": "https://casadeserpa.com/pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadeserpa.com/pt/",
+ "emails": [
+  "reservas@casadeserpa.com"
+ ],
+ "telefones": [
+  "+351 284 549 238",
+  "206492891"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadeserpa"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casadeserpatr"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351284549238?text=Ol%C3%A1!%20Gostaria%20de%20saber%20a%20disponibilidade%20na%20Casa%20de%20Serpa%20para%E2%80%A6"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "es",
+  "es-ES",
+  "pt",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casa de Serpa — Turismo Rural no Centro Histórico de Serpa",
+ "feito_com": null,
+ "imagens": [
+  "https://casadeserpa.com/_astro/f33bdfn9.C7N8rYI8_Z2tEbnS.jpg",
+  "https://casadeserpa.com/_astro/k3qxrwag.DAQoJeIh_Z9bDt0.webp",
+  "https://casadeserpa.com/_astro/mqrqhewh.BAhnRJS1_Z1irRG.webp",
+  "https://casadeserpa.com/_astro/ws7eutvr.D_CAGzIi_Z20aAtP.webp",
+  "https://casadeserpa.com/_astro/qak84ebs.BPM3xQA-_ZbYbYG.webp",
+  "https://casadeserpa.com/_astro/ta4bcz2i.CHXSbl9V_Z2vHwJW.webp",
+  "https://casadeserpa.com/_astro/27pg39i7.yWic6MyD_l7tl7.webp",
+  "https://casadeserpa.com/_astro/comum-dsc05894-2.BKxud7ny_ZUymkc.webp",
+  "https://casadeserpa.com/_astro/patio_4.CoRKuO-i_1CW0uR.webp",
+  "https://casadeserpa.com/_astro/comum-dsc08124.Bcz87FtN_ZpuwAp.webp",
+  "https://casadeserpa.com/_astro/entrada-dsc07565.L86Fix7U_ZnWLWd.webp",
+  "https://casadeserpa.com/_astro/entrada-dsc07371.CGciLxtl_1Q63c7.webp"
+ ],
+ "viewport_telemovel": true
+}

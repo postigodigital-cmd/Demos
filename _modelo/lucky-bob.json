@@ -1,0 +1,57 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Lucky Bob",
+ "marca": "Lucky Bob",
+ "local": "Portimão",
+ "cor": "#1E2A33",
+ "acento": "#A63D2F",
+ "kicker": "Estúdio privado · Portimão",
+ "titulo": "Cabelo e barba, sem pressa.",
+ "sub": "Um estúdio privado em Portimão, com atendimento por marcação.",
+ "k_serv": "Serviços",
+ "t_serv": "Uma cadeira, toda a atenção.",
+ "servicos": [
+  {
+   "nome": "Cabelo",
+   "desc": "Corte de cabelo",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Barba",
+   "desc": "Aparar e acertar"
+  },
+  {
+   "nome": "Combo",
+   "desc": "Cabelo e barba na mesma visita"
+  }
+ ],
+ "horario": [
+  "Atendimento por marcação"
+ ],
+ "morada": "Portimão",
+ "cta1": "Marcar",
+ "destaques": [
+  "💈 Estúdio privado",
+  "🧔 Cabelo e barba",
+  "📍 Portimão"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Mostafameraji",
+   "foto": "https://commons.wikimedia.org/wiki/File:Barber_shop_iran.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Mostafameraji",
+   "foto": "https://commons.wikimedia.org/wiki/File:Barber_shop_from_Iran_18.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Mostafameraji, CC BY-SA 4.0 · Wikimedia Commons"
+}

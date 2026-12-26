@@ -1,0 +1,66 @@
+{
+ "tipo": "restauracao",
+ "modelo": "balcao",
+ "nome": "Pérola do Mar Confeitaria",
+ "marca": "Pérola do Mar",
+ "local": "Matosinhos",
+ "cor": "#143B4D",
+ "acento": "#B5702E",
+ "kicker": "Confeitaria e padaria · Matosinhos",
+ "titulo": "Do pão quente ao bolo de aniversário.",
+ "sub": "Pastelaria, padaria e salão de chá na Rua da Cruz de Pau, com almoços e encomendas.",
+ "k_serv": "Ao balcão",
+ "t_serv": "Feito para levar ou ficar.",
+ "servicos": [
+  {
+   "nome": "Bolos de aniversário",
+   "desc": "Por encomenda",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pastelaria",
+   "desc": "Para o lanche e para a mesa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pão",
+   "desc": "Da nossa padaria",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Semifrios e bombons",
+   "desc": "Para oferecer ou partilhar",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Encomendas: 229 374 970"
+ ],
+ "morada": "Rua da Cruz de Pau 404, Matosinhos",
+ "cta1": "Encomendar",
+ "t_dest": "Encomende e levante à hora certa.",
+ "destaques": [
+  "🎂 Bolos de aniversário",
+  "🥐 Pastelaria",
+  "🍽️ Almoços",
+  "☕ Salão de chá"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "James Petts",
+   "foto": "https://commons.wikimedia.org/wiki/File:Birthday_cake_%288973426160%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "JIP",
+   "foto": "https://commons.wikimedia.org/wiki/File:Finnish_chocolate_pralines.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: James Petts, CC BY-SA 2.0 · Wikimedia Commons"
+}

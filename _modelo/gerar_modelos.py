@@ -17,7 +17,7 @@ header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px
 .marca{flex:1;min-width:0;font:var(--fm);color:var(--hc);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lg{font:600 12.5px system-ui,sans-serif;color:var(--hc);opacity:.8;white-space:nowrap}
 .hb{flex:none;font:600 14px system-ui,sans-serif;color:var(--bt);background:var(--a);border-radius:var(--r2);padding:9px 14px;text-decoration:none;white-space:nowrap}
-.mn{flex:none;width:40px;height:40px;border:1px solid var(--ln);border-radius:var(--r2);background:transparent;display:grid;place-items:center;cursor:pointer}
+.mn{flex:none;width:44px;height:44px;border:1px solid var(--ln);border-radius:var(--r2);background:transparent;display:grid;place-items:center;cursor:pointer}
 .mn i,.mn i:before,.mn i:after{display:block;width:18px;height:1.6px;background:var(--hc);position:relative;content:""}
 .mn i:before{position:absolute;top:-6px}.mn i:after{position:absolute;top:6px}
 .gav{position:fixed;inset:0;z-index:30;overflow:hidden;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .2s}
@@ -71,6 +71,13 @@ ICO = {
  "doc": '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>',
  "cal": '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
  "alerta": '<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.5"/>',
+ "neve": '<path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/>',
+ "gota": '<path d="M12 3.5s6 6.5 6 10.5a6 6 0 0 1-12 0c0-4 6-10.5 6-10.5z"/>',
+ "chave": '<path d="M20 6.5a4.5 4.5 0 0 1-6 5.6L7 19a2 2 0 0 1-3-3l6.9-7A4.5 4.5 0 0 1 17 3.500l-2.800 2.800 2.500 2.500z"/>',
+ "casa": '<path d="M4 11l8-7 8 7M6 9.500V20h12V9.500M10 20v-6h4v6"/>',
+ "loja": '<path d="M5 20V5h9v15M14 10h5v10M3 20h18M8 8.500h3M8 12h3M8 15.500h3"/>',
+ "sol": '<circle cx="12" cy="12" r="3.500"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2M6.300 6.300l1.400 1.400M16.300 16.300l1.400 1.400M17.700 6.300l-1.400 1.400M7.700 16.300l-1.400 1.400"/>',
+ "tomada": '<rect x="5" y="3.500" width="14" height="17" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 7h3"/>',
  "pessoas": '<circle cx="9" cy="9" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.3"/><path d="M15.5 19a4.5 4.5 0 0 1 5.5-4.3"/>',
 }
 def ico(n): return f'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{ICO[n]}</svg>'
@@ -134,7 +141,7 @@ HS = ".hs{padding:34px 20px 8px}.hs h1{font-size:40px;color:var(--h);margin:12px
 
 def hero_bloco(m):  # bloco de cor com texto e faixa de 3 fotografias
     fs = "".join(f'<div style="background-image:url({img(m,i)})"></div>' for i in (0, 1, 2))
-    return f'''<div class="hero hb2"><div class="k" style="color:var(--a)">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>{m.get("selos","")}
+    return f'''<div class="hero hb2"><div class="k" style="color:var(--ae,var(--a))">{e(m["kicker"])}</div><h1>{e(m["titulo"])}</h1><p>{e(m["sub"])}</p>{m.get("selos","")}
 <div class="ctas"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta"])} →</a></div><div class="tira">{fs}</div></div>'''
 HB = ".hb2{background:var(--h);color:var(--bg);padding:38px 20px 0}.hb2 h1{font-size:38px;margin:12px 0}.hb2 p{opacity:.85;max-width:34ch}.tira{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:28px 0 0}.tira div{aspect-ratio:3/4;background:#999 center/cover;border-radius:var(--r) var(--r) 0 0}"
 

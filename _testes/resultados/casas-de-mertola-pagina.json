@@ -1,0 +1,32 @@
+{
+ "site": "http://www.casasdemertola.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.casasdemertola.pt/",
+ "emails": [
+  "reservas@casasdemertola.pt"
+ ],
+ "telefones": [
+  "+351 927 501 800"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [
+  "https://www.booking.com/hotel/pt/casas-de-mertola.pt-pt.html"
+ ],
+ "airbnb": [
+  "https://www.airbnb.com/rooms/32747009"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casas de Mértola | Casas de Mértola",
+ "feito_com": null,
+ "imagens": [
+  "http://www.casasdemertola.pt/img/fundo-header-vertical.jpg",
+  "http://www.casasdemertola.pt/img/fundo-header-horizontal.jpg"
+ ],
+ "viewport_telemovel": true
+}

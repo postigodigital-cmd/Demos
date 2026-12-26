@@ -1,0 +1,16 @@
+{
+ "site": "https://www.prometal.pt/",
+ "data": "2026-12-26T02:22:08.050Z",
+ "modo": "telemóvel",
+ "velocidade": 83,
+ "acessibilidade": 88,
+ "boas_praticas": 93,
+ "seo": 92,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "3.9 s",
+ "tempo_total_bloqueio": "260 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

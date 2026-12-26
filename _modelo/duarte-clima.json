@@ -1,0 +1,69 @@
+{
+ "icos": [
+  "neve",
+  "chave",
+  "casa",
+  "loja"
+ ],
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "Duarte Clima",
+ "marca": "Duarte Clima",
+ "local": "Braga",
+ "cor": "#17324A",
+ "acento": "#1F6FA8",
+ "kicker": "Climatização · Braga",
+ "titulo": "A temperatura certa em cada divisão.",
+ "sub": "Instalação e manutenção de ar condicionado, em casas e empresas, de Braga ao Porto.",
+ "k_serv": "Serviços",
+ "t_serv": "Da instalação à manutenção.",
+ "servicos": [
+  {
+   "nome": "Instalação",
+   "desc": "Ar condicionado, casa ou empresa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Manutenção",
+   "desc": "Limpeza e verificação",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Casas",
+   "desc": "Climatização residencial"
+  },
+  {
+   "nome": "Empresas",
+   "desc": "Climatização comercial"
+  }
+ ],
+ "horario": [
+  "Pedidos: 935 422 464"
+ ],
+ "morada": "Braga, Vila Verde, Barcelos, Guimarães e Porto",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "❄️ Ar condicionado",
+  "🔧 Manutenção",
+  "🏠 Casas e empresas",
+  "📍 Braga"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:McQuay_AIR_CONDITIONING_AIR_CONDITIONER_INDOOR_UNIT_%282%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:DAIKIN_AIR_CONDITIONER_OUTDOOR_UNIT_%26_McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT_%282%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons"
+}

@@ -1,0 +1,41 @@
+{
+ "site": "https://jfvinhais.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jfvinhais.pt/",
+ "emails": [
+  "executivo.jfvinhais@gmail.com",
+  "wght@200..800"
+ ],
+ "telefones": [
+  "273 772 695"
+ ],
+ "instagram": [
+  "https://www.instagram.com/j.f.vinhais/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/jfvinhais"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "pt-pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Home | Junta de Freguesia de Vinhais",
+ "feito_com": "Drupal 11 (https://www.drupal.org)",
+ "imagens": [
+  "https://jfvinhais.pt/sites/default/files/slide.jpg",
+  "https://jfvinhais.pt/sites/default/files/styles/thumbnail/public/2026-02/601890831_1280706250749748_339803933334434039_n.jpg",
+  "https://jfvinhais.pt/sites/default/files/styles/medium/public/2026-09/alberguedevinhais5_0.jpg",
+  "https://jfvinhais.pt/sites/default/files/styles/medium/public/2026-09/casadorebelhe4_0.jpg",
+  "https://jfvinhais.pt/sites/default/files/styles/medium/public/2026-09/parquedecampismoruralbungalowsdoparquebiologico.jpg",
+  "https://jfvinhais.pt/sites/default/files/styles/medium/public/2026-09/casadesantiago.jpg",
+  "https://jfvinhais.pt/sites/default/files/styles/medium/public/2026-01/517070007_24531235109794837_1106191025840080033_n.jpg",
+  "https://jfvinhais.pt/sites/default/files/implementadoporgrey.png"
+ ],
+ "viewport_telemovel": true
+}

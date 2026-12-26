@@ -1,0 +1,30 @@
+{
+ "site": "https://restclubecacadores.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://restclubecacadores.com/",
+ "emails": [
+  "geral@restclubecacadores.com"
+ ],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/p/Restaurante-Clube-Ca%C3%A7adores-100063521745135/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Restaurante Clube dos Caçadores",
+ "feito_com": "WordPress 7.1.4",
+ "imagens": [
+  "https://restclubecacadores.com/wp-content/uploads/2025/04/Restaurante-Clube-dos-Cacadores-2.png",
+  "https://restclubecacadores.com/wp-content/uploads/2025/04/Restaurante-Clube-dos-Cacadores-branco-1.png",
+  "https://restclubecacadores.com/wp-content/uploads/2025/05/Esplanada-Restaurante-Clube-dos-Cacadores-Guia-Boa-Cama-Boa-Mesa.jpg",
+  "https://restclubecacadores.com/wp-content/uploads/2025/04/Restaurante-Clube-dos-Cacadores-branco-1-800x350.png"
+ ],
+ "viewport_telemovel": true
+}

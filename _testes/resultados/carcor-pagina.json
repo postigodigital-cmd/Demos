@@ -1,0 +1,51 @@
+{
+ "site": "https://carcorserralda.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://carcorserralda.com/",
+ "emails": [
+  "contacto@carcorserralda.com",
+  "wght@62..125"
+ ],
+ "telefones": [
+  "+351964075888",
+  "964 075 888",
+  "964075888"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351964075888",
+  "https://wa.me/351964075888?text="
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "fr",
+  "nl",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "CarCor Serralharia Civil — Alumínio, PVC, Ferro e Inox · Loulé, Algarve",
+ "feito_com": null,
+ "imagens": [
+  "https://carcorserralda.com/images/obras/1103_5a603f9d.jpg",
+  "https://carcorserralda.com/images/janelas/inicio.jpg",
+  "https://carcorserralda.com/images/ilustrativas/moradia-noite.jpg",
+  "https://carcorserralda.com/images/ilustrativas/porta-entrada.jpg",
+  "https://carcorserralda.com/images/ilustrativas/perfis.jpg",
+  "https://carcorserralda.com/images/janelas/batente-1.jpg",
+  "https://carcorserralda.com/images/ilustrativas/janelas-casa.jpg",
+  "https://carcorserralda.com/images/ilustrativas/envidracado.jpg",
+  "https://carcorserralda.com/images/ilustrativas/portao-correr.jpg",
+  "https://carcorserralda.com/images/ilustrativas/inox-mar.jpg",
+  "https://carcorserralda.com/images/ilustrativas/estore.jpg",
+  "https://carcorserralda.com/images/obras/1100_ca273c60.jpg"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.thetop.pt/",
+ "data": "2026-12-26T02:26:58.265Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 84,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "6.9 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0.017",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
