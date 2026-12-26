@@ -91,3 +91,8 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - `cta_curto`: texto do botão do cabeçalho e da barra. `icos`: ícones dos modelos Serviço técnico e Junta (nomes em `gerar_modelos.ICO`). `msg_chega`: mensagem de exemplo no modelo Loja. `inscricao`: textos do formulário no modelo Associação (por exemplo, reservas de visitas).
 - `creditos`: fotografias CC BY e CC BY-SA, com autor e licença no rodapé. `credito_imagem`: a mesma linha na imagem que vai na mensagem, quando a fotografia aparece nela.
 - No modelo Mesa (fundo preto) o nome e os títulos ficam claros mesmo com `cor` escura.
+
+## Cenas desenhadas (26/12)
+- `node _modelo/reels/cenas/gerar.js <candeeiro|23h47|risco|posts>` grava em `ig/jan2/`. As cenas de fevereiro (`encomendas|guia|documentos`) gravam em `ig/fev/`. São ilustrações e histórias curtas, para alternar com os vídeos do telemóvel (`gerar.js`) e com os cartões de texto.
+- Os vídeos já levam som próprio (`som.py`, sintetizado, sem direitos de terceiros), porque a publicação automática não acrescenta música.
+- Mesmas regras: só a paleta da marca, nomes fictícios, "Exemplo fictício" à vista, sem preços. Números inventados dizem "exemplo ilustrativo".
