@@ -1,0 +1,78 @@
+{
+ "icos": [
+  "ok",
+  "rel",
+  "doc",
+  "pessoas"
+ ],
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "Escola de Condução JL",
+ "marca": "Escola JL",
+ "local": "Vila Real",
+ "cor": "#1B2E4B",
+ "acento": "#B4442C",
+ "cta_curto": "Inscrever",
+ "kicker": "Escola de condução · Vila Real",
+ "titulo": "Aprende a conduzir ao teu ritmo.",
+ "sub": "Aulas de código ilimitadas, sem marcação, e aulas práticas das 7h às 23h.",
+ "k_serv": "Cartas e serviços",
+ "t_serv": "Qual é a tua?",
+ "servicos": [
+  {
+   "nome": "Carta de ligeiros",
+   "desc": "Categoria B, a partir dos 18"
+  },
+  {
+   "nome": "Carta de mota",
+   "desc": "A1, A2 e A"
+  },
+  {
+   "nome": "Revalidação",
+   "desc": "Renovar a carta de condução"
+  },
+  {
+   "nome": "Aulas de código",
+   "desc": "Ilimitadas, sem marcação"
+  }
+ ],
+ "passos": [
+  [
+   "Escolhe a carta",
+   "Ligeiros ou mota"
+  ],
+  [
+   "Junta os documentos",
+   "Identificação e atestado médico"
+  ],
+  [
+   "Começa as aulas",
+   "Código à tua hora, prática das 7h às 23h"
+  ]
+ ],
+ "pedido": {
+  "lbl": "Fazer a pré-inscrição",
+  "campo": "Nome e telemóvel",
+  "ico": "doc",
+  "anexo": "Atestado médico (pode ser depois)",
+  "b": "Enviar pré-inscrição",
+  "chega": "Nova pré-inscrição",
+  "linha2": "Prefere aulas ao fim da tarde",
+  "dono": "a pré-inscrição"
+ },
+ "horario": [
+  "Práticas: segunda a sexta, 7h–23h",
+  "Sábado, 9h–13h"
+ ],
+ "morada": "Rua Major António Fernandes Varão, Lote 15, Loja A3, Vila Real",
+ "cta1": "Pré-inscrição",
+ "destaques": [
+  "🚗 Ligeiros",
+  "🏍️ Motociclos",
+  "📚 Código ilimitado",
+  "📍 Vila Real"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

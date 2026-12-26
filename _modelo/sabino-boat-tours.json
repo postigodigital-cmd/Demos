@@ -1,0 +1,81 @@
+{
+ "cta_curto": "Reservar",
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Sabino Boat Tours",
+ "marca": "Sabino Boat Tours",
+ "local": "Olhão · Ria Formosa",
+ "cor": "#12455A",
+ "acento": "#B5612A",
+ "linguas": "PT · EN · FR",
+ "kicker": "Passeios de barco · Olhão",
+ "titulo": "A Ria Formosa vista da água.",
+ "sub": "Passeios de 1h30, 3 ou 5 horas entre canais, ilhas e aves, com partida de Olhão.",
+ "k_serv": "Passeios",
+ "t_serv": "Escolha o seu tempo.",
+ "servicos": [
+  {
+   "nome": "Passeio de 1h30",
+   "desc": "Pelos canais e viveiros da ria",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Passeio de 3 horas",
+   "desc": "Aves e sapais do parque natural",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Passeio de 5 horas",
+   "desc": "Um dia calmo entre ilhas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 915 661 860"
+ ],
+ "morada": "Cais do Jardim Patrão Joaquim Lopes, Olhão",
+ "cta1": "Pedir reserva",
+ "menu": [
+  [
+   "atividades",
+   "Passeios"
+  ],
+  [
+   "inscricao",
+   "Reservas"
+  ]
+ ],
+ "inscricao": {
+  "k": "Reservas",
+  "t": "Escolha o passeio.",
+  "lbl": "Passeio",
+  "campo": "Dia preferido e número de pessoas",
+  "b": "Pedir reserva",
+  "chega": "Novo pedido de reserva",
+  "linha2": "Sábado de manhã · 4 pessoas",
+  "dono": "o pedido"
+ },
+ "destaques": [
+  "⛵ Veleiro e barco com skipper",
+  "🐬 Golfinhos",
+  "🦩 Aves da ria",
+  "📍 Olhão"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "João Domingos",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ilha_da_Culatra_em_vista_a%C3%A9rea_da_barra_com_a_Armona.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "tjabeljan",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ilha_da_Culatra_Olhao_%2855262950064%29.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: João Domingos, CC BY-SA 3.0 · Wikimedia Commons"
+}

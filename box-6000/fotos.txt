@@ -1,0 +1,4 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dubai_workout_%28Unsplash%29.jpg/1920px-Dubai_workout_%28Unsplash%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Crossfit_Box_Castelldefels_%28181826837%29.jpeg/1920px-Crossfit_Box_Castelldefels_%28181826837%29.jpeg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Scott_Webb_2015-06-18_%28Unsplash_KblIFRq1jkg%29.jpg/1920px-Scott_Webb_2015-06-18_%28Unsplash_KblIFRq1jkg%29.jpg
+u3.jpg https://pd.w.org/2026/06/2346a27d8bee06075.82003942.jpg

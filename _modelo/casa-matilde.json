@@ -1,0 +1,42 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "refugio",
+ "nome": "Casa Matilde – Alombada Family Lodge",
+ "marca": "Casa Matilde",
+ "local": "Alombada · Águeda",
+ "cor": "#2F4036",
+ "acento": "#A0602E",
+ "kicker": "Turismo rural · Alombada, Águeda",
+ "titulo": "Três bungalows, uma aldeia, muito sossego.",
+ "sub": "Bungalows equipados, com piscina, entre as montanhas da Alombada.",
+ "k_unid": "O alojamento",
+ "t_unid": "Chegar, pousar, respirar.",
+ "unidades": [
+  {
+   "nome": "Três bungalows",
+   "desc": "Kitchenette, casa de banho e ar condicionado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina",
+   "desc": "Para os dias quentes",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Churrasco",
+   "desc": "E mesa ao ar livre em cada bungalow",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Avenida Principal 75, Alombada, Águeda",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏡 3 bungalows",
+  "🏊 Piscina",
+  "🔥 Churrasco",
+  "💬 Reserva direta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}
