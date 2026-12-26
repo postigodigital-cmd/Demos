@@ -390,3 +390,13 @@ flor-planta potted plants
 flor-loja flower shop
 rs-canalizacao faucet
 rs-ferramentas tools
+pint-rolo paint roller
+pint-parede painting wall
+pint-casa white house
+mert-rio river castle portugal
+mert-casa whitewashed house
+mert-sala living room loft
+maro-piscina swimming pool countryside
+maro-lago lake reservoir
+vinh-aldeia trás-os-montes
+vinh-floresta chestnut tree

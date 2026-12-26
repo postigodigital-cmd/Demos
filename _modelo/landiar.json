@@ -1,0 +1,50 @@
+{
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "LandiAR Climatizações",
+ "marca": "LandiAR",
+ "local": "Penamacor",
+ "cor": "#123B46",
+ "acento": "#B5622B",
+ "kicker": "Climatização · Penamacor e Castelo Branco",
+ "titulo": "O clima ideal, com assistência por perto.",
+ "sub": "Venda, instalação, manutenção e assistência técnica na Beira Baixa e na Beira Alta.",
+ "k_serv": "Serviços",
+ "t_serv": "Para casa e para o negócio.",
+ "servicos": [
+  {
+   "nome": "Ar condicionado",
+   "desc": "Venda e instalação, mono e multi-split",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bombas de calor",
+   "desc": "Aquecimento e água quente",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Termoacumuladores",
+   "desc": "Instalação e substituição",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Manutenção",
+   "desc": "Limpeza, revisão e assistência",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Pedidos: 913 861 626"
+ ],
+ "morada": "Penamacor e Castelo Branco",
+ "cta1": "Pedir avaliação",
+ "destaques": [
+  "❄️ Ar condicionado",
+  "♨️ Bombas de calor",
+  "🔧 Assistência",
+  "📍 Beira Baixa e Alta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

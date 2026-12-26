@@ -1,0 +1,46 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "junta",
+ "nome": "Junta de Freguesia de Vinhais",
+ "marca": "Vinhais",
+ "local": "Vinhais · Trás-os-Montes",
+ "cor": "#2F4430",
+ "acento": "#9A5B2C",
+ "kicker": "Freguesia · Trás-os-Montes",
+ "titulo": "A Junta de Vinhais, à distância de um toque.",
+ "sub": "Atestados, atas, editais e ocorrências, no telemóvel.",
+ "k_serv": "Serviços",
+ "t_serv": "Tratar de assuntos à distância.",
+ "servicos": [
+  {
+   "nome": "Comunicar ocorrência",
+   "desc": "Com local e fotografia"
+  },
+  {
+   "nome": "Atestados",
+   "desc": "Pedido feito em casa"
+  },
+  {
+   "nome": "Atas e editais",
+   "desc": "Junta e Assembleia, por ano"
+  },
+  {
+   "nome": "Notícias e agenda",
+   "desc": "O que se passa na freguesia"
+  }
+ ],
+ "horario": [
+  "Telefone: 273 772 695"
+ ],
+ "morada": "Largo do Arrabalde, n.º 1 R/C, Vinhais",
+ "t_dest": "",
+ "destaques": [
+  "🗂️ Atas e editais",
+  "📝 Atestados",
+  "🏡 Onde dormir",
+  "📍 Vinhais"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

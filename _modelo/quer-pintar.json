@@ -1,0 +1,50 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Quer Pintar a Sua Casa?",
+ "marca": "Quer Pintar a Sua Casa?",
+ "local": "Algarve",
+ "cor": "#1F3F5B",
+ "acento": "#C0552B",
+ "kicker": "Pintura interior e exterior · Algarve",
+ "titulo": "Uma casa com cor nova.",
+ "sub": "Pintura, lavagem, tratamento e reparação de paredes, por dentro e por fora.",
+ "k_serv": "Serviços",
+ "t_serv": "Do teto à fachada.",
+ "servicos": [
+  {
+   "nome": "Pintura",
+   "desc": "Interior e exterior",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Lavagem",
+   "desc": "Fachadas e superfícies",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Tratamento",
+   "desc": "Preparar antes de pintar",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Reparações",
+   "desc": "Reparação e isolamento",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Orçamento gratuito"
+ ],
+ "morada": "Algarve",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🎨 Interior e exterior",
+  "💧 Lavagem",
+  "🧱 Reparações",
+  "📍 Algarve"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

@@ -1,0 +1,42 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "luminosa",
+ "nome": "Casas de Mértola",
+ "marca": "Casas de Mértola",
+ "local": "Mértola · Alentejo",
+ "cor": "#1F4B57",
+ "acento": "#B5602F",
+ "kicker": "Centro histórico · Mértola",
+ "titulo": "Dormir na vila museu, com vista para o Guadiana.",
+ "sub": "Cinco casas na Rua Elias Garcia, a poucos metros do castelo e da igreja matriz.",
+ "k_unid": "As casas",
+ "t_unid": "Pequenas, claras e completas.",
+ "unidades": [
+  {
+   "nome": "Quatro casas T1",
+   "desc": "Mezanine, sofá-cama e cozinha",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Uma casa T0",
+   "desc": "Cama de casal e lareira",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Rio e castelo",
+   "desc": "A poucos passos da porta",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Rua Elias Garcia, Mértola",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏰 Centro histórico",
+  "🌊 Vista para o Guadiana",
+  "🔥 Lareira",
+  "❄️ Ar condicionado"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

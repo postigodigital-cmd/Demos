@@ -1,0 +1,42 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "refugio",
+ "nome": "Monte da Marouca",
+ "marca": "Monte da Marouca",
+ "local": "Montargil · Alentejo",
+ "cor": "#3A3A2A",
+ "acento": "#A9602C",
+ "kicker": "Casa de campo · Montargil",
+ "titulo": "Um refúgio para abrandar.",
+ "sub": "Casa para até 6 hóspedes, com piscina de água salgada, perto da barragem de Montargil.",
+ "k_unid": "O monte",
+ "t_unid": "Parar, respirar, aproveitar.",
+ "unidades": [
+  {
+   "nome": "Piscina de água salgada",
+   "desc": "No exterior da casa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Barragem de Montargil",
+   "desc": "Passeios e atividades náuticas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pet friendly",
+   "desc": "O cão também vem",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Montargil, Ponte de Sor",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "👥 Até 6 hóspedes",
+  "🏊 Piscina de água salgada",
+  "🐾 Pet friendly",
+  "💬 Reserva direta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}
