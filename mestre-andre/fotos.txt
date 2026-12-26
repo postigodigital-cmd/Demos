@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Living_room_%28Unsplash%29.jpg/1920px-Living_room_%28Unsplash%29.jpg
-u1.jpg https://pd.w.org/2026/09/6366ab10fdb8d7714.06157003.jpg
-u2.jpg https://pd.w.org/2026/10/6116ad281494a6a50.92606214.jpg
-u3.jpg https://pd.w.org/2026/10/3106ac0cb9e55dfd4.70583556.jpeg

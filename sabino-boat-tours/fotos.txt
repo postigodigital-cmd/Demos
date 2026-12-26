@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ilha_da_Culatra_em_vista_a%C3%A9rea_da_barra_com_a_Armona.JPG/1920px-Ilha_da_Culatra_em_vista_a%C3%A9rea_da_barra_com_a_Armona.JPG
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ilha_da_Culatra_Olhao_%2855262950064%29.jpg/1920px-Ilha_da_Culatra_Olhao_%2855262950064%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Math_2015_%28Unsplash%29.jpg/1920px-Math_2015_%28Unsplash%29.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Corfu_boat_%28Unsplash%29.jpg/1920px-Corfu_boat_%28Unsplash%29.jpg

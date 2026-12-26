@@ -1,2 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Steak_Dinner_%28Unsplash%29.jpg/1920px-Steak_Dinner_%28Unsplash%29.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fish_for_Lunch_%28Unsplash%29.jpg/1920px-Fish_for_Lunch_%28Unsplash%29.jpg
