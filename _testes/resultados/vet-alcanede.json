@@ -1,0 +1,16 @@
+{
+ "site": "https://www.cvalcanede.pt/",
+ "data": "2026-12-26T17:53:48.832Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 85,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "4.2 s",
+ "maior_conteudo": "20.6 s",
+ "tempo_total_bloqueio": "190 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

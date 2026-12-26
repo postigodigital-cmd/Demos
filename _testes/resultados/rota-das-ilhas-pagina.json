@@ -1,0 +1,53 @@
+{
+ "site": "https://www.rotadasilhas.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.rotadasilhas.com/",
+ "emails": [
+  "geral@rotadasilhas.com",
+  "wght@100..900",
+  "wght@300..800"
+ ],
+ "telefones": [
+  "203697157",
+  "212923954",
+  "228905843",
+  "258961436",
+  "262839903",
+  "923223713"
+ ],
+ "instagram": [
+  "https://www.instagram.com/rotadasilhas_olhao/",
+  "https://www.instagram.com/rotadasilhasboat/?igshid=YmMyMTA2M2Y%3D"
+ ],
+ "facebook": [
+  "https://m.facebook.com/Rota-das-Ilhas-Boat-Tours-106788582182862/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-gb",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Rota das Ilhas - Boat Tours | Ria Formosa, Olhão",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/home_rotadasilhas-468w.png",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/gallery_rotadasilhas_25-640w.jpg",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/ilhas_rotadasilhas_3-640w.jpg",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/gallery_rotadasilhas_6-640w.jpg",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/passeio_3h_rota_das_ilhas-640w.jpg",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/cavalos_marinhos_passeios_rotadasilhas-640w.jpg",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/1000025266-640w.jpg",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/home_rotadasilhas_2-576h.png",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/i012189-removebg-preview+%281%29-432w.png",
+  "https://irp.cdn-website.com/aa6681b3/dms3rep/multi/opt/i012189-removebg-preview+%281%29-640w.png"
+ ],
+ "viewport_telemovel": true
+}

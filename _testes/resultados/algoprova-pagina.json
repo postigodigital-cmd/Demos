@@ -1,0 +1,36 @@
+{
+ "site": "https://algoprova.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://algoprova.pt/",
+ "emails": [
+  "algoprova@sapo.pt"
+ ],
+ "telefones": [
+  "245 331 037",
+  "914 409 728"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/algoprova/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2021,
+ "titulo": "Clínica Algoprova | O Melhor para a sua Saúde.",
+ "feito_com": "WordPress 6.4.15",
+ "imagens": [
+  "https://algoprova.pt/wp-content/uploads/2021/10/cropped-Clinica-Algoprova-finatl.png",
+  "https://algoprova.pt/wp-content/uploads/2021/02/doctor-01.png",
+  "https://algoprova.pt/wp-content/uploads/2021/08/Clínica-Algoprova-finatl-300x198.png",
+  "https://algoprova.pt/wp-content/uploads/2021/08/684809.png",
+  "https://algoprova.pt/wp-content/uploads/2021/08/images.png",
+  "https://algoprova.pt/wp-content/uploads/2021/08/191.png",
+  "https://algoprova.pt/wp-content/uploads/2021/08/905509e37d5fb75b1aaf4866a93c9d46.jpg"
+ ],
+ "viewport_telemovel": true
+}

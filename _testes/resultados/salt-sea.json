@@ -1,0 +1,16 @@
+{
+ "site": "https://saltsea.pt/",
+ "data": "2026-12-26T17:57:38.634Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 75,
+ "boas_praticas": 100,
+ "seo": 83,
+ "primeiro_conteudo": "3.2 s",
+ "maior_conteudo": "15.0 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

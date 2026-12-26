@@ -1,0 +1,29 @@
+{
+ "site": "https://www.alumiconstrutora.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.alumiconstrutora.pt/",
+ "emails": [
+  "alumiconstrutora77@gmail.com"
+ ],
+ "telefones": [
+  "+351 291 933 999",
+  "+351 291933999",
+  "916 631 887",
+  "919 910 945",
+  "919 910 947"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Alumiconstrutora",
+ "feito_com": null,
+ "imagens": [],
+ "viewport_telemovel": true
+}

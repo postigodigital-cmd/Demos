@@ -1,0 +1,39 @@
+{
+ "site": "https://www.cvalcanede.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cvalcanede.pt/",
+ "emails": [
+  "geral@cvalcanede.pt"
+ ],
+ "telefones": [
+  "243 409 058",
+  "913 462 616"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cvalcanede/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/centroveterinarioalcanede/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2015,
+ "titulo": "Centro Veterinário de Alcanede e Rio Maior | Centro Veterinário de Alcanede Centro Veterinário de Alcanede e Rio Maior",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/vacinacao-animais-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/banhos-tosquias-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/cirurgia-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/medicina-geral-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/nutricao-animal-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/imagiologia-analises-animais-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2026/02/domicilios-alcanede-rio-maior.png",
+  "https://cvalcanede.pt/wp-content/uploads/2021/10/DR-CAtia-em-acao-scaled.jpg"
+ ],
+ "viewport_telemovel": true
+}
