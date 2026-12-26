@@ -1,0 +1,47 @@
+{
+ "site": "https://jf-assuncao.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jf-assuncao.pt/",
+ "emails": [
+  "geral@jf-assuncao.pt",
+  "jfreg.assuncao@gmail.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "245 582 032",
+  "245 583 239",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/freguesiaassuncao/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100073767855861"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Home - Junta de Freguesia de Assunção",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://jf-assuncao.pt/wp-content/uploads/2022/07/arronches.jpg",
+  "https://jf-assuncao.pt/wp-content/uploads/2022/07/arronches1.jpg",
+  "https://jf-assuncao.pt/wp-content/uploads/2022/07/arronches4.jpg",
+  "https://jf-assuncao.dev-dominios.com/wp-content/uploads/2022/07/Vista-Panoramica-de-Arronches-1.jpeg",
+  "https://jf-assuncao.pt/wp-content/uploads/2026/12/Edital-4SO-AF_2026-960x750.jpg",
+  "https://jf-assuncao.pt/wp-content/uploads/2026/10/Edital-encerramento-ANAFRE-960x750.jpg",
+  "https://jf-assuncao.pt/wp-content/uploads/2026/10/consulta-p.jpg",
+  "https://jf-assuncao.dev-dominios.com/wp-content/uploads/2022/07/atas.jpg",
+  "https://jf-assuncao.dev-dominios.com/wp-content/uploads/2022/07/patrimonio.jpg",
+  "https://jf-assuncao.dev-dominios.com/wp-content/uploads/2022/07/escolas.jpg",
+  "https://jf-assuncao.dev-dominios.com/wp-content/uploads/2022/07/instituicoes.jpg",
+  "https://jf-assuncao.dev-dominios.com/wp-content/uploads/2022/07/associacoes.jpg"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,69 @@
+{
+ "icos": [
+  "neve",
+  "sol",
+  "gota",
+  "chave"
+ ],
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "LandiAR Climatizações",
+ "marca": "LandiAR",
+ "local": "Penamacor",
+ "cor": "#123B46",
+ "acento": "#B5622B",
+ "kicker": "Climatização · Penamacor",
+ "titulo": "O clima ideal, com assistência por perto.",
+ "sub": "Venda, instalação, manutenção e assistência técnica na Beira Baixa e na Beira Alta.",
+ "k_serv": "Serviços",
+ "t_serv": "Para casa e para o negócio.",
+ "servicos": [
+  {
+   "nome": "Ar condicionado",
+   "desc": "Venda e instalação, mono e multi-split",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bombas de calor",
+   "desc": "Aquecimento e água quente",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Termoacumuladores",
+   "desc": "Instalação e substituição"
+  },
+  {
+   "nome": "Manutenção",
+   "desc": "Limpeza, revisão e assistência"
+  }
+ ],
+ "horario": [
+  "Pedidos: 913 861 626"
+ ],
+ "morada": "Penamacor e Castelo Branco",
+ "cta1": "Pedir avaliação",
+ "destaques": [
+  "❄️ Ar condicionado",
+  "♨️ Bombas de calor",
+  "🔧 Assistência",
+  "📍 Beira Baixa e Alta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:A_modern_heat_pump_unit_is_installed_outside_a_house%2C_set_on_a_wooden_platform.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0; Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons"
+}

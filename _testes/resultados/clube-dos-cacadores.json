@@ -1,0 +1,16 @@
+{
+ "site": "https://restclubecacadores.com/",
+ "data": "2026-12-26T02:42:58.638Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 91,
+ "boas_praticas": 75,
+ "seo": 100,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "5.3 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

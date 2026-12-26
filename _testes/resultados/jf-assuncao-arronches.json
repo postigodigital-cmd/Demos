@@ -1,0 +1,16 @@
+{
+ "site": "https://jf-assuncao.pt/",
+ "data": "2026-12-26T02:40:57.784Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 72,
+ "boas_praticas": 75,
+ "seo": 100,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "6.8 s",
+ "tempo_total_bloqueio": "230 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

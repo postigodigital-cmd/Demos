@@ -1,0 +1,56 @@
+{
+ "site": "https://www.restaurantesaopedro.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.restaurantesaopedro.com/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "restaurantesppdl@gmail.com",
+  "restaurantesppdl@gmail.com.",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "216071924",
+  "222222222",
+  "235202010",
+  "242019728",
+  "253027.530",
+  "253028.298"
+ ],
+ "instagram": [
+  "https://www.instagram.com/restaurantesaopedropdl/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/restaurantesaopedroazores/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351967088989"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Restaurante São Pedro | Cozinha Açoriana no Clube Naval, Ponta Delgada",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/b003f6_955d45187d1a4cc6914811ed8ab7bf2f~mv2.jpg/v1/fill/w_1600,h_959,al_c/b003f6_955d45187d1a4cc6914811ed8ab7bf2f~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_8c7a6d6ded29471aba4584ef834e4838~mv2.png/v1/fill/w_40,h_40,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GOOGLE%20REVIEW.png",
+  "https://static.wixstatic.com/media/b003f6_3fbf4ac685194c3b82bad3f32d3ae4c3~mv2.png/v1/fill/w_280,h_75,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CABE%C3%87ALHO%2008.png",
+  "https://static.wixstatic.com/media/b003f6_5a4abaeaa19c457f8de77093e4f91a64~mv2.jpg/v1/fill/w_147,h_88,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b003f6_5a4abaeaa19c457f8de77093e4f91a64~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_581268be8bbf4368b24deeb81f5f0db3~mv2.jpg/v1/fill/w_147,h_88,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b003f6_581268be8bbf4368b24deeb81f5f0db3~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_8c978506433a4ecebf93e8c28cbf04b5~mv2.jpg/v1/fill/w_147,h_88,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b003f6_8c978506433a4ecebf93e8c28cbf04b5~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_70dab431b5c1424e87639d10ff68dffb~mv2.jpg/v1/fill/w_147,h_184,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b003f6_70dab431b5c1424e87639d10ff68dffb~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_c4f4aa2911874bb7b08c02656f53e750~mv2.jpg/v1/fill/w_147,h_184,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b003f6_c4f4aa2911874bb7b08c02656f53e750~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_a02bd72197c24a41a063e4faf9a3560d~mv2.jpg/v1/fill/w_147,h_184,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b003f6_a02bd72197c24a41a063e4faf9a3560d~mv2.jpg",
+  "https://static.wixstatic.com/media/b003f6_2241dd658c734db692699fe649be9f2f~mv2.jpg/v1/fill/w_285,h_143,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/mapa%20sp.jpg"
+ ],
+ "viewport_telemovel": true
+}

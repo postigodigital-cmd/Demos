@@ -1,0 +1,16 @@
+{
+ "site": "https://casamiralago.pt/",
+ "data": "2026-12-26T02:39:14.810Z",
+ "modo": "telemóvel",
+ "velocidade": 98,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "1.7 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

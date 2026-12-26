@@ -1,0 +1,16 @@
+{
+ "site": "https://www.ochurrasco.pt/",
+ "data": "2026-12-26T02:44:35.253Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 81,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "24.0 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0.003",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

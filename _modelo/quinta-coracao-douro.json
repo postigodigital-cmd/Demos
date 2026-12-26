@@ -1,0 +1,66 @@
+{
+ "cta_curto": "Reservar",
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Quinta Coração d'Ouro",
+ "marca": "Coração d'Ouro",
+ "local": "Fânzeres · Gondomar",
+ "cor": "#33472B",
+ "acento": "#B06A2A",
+ "kicker": "Quinta pedagógica e eventos · Gondomar",
+ "titulo": "Um dia na quinta, perto da cidade.",
+ "sub": "Visitas, festas de aniversário e eventos entre cavalos, cabras, patos e galinhas, em Fânzeres.",
+ "k_serv": "Na quinta",
+ "t_serv": "O que podem fazer.",
+ "servicos": [
+  {
+   "nome": "Visitas à quinta",
+   "desc": "Conhecer os animais de perto",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Festas de aniversário",
+   "desc": "Com a quinta por cenário",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Eventos",
+   "desc": "Encontros ao ar livre",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Visitas e festas por reserva"
+ ],
+ "morada": "Fânzeres, Gondomar",
+ "cta1": "Pedir reserva",
+ "menu": [
+  [
+   "atividades",
+   "Na quinta"
+  ],
+  [
+   "inscricao",
+   "Reservas"
+  ]
+ ],
+ "inscricao": {
+  "k": "Reservas",
+  "t": "Escolha a visita ou a festa.",
+  "lbl": "O que gostavam de fazer",
+  "campo": "Dia preferido e número de pessoas",
+  "b": "Pedir reserva",
+  "chega": "Novo pedido de reserva",
+  "linha2": "Sábado à tarde · 12 crianças",
+  "dono": "o pedido"
+ },
+ "destaques": [
+  "🐴 Cavalos",
+  "🐐 Cabras",
+  "🎈 Aniversários",
+  "📍 Gondomar"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

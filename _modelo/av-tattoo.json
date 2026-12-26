@@ -1,0 +1,65 @@
+{
+ "tipo": "comercio",
+ "modelo": "obra",
+ "nome": "AV Tattoo Studio",
+ "marca": "AV Tattoo",
+ "local": "Feteiras · São Miguel",
+ "cor": "#1C1F22",
+ "acento": "#8E6B3E",
+ "kicker": "Tatuagem · Feteiras, São Miguel",
+ "titulo": "A vossa ideia, na pele.",
+ "sub": "Tatuagens de linha fina por André Viveiros, nas Feteiras, ilha de São Miguel.",
+ "k_serv": "Tatuagens",
+ "t_serv": "Conte-nos a ideia.",
+ "servicos": [
+  {
+   "nome": "Linha fina",
+   "desc": "Traço delicado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A vossa ideia",
+   "desc": "Com imagens de referência",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Vales de oferta",
+   "desc": "Para oferecer uma tatuagem",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Atendimento por marcação"
+ ],
+ "morada": "Feteiras, São Miguel, Açores",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🖋️ Linha fina",
+  "🎁 Vales de oferta",
+  "📍 São Miguel"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Tony Alter",
+   "foto": "https://commons.wikimedia.org/wiki/File:Matt_%2820363131853%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Matt Borowick",
+   "foto": "https://commons.wikimedia.org/wiki/File:Tattoo_needle.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Myotus",
+   "foto": "https://commons.wikimedia.org/wiki/File:19-Loading_rotary_tattoo_machine_needle_tip_with_ink.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Tony Alter, CC BY 2.0 · Wikimedia Commons"
+}

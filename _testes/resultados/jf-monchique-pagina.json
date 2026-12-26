@@ -1,0 +1,43 @@
+{
+ "site": "https://jf-monchique.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jf-monchique.pt/",
+ "emails": [
+  "info@jf-monchique.pt",
+  "presidente@jf-monchique.pt"
+ ],
+ "telefones": [
+  "260907263",
+  "268716469",
+  "282 912 871"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/pages/Junta-de-Freguesia-de-Monchique/809721402442123"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2019,
+ "titulo": "Freguesia de Monchique",
+ "feito_com": "WordPress 5.0.22",
+ "imagens": [
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/da-picota.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/DSC033902.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/IMG_3041.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/HB_cartaz_20120719_021.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/IMGP13771.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/bee-in-p-b2.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/IMG_3201.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/02/IMGP1383-Cópia1-450x350.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/IMGP13781-450x350.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/IGREJA-450x350.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2015/03/2004_0412Image00401-450x350.jpg",
+  "https://jf-monchique.pt/wp-content/uploads/2026/12/JFM_noite-de-reis-2027_cartaz-A3-002-724x1024.jpg"
+ ],
+ "viewport_telemovel": true
+}

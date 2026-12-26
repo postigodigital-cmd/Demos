@@ -1,0 +1,31 @@
+{
+ "site": "https://www.maxxservice.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.maxxservice.pt/",
+ "emails": [
+  "maxx.servicesrm@gmail.com"
+ ],
+ "telefones": [
+  "+351937839419",
+  "937 839 419",
+  "937839419"
+ ],
+ "instagram": [
+  "https://www.instagram.com/maxx.servicerm/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351937839419"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Maxx Services",
+ "feito_com": null,
+ "imagens": [],
+ "viewport_telemovel": true
+}

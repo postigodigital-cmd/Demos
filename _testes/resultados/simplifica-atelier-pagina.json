@@ -1,0 +1,7 @@
+{
+ "site": "https://www.simplifica-atelier.com/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.simplifica-atelier.com/",
+ "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.simplifica-atelier.com'. (_ssl.c:1081)>"
+}

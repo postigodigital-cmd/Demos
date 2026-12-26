@@ -1,0 +1,62 @@
+{
+ "icos": [
+  "alerta",
+  "doc",
+  "doc",
+  "cal"
+ ],
+ "tipo": "instituicoes",
+ "modelo": "junta",
+ "nome": "Junta de Freguesia de Vinhais",
+ "marca": "Junta de Vinhais",
+ "local": "Trás-os-Montes",
+ "cor": "#2F4430",
+ "acento": "#9A5B2C",
+ "kicker": "Freguesia · Trás-os-Montes",
+ "titulo": "A Junta de Vinhais, à distância de um toque.",
+ "sub": "Atestados, atas, editais e ocorrências, no telemóvel.",
+ "k_serv": "Serviços",
+ "t_serv": "Tratar de assuntos à distância.",
+ "servicos": [
+  {
+   "nome": "Comunicar ocorrência",
+   "desc": "Com local e fotografia"
+  },
+  {
+   "nome": "Atestados",
+   "desc": "Pedido feito em casa"
+  },
+  {
+   "nome": "Atas e editais",
+   "desc": "Junta e Assembleia, por ano"
+  },
+  {
+   "nome": "Notícias e agenda",
+   "desc": "O que se passa na freguesia"
+  }
+ ],
+ "horario": [
+  "Telefone: 273 772 695"
+ ],
+ "morada": "Largo do Arrabalde, n.º 1 R/C, Vinhais",
+ "t_dest": "",
+ "cta1": "Comunicar ocorrência",
+ "destaques": [
+  "🗂️ Atas e editais",
+  "📝 Atestados",
+  "🏡 Onde dormir",
+  "📍 Vinhais"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vinhais_-_Portugal_%2826001745868%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.armceira.pt/",
+ "data": "2026-12-26T02:24:00.893Z",
+ "modo": "telemóvel",
+ "velocidade": 96,
+ "acessibilidade": 49,
+ "boas_praticas": 100,
+ "seo": 83,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "2.5 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

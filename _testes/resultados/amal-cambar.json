@@ -1,0 +1,16 @@
+{
+ "site": "https://www.amalcambar.pt/",
+ "data": "2026-12-26T02:38:57.947Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 87,
+ "boas_praticas": 100,
+ "seo": 75,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "5.8 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.033",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,21 @@
+{
+ "site": "https://www.partyzone.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.partyzone.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "",
+ "feito_com": "Hostinger Horizons",
+ "imagens": [],
+ "viewport_telemovel": true
+}

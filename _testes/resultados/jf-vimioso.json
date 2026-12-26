@@ -1,0 +1,16 @@
+{
+ "site": "https://freguesiadevimioso.pt/",
+ "data": "2026-12-26T02:21:36.152Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 87,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "7.7 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

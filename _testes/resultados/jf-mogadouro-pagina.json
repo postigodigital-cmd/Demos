@@ -1,0 +1,33 @@
+{
+ "site": "https://freguesiademogadouro.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://freguesiademogadouro.com/",
+ "emails": [
+  "freguesiademogadouro@gmail.com",
+  "geral@freguesiademogadouro.com"
+ ],
+ "telefones": [
+  "+351 279 342 804",
+  "254674625"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Freguesia de Mogadouro – União de Freguesias de Mogadouro",
+ "feito_com": null,
+ "imagens": [
+  "https://freguesiademogadouro.com/wp-content/uploads/2019/11/mogadouro-2_medium.webp",
+  "https://freguesiademogadouro.com/wp-content/uploads/2021/10/mogadouro-8-1024x577.webp",
+  "https://freguesiademogadouro.com/wp-content/uploads/2025/11/mogadouro-569449424-1024x612.webp",
+  "https://freguesiademogadouro.com/wp-content/uploads/2025/10/antonio-belmiro-fernandes-240x300.webp",
+  "https://freguesiademogadouro.com/wp-content/uploads/2025/11/junta-freg.webp"
+ ],
+ "viewport_telemovel": false
+}

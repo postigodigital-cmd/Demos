@@ -1,0 +1,27 @@
+{
+ "site": "https://templifisio.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://templifisio.pt/",
+ "emails": [],
+ "telefones": [
+  "249 323 077"
+ ],
+ "instagram": [
+  "https://www.instagram.com/templifisio/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Templifisio-Centro-de-Fisioterapia-450172012451989/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Templifisio - Centro de Fisioterapia",
+ "feito_com": null,
+ "imagens": [],
+ "viewport_telemovel": true
+}

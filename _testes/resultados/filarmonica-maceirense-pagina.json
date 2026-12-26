@@ -1,0 +1,28 @@
+{
+ "site": "https://sfmaceirense.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://sfmaceirense.pt/",
+ "emails": [
+  "sfmaceirense@gmail.com"
+ ],
+ "telefones": [
+  "+351919647110",
+  "+351967032093"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Sociedade Filarmónica Maceirense",
+ "feito_com": null,
+ "imagens": [
+  "https://sfmaceirense.pt/images/og-image.jpg"
+ ],
+ "viewport_telemovel": true
+}

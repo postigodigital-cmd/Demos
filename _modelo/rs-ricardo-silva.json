@@ -1,0 +1,61 @@
+{
+ "icos": [
+  "neve",
+  "gota",
+  "tomada",
+  "chave"
+ ],
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "RS Ricardo Silva Climatização & Obras",
+ "marca": "RS Ricardo Silva",
+ "local": "Benedita",
+ "cor": "#23303D",
+ "acento": "#B4552D",
+ "kicker": "Climatização e canalização · Benedita",
+ "titulo": "Um só contacto para a casa toda.",
+ "sub": "Ar condicionado, canalização e equipamento doméstico, na Benedita e arredores.",
+ "k_serv": "Serviços",
+ "t_serv": "O que tratamos.",
+ "servicos": [
+  {
+   "nome": "Ar condicionado",
+   "desc": "Climatização da casa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Canalização",
+   "desc": "Instalação e reparação",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Eletrodomésticos",
+   "desc": "Instalação de equipamento"
+  },
+  {
+   "nome": "Obras",
+   "desc": "Pequenos trabalhos"
+  }
+ ],
+ "horario": [],
+ "morada": "Benedita e arredores, Alcobaça",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "❄️ Climatização",
+  "🚰 Canalização",
+  "🔧 Equipamento doméstico",
+  "📍 Benedita"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_AIR_CONDITIONER_OUTDOOR_UNIT_%28388%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons"
+}

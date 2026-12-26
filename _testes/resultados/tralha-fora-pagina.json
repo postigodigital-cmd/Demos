@@ -1,0 +1,37 @@
+{
+ "site": "https://tralhafora.netlify.app/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://tralhafora.pt/",
+ "emails": [
+  "wght@62..125"
+ ],
+ "telefones": [
+  "+351912179996",
+  "912 179 996"
+ ],
+ "instagram": [
+  "https://www.instagram.com/tralha.fora/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351912179996"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Tralha Fora — Recolha de monos e mudanças no Alentejo",
+ "feito_com": null,
+ "imagens": [
+  "https://tralhafora.pt/assets/trabalhos/patio-antes.jpg",
+  "https://tralhafora.pt/assets/trabalhos/patio-depois.jpg",
+  "https://tralhafora.pt/assets/trabalhos/espaco-cheio.jpg",
+  "https://tralhafora.pt/assets/trabalhos/a-desmontar.jpg",
+  "https://tralhafora.pt/assets/trabalhos/moveis-na-carrinha.jpg",
+  "https://tralhafora.pt/assets/trabalhos/armazem-vazio.jpg"
+ ],
+ "viewport_telemovel": true
+}

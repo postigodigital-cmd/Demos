@@ -1,0 +1,36 @@
+{
+ "site": "https://freguesiadevimioso.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://freguesiadevimioso.pt/",
+ "emails": [
+  "freguesiadevimioso@gmail.com"
+ ],
+ "telefones": [
+  "+351 273 511 910",
+  "202003281",
+  "202105311",
+  "273 511 910",
+  "273511910",
+  "925 338 493"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/JuntadeFreguesiadeVimioso/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Home - Freguesia de Vimioso",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://freguesiadevimioso.pt/wp-content/uploads/2026/01/Tonecas-150x150.png",
+  "https://freguesiadevimioso.pt/wp-content/uploads/2025/09/20210531140128.png",
+  "https://freguesiadevimioso.pt/wp-content/plugins/revslider/public/assets/assets/dummy.png"
+ ],
+ "viewport_telemovel": true
+}

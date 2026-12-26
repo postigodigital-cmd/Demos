@@ -1,0 +1,57 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "luminosa",
+ "nome": "Refúgio da Passarela",
+ "marca": "Refúgio da Passarela",
+ "local": "Passarela · Gouveia",
+ "cor": "#2C4A52",
+ "acento": "#B2603A",
+ "kicker": "Casa de férias · Passarela, Gouveia",
+ "titulo": "Todos juntos, na serra.",
+ "sub": "Casa para até 8 pessoas na aldeia da Passarela. Os animais também são bem-vindos.",
+ "k_unid": "A casa",
+ "t_unid": "Espaço para todos.",
+ "unidades": [
+  {
+   "nome": "Até 8 pessoas",
+   "desc": "Famílias e grupos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pet friendly",
+   "desc": "O cão também vem",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Aldeia da Passarela",
+   "desc": "Concelho de Gouveia",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Passarela, Gouveia",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "👨‍👩‍👧‍👦 Até 8 pessoas",
+  "🐾 Pet friendly",
+  "⛰️ Gouveia",
+  "💬 Reserva direta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Joaquim Alves Gaspar",
+   "foto": "https://commons.wikimedia.org/wiki/File:SerraEstrela-MAR2007-2.JPG",
+   "licenca": "CC BY-SA 2.5",
+   "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Gouveia_-_Portugal_%2853108607630%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Joaquim Alves Gaspar, CC BY-SA 2.5 · Wikimedia Commons"
+}

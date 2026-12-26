@@ -1,0 +1,16 @@
+{
+ "site": "https://freguesiademogadouro.com/",
+ "data": "2026-12-26T02:21:54.091Z",
+ "modo": "telemóvel",
+ "velocidade": 96,
+ "acessibilidade": 77,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "2.4 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0.073",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://4platanos.pt/",
+ "data": "2026-12-26T02:43:34.898Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 81,
+ "boas_praticas": 79,
+ "seo": 83,
+ "primeiro_conteudo": "4.4 s",
+ "maior_conteudo": "8.4 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

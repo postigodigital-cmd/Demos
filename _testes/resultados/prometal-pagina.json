@@ -1,0 +1,43 @@
+{
+ "site": "https://www.prometal.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.prometal.pt/",
+ "emails": [
+  "prometalbrg@hotmail.com"
+ ],
+ "telefones": [
+  "210812154",
+  "220142687",
+  "224827163",
+  "228545695",
+  "243667655",
+  "244804786"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Prometal | Estruturas Metálicas - Bragança - Vila Real",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+0-216w.png",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/577-640w.jpg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/578-640w.jpg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/579-640w.jpg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+2-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+3-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+4-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+5-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+6-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+7-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+8-391w.jpeg",
+  "https://le-de.cdn-website.com/b5f7253101704deda0b13f6eef7264f7/dms3rep/multi/opt/asset+9-391w.jpeg"
+ ],
+ "viewport_telemovel": true
+}

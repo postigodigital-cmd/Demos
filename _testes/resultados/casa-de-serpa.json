@@ -1,0 +1,16 @@
+{
+ "site": "https://casadeserpa.com/pt/",
+ "data": "2026-12-26T02:23:41.632Z",
+ "modo": "telemóvel",
+ "velocidade": 83,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "3.7 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.001",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

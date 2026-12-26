@@ -1,0 +1,16 @@
+{
+ "site": "https://filarchas.pt/",
+ "data": "2026-12-26T02:41:55.488Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 85,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "6.3 s",
+ "maior_conteudo": "29.6 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

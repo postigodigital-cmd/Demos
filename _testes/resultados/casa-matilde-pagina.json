@@ -1,0 +1,41 @@
+{
+ "site": "https://alombadafamilylodg.wixsite.com/casamatilde",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://alombadafamilylodg.wixsite.com/casamatilde",
+ "emails": [
+  "alombadafamilylodge@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "200000000",
+  "214748364",
+  "235202010",
+  "247605124",
+  "251260.560",
+  "251261598"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Home | Urban Nomad Adventures",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/4ebb19_ff5e5469d6ae46d1adccd75fb2b11530~mv2.png/v1/fill/w_100,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Log%C3%B3tipo%20Verde%20Escuro%20%C3%8Dcone%20%C3%81rvore%20Agric.png",
+  "https://static.wixstatic.com/media/4ebb19_cecc11e63d354aaa9c14330a0dfa0f9f~mv2.jpeg/v1/fill/w_65,h_44,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/4ebb19_cecc11e63d354aaa9c14330a0dfa0f9f~mv2.jpeg",
+  "https://static.wixstatic.com/media/4ebb19_d668b5c0a1dd4988896453c0883ec40f~mv2.jpg/v1/fit/w_171,h_114,q_90,enc_avif,quality_auto/4ebb19_d668b5c0a1dd4988896453c0883ec40f~mv2.jpg",
+  "https://static.wixstatic.com/media/4ebb19_d545a98cb5554d6ea9537f6587593683~mv2.jpg/v1/fit/w_203,h_114,q_90,enc_avif,quality_auto/4ebb19_d545a98cb5554d6ea9537f6587593683~mv2.jpg",
+  "https://static.wixstatic.com/media/4ebb19_a033b150f7414758937f6543272fe3f8~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/4ebb19_a033b150f7414758937f6543272fe3f8~mv2.jpg"
+ ],
+ "viewport_telemovel": true
+}

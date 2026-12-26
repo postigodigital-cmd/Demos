@@ -1,0 +1,49 @@
+{
+ "site": "https://www.querpintarasuacasa.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://querpintarasuacasa.pt/",
+ "emails": [
+  "queropintarasuacasa24h@gmail.com"
+ ],
+ "telefones": [
+  "+351 917 347 394",
+  "+351 939 531 366",
+  "282813293",
+  "285714286",
+  "939531366"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quer.pintar.a.sua.casa/"
+ ],
+ "facebook": [
+  "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.google.com%2Fmaps%2Fdir%2F%3Fapi%3D1%26destination%3D37.12689%252C-8.24264%26fbclid%3DIwAR1vnb2J-hM_i7eTlDExaixOA1l2EIhGpIgGqr6mIZ0mUfh8xOHrxTn8au0&",
+  "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.google.com%2Fmaps%2Fdir%2F%3Fapi%3D1%26destination%3D37.12689%252C-8.24264%26fbclid%3DIwAR1vnb2J-hM_i7eTlDExaixOA1l2EIhGpIgGqr6mIZ0mUfh8xOHrxTn8au0&amp;h=AT0JLSIoEguD5nmoSqgkWRA1RZfet30nOMw_hL36yl0dQESCGw51QoXs6pNMgZ3nthKc7tW1r4-hJT5rz2wx03s4GC2aSZz47YQO8uzP456o-tY0yqhnDHnr54Nf2dH4-wk",
+  "https://www.facebook.com/quer.pintar.a.sua.casa/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://querpintarasuacasa.pt/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css?ver=4.44"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Quer Pintar a Sua Casa? | Pintura de Interiores e Exteriores | Algarve |",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://querpintarasuacasa.pt/wp-content/uploads/2021/08/boneco-quer-pintar-02.png",
+  "https://querpintarasuacasa.pt/wp-content/uploads/2021/08/boneco-quer-pintar-02-532x1024.png",
+  "https://querpintarasuacasa.pt/wp-content/uploads/2023/07/20220323_091201-768x1024.jpg",
+  "https://querpintarasuacasa.pt/wp-content/uploads/2023/07/20220719_165040-768x1024.jpg",
+  "https://querpintarasuacasa.pt/wp-content/uploads/2023/07/20211015_114124-768x1024.jpg",
+  "https://querpintarasuacasa.pt/wp-content/uploads/2021/07/140548736_1742192979276821_25041516514989491_n.jpg"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,38 @@
+{
+ "site": "https://www.thetop.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://thetop.pt/",
+ "emails": [
+  "thetopmadeira@gmail.com"
+ ],
+ "telefones": [
+  "+351 963 248 321",
+  "241728806",
+  "963 248 321"
+ ],
+ "instagram": [
+  "https://www.instagram.com/thetopmadeira/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/thetopmadeira"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351963248321"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "The TOP Restaurant",
+ "feito_com": null,
+ "imagens": [
+  "https://thb.tildacdn.net/tild3964-3932-4862-a138-626466393237/-/resize/504x/The_Top_.png",
+  "https://static.tildacdn.net/tild3964-3932-4862-a138-626466393237/The_Top_.png",
+  "https://thb.tildacdn.net/tild3566-3431-4363-a535-663333653235/-/empty/Chief1.png",
+  "https://static.tildacdn.net/img/tildacopy.png"
+ ],
+ "viewport_telemovel": true
+}

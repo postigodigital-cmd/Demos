@@ -1,0 +1,54 @@
+{
+ "site": "https://casamiralago.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casamiralago.pt/",
+ "emails": [
+  "geral@casamiralago.pt"
+ ],
+ "telefones": [
+  "+351964667582",
+  "964 667 582",
+  "965 616 661"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casamiralago_geres/"
+ ],
+ "facebook": [],
+ "booking": [
+  "https://www.booking.com/hotel/pt/casa-miralago-geres.html"
+ ],
+ "airbnb": [
+  "https://www.airbnb.pt/h/casamiralago"
+ ],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351964667582?text=Ol%C3%A1!%20Gostaria%20de%20saber%20a%20disponibilidade%20e%20reservar%20a%20Casa%20Miralago."
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Casa Miralago | Casa com vista para a Caniçada, Gerês",
+ "feito_com": null,
+ "imagens": [
+  "https://casamiralago.pt/og/casa-miralago.jpg",
+  "https://casamiralago.pt/_astro/sala-terraco-continuo-16x9.Klr90BLM_2k3sLy.jpg",
+  "https://casamiralago.pt/_astro/jardim-vista-lago.DnvgLdFv_Z1cXYDI.jpg",
+  "https://casamiralago.pt/_astro/fachada-jardim.9NOFvlEz_ZKvcbm.jpg",
+  "https://casamiralago.pt/_astro/sala-jantar-vista-lago.DPaLNIot_1dDn86.jpg",
+  "https://casamiralago.pt/_astro/cozinha-equipada.BWs9c0iz_4B9z2.jpg",
+  "https://casamiralago.pt/_astro/quarto-1-vista-lago.CaaZZJ40_1CNFzQ.jpg",
+  "https://casamiralago.pt/_astro/patio-churrasqueira-pet-friendly.BmAUZSIW_1a3Uxx.jpg",
+  "https://casamiralago.pt/_astro/rio-caldo-vista-aerea.Cxg8Y6GV_Z1pR7tH.jpg",
+  "https://casamiralago.pt/_astro/albufeira-canicada-vista-aerea.DFm3UzwS_Z25UAJv.jpg",
+  "https://casamiralago.pt/_astro/ponte-rio-caldo-albufeira-canicada.CKUBMPie_B91uq.jpg",
+  "https://casamiralago.pt/_astro/casa-miralago-vista-aerea.wA79hvHI_1ghcIg.jpg"
+ ],
+ "viewport_telemovel": true
+}

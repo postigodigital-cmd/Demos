@@ -1,0 +1,35 @@
+{
+ "site": "https://filarmonicamr.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://filarmonicamr.pt/",
+ "emails": [
+  "bandanossamredondo@gmail.com",
+  "bootstrap-icons@1.10.0",
+  "bootstrap@5.3.0"
+ ],
+ "telefones": [
+  "+351244685759",
+  "244 685 759"
+ ],
+ "instagram": [
+  "https://www.instagram.com/filarmonicamr/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/bandamonteredondo"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Filarmónica - Página Inicial",
+ "feito_com": null,
+ "imagens": [
+  "https://filarmonicamr.pt/assets/images/home.jpeg",
+  "https://filarmonicamr.pt/assets/images/historia.jpeg"
+ ],
+ "viewport_telemovel": true
+}
