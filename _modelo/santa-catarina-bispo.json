@@ -1,0 +1,80 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia de Santa Catarina da Fonte do Bispo",
+ "marca": "Freguesia de Santa Catarina da Fonte do Bispo",
+ "placa": "Santa Catarina da Fonte do Bispo",
+ "local": "Tavira · Algarve",
+ "cor": "#6B2F1C",
+ "acento": "#A3482B",
+ "abre": "documento",
+ "titulo": "Entre a serra e o barrocal, a junta à mão.",
+ "sub": "Requerimentos, editais e as datas das feiras e festas, sem procurar em documentos.",
+ "morada": "Rua Gago Coutinho 16, 8800-166 Santa Catarina da Fonte do Bispo",
+ "horario": [
+  "Dias úteis, 8h30–16h00"
+ ],
+ "horas": [
+  [
+   "1-5",
+   "08:30",
+   "16:00"
+  ]
+ ],
+ "telefone": "281 971 183",
+ "email": "geral@jf-santacatarinafbispo.pt",
+ "servicos": [
+  {
+   "nome": "Preencher um requerimento",
+   "desc": "Sem imprimir nem digitalizar",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Feiras e festas",
+   "desc": "O calendário do ano",
+   "ico": "cal",
+   "para": "freguesia"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Avisos e editais",
+   "desc": "Organizados por tipo",
+   "ico": "msg"
+  }
+ ],
+ "lugares": {
+  "titulo": "Feiras, festas e tradições",
+  "texto": "As datas do ano numa só página, fácil de partilhar.",
+  "menu": "Feiras e festas",
+  "itens": [
+   {
+    "nome": "Mercado mensal",
+    "desc": "No quarto domingo de cada mês."
+   },
+   {
+    "nome": "Feira anual",
+    "desc": "A 25 de agosto."
+   },
+   {
+    "nome": "Festa da Padroeira",
+    "desc": "A 25 de novembro."
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Kolforn",
+   "foto": "https://commons.wikimedia.org/wiki/File:2018-02-20_Almond_blossom%2C_Vale_da_Azinheira%2C_Albufeira_%282%29.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

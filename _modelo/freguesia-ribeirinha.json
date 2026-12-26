@@ -1,0 +1,63 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia de Ribeirinha",
+ "marca": "Freguesia de Ribeirinha",
+ "placa": "Ribeirinha",
+ "local": "Horta · Ilha do Faial · Açores",
+ "cor": "#1D4E46",
+ "acento": "#A04A22",
+ "titulo": "Ribeirinha e Espalhafatos, a mesma junta.",
+ "sub": "Editais, documentos e pedidos num só sítio, para quem vive cá e para quem está longe.",
+ "morada": "Rua da Igreja, Edifício Polivalente, 9900 Horta",
+ "telefone": "292 949 285",
+ "servicos": [
+  {
+   "nome": "Editais e avisos",
+   "desc": "Os mais recentes primeiro",
+   "ico": "msg"
+  },
+  {
+   "nome": "Pedir um documento",
+   "desc": "Também para quem vive fora",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Marcar atendimento",
+   "desc": "Escolher o dia e a hora",
+   "ico": "cal",
+   "pedido": "atendimento"
+  }
+ ],
+ "lugares": {
+  "titulo": "Duas povoações, uma freguesia",
+  "menu": "A freguesia",
+  "itens": [
+   {
+    "nome": "Ribeirinha e Espalhafatos",
+    "desc": "Uma página para cada povoação, com fotografias e contactos úteis."
+   },
+   {
+    "nome": "A ribeira que deu o nome",
+    "desc": "As nascentes, onde a população ia buscar água e lavar a roupa."
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Farol_da_Ribeirinha%2C_destru%C3%ADdo_pelo_terramoto_de_1998%2C_vistas%2C_Ribeirinha%2C_concelho_da_Horta%2C_ilha_do_Faial%2C_A%C3%A7ores%2C_Portugal.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Farol_da_Ribeirinha%2C_destru%C3%ADdo_pelo_terramoto_de_1998%2C_vistas%2C_Ribeirinha%2C_concelho_da_Horta%2C_ilha_do_Faial%2C_A%C3%A7ores%2C_Portugal.JPG"
+  }
+ ]
+}

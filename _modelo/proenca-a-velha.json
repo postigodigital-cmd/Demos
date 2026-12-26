@@ -1,0 +1,108 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia de Proença-a-Velha",
+ "marca": "Freguesia de Proença-a-Velha",
+ "placa": "Proença-a-Velha",
+ "local": "Idanha-a-Nova · Beira Baixa",
+ "cor": "#5A2E2A",
+ "acento": "#8A5A14",
+ "abre": "documento",
+ "titulo": "Da secretaria ao adufe, a aldeia num só sítio.",
+ "sub": "Os requerimentos preenchem-se no telemóvel e as tradições ganham a sua página.",
+ "morada": "Rua da Estrada 3, 6060-069 Proença-a-Velha",
+ "horario": [
+  "Atendimento: dias úteis, 10h00–11h00 e 18h00–19h00",
+  "Gabinete de apoio: dias úteis, 9h00–12h00",
+  "Posto de Turismo: terça a domingo, 9h30–13h00 e 14h00–17h30"
+ ],
+ "horas": [
+  [
+   "1-5",
+   "10:00",
+   "11:00"
+  ],
+  [
+   "1-5",
+   "18:00",
+   "19:00"
+  ]
+ ],
+ "telefone": "277 312 385",
+ "email": "geral@jf-proencavelha.pt",
+ "servicos": [
+  {
+   "nome": "Preencher um requerimento",
+   "desc": "Sem imprimir nem digitalizar",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Marcar atendimento",
+   "desc": "Escolher o dia e a hora",
+   "ico": "cal",
+   "pedido": "atendimento"
+  },
+  {
+   "nome": "Modas e Adufes",
+   "desc": "Tradições da aldeia",
+   "ico": "pessoas",
+   "para": "freguesia"
+  }
+ ],
+ "documentos": [
+  "Atestado de residência",
+  "Atestado de vida",
+  "Agregado familiar",
+  "União de facto"
+ ],
+ "vagas": [
+  "10h00",
+  "10h30",
+  "18h30"
+ ],
+ "lugares": {
+  "titulo": "A aldeia e as suas tradições",
+  "menu": "A aldeia",
+  "itens": [
+   {
+    "nome": "Igreja Matriz",
+    "desc": "Dedicada a Nossa Senhora da Silva.",
+    "img": "img/u1.jpg"
+   },
+   {
+    "nome": "Modas e Adufes",
+    "desc": "O grupo que recolhe e divulga os usos e costumes da terra.",
+    "img": "img/u2.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Duca696",
+   "foto": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Proen%C3%A7a-a-Velha_%282%29.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Alvesgaspar",
+   "foto": "https://commons.wikimedia.org/wiki/File:Proen%C3%A7a-a-Velha_April_2015-4.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Gartxoak",
+   "foto": "https://commons.wikimedia.org/wiki/File:Adufe_%22collage%22_ZumaiaBHI.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

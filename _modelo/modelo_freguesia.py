@@ -1,0 +1,182 @@
+# Modelo "freguesia": segundo modelo para juntas de freguesia (26/12), ao lado do modelo "junta".
+# Diferenças: o balcão online experimenta-se de verdade (nada é enviado), a secretaria mostra se está aberta,
+# os avisos filtram-se por tipo e a página ocupa a largura toda no computador.
+# É usado por gerar_auto.py com "modelo": "freguesia" no JSON.
+#
+# Campos próprios no JSON (além de nome, marca, local, cor, acento, hero, titulo, sub, morada, horario, creditos):
+#   "placa":     nome curto na placa do topo (se faltar: marca sem "Freguesia de"/"Junta de")
+#   "horas":     [[dias, "09:00", "12:30"], ...]  dias = "1-5" ou "3" (1 = segunda). Só com horário verificado.
+#   "servicos":  [{nome, desc, ico, pedido}]  pedido = ocorrencia | documento | atendimento (abre logo esse formulário); para = secção de destino (se faltar: avisos)
+#   "documentos", "ocorrencias": listas de opções do formulário
+#   "atende":    com quem se marca atendimento; "abre": formulário que aparece primeiro
+#   "avisos":    [{tipo: aviso|edital|agenda, titulo, desc}]  (se faltar: exemplos, sempre marcados como exemplos)
+#   "lugares":   {"titulo", "texto", "itens": [{nome, desc, img?}]}  só com factos verificados
+import html, json
+import gerar_modelos as G
+e = html.escape
+
+CSS = """
+:root{color-scheme:only light}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:76px}html.maior{font-size:118.75%}
+body{font:1rem/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#fff;color:#20252B;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.salta{position:absolute;left:-999px;top:0;background:#fff;padding:12px;z-index:50}.salta:focus{left:8px}
+.aviso{background:#E9B25A;color:#1E3227;font-size:.75rem;line-height:1.4;text-align:center;padding:7px 12px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #DDE1E4}
+header .w{display:flex;align-items:center;gap:10px;min-height:64px}
+.marca{flex:1;min-width:0;font-weight:700;font-size:1.0625rem;color:var(--h);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:8px;border:2px solid transparent;font-weight:600;text-decoration:none;cursor:pointer;text-align:center}
+.p{background:var(--a);color:#fff}.o{border-color:var(--h);color:var(--h);background:#fff}
+header .btn{min-height:44px;padding:8px 14px;font-size:.9375rem;white-space:nowrap}
+.mn{flex:none;width:44px;height:44px;border:1px solid #C9CFD3;border-radius:8px;background:#fff;cursor:pointer;display:grid;place-items:center}
+.mn svg{width:22px;height:22px;stroke:var(--h);stroke-width:2;fill:none;stroke-linecap:round}
+.menu{display:none;border-top:1px solid #DDE1E4}.menu.on{display:block}.menu a{display:block;padding:14px 0;font-weight:500;text-decoration:none;border-bottom:1px solid #ECEEF0}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:var(--h);line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(1.875rem,1.4rem + 2vw,2.75rem)}h2{font-size:clamp(1.625rem,1.3rem + 1.3vw,2.125rem);margin-bottom:10px}
+section{padding:52px 0}.lead{color:#525B63;max-width:58ch}
+.hero{position:relative;padding:0}
+.hero .fo{height:270px;background:#C9CFD3 center/cover}
+.placa{position:relative;width:max-content;max-width:100%;margin-top:-58px;background:#fff;border:3px solid var(--h);outline:1px solid var(--h);outline-offset:-9px;border-radius:4px;padding:20px 28px 22px;text-align:center;color:var(--h);box-shadow:0 6px 18px rgba(20,30,40,.16)}
+.placa small{display:block;font-size:.8125rem;margin-bottom:2px}.placa b{display:block;font:400 clamp(1.625rem,1.3rem + 1.6vw,2.375rem)/1.1 Georgia,serif}
+.hero .tx{padding:24px 0 8px}.hero .tx p{color:#525B63;font-size:1.0625rem;margin-top:10px;max-width:46ch}
+.est{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.9375rem}.est i{flex:none;width:11px;height:11px;border-radius:50%;margin-top:6px;background:#8A929A}.est.ab i{background:#2B7D46}
+.serv{list-style:none;border-top:1px solid #DDE1E4;margin-top:22px}
+.serv a{display:grid;grid-template-columns:26px 1fr 16px;gap:14px;align-items:center;min-height:64px;padding:11px 0;border-bottom:1px solid #DDE1E4;text-decoration:none}
+.serv b{display:block;color:var(--h)}.serv span span{color:#525B63;font-size:.9375rem}
+.ico{flex:none;width:24px;height:24px;stroke:var(--a);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.seta{width:16px;height:16px;stroke:var(--h);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#balcao{background:var(--c)}
+.duas{display:grid;gap:22px;margin-top:22px}
+form,.recibo{background:#fff;border:1px solid #D3D9DD;border-radius:12px;padding:20px}
+form{display:grid;gap:18px}fieldset{border:0;min-width:0}legend,.lb{display:block;font-weight:600;font-size:.9375rem;margin-bottom:8px}
+.abas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--h);border-radius:8px;overflow:hidden}
+.abas label{position:relative;display:grid;place-items:center;min-height:48px;padding:6px 2px;font-weight:600;font-size:clamp(.75rem,.45rem + 1.7vw,.9375rem);color:var(--h);cursor:pointer;text-align:center}.abas label+label{border-left:1px solid var(--h)}
+.abas input,.ops input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.abas label:has(:checked){background:var(--h);color:#fff}
+.ops{display:flex;flex-wrap:wrap;gap:8px}.ops label{position:relative;display:flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #AEB6BC;border-radius:8px;font-size:.9375rem;cursor:pointer}
+.ops label:has(:checked){border-color:var(--h);box-shadow:inset 0 0 0 1px var(--h);background:var(--c);font-weight:600}
+.abas label:has(:focus-visible),.ops label:has(:focus-visible){outline:3px solid var(--a);outline-offset:2px}
+.cp{width:100%;min-height:48px;padding:11px 13px;border:1px solid #7C868E;border-radius:8px;background:#fff}.cp::placeholder{color:#626B73}
+form .btn{width:100%}.nota{font-size:.8125rem;color:#525B63}[hidden]{display:none!important}
+.recibo{align-self:start;border-top:5px solid var(--h)}.recibo h3{font-size:1rem;color:var(--h);margin-bottom:12px}
+.recibo dl{display:grid;gap:9px}.recibo dl div{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:.9375rem}.recibo dt{color:#525B63}.recibo dd{font-weight:600;overflow-wrap:anywhere}
+.fases{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 12px;font-size:.8125rem;color:#525B63}.fases li{border-top:4px solid #CBD2D6;padding-top:7px}.fases li.on{border-color:#2B7D46;color:#20252B;font-weight:600}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}.filt button{min-height:44px;padding:8px 16px;border:1px solid #AEB6BC;border-radius:8px;background:#fff;cursor:pointer}.filt button[aria-pressed=true]{background:var(--h);border-color:var(--h);color:#fff}
+.av{list-style:none}.av li{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid #DDE1E4}.av em{font-style:normal;font-size:.875rem;color:var(--a);font-weight:600;padding-top:1px}.av b{display:block}.av span{color:#525B63;font-size:.9375rem}
+.lug{display:grid;gap:20px;margin-top:22px}.lug .fo{aspect-ratio:3/2;border-radius:8px;background:#C9CFD3 center/cover;margin-bottom:10px}.lug b{display:block;color:var(--h);font-size:1.0625rem}.lug span{color:#525B63}
+#acesso{background:var(--h);color:#fff;padding:38px 0}#acesso h2{color:#fff}#acesso p{max-width:58ch}#acesso .btn{margin-top:16px;background:#fff;color:var(--h)}
+.info{display:grid;gap:12px;margin-top:14px}.info div{display:flex;gap:12px;align-items:flex-start}
+footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E4;padding:10px 20px 16px;display:grid;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.barra.on{transform:none;visibility:visible}
+@media(max-width:619px){.marca span{display:none}}@media(max-width:379px){header .btn{padding:8px 10px}}
+@media(min-width:620px){.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:340px}}
+@media(min-width:960px){body{padding-bottom:0}.barra{display:none}section{padding:76px 0}
+.hero .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 64px}.hero .fo{height:400px}.hero .serv{margin-top:26px}
+.duas{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}form{padding:28px}.lug.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+"""
+
+SETA = '<svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2l6 6-6 6"/></svg>'
+SERV = [{"nome": "Comunicar uma ocorrência", "desc": "Com o local e uma fotografia", "ico": "alerta", "pedido": "ocorrencia"},
+        {"nome": "Pedir um documento", "desc": "Atestados e declarações", "ico": "doc", "pedido": "documento"},
+        {"nome": "Marcar atendimento", "desc": "Escolher o dia e a hora", "ico": "cal", "pedido": "atendimento"},
+        {"nome": "Avisos e editais", "desc": "Organizados por tipo", "ico": "msg"}]
+AVISOS = [{"tipo": "aviso", "titulo": "Corte de água para reparação", "desc": "Terça-feira, das 9h00 às 13h00"},
+          {"tipo": "edital", "titulo": "Reunião da Assembleia de Freguesia", "desc": "Edital e ordem de trabalhos"},
+          {"tipo": "agenda", "titulo": "Caminhada da primavera", "desc": "Domingo, com inscrição online"},
+          {"tipo": "aviso", "titulo": "Limpeza de terrenos", "desc": "Prazos e regras deste ano"}]
+NOMES = {"aviso": "Aviso", "edital": "Edital", "agenda": "Agenda"}
+
+JS = r"""(function(){var d=document,q=function(s){return d.querySelector(s)},qa=function(s){return [].slice.call(d.querySelectorAll(s))};
+var mn=q('.mn'),me=q('.menu');function fecha(){me.classList.remove('on');mn.setAttribute('aria-expanded','false')}
+mn.onclick=function(){mn.setAttribute('aria-expanded',String(me.classList.toggle('on')))};me.onclick=function(x){if(x.target.closest('a'))fecha()};
+d.addEventListener('keydown',function(x){if(x.key==='Escape'&&me.classList.contains('on')){fecha();mn.focus()}});
+var f=q('#pedido'),T={ocorrencia:'Ocorrência',documento:'Documento',atendimento:'Atendimento'};
+function v(n){var x=f.querySelector('[name='+n+']:checked');return x?x.value:''}
+function pinta(){var t=v('tipo');qa('[data-de]').forEach(function(x){x.hidden=x.dataset.de.split(' ').indexOf(t)<0});
+q('#r-pedido').textContent=T[t];q('#r-assunto').textContent=t==='ocorrencia'?v('oc'):t==='documento'?v('dc'):v('dia')+', '+v('hora');
+q('#r-extra-t').textContent=t==='ocorrencia'?'Local':t==='documento'?'Entrega':'Com';
+q('#r-extra').textContent=t==='ocorrencia'?(f.local.value||'Rua da Escola'):t==='documento'?v('en'):v('com');
+q('#r-nome').textContent=f.nome.value||'Maria Santos'}
+function limpa(){q('#feito').hidden=true;q('#feito').textContent='';q('#fases').hidden=true}
+f.addEventListener('input',function(){limpa();pinta()});
+f.addEventListener('submit',function(x){x.preventDefault();pinta();q('#fases').hidden=false;var o=q('#feito');o.hidden=false;
+o.textContent='É assim que a pessoa vê a confirmação: “Pedido n.º 127 recebido. Avisamos quando houver novidades.” Neste esboço, nada foi enviado.'});
+d.addEventListener('click',function(x){var a=x.target.closest('[data-abre]');if(!a)return;f.querySelector('[name=tipo][value='+a.dataset.abre+']').checked=true;limpa();pinta()});pinta();
+qa('.filt button').forEach(function(b){b.onclick=function(){qa('.filt button').forEach(function(y){y.setAttribute('aria-pressed',String(y===b))});
+qa('.av li').forEach(function(l){l.hidden=b.value!=='todos'&&l.dataset.t!==b.value})}});
+q('#letra').onclick=function(){var m=d.documentElement.classList.toggle('maior');this.setAttribute('aria-pressed',String(m));this.textContent=m?'Voltar à letra normal':'Aumentar a letra'};
+var H=HORAS,es=q('.est');if(H.length&&es){try{var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date(Date.now()+DESVIO*36e5)).forEach(function(z){p[z.type]=z.value});
+var w=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday)+1,h=p.hour+':'+p.minute,ab=H.filter(function(z){var g=z[0].split('-');return w>=+g[0]&&w<=+(g[1]||g[0])&&h>=z[1]&&h<z[2]})[0];
+es.classList.toggle('ab',!!ab);es.querySelector('b').textContent=ab?'Pelo horário, a secretaria está aberta até às '+ab[2].replace(/^0/,'').replace(':','h')+'.':'Fora do horário da secretaria.';
+es.querySelector('span span').textContent=ab?'':' Os pedidos online ficam registados.'}catch(z){}}
+var br=q('.barra');if('IntersectionObserver' in window)new IntersectionObserver(function(x){br.classList.toggle('on',!x[0].isIntersecting)}).observe(q('.hero'))})()"""
+
+def radios(nome, ops, on=0):
+    return '<div class="ops">' + "".join(f'<label><input type="radio" name="{nome}" value="{e(o)}"{" checked" if k == on else ""}>{e(o)}</label>' for k, o in enumerate(ops)) + "</div>"
+
+def pagina(d, slug, A):
+    """A = módulo gerar_auto (contraste, contagem, botão "Gostou do esboço?", próximos dias úteis)."""
+    cor, ac = A.contraste(d.get("cor", "#1F3F5B"), 7), A.contraste(d.get("acento", "#A3482B"), 5)
+    r, g, b = (int(cor[i:i + 2], 16) for i in (1, 3, 5)); claro = "#%02X%02X%02X" % tuple(int(x + (255 - x) * .93) for x in (r, g, b))
+    marca = d.get("marca") or d["nome"]; placa = d.get("placa") or marca.split(" de ", 1)[-1]
+    foto = lambda u: f"background-image:url({u})"
+    serv = "".join(f'<li><a href="#{"balcao" if s.get("pedido") else s.get("para", "avisos")}"' + (f' data-abre="{s["pedido"]}"' if s.get("pedido") else "") +
+                   f'>{G.ico(s.get("ico", "doc"))}<span><b>{e(s["nome"])}</b><span>{e(s["desc"])}</span></span>{SETA}</a></li>' for s in d.get("servicos") or SERV)
+    dias = [x for x in A.proximos_dias(7) if x.weekday() < 5][:4]
+    dn = [f'{["segunda", "terça", "quarta", "quinta", "sexta"][x.weekday()]}, {x.day}' for x in dias]
+    avs = d.get("avisos") or AVISOS
+    av = "".join(f'<li data-t="{a["tipo"]}"><em>{NOMES[a["tipo"]]}</em><div><b>{e(a["titulo"])}</b><span>{e(a["desc"])}</span></div></li>' for a in avs)
+    filt = '<button type="button" value="todos" aria-pressed="true">Todos</button>' + "".join(f'<button type="button" value="{k}" aria-pressed="false">{n}</button>' for k, n in (("aviso", "Avisos"), ("edital", "Editais"), ("agenda", "Agenda")) if any(a["tipo"] == k for a in avs))
+    lug = ""
+    if d.get("lugares"):
+        L = d["lugares"]
+        its = "".join("<div>" + (f'<div class="fo" style="{foto(i["img"])}"></div>' if i.get("img") else "") + f'<b>{e(i["nome"])}</b><span>{e(i["desc"])}</span></div>' for i in L["itens"])
+        lug = f'<section id="freguesia"><div class="w"><h2>{e(L["titulo"])}</h2>' + (f'<p class="lead">{e(L["texto"])}</p>' if L.get("texto") else "") + f'<div class="lug{" t3" if len(L["itens"]) == 3 else ""}">{its}</div></div></section>'
+    abre = d.get("abre", "ocorrencia")
+    abas = "".join(f'<label><input type="radio" name="tipo" value="{k}"{" checked" if k == abre else ""}>{n}</label>' for k, n in (("ocorrencia", "Ocorrência"), ("documento", "Documento"), ("atendimento", "Atendimento")))
+    est = ""
+    if d.get("horario"):
+        est = f'<div class="est"><i></i><span><b>Secretaria</b><span></span><br>{e(d["horario"][0])}</span></div>'
+    info = [("pin", d.get("morada") or d["local"])] + [("rel", h) for h in d.get("horario", [])]
+    if d.get("telefone"): info.append(("tel", d["telefone"]))
+    if d.get("email"): info.append(("msg", d["email"]))
+    inf = "".join(f"<div>{G.ico(i)}<span>{e(t)}</span></div>" for i, t in info)
+    cred = ""
+    if d.get("creditos"):
+        cred = '<br><span style="overflow-wrap:anywhere">Fotografias (recortadas ou reduzidas), Wikimedia Commons: ' + "; ".join(f'<a href="{e(c["foto"])}" rel="noopener">{e(c["autor"])}</a> (<a href="{e(c["url"])}" rel="noopener">{e(c["licenca"])}</a>)' for c in d["creditos"]) + "</span>"
+    ilus = " · fotografias ilustrativas" if d.get("fotos_ilustrativas") else ""
+    menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
+    js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0)))
+    return f'''<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
+<title>{e(marca)} · Esboço · Postigo Digital</title><style>:root{{--h:{cor};--a:{ac};--c:{claro}}}{CSS}</style></head><body>
+<a class="salta" href="#balcao">Saltar para o balcão online</a>
+<div class="aviso"><b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/">Postigo Digital</a> para {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b></div>
+<header><div class="w"><a class="marca" href="#topo"><span>Freguesia de </span>{e(placa)}</a><a class="btn p" href="#balcao">Balcão online</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
+<nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
+<main id="topo">
+<div class="hero"><div class="fo" style="{foto(d["hero"])}"></div><div class="w"><div class="placa"><small>Freguesia de</small><b>{e(placa)}</b></div><div class="g"><div class="tx"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div><ul class="serv">{serv}</ul></div></div></div>
+<section id="balcao"><div class="w"><h2>Balcão online</h2><p class="lead">Experimente: escolha um pedido e veja como chega à junta.</p><div class="duas">
+<form id="pedido" autocomplete="off"><fieldset><legend>O que quer tratar?</legend><div class="abas">{abas}</div></fieldset>
+<fieldset data-de="ocorrencia"><legend>O que aconteceu?</legend>{radios("oc", d.get("ocorrencias") or ["Iluminação pública", "Buraco na via", "Lixo ou monos", "Outra"])}</fieldset>
+<div data-de="ocorrencia"><label class="lb" for="local">Onde?</label><input class="cp" id="local" name="local" placeholder="Rua, largo ou lugar"></div>
+<fieldset data-de="documento" hidden><legend>Que documento precisa?</legend>{radios("dc", d.get("documentos") or ["Atestado de residência", "Agregado familiar", "Prova de vida", "Outro"])}</fieldset>
+<fieldset data-de="documento" hidden><legend>Como o quer receber?</legend>{radios("en", ["Levantar na secretaria", "Por email"])}</fieldset>
+<fieldset data-de="atendimento" hidden><legend>Com quem?</legend>{radios("com", d.get("atende") or ["Secretaria", "Executivo"])}</fieldset>
+<fieldset data-de="atendimento" hidden><legend>Que dia prefere?</legend>{radios("dia", dn)}</fieldset>
+<fieldset data-de="atendimento" hidden><legend>A que horas?</legend>{radios("hora", d.get("vagas") or ["9h30", "10h30", "11h30"])}</fieldset>
+<div><label class="lb" for="nome">Nome</label><input class="cp" id="nome" name="nome" placeholder="Nome de quem pede"></div>
+<button class="btn p" type="submit">Enviar pedido</button><p class="nota">Formulário de demonstração: nada é enviado nem guardado. Dias, horas e documentos são exemplos.</p></form>
+<div class="recibo chega"><h3>Assim chega o pedido à junta</h3><dl><div><dt>Pedido</dt><dd id="r-pedido">Ocorrência</dd></div><div><dt>Assunto</dt><dd id="r-assunto">Iluminação pública</dd></div><div><dt id="r-extra-t">Local</dt><dd id="r-extra">Rua da Escola</dd></div><div><dt>Nome</dt><dd id="r-nome">Maria Santos</dd></div></dl>
+<ol class="fases" id="fases" hidden><li class="on">Recebido</li><li>Em análise</li><li>Resolvido</li></ol><p id="feito" role="status" hidden></p><p class="nota" style="margin-top:14px">Chega por email, já organizado para responder. O nome é inventado.</p></div>
+</div></div></section>
+<section id="avisos"><div class="w"><h2>Avisos, editais e agenda</h2><p class="lead">Cada publicação fica no seu sítio e continua fácil de encontrar meses depois.</p><div class="filt" role="group" aria-label="Filtrar publicações">{filt}</div><ul class="av">{av}</ul><p class="nota" style="margin-top:12px">{"" if d.get("avisos") else "Publicações de exemplo, só para o esboço."}</p></div></section>
+{lug}
+<section id="acesso"><div class="w"><h2>Para todos lerem e usarem</h2><p>Letra legível, bom contraste e navegação pelo teclado. No site final, a declaração de acessibilidade fica aqui, sempre à vista.</p><button class="btn" id="letra" type="button" aria-pressed="false">Aumentar a letra</button></div></section>
+<section id="contactos"><div class="w"><h2>Contactos</h2><div class="info">{inf}</div></div></section>
+{A.gostou(marca, slug, *([d["gostou"]] if d.get("gostou") else []))}</main>
+<footer>{e(d["nome"])} · {e(d["local"])}<br>Esboço preparado pela Postigo Digital · postigodigital.pt{cred}</footer>{A.BEACON}
+<div class="barra"><a class="btn p" href="#balcao">Balcão online</a></div>
+<script>{js}</script></body></html>'''
