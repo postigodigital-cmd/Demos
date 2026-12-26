@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Car_Restoration_Workshop_%28Unsplash%29.jpg/1920px-Car_Restoration_Workshop_%28Unsplash%29.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Car_mechanic%27s_workbench_%28Unsplash%29.jpg/1920px-Car_mechanic%27s_workbench_%28Unsplash%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Car_dashboard_on_highway_%28Unsplash%29.jpg/1920px-Car_dashboard_on_highway_%28Unsplash%29.jpg

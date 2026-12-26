@@ -63,13 +63,5 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN",
- "creditos": [
-  {
-   "autor": "Rafael López",
-   "foto": "https://commons.wikimedia.org/wiki/File:Crossfit_Box_Castelldefels_%28181826837%29.jpeg",
-   "licenca": "CC BY 3.0",
-   "url": "https://creativecommons.org/licenses/by/3.0/"
-  }
- ]
+ "linguas": "PT · EN"
 }
