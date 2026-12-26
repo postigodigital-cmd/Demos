@@ -1,0 +1,45 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Um candeeiro apagado · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>
+svg{position:absolute;inset:0}
+.cx{position:absolute;left:70px;top:900px;width:600px;background:#F6F1E6;border-radius:40px;padding:44px;color:#4E5D53;box-shadow:0 30px 70px rgba(6,12,9,.5);opacity:0}
+.cx h3{font:700 44px/1.15 L;color:#1E3227;margin-bottom:26px}
+.ln{border-top:2px solid #DDD5C4;padding:20px 0}.ln small{display:block;font:500 27px D;color:#6b6f62}.ln b{font:600 36px D;color:#1E3227}
+.cx .bt{display:block;text-align:center;margin-top:16px;background:#1E3227;color:#F6F1E6}
+.est{display:flex;align-items:center;gap:24px;padding:19px 0;font:600 37px D;color:#9a9c90}.est u{width:44px;height:44px;border-radius:50%;border:4px solid #cfc8b6;flex:none;display:grid;place-items:center}
+.est.on{color:#1E3227}.est.on u{background:#E9B25A;border-color:#E9B25A}.est u svg{position:static;opacity:0}.est.on u svg{opacity:1}
+</style></head><body>
+<svg viewBox="0 0 1080 1920"><defs>
+<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101C15"/><stop offset="1" stop-color="#2F4A3A"/></linearGradient>
+<linearGradient id="luz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7CF85" stop-opacity=".75"/><stop offset="1" stop-color="#E9B25A" stop-opacity=".08"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#FFE3A8" stop-opacity=".9"/><stop offset="1" stop-color="#E9B25A" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1920" fill="url(#ceu)"/><g id="estrelas" fill="#F6F1E6"></g>
+<path d="M0 1010 Q240 860 480 960 T1080 880 V1920 H0Z" fill="#22392C"/><path d="M0 1110 Q300 1000 620 1090 T1080 1030 V1920 H0Z" fill="#1A2D22"/>
+<g id="casas"></g>
+<rect y="1560" width="1080" height="360" fill="#0F1A14"/><rect y="1560" width="1080" height="14" fill="#2F4A3A"/>
+<g id="postes"></g>
+<g id="pino"><path d="M0 0 C-60 -78 -72 -106 -72 -140 A72 72 0 1 1 72 -140 C72 -106 60 -78 0 0Z" fill="#E9B25A"/><circle cy="-140" r="28" fill="#1E3227"/></g>
+</svg>
+<div class="cx" id="c1"><h3>Nova ocorrência</h3><div class="ln"><small>O que se passa</small><b>Candeeiro apagado</b></div><div class="ln"><small>Onde</small><b id="onde">Rua da Fonte</b></div><span class="bt">Enviar à junta</span></div>
+<div class="cx" id="c2"><h3>Obrigado pelo aviso.</h3><div class="est">Recebida</div><div class="est">Em resolução</div><div class="est">Resolvida</div></div>
+<style>.leg .t{font-size:104px}</style><div class="dedo"></div><div class="pe" style="top:1700px"><span class="lg"><img src="../../kit/logo.svg">postigo digital</span><span id="nt">Exemplo fictício</span></div>
+<script src="base.js"></script><script>
+const DUR=14.5;let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+q('#estrelas').innerHTML=Array.from({length:46},()=>`<circle cx="${rnd()*1080|0}" cy="${rnd()*860|0}" r="${1+rnd()*2.4}" opacity="${.25+rnd()*.5}"/>`).join('');
+const casa=(x,w,h,cor,tel,jan)=>{const y=1560-h;return `<path d="M${x-14} ${y} L${x+w/2} ${y-tel} L${x+w+14} ${y}Z" fill="#0F1A14"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${cor}"/>`+jan.map(([a,b,l])=>`<rect x="${x+a}" y="${y+b}" width="46" height="62" rx="4" fill="${l?'#E9B25A':'#14231B'}"/>`).join('')+`<rect x="${x+w/2-32}" y="1446" width="64" height="114" rx="4" fill="#14231B"/>`};
+q('#casas').innerHTML=casa(20,230,290,'#3B574630',90,[[30,50,1],[150,50,0]]).replace('#3B574630','#3B5746')+casa(262,200,370,'#486552',80,[[26,50,0],[126,50,1],[26,170,0],[126,170,0]])
+ +`<rect x="492" y="1010" width="120" height="550" fill="#57735F"/><path d="M480 1010 L552 890 L624 1010Z" fill="#0F1A14"/><circle cx="552" cy="1090" r="34" fill="#F6F1E6"/><path d="M552 1090v-22M552 1090l14 8" stroke="#1E3227" stroke-width="6" stroke-linecap="round"/><rect x="526" y="1180" width="52" height="80" rx="26" fill="#14231B"/><rect x="520" y="1440" width="64" height="120" rx="32" fill="#14231B"/>`
+ +casa(626,180,270,'#3B5746',84,[[20,46,0],[112,46,0]])+casa(818,250,330,'#486552',96,[[34,54,0],[164,54,0],[34,178,0],[164,178,0]]);
+const poste=(x,id)=>`<g id="${id}"><path class="cone" d="M${x-34} 1180 L${x-190} 1640 H${x+190} L${x+34} 1180Z" fill="url(#luz)"/><circle class="cone" cx="${x}" cy="1160" r="150" fill="url(#halo)"/><rect x="${x-7}" y="1180" width="14" height="430" fill="#0A120E"/><rect x="${x-24}" y="1590" width="48" height="24" rx="6" fill="#0A120E"/><path d="M${x-36} 1182 L${x-26} 1112 H${x+26} L${x+36} 1182Z" class="vid" fill="#34453B" stroke="#0A120E" stroke-width="8"/><path d="M${x-38} 1112 L${x} 1080 L${x+38} 1112Z" fill="#0A120E"/></g>`;
+q('#postes').innerHTML=poste(120,'p1')+poste(860,'p2');
+qa('.est').forEach(e=>e.innerHTML='<u><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#1E3227" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14l6 6L22 7"/></svg></u>'+e.textContent);
+const luz=(id,v)=>{qa('#'+id+' .cone').forEach(e=>e.style.opacity=v);q('#'+id+' .vid').setAttribute('fill',v>.4?'#FFE3A8':'#34453B')};
+const L=legendas(210,[[0,'Para juntas de freguesia','Um candeeiro<br><i>apagado.</i>'],[2.6,'No telemóvel','Quem passa,<br><i>avisa.</i>'],[6.3,'Na junta','O pedido chega<br><i>com o sítio certo.</i>'],[10.4,'','E a rua volta<br><i>a ter luz.</i>']]);
+function em(t){L(t);luz('p1',1);
+  const pisca=t<1.6?[0,0,.5,0,.8,0,.35,0][Math.floor(t/.2)%8]:0;
+  luz('p2',t<10.2?pisca:[.7,.1,.9,.3][Math.floor((t-10.2)/.09)]??(.92+.08*su((t-10.6)/.6)));
+  ver(q('#c1'),t,2.8,6.2,120);ver(q('#c2'),t,6.3,12.9,60);
+  const p=mola((t-4)/.7);q('#pino').style.opacity=t<4?0:1-pr(t,10.1,.3);q('#pino').setAttribute('transform',`translate(860 ${1060-420*(1-p)+8*Math.sin(t*3)})`);
+  q('#onde').textContent=t<4.1?'A marcar no mapa…':'Rua da Fonte';
+  qa('.est').forEach((e,i)=>e.classList.toggle('on',t>=[6.8,8.3,10.2][i]));
+  q('.dedo').style.opacity=0;toque(t,5.6,370,1325);q("#nt").textContent=t>10.6?"postigodigital.pt":"Exemplo fictício"}
+</script></body></html>

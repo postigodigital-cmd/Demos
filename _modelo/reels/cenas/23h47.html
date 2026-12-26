@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>23h47 · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>
+.f{position:absolute;inset:0}#dia{background:linear-gradient(#F6F1E6 0,#F8E7C4 45%,#F1C983 72%)}#noite{background:linear-gradient(#0E1812,#1E3227 55%,#365443 80%)}
+svg{position:absolute;inset:0}
+#hora{position:absolute;left:0;right:0;top:170px;text-align:center;font:600 250px/1 L;letter-spacing:-.03em;font-variant-numeric:lining-nums tabular-nums}
+.leg{text-align:center}.leg .t{font-size:78px}
+.no{position:absolute;left:100px;right:100px;border-radius:40px;padding:34px 40px;background:#F6F1E6;color:#1E3227;box-shadow:0 20px 50px rgba(6,12,9,.35);opacity:0}
+.no small{display:flex;justify-content:space-between;font:600 28px D;color:#6b6f62;margin-bottom:12px}.no p{font:500 41px/1.3 D}
+#cal h3{font:700 44px L;margin-bottom:24px}.ds{display:flex;justify-content:space-between}.ds span{width:98px;text-align:center;font:600 40px/1 D;padding:18px 0 22px;border-radius:24px}.ds small{display:block;font:500 26px D;margin-bottom:14px;color:#6b6f62}.ds .oc{color:#b9b3a4;text-decoration:line-through}.ds .on{background:#E9B25A}.ds .on small{color:#1E3227}
+#cal .bt,#res{display:block;text-align:center;margin-top:28px;background:#1E3227;color:#F6F1E6}
+#ped .r{display:flex;gap:20px;margin-top:28px}#ped .r span{flex:1;text-align:center}.sec{background:none;box-shadow:inset 0 0 0 3px #1E3227}
+</style></head><body><div class="f" id="dia"></div><div class="f" id="noite"></div>
+<svg viewBox="0 0 1080 1920"><circle id="lua" cx="975" cy="118" r="38" fill="#F6F1E6"/><circle id="sol" cx="820" cy="1500" r="120" fill="#FFF6DF"/><g id="ser"><path d="M0 1500 Q260 1380 520 1470 T1080 1400 V1920 H0Z" fill="#2F4A3A"/><path d="M0 1610 Q340 1520 700 1600 T1080 1560 V1920 H0Z" fill="#1E3227"/></g>
+<path d="M130 1560 L270 1450 L410 1560Z" fill="#0E1812"/><rect x="150" y="1558" width="240" height="150" fill="#F3EBDD" id="par"/><rect x="180" y="1592" width="50" height="58" rx="4" class="jan"/><rect x="310" y="1592" width="50" height="58" rx="4" class="jan"/><rect x="246" y="1610" width="50" height="98" rx="4" fill="#0E1812"/><path d="M0 1700 Q400 1660 1080 1720 V1920 H0Z" fill="#14231B"/></svg>
+<div id="hora"></div>
+<div class="no" id="n1" style="top:770px"><small><span>Mensagem</span><span>23:47</span></small><p>Boa noite! Têm vaga de 12 a 14 de março?</p></div>
+<div class="no" id="n2" style="top:968px"><small><span>Mensagem</span><span>23:58</span></small><p>Olá? Ainda estão por aí?</p></div>
+<div class="no" id="n3" style="top:1166px"><small><span>Mensagem</span><span>00:20</span></small><p>Já reservámos noutro sítio. Obrigado!</p></div>
+<div class="no" id="cal" style="top:800px"><h3>Março 2027</h3><div class="ds"><span class="oc"><small>ter</small>9</span><span class="oc"><small>qua</small>10</span><span><small>qui</small>11</span><span class="e"><small>sex</small>12</span><span class="e"><small>sáb</small>13</span><span class="e"><small>dom</small>14</span><span><small>seg</small>15</span></div><span class="bt">Pedir reserva</span></div>
+<div class="no" id="ped" style="top:800px"><small><span>Novo pedido de reserva</span><span>pelo seu site</span></small><p><b>12 a 14 de março</b><br>2 noites · 2 hóspedes</p><div class="r"><span class="bt">Aceitar</span><span class="bt sec">Recusar</span></div></div>
+<div class="dedo"></div><div class="pe" style="top:1760px;color:#CFD6CC"><span class="lg" style="color:#F6F1E6"><img src="../../kit/logo.svg">postigo digital</span><span id="nt">Exemplo fictício</span></div>
+<script src="base.js"></script><script>
+const DUR=20.5,L=legendas(445,[[0,'','Alguém quer ficar<br><i>na sua casa.</i>'],[3,'','A casa dorme.<br><i>A mensagem espera.</i>'],[7.6,'','E se o site<br><i>tratasse do pedido?</i>'],[13.3,'','De manhã,<br><i>só falta responder.</i>'],[17.2,'','O seu site<br><i>fica acordado por si.</i>']]);
+/* minutos contados a partir das 23:00 */
+const H=[[0,47],[3,47],[3.4,58],[4.9,58],[5.3,80],[7.6,80],[8.7,47],[11.2,47],[11.5,49],[12.6,49],[14,550]];
+const min=t=>{let v=47;for(let i=0;i<H.length;i++){const a=H[i],b=H[i+1];if(t>=a[0])v=b?a[1]+(b[1]-a[1])*su((t-a[0])/(b[0]-a[0])):a[1]}return Math.round(v)};
+const mix=(a,b,k)=>'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*k))+')';
+function em(t){L(t);const m=(23*60+min(t))%1440,k=su((t-12.6)/1.6);
+  q('#hora').textContent=String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+  q('#noite').style.opacity=1-k;const z=su((t-13.05)/.3),h=mix([246,241,230],[30,50,39],z);q('#hora').style.color=h;document.documentElement.style.setProperty('--h',h);document.documentElement.style.setProperty('--a',mix([233,178,90],[138,92,18],z));document.body.style.setProperty('--h',h);document.body.style.setProperty('--a',mix([233,178,90],[138,92,18],z));
+  q('#lua').style.opacity=1-k;q('#sol').style.opacity=k;q('#sol').setAttribute('cy',1560-190*su((t-12.8)/3));q('#par').setAttribute('fill',mix([126,140,124],[243,235,221],k));
+  qa('.jan').forEach((j,i)=>j.setAttribute('fill',t<(i?1.3:2.2)?'#E9B25A':'#2F4A3A'));
+  ver(q('#n1'),t,.7,7.5,60);ver(q('#n2'),t,3.4,7.55,60);ver(q('#n3'),t,5.3,7.6,60);
+  ver(q('#cal'),t,8.5,12.6,80);qa('#cal .e').forEach((e,i)=>e.classList.toggle('on',t>9.6+i*.22));
+  const en=t>=11.4;q('#cal .bt').textContent=en?'Pedido enviado ✓':'Pedir reserva';q('#cal .bt').style.background=en?'#E9B25A':'#1E3227';q('#cal .bt').style.color=en?'#1E3227':'#F6F1E6';
+  ver(q('#ped'),t,13.9,null,80);const ac=t>=15.8,[a,r]=qa('#ped .bt');a.textContent=ac?'Reserva aceite ✓':'Aceitar';r.style.display=ac?'none':'';
+  q('.dedo').style.opacity=0;toque(t,11.4,540,1120)||toque(t,15.8,320,1080);q('#nt').textContent=t>17.4?'postigodigital.pt':'Exemplo fictício'}
+</script></body></html>

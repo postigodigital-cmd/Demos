@@ -1,0 +1,14 @@
+@font-face{font-family:L;src:url(../../kit/lora.woff2);font-weight:400 700}
+@font-face{font-family:L;src:url(../../kit/lora-i.woff2);font-style:italic;font-weight:400 700}
+@font-face{font-family:D;src:url(../../kit/dmsans.woff2);font-weight:100 1000}
+:root{--bg:#1E3227;--h:#F6F1E6;--p:#CFD6CC;--a:#E9B25A;--v:#1E3227;--c:#F6F1E6;--l:rgba(233,178,90,.35)}
+.claro{--bg:#F6F1E6;--h:#1E3227;--p:#4E5D53;--a:#A87420;--l:rgba(30,50,39,.16)}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:D,sans-serif;color:var(--p);position:relative}
+.k{font:600 29px D;letter-spacing:.15em;text-transform:uppercase;color:var(--a)}
+.t{font:700 84px/1.12 L;color:var(--h);letter-spacing:-.01em;margin-top:22px}.t i{color:var(--a);font-weight:500}
+.leg{position:absolute;left:90px;right:90px;opacity:0}
+.lg{display:flex;align-items:center;gap:16px;font:700 38px/1 L;color:var(--h)}.lg img{width:54px;height:54px}
+.pe{position:absolute;left:90px;right:90px;top:1640px;display:flex;justify-content:space-between;align-items:center;font:500 30px D;color:var(--p)}
+.bt{display:inline-block;font:600 34px/1 D;padding:26px 40px;border-radius:50px;background:#E9B25A;color:#1E3227}
+.dedo{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:rgba(233,178,90,.5);border:5px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.35);opacity:0}
