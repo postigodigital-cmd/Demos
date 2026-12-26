@@ -1,0 +1,16 @@
+{
+ "site": "https://www.querpintarasuacasa.pt/",
+ "data": "2026-12-26T02:14:00.644Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 90,
+ "boas_praticas": 75,
+ "seo": 92,
+ "primeiro_conteudo": "4.6 s",
+ "maior_conteudo": "15.6 s",
+ "tempo_total_bloqueio": "330 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.montedamarouca.com/",
+ "data": "2026-12-26T02:12:57.997Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 76,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "9.2 s",
+ "tempo_total_bloqueio": "230 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
