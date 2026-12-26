@@ -1,8 +1,31 @@
 {
  "tipo": "instituicoes",
  "modelo": "freguesia",
- "nome": "Freguesia de Ribeirinha",
- "marca": "Freguesia de Ribeirinha",
+ "nome": "Freguesia da Ribeirinha",
+ "marca": "Freguesia da Ribeirinha",
+ "prep": "Freguesia da",
+ "avisos": [
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Documentos previsionais",
+   "desc": "Para consulta e transferência"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Limpeza das ribeiras",
+   "desc": "Trabalhos durante esta semana"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Convívio da freguesia",
+   "desc": "Domingo, com inscrição online"
+  }
+ ],
  "placa": "Ribeirinha",
  "local": "Horta · Ilha do Faial · Açores",
  "cor": "#1D4E46",

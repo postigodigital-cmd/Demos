@@ -5,6 +5,8 @@
 #
 # Campos próprios no JSON (além de nome, marca, local, cor, acento, hero, titulo, sub, morada, horario, creditos):
 #   "placa":     nome curto na placa do topo (se faltar: marca sem "Freguesia de"/"Junta de")
+#   "prep":      "Freguesia da" ou "Freguesia do" quando o nome o pede; "placa_curta": nome para o topo no telemóvel
+#   "hero_pos":  background-position da fotografia de topo
 #   "horas":     [[dias, "09:00", "12:30"], ...]  dias = "1-5" ou "3" (1 = segunda). Só com horário verificado.
 #   "servicos":  [{nome, desc, ico, pedido}]  pedido = ocorrencia | documento | atendimento (abre logo esse formulário); para = secção de destino (se faltar: avisos)
 #   "documentos", "ocorrencias": listas de opções do formulário
@@ -70,7 +72,7 @@ form .btn{width:100%}.nota{font-size:.8125rem;color:#525B63}[hidden]{display:non
 .info{display:grid;gap:12px;margin-top:14px}.info div{display:flex;gap:12px;align-items:flex-start}
 footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E4;padding:10px 20px 16px;display:grid;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.barra.on{transform:none;visibility:visible}
-@media(max-width:619px){.marca span{display:none}}@media(max-width:379px){header .btn{padding:8px 10px}}
+.marca i{display:none}@media(max-width:619px){.marca span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
 @media(min-width:620px){.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:340px}}
 @media(min-width:960px){body{padding-bottom:0}.barra{display:none}section{padding:76px 0}
 .hero .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 64px}.hero .fo{height:400px}.hero .serv{margin-top:26px}
@@ -100,6 +102,8 @@ q('#r-pedido').textContent=T[t];q('#r-assunto').textContent=t==='ocorrencia'?v('
 q('#r-extra-t').textContent=t==='ocorrencia'?'Local':t==='documento'?'Entrega':'Com';
 q('#r-extra').textContent=t==='ocorrencia'?(f.local.value||'Rua da Escola'):t==='documento'?v('en'):v('com');
 q('#r-nome').textContent=f.nome.value||'Maria Santos'}
+var ds=[],hj=new Date();for(var n=1;ds.length<3;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n),w0=['','segunda','terça','quarta','','sexta',''][x.getDay()];if(w0)ds.push(w0+', '+x.getDate())}
+qa('[name=dia]').forEach(function(x,k){x.value=ds[k];x.nextSibling.nodeValue=ds[k]});
 function limpa(){q('#feito').hidden=true;q('#feito').textContent='';q('#fases').hidden=true}
 f.addEventListener('input',function(){limpa();pinta()});
 f.addEventListener('submit',function(x){x.preventDefault();pinta();q('#fases').hidden=false;var o=q('#feito');o.hidden=false;
@@ -121,12 +125,14 @@ def pagina(d, slug, A):
     """A = módulo gerar_auto (contraste, contagem, botão "Gostou do esboço?", próximos dias úteis)."""
     cor, ac = A.contraste(d.get("cor", "#1F3F5B"), 7), A.contraste(d.get("acento", "#A3482B"), 5)
     r, g, b = (int(cor[i:i + 2], 16) for i in (1, 3, 5)); claro = "#%02X%02X%02X" % tuple(int(x + (255 - x) * .93) for x in (r, g, b))
-    marca = d.get("marca") or d["nome"]; placa = d.get("placa") or marca.split(" de ", 1)[-1]
+    marca = d.get("marca") or d["nome"]; placa = d.get("placa") or marca.split(" de ", 1)[-1]; prep = e(d.get("prep") or "Freguesia de")
+    topo = f'<span>{prep} </span>{e(placa)}' if not d.get("placa_curta") else f'<span>{e(marca)}</span><i>{e(d["placa_curta"])}</i>'
     foto = lambda u: f"background-image:url({u})"
     serv = "".join(f'<li><a href="#{"balcao" if s.get("pedido") else s.get("para", "avisos")}"' + (f' data-abre="{s["pedido"]}"' if s.get("pedido") else "") +
                    f'>{G.ico(s.get("ico", "doc"))}<span><b>{e(s["nome"])}</b><span>{e(s["desc"])}</span></span>{SETA}</a></li>' for s in d.get("servicos") or SERV)
-    dias = [x for x in A.proximos_dias(7) if x.weekday() < 5][:4]
-    dn = [f'{["segunda", "terça", "quarta", "quinta", "sexta"][x.weekday()]}, {x.day}' for x in dias]
+    # três próximos dias úteis; sem "quinta", que se confunde com a propriedade. O script refaz a lista quando a página abre.
+    dias = [x for x in A.proximos_dias(7) if x.weekday() < 5 and x.weekday() != 3][:3]
+    dn = [f'{["segunda", "terça", "quarta", "", "sexta"][x.weekday()]}, {x.day}' for x in dias]
     avs = d.get("avisos") or AVISOS
     av = "".join(f'<li data-t="{a["tipo"]}"><em>{NOMES[a["tipo"]]}</em><div><b>{e(a["titulo"])}</b><span>{e(a["desc"])}</span></div></li>' for a in avs)
     filt = '<button type="button" value="todos" aria-pressed="true">Todos</button>' + "".join(f'<button type="button" value="{k}" aria-pressed="false">{n}</button>' for k, n in (("aviso", "Avisos"), ("edital", "Editais"), ("agenda", "Agenda")) if any(a["tipo"] == k for a in avs))
@@ -153,11 +159,11 @@ def pagina(d, slug, A):
     return f'''<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
 <title>{e(marca)} · Esboço · Postigo Digital</title><style>:root{{--h:{cor};--a:{ac};--c:{claro}}}{CSS}</style></head><body>
 <a class="salta" href="#balcao">Saltar para o balcão online</a>
-<div class="aviso"><b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/">Postigo Digital</a> para {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b></div>
-<header><div class="w"><a class="marca" href="#topo"><span>Freguesia de </span>{e(placa)}</a><a class="btn p" href="#balcao">Balcão online</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
+<div class="aviso"><b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/">Postigo Digital</a> para a {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b></div>
+<header><div class="w"><a class="marca" href="#topo">{topo}</a><a class="btn p" href="#balcao">Balcão online</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
-<div class="hero"><div class="fo" style="{foto(d["hero"])}"></div><div class="w"><div class="placa"><small>Freguesia de</small><b>{e(placa)}</b></div><div class="g"><div class="tx"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div><ul class="serv">{serv}</ul></div></div></div>
+<div class="hero"><div class="fo" style="{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}"></div><div class="w"><div class="placa"><small>{prep}</small><b>{e(placa)}</b></div><div class="g"><div class="tx"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div><ul class="serv">{serv}</ul></div></div></div>
 <section id="balcao"><div class="w"><h2>Balcão online</h2><p class="lead">Experimente: escolha um pedido e veja como chega à junta.</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que quer tratar?</legend><div class="abas">{abas}</div></fieldset>
 <fieldset data-de="ocorrencia"><legend>O que aconteceu?</legend>{radios("oc", d.get("ocorrencias") or ["Iluminação pública", "Buraco na via", "Lixo ou monos", "Outra"])}</fieldset>
@@ -172,7 +178,7 @@ def pagina(d, slug, A):
 <div class="recibo chega"><h3>Assim chega o pedido à junta</h3><dl><div><dt>Pedido</dt><dd id="r-pedido">Ocorrência</dd></div><div><dt>Assunto</dt><dd id="r-assunto">Iluminação pública</dd></div><div><dt id="r-extra-t">Local</dt><dd id="r-extra">Rua da Escola</dd></div><div><dt>Nome</dt><dd id="r-nome">Maria Santos</dd></div></dl>
 <ol class="fases" id="fases" hidden><li class="on">Recebido</li><li>Em análise</li><li>Resolvido</li></ol><p id="feito" role="status" hidden></p><p class="nota" style="margin-top:14px">Chega por email, já organizado para responder. O nome é inventado.</p></div>
 </div></div></section>
-<section id="avisos"><div class="w"><h2>Avisos, editais e agenda</h2><p class="lead">Cada publicação fica no seu sítio e continua fácil de encontrar meses depois.</p><div class="filt" role="group" aria-label="Filtrar publicações">{filt}</div><ul class="av">{av}</ul><p class="nota" style="margin-top:12px">{"" if d.get("avisos") else "Publicações de exemplo, só para o esboço."}</p></div></section>
+<section id="avisos"><div class="w"><h2>Avisos, editais e agenda</h2><p class="lead">Cada publicação fica no seu sítio e continua fácil de encontrar meses depois.</p><div class="filt" role="group" aria-label="Filtrar publicações">{filt}</div><ul class="av">{av}</ul><p class="nota" style="margin-top:12px">{d.get("nota_avisos") or "Publicações de exemplo, só para o esboço."}</p></div></section>
 {lug}
 <section id="acesso"><div class="w"><h2>Para todos lerem e usarem</h2><p>Letra legível, bom contraste e navegação pelo teclado. No site final, a declaração de acessibilidade fica aqui, sempre à vista.</p><button class="btn" id="letra" type="button" aria-pressed="false">Aumentar a letra</button></div></section>
 <section id="contactos"><div class="w"><h2>Contactos</h2><div class="info">{inf}</div></div></section>

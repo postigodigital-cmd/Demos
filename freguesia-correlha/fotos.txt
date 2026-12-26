@@ -1,3 +1,0 @@
-hero.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Boa_Morte%2C_Correlh%C3%A3%2C_Ponte_de_Lima_-_panoramio_%283%29.jpg?width=1600
-u1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_S%C3%A3o_Tom%C3%A9_da_Correlh%C3%A3_%282420637845%29.jpg?width=1600
-u2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Boa_Morte%2C_Correlh%C3%A3%2C_Ponte_de_Lima_-_panoramio_%285%29.jpg?width=1600

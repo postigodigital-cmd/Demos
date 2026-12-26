@@ -3,6 +3,29 @@
  "modelo": "freguesia",
  "nome": "Freguesia de Proença-a-Velha",
  "marca": "Freguesia de Proença-a-Velha",
+ "hero_pos": "50% 85%",
+ "avisos": [
+  {
+   "tipo": "agenda",
+   "titulo": "Festa do Madeiro",
+   "desc": "Data, local e programa"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Atuação do grupo Modas e Adufes",
+   "desc": "Sábado à tarde"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Registo de canídeos",
+   "desc": "Documentos e prazos"
+  }
+ ],
  "placa": "Proença-a-Velha",
  "local": "Idanha-a-Nova · Beira Baixa",
  "cor": "#5A2E2A",
@@ -104,5 +127,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Foto: Duca696 · CC BY-SA 3.0 · Wikimedia Commons"
 }

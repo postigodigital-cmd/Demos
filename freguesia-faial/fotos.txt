@@ -1,3 +1,0 @@
-hero.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Costa_do_Faial_e_Penha_de_%C3%81guia_em_2015%2C_Madeira_%2824869008801%29.jpg?width=1600
-u1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Faial_%2854537279942%29.jpg?width=1600
-u2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_03-13_Madeira_023_Faial.jpg?width=1600

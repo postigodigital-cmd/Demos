@@ -3,6 +3,29 @@
  "modelo": "freguesia",
  "nome": "Freguesia de Santa Catarina da Fonte do Bispo",
  "marca": "Freguesia de Santa Catarina da Fonte do Bispo",
+ "placa_curta": "Santa Catarina",
+ "avisos": [
+  {
+   "tipo": "agenda",
+   "titulo": "Mercado mensal",
+   "desc": "Quarto domingo do mês"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Desfile de charolas",
+   "desc": "Hora e percurso"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Corte de água para reparação",
+   "desc": "Terça-feira, das 9h00 às 13h00"
+  }
+ ],
  "placa": "Santa Catarina da Fonte do Bispo",
  "local": "Tavira · Algarve",
  "cor": "#6B2F1C",
@@ -76,5 +99,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Foto: Kolforn · CC BY-SA 4.0 · Wikimedia Commons"
 }

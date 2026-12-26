@@ -3,6 +3,28 @@
  "modelo": "freguesia",
  "nome": "Freguesia de São Teotónio",
  "marca": "Freguesia de São Teotónio",
+ "avisos": [
+  {
+   "tipo": "aviso",
+   "titulo": "Atendimento nos lugares",
+   "desc": "Datas e horas deste mês"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Festival de Mastros",
+   "desc": "Inscrições e regulamento"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Praça do mercado",
+   "desc": "Horário de verão e de inverno"
+  }
+ ],
  "placa": "São Teotónio",
  "local": "Odemira · Alentejo",
  "cor": "#1F4A6B",
@@ -97,5 +119,6 @@
    "licenca": "CC BY 2.0",
    "url": "https://creativecommons.org/licenses/by/2.0/"
   }
- ]
+ ],
+ "credito_imagem": "Foto: Otávio Nogueira · CC BY 2.0 · Wikimedia Commons"
 }

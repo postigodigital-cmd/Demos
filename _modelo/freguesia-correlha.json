@@ -1,8 +1,32 @@
 {
  "tipo": "instituicoes",
  "modelo": "freguesia",
- "nome": "Freguesia de Correlhã",
- "marca": "Freguesia de Correlhã",
+ "nome": "Freguesia da Correlhã",
+ "marca": "Freguesia da Correlhã",
+ "prep": "Freguesia da",
+ "hero_pos": "80% 60%",
+ "avisos": [
+  {
+   "tipo": "agenda",
+   "titulo": "Festa da Senhora da Boa Morte",
+   "desc": "Programa, horários e mapa"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Corte de água para reparação",
+   "desc": "Terça-feira, das 9h00 às 13h00"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Limpeza de terrenos",
+   "desc": "Prazos e regras deste ano"
+  }
+ ],
  "placa": "Correlhã",
  "local": "Ponte de Lima · Minho",
  "cor": "#2F5138",
@@ -90,5 +114,6 @@
    "licenca": "CC BY-SA 3.0",
    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
- ]
+ ],
+ "credito_imagem": "Foto: Carlos Cunha · CC BY-SA 3.0 · Wikimedia Commons"
 }
