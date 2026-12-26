@@ -1,0 +1,50 @@
+{
+ "site": "https://highqualitycarpintaria.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://highqualitycarpintaria.pt/",
+ "emails": [
+  "bootstrap@5.3.8",
+  "geral@highqualitycarpintaria.pt",
+  "geral@highqualitycarpintaria.pt.",
+  "nome@exemplo.pt",
+  "orcamentos@highqualitycarpintaria.pt"
+ ],
+ "telefones": [
+  "+351 960 159 960",
+  "+351212101116",
+  "+351960159960",
+  "212 101 116",
+  "960 159 960"
+ ],
+ "instagram": [
+  "https://www.instagram.com/highquality_marcenaria/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351960159960?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Marcenaria no Barreiro · Móveis por medida | High Quality",
+ "feito_com": null,
+ "imagens": [
+  "https://highqualitycarpintaria.pt/assets/img/marca/partilha.jpg",
+  "https://highqualitycarpintaria.pt/assets/img/cozinhas/cozinha-12-480.webp",
+  "https://highqualitycarpintaria.pt/assets/img/closets/closet-17-480.webp",
+  "https://highqualitycarpintaria.pt/assets/img/quartos/quarto-16-480.webp",
+  "https://highqualitycarpintaria.pt/assets/img/toucadores/toucador-15-480.webp",
+  "https://highqualitycarpintaria.pt/assets/img/mobiliario/mobiliario-22-480.webp",
+  "https://highqualitycarpintaria.pt/assets/img/empresas/comercial-10-480.webp",
+  "https://highqualitycarpintaria.pt/assets/img/campanhas/encerramento-larga-dia-960.webp",
+  "https://highqualitycarpintaria.pt/assets/img/campanhas/encerramento-larga-noite-960.webp",
+  "https://highqualitycarpintaria.pt/assets/img/inicio/destaque-1-960.webp",
+  "https://highqualitycarpintaria.pt/assets/img/inicio/destaque-6-960.webp",
+  "https://highqualitycarpintaria.pt/assets/img/inicio/destaque-5-960.webp"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,45 @@
+{
+ "site": "https://www.uf-alcoutimpereiro.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.uf-alcoutimpereiro.pt/pt/Default.aspx",
+ "emails": [
+  "ufap.geral@gmail.com"
+ ],
+ "telefones": [
+  "281 241 290",
+  "281 241 291",
+  "281 540 010",
+  "281 540 130",
+  "281 540 140",
+  "281 540 450"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/",
+  "https://www.facebook.com/FREGUESIA.ALCOUTIM.PEREIRO/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Portal da União de Freguesias de Alcoutim e Pereiro",
+ "feito_com": null,
+ "imagens": [
+  "https://www.uf-alcoutimpereiro.pt/images/png/newsTitle.png",
+  "https://www.uf-alcoutimpereiro.pt/util/imgLoader2.ashx?w=680&h=680&img=/upload_files/client_id_1/website_id_3/Not%C3%ADcias/Edital%20Convcatoria%20-%20Assembleia%2024062026.jpg",
+  "https://www.uf-alcoutimpereiro.pt/util/imgLoader2.ashx?w=680&h=680&img=/upload_files/client_id_1/website_id_3/Not%C3%ADcias/Orienta%C3%A7%C3%A3o%20escolar%20e%20vocacional.jpg",
+  "https://www.uf-alcoutimpereiro.pt/images/png/linksTitle.png",
+  "https://cms.cm-alcoutim.pt//upload_files/client_id_1/website_id_3/links_uteis/link2.png",
+  "https://cms.cm-alcoutim.pt//upload_files/client_id_1/website_id_3/links_uteis/link1.png",
+  "https://cms.cm-alcoutim.pt//upload_files/client_id_1/website_id_3/links_uteis/link3.png",
+  "https://www.uf-alcoutimpereiro.pt/images/png/email.png",
+  "https://www.uf-alcoutimpereiro.pt/images/png/telefone.png",
+  "https://www.uf-alcoutimpereiro.pt/images/png/address.png",
+  "https://www.uf-alcoutimpereiro.pt/images/png/facebook.png"
+ ],
+ "viewport_telemovel": true
+}

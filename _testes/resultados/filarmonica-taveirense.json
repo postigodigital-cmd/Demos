@@ -1,0 +1,16 @@
+{
+ "site": "https://www.fut.com.pt/",
+ "data": "2026-12-26T02:38:35.531Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 85,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "7.8 s",
+ "maior_conteudo": "10.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

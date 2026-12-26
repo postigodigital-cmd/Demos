@@ -1,0 +1,16 @@
+{
+ "site": "https://www.uf-alcoutimpereiro.pt/",
+ "data": "2026-12-26T02:39:36.307Z",
+ "modo": "telemóvel",
+ "velocidade": 31,
+ "acessibilidade": 73,
+ "boas_praticas": 71,
+ "seo": 83,
+ "primeiro_conteudo": "7.8 s",
+ "maior_conteudo": "11.2 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0.978",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

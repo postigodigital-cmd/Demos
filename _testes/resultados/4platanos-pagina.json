@@ -1,0 +1,29 @@
+{
+ "site": "https://4platanos.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://4platanos.pt/",
+ "emails": [
+  "4platanos@gmail.com"
+ ],
+ "telefones": [
+  "296918241"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "4Platanos",
+ "feito_com": "One.com Web Editor",
+ "imagens": [
+  "https://impro.usercontent.one/appid/oneComWsb/domain/4platanos.pt/media/4platanos.pt/onewebmedia/7FA85EE1-893E-45C9-AC0C-1DE1D37FC4C1%20(1).jpeg?etag=null&sourceContentType=image%2Fjpeg&quality=85",
+  "https://impro.usercontent.one/appid/oneComWsb/domain/4platanos.pt/media/4platanos.pt/onewebmedia/387823___serialized1.jpg",
+  "https://impro.usercontent.one/appid/oneComWsb/domain/4platanos.pt/media/4platanos.pt/onewebmedia/7FA85EE1-893E-45C9-AC0C-1DE1D37FC4C1%20(1).jpeg"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,48 @@
+{
+ "site": "https://restauranteaasm.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://restauranteaasm.com/",
+ "emails": [
+  "restauranteaasm@gmail.com"
+ ],
+ "telefones": [
+  "296 490 001",
+  "925 248 307",
+  "926 385 995"
+ ],
+ "instagram": [
+  "https://www.instagram.com/restauranteaasm"
+ ],
+ "facebook": [
+  "https://www.facebook.com/restauranteaasm"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "RESTAURANTE AASM",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://restauranteaasm.com/wp-content/uploads/2025/09/FOTO-EXTERIOR.webp",
+  "https://restauranteaasm.com/wp-content/uploads/2024/12/en_GB-18x12.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/01/dinner-150x150.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/01/wine-150x150.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/01/sangria-150x150.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/09/BIFE-BATATA-2025.webp",
+  "https://restauranteaasm.com/wp-content/uploads/2025/09/chili-pepper-rev1@2x.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/09/alho-170x300.webp",
+  "https://restauranteaasm.com/wp-content/uploads/2025/01/google-safe-browsing.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/01/devbyazoreslab-2w.png",
+  "https://restauranteaasm.com/wp-content/uploads/2025/01/devbyazoreslab-1w.png"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,45 @@
+{
+ "site": "https://filarchas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://filarchas.pt/",
+ "emails": [
+  "filarchas.escola@gmail.com",
+  "filarchas@filarchas.pt"
+ ],
+ "telefones": [
+  "+351 244 841 511",
+  "+351 917 369 719",
+  "+351 967 356 303",
+  "244 841 511",
+  "917 369 719",
+  "967 356 303"
+ ],
+ "instagram": [
+  "https://www.instagram.com/filarchas/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/filarchas"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Filarmónica de Chãs",
+ "feito_com": null,
+ "imagens": [
+  "https://filarchas.pt/wp-content/uploads/2024/01/Imagem-pagina-inico.png",
+  "https://filarchas.pt/wp-content/uploads/2021/05/inicio-slider-auditorio2.jpg",
+  "https://filarchas.pt/wp-content/uploads/2021/06/inicio-slider-emc-color.png",
+  "https://filarchas.pt/wp-content/uploads/2025/08/Cartazes-EMC_page-0001-scaled.jpg",
+  "https://filarchas.pt/wp-content/uploads/2025/10/cartaz-129-aniversario-scaled.jpg",
+  "https://filarchas.pt/wp-content/uploads/2025/07/Cartazes-EMC_page-0001-scaled.jpg",
+  "https://filarchas.pt/wp-content/uploads/2025/07/Cartazes-EMC_page-0002-scaled.jpg",
+  "https://filarchas.pt/wp-content/uploads/2025/02/1-ciclo-masterclass-1.png",
+  "https://filarchas.pt/wp-content/uploads/2025/01/Cavaquinhos-1.png"
+ ],
+ "viewport_telemovel": true
+}

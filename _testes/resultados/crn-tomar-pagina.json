@@ -1,0 +1,40 @@
+{
+ "site": "https://www.crntomar.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.crntomar.com/",
+ "emails": [
+  "geral@crntomar.com"
+ ],
+ "telefones": [
+  "+351 249 322 267",
+  "+351 249 322 359",
+  "+351 913 898 823"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Centro-De-Reabilita%C3%A7%C3%A3o-Do-Nab%C3%A3o-1444192142508230/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Centro de Reabilitação do Nabão",
+ "feito_com": "WordPress 5.5.25",
+ "imagens": [
+  "https://www.crntomar.com/wp-content/uploads/2019/02/fb_crntomar.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_11.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_1-1.jpg",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_3-1.jpg",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_5.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_6.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_7.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_10.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_8.png",
+  "https://www.crntomar.com/wp-content/uploads/2019/03/crn-tomar-nabao_9.png"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,37 @@
+{
+ "site": "https://www.jf-mora.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-mora.pt/",
+ "emails": [
+  "geral@jf-mora.pt",
+  "mesaafreguesia@jf-mora.pt",
+  "presidente@jf-mora.pt",
+  "secretaria@jf-mora.pt",
+  "sugestoes@jf-mora.pt"
+ ],
+ "telefones": [
+  "266 403 295",
+  "266 409 100",
+  "266 439 070",
+  "935 390 722"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Junta de Freguesia de Mora",
+ "feito_com": "WordPress 6.8.13",
+ "imagens": [
+  "https://www.jf-mora.pt/wp-content/uploads/2018/12/JFMora1.jpg",
+  "https://www.jf-mora.pt/wp-content/uploads/2018/12/cropped-brasao-tran.png",
+  "https://www.jf-mora.pt/wp-content/uploads/2023/07/Capa-01-1.jpg",
+  "https://www.jf-mora.pt/wp-content/uploads/2019/11/Foral.png"
+ ],
+ "viewport_telemovel": true
+}

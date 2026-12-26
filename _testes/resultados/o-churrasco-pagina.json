@@ -1,0 +1,53 @@
+{
+ "site": "https://www.ochurrasco.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.ochurrasco.pt/",
+ "emails": [
+  "exemplo@email.com",
+  "geral@ochurrasco.pt"
+ ],
+ "telefones": [
+  "+351 296 710 656",
+  "+351 912 199 666",
+  "+351296710656"
+ ],
+ "instagram": [
+  "https://www.instagram.com/restauranteochurrasco/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/ochurrascopdl"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "O Churrasco | Restaurante em Ponta Delgada (São Miguel, Açores) — Carnes na Brasa & Vinhos",
+ "feito_com": null,
+ "imagens": [
+  "https://www.ochurrasco.pt/assets/img/banner.webp",
+  "https://www.ochurrasco.pt/assets/img/buffet/buffet_1.webp",
+  "https://www.ochurrasco.pt/assets/img/buffet/buffet_2.webp",
+  "https://www.ochurrasco.pt/assets/img/buffet/buffet_3.webp",
+  "https://www.ochurrasco.pt/assets/img/menu/entrecosto_bio.webp",
+  "https://www.ochurrasco.pt/assets/img/menu/frango.webp",
+  "https://www.ochurrasco.pt/assets/img/menu/vazia.webp",
+  "https://www.ochurrasco.pt/assets/img/vinhos.webp",
+  "https://www.ochurrasco.pt/assets/img/galeria/vazia-grelhada.webp",
+  "https://www.ochurrasco.pt/assets/img/galeria/bife-a-parmegiano.webp",
+  "https://www.ochurrasco.pt/assets/img/galeria/picanha-grelha.webp",
+  "https://www.ochurrasco.pt/assets/img/galeria/arroz-de-marisco.webp"
+ ],
+ "viewport_telemovel": true
+}

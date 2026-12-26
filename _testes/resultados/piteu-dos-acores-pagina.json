@@ -1,0 +1,43 @@
+{
+ "site": "https://www.piteudosacores.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.piteudosacores.pt/",
+ "emails": [
+  "geral@piteudosacores.pt"
+ ],
+ "telefones": [
+  "+351 296 286 089",
+  "+351 296 286 539"
+ ],
+ "instagram": [
+  "https://www.instagram.com/piteudosacores/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/piteudosacores/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Petiscos Pitéu dos Açores | Gastronomia Açoriana em Ponta Delgada",
+ "feito_com": null,
+ "imagens": [
+  "https://www.piteudosacores.pt/imagem.jpg",
+  "https://www.piteudosacores.pt/Menu_Piteu_2025_page comidas-0001.jpg",
+  "https://www.piteudosacores.pt/Menu_Piteu_2025_page-bebidas.jpg",
+  "https://www.piteudosacores.pt/Menu_Piteu_2025_page-vinhos.jpg",
+  "https://www.piteudosacores.pt/polvo_salteado.jpg",
+  "https://www.piteudosacores.pt/prato2.jpg",
+  "https://www.piteudosacores.pt/prato3.jpg",
+  "https://www.piteudosacores.pt/Salada_Piteu_dos_Acores.jpg",
+  "https://www.piteudosacores.pt/Tempura_Piteu_dos_Acores.jpg",
+  "https://www.piteudosacores.pt/Bife_da_Casa_Piteu_dos_Acores.jpg",
+  "https://www.piteudosacores.pt/m.png",
+  "https://www.piteudosacores.pt/j.png"
+ ],
+ "viewport_telemovel": true
+}
