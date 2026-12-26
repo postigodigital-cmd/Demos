@@ -1,0 +1,50 @@
+{
+ "tipo": "comercio",
+ "modelo": "loja",
+ "nome": "19prás2",
+ "marca": "19prás2",
+ "local": "Santo Isidoro · Mafra",
+ "cor": "#37493F",
+ "acento": "#B0673F",
+ "kicker": "Loja de decoração e casa de chá",
+ "titulo": "Lar, doces, lar.",
+ "sub": "Peças para a casa e uma mesa de chá à espera, em Santo Isidoro, Mafra.",
+ "k_serv": "Na loja",
+ "t_serv": "Para a casa e para a mesa.",
+ "servicos": [
+  {
+   "nome": "Decoração",
+   "desc": "Peças escolhidas para a casa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa de chá",
+   "desc": "Chá, café e doces caseiros",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Doces caseiros",
+   "desc": "Feitos para o lanche",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Para oferecer",
+   "desc": "Ideias para um presente",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Sexta a terça, das 9h às 14h"
+ ],
+ "morada": "Estrada da Ponte 19, Santo Isidoro, Mafra",
+ "t_dest": "Viu uma peça no Instagram? Reserve-a por mensagem.",
+ "destaques": [
+  "🏡 Decoração",
+  "🫖 Casa de chá",
+  "🐾 Pet friendly",
+  "📍 Santo Isidoro"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

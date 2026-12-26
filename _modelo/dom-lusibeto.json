@@ -1,0 +1,47 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "Restaurante Dom Lusibeto",
+ "marca": "Dom Lusibeto",
+ "local": "Reguengos de Monsaraz",
+ "cor": "#3A1420",
+ "acento": "#A8453A",
+ "kicker": "Restaurante · Reguengos de Monsaraz",
+ "titulo": "Tradição à mesa, com um toque gourmet.",
+ "sub": "Entradas, peixe e carne na Rua Conde de Monsaraz. Reservas e encomendas.",
+ "k_serv": "Menu",
+ "t_serv": "Do Alentejo, com cuidado.",
+ "servicos": [
+  {
+   "nome": "Entradas",
+   "desc": "Para começar com calma",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Peixe",
+   "desc": "Pratos tradicionais com toque gourmet",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Carne",
+   "desc": "Pratos tradicionais com toque gourmet",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Encomendas",
+   "desc": "Para levar para casa",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [],
+ "morada": "Rua Conde de Monsaraz 38, Reguengos de Monsaraz",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🍽️ Toque gourmet",
+  "🥡 Encomendas",
+  "📍 Reguengos de Monsaraz"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

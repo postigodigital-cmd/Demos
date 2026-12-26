@@ -1,0 +1,51 @@
+{
+ "tipo": "restauracao",
+ "modelo": "balcao",
+ "nome": "Dundee by Koa",
+ "marca": "Dundee by Koa",
+ "local": "Costa de Caparica",
+ "cor": "#5B2333",
+ "acento": "#C25B6E",
+ "kicker": "Atelier de bolos · Costa de Caparica",
+ "titulo": "O bolo da festa, à vossa maneira.",
+ "sub": "Bolos personalizados, bento cakes e bolos vintage, com entregas na Margem Sul e em Lisboa.",
+ "k_serv": "Na vitrine",
+ "t_serv": "Para cada celebração.",
+ "servicos": [
+  {
+   "nome": "Bolos personalizados",
+   "desc": "Tema, cores e tamanho à escolha",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bento cakes",
+   "desc": "Pequenos, para oferecer",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Bolos vintage",
+   "desc": "Com folhos de creme",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Doces de festa",
+   "desc": "Para completar a mesa",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Das 9h às 18h"
+ ],
+ "morada": "Rua João Inácio 22B, Costa de Caparica",
+ "cta1": "Encomendar",
+ "t_dest": "Encomende o bolo para o dia certo.",
+ "destaques": [
+  "🎂 Personalizados",
+  "🍱 Bento cakes",
+  "🚗 Margem Sul e Lisboa",
+  "📍 Costa de Caparica"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

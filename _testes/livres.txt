@@ -342,3 +342,51 @@ cort-tecido fabric
 cort-quarto bedroom curtains
 villa-vinha douro vineyard
 villa-pequeno breakfast table
+gold-petisco portuguese food
+gold-bacalhau codfish
+gold-vinho red wine glass
+gold-sala restaurant interior
+lusi-prato gourmet plate
+lusi-carne grilled meat
+lusi-sobremesa dessert plate
+av-tatuagem tattoo
+av-tatuador tattoo artist
+av-braco tattooed arm
+rod-casamento wedding
+rod-noiva bride
+rod-fotografo photographer camera
+rod-bebe newborn baby
+rod-batizado baby feet
+maui-olhos eyebrows
+maui-unhas nail polish
+maui-pestanas eyelashes
+cor-cavalo horse
+cor-galinha chicken farm
+cor-cabra goat
+cor-pato ducks
+cor-crianca children nature
+alf-serra serra da estrela
+alf-granito granite house portugal
+alf-lareira fireplace
+alf-quarto bedroom window
+pass-montanha mountain village
+pass-cao dog mountain
+pass-mesa breakfast rustic
+pras-decor home decor shelf
+pras-cha tea pot
+pras-scone scones
+pras-loja gift shop
+hydro-caracol spiral staircase
+hydro-portao iron gate
+hydro-inox stainless steel railing
+hydro-soldar welding
+avac-ar air conditioner
+avac-solar solar panels roof
+avac-tecnico technician
+carx-janela aluminium window
+carx-varanda glass balcony
+flor-ramo bouquet
+flor-planta potted plants
+flor-loja flower shop
+rs-canalizacao faucet
+rs-ferramentas tools

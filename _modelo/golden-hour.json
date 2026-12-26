@@ -1,0 +1,50 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "Golden Hour Restaurante",
+ "marca": "Golden Hour",
+ "local": "Elvas",
+ "cor": "#2A2118",
+ "acento": "#B07A2C",
+ "kicker": "Restaurante · Elvas",
+ "titulo": "Cozinha tradicional, à hora dourada.",
+ "sub": "Gastronomia tradicional no Alentejo, à mesa ou em takeaway.",
+ "k_serv": "Menu",
+ "t_serv": "À mesa ou para levar.",
+ "servicos": [
+  {
+   "nome": "Entradas e petiscos",
+   "desc": "Para partilhar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Peixe",
+   "desc": "Pratos tradicionais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Carne",
+   "desc": "Sabores do Alentejo",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Sobremesas",
+   "desc": "Para fechar a refeição",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "12h30–15h00 · 19h30–22h00",
+  "Encerra domingo à tarde e segunda"
+ ],
+ "morada": "Rua de Évora 1A, Elvas",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🍷 Cozinha tradicional",
+  "🥡 Takeaway",
+  "📍 Elvas"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

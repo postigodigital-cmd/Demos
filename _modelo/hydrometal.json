@@ -1,0 +1,48 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "HydroMetal Vicente & Filhos",
+ "marca": "HydroMetal",
+ "local": "Olhão",
+ "cor": "#1F2F3A",
+ "acento": "#B4552D",
+ "kicker": "Serralharia · Olhão",
+ "titulo": "Ferro e inox, feitos à medida.",
+ "sub": "Portões, grades, escadas em caracol e estruturas metálicas, no Algarve.",
+ "k_serv": "Serviços",
+ "t_serv": "Da medida à montagem.",
+ "servicos": [
+  {
+   "nome": "Portões e grades",
+   "desc": "Em ferro ou inox",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escadas em caracol",
+   "desc": "À medida do espaço",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Estruturas metálicas",
+   "desc": "Trabalhos em ferro e inox",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Bombas submersíveis",
+   "desc": "Para furos e poços",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [],
+ "morada": "Olhão, Algarve",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🔩 Ferro e inox",
+  "🌀 Escadas em caracol",
+  "👨‍👦 Vicente & Filhos",
+  "📍 Olhão"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

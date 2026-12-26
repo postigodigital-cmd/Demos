@@ -1,0 +1,44 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Maui by Débora Moutinho",
+ "marca": "Maui",
+ "local": "Santa Maria da Feira",
+ "cor": "#4A2F3A",
+ "acento": "#A65A6A",
+ "kicker": "Beleza · Santa Maria da Feira",
+ "titulo": "O olhar e as mãos em boas mãos.",
+ "sub": "Sobrancelhas, correções e unhas, por marcação, em Santa Maria da Feira.",
+ "k_serv": "Serviços",
+ "t_serv": "Escolha o que precisa.",
+ "servicos": [
+  {
+   "nome": "Sobrancelhas",
+   "desc": "Desenho e cuidado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Correções",
+   "desc": "Para acertar um trabalho anterior",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Unhas",
+   "desc": "Mãos cuidadas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Atendimento por marcação"
+ ],
+ "morada": "Santa Maria da Feira",
+ "cta1": "Marcar",
+ "destaques": [
+  "✨ Sobrancelhas",
+  "💅 Unhas",
+  "📍 Santa Maria da Feira"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

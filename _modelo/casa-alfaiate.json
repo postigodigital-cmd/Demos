@@ -1,0 +1,42 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "refugio",
+ "nome": "Casa Alfaiate",
+ "marca": "Casa Alfaiate",
+ "local": "Nespereira · Gouveia",
+ "cor": "#33302B",
+ "acento": "#9C5B34",
+ "kicker": "Alojamento local · Serra da Estrela",
+ "titulo": "O seu refúgio serrano.",
+ "sub": "Casa com três quartos em Nespereira, Gouveia, às portas da Serra da Estrela.",
+ "k_unid": "A casa",
+ "t_unid": "Para uns dias de serra.",
+ "unidades": [
+  {
+   "nome": "Três quartos",
+   "desc": "Para família ou amigos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Cabaz serrano",
+   "desc": "Oferta em estadias de 4 noites",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Serra da Estrela",
+   "desc": "A partir de Gouveia",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Rua do Carril Velho 27A, Nespereira, Gouveia",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🛏️ 3 quartos",
+  "🧀 Cabaz serrano",
+  "⛰️ Serra da Estrela",
+  "💬 Reserva direta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

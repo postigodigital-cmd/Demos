@@ -153,8 +153,11 @@ def corpo(m, d, itens):
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><div class="grid" style="grid-template-columns:1fr 1fr">{gr}</div>{dest}</section>{promo}
 <section id="pedido" class="rv" style="background:var(--c2)"><div class="k">Pedido online</div><h2>Em 30 segundos.</h2><div class="form">{chips(nomes[:4])}<div class="campo">{G.ico("pin")} Localização</div><div class="campo">{G.ico("cam")} Juntar fotografia</div><a class="btn p" href="#">Enviar</a><div class="nota">Recebe um número de pedido e avisamos quando estiver resolvido. Formulário ilustrativo, só para o esboço.</div></div>{chega("Pedido n.º 0127", n0, "Com localização e fotografia · resposta registada", "o pedido à junta")}</section>'''
     if i == "associacao":
+        # "inscricao" no JSON (opcional) troca os textos do formulário, por exemplo para reservas de visitas
+        f = {"k": "Inscrições", "t": "Inscreva-se online.", "lbl": "Atividade", "campo": "Telemóvel ou email", "b": "Enviar inscrição",
+             "chega": "Nova inscrição", "linha2": "Contacto por telemóvel", "dono": "a inscrição", **d.get("inscricao", {})}
         return f'''<section id="atividades" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2>{cartoes(m, itens, True)}{dest}</section>{promo}
-<section id="inscricao" class="rv" style="background:var(--c2)"><div class="k">Inscrições</div><h2>Inscreva-se online.</h2><div class="form"><div class="lbl">Atividade</div>{chips(nomes[:3])}<div class="campo">Nome</div><div class="campo">Telemóvel ou email</div><a class="btn p" href="#">Enviar inscrição</a>{ilu}</div>{chega("Nova inscrição", "Marta Reis · " + n0, "Contacto por telemóvel", "a inscrição")}</section>'''
+<section id="inscricao" class="rv" style="background:var(--c2)"><div class="k">{e(f["k"])}</div><h2>{e(f["t"])}</h2><div class="form"><div class="lbl">{e(f["lbl"])}</div>{chips(nomes[:3])}<div class="campo">Nome</div><div class="campo">{e(f["campo"])}</div><a class="btn p" href="#">{e(f["b"])}</a>{ilu}</div>{chega(f["chega"], "Marta Reis · " + n0, f["linha2"], f["dono"])}</section>'''
     raise SystemExit("modelo desconhecido: " + i)
 
 def gerar(d, saida, forcado=None):
