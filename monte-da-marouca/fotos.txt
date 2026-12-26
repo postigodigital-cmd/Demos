@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Montargil_Reservoir_waterline_in_the_early_morning%2C_Montargil_Reservoir%2C_Portugal_julesvernex2.jpg/1920px-Montargil_Reservoir_waterline_in_the_early_morning%2C_Montargil_Reservoir%2C_Portugal_julesvernex2.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/5/59/The_swimming_pool_at_Upton_House_-_geograph.org.uk_-_4590216.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ponte_Nova_%28New_Bridge%29%2C_Montargil_reservoir%2C_Montargil%2C_Portugal_julesvernex2.jpg/1920px-Ponte_Nova_%28New_Bridge%29%2C_Montargil_reservoir%2C_Montargil%2C_Portugal_julesvernex2.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ottawa_dog_%28Unsplash%29.jpg/1920px-Ottawa_dog_%28Unsplash%29.jpg

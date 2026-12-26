@@ -1,9 +1,15 @@
 {
+ "icos": [
+  "alerta",
+  "doc",
+  "doc",
+  "cal"
+ ],
  "tipo": "instituicoes",
  "modelo": "junta",
  "nome": "Junta de Freguesia de Vinhais",
- "marca": "Vinhais",
- "local": "Vinhais · Trás-os-Montes",
+ "marca": "Junta de Vinhais",
+ "local": "Trás-os-Montes",
  "cor": "#2F4430",
  "acento": "#9A5B2C",
  "kicker": "Freguesia · Trás-os-Montes",
@@ -34,6 +40,7 @@
  ],
  "morada": "Largo do Arrabalde, n.º 1 R/C, Vinhais",
  "t_dest": "",
+ "cta1": "Comunicar ocorrência",
  "destaques": [
   "🗂️ Atas e editais",
   "📝 Atestados",
@@ -50,5 +57,6 @@
    "licenca": "CC BY-SA 2.0",
    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
 }

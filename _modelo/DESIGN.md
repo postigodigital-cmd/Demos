@@ -86,3 +86,8 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - `node _modelo/reels/gerar.js todos` grava os vídeos 9:16 (1080×1920, 30 fps, sem som) e as imagens claras em `ig/dez3/`. Um só: `gerar.js reel-negocios-marcacoes`; só fotogramas para rever: `--fotos 1,5,9` (saem em /tmp/reels).
 - Os roteiros estão em `_modelo/reels/roteiros.js`: página de exemplo, legendas e toques, com tempos em segundos. O palco (`palco.html`) mostra a página real dentro de um telemóvel, com "Exemplo fictício" sempre à vista.
 - Só páginas `exemplo-*`: sem preços e sem nomes de prospetos.
+
+## Opções novas do gerador (26/12)
+- `cta_curto`: texto do botão do cabeçalho e da barra. `icos`: ícones dos modelos Serviço técnico e Junta (nomes em `gerar_modelos.ICO`). `msg_chega`: mensagem de exemplo no modelo Loja. `inscricao`: textos do formulário no modelo Associação (por exemplo, reservas de visitas).
+- `creditos`: fotografias CC BY e CC BY-SA, com autor e licença no rodapé. `credito_imagem`: a mesma linha na imagem que vai na mensagem, quando a fotografia aparece nela.
+- No modelo Mesa (fundo preto) o nome e os títulos ficam claros mesmo com `cor` escura.

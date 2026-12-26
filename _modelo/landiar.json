@@ -1,4 +1,10 @@
 {
+ "icos": [
+  "neve",
+  "sol",
+  "gota",
+  "chave"
+ ],
  "tipo": "empresas",
  "modelo": "tecnico",
  "nome": "LandiAR Climatizações",
@@ -6,7 +12,7 @@
  "local": "Penamacor",
  "cor": "#123B46",
  "acento": "#B5622B",
- "kicker": "Climatização · Penamacor e Castelo Branco",
+ "kicker": "Climatização · Penamacor",
  "titulo": "O clima ideal, com assistência por perto.",
  "sub": "Venda, instalação, manutenção e assistência técnica na Beira Baixa e na Beira Alta.",
  "k_serv": "Serviços",
@@ -58,5 +64,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0; Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons"
 }

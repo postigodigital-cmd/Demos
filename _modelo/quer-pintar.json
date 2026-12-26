@@ -2,7 +2,7 @@
  "tipo": "empresas",
  "modelo": "obra",
  "nome": "Quer Pintar a Sua Casa?",
- "marca": "Quer Pintar a Sua Casa?",
+ "marca": "Quer Pintar",
  "local": "Algarve",
  "cor": "#1F3F5B",
  "acento": "#C0552B",
@@ -72,5 +72,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografia: Lukeroberts, CC BY-SA 2.5 · Wikimedia Commons"
 }

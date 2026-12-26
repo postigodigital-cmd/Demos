@@ -1,5 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Perfect_Vanilla_Cupcakes_%28Unsplash%29.jpg/1920px-Perfect_Vanilla_Cupcakes_%28Unsplash%29.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Colorful_Cake_%28Unsplash%29.jpg/1920px-Colorful_Cake_%28Unsplash%29.jpg
-u2.jpg https://upload.wikimedia.org/wikipedia/commons/9/9b/A_birthday_cake_2.jpg
-u3.jpg https://pd.w.org/2026/11/6076b06fb2c78d518.93108969.jpeg
-u4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Colorful_candy_cupcakes_%28Unsplash%29.jpg/1920px-Colorful_candy_cupcakes_%28Unsplash%29.jpg

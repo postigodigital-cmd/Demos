@@ -50,6 +50,13 @@ def contraste(c, alvo=4.6):
         r, g, b = int(r * .94), int(g * .94), int(b * .94)
     return "#%02X%02X%02X" % (r, g, b)
 
+def aclarar(c, fundo, alvo=4.6):
+    """Aclara o acento até se ler sobre um fundo escuro (etiquetas do herói e do orçamento, modelo Mesa)."""
+    r, g, b = (int(c[i:i + 2], 16) for i in (1, 3, 5)); f = _lum(fundo) + .05
+    while (_lum("#%02X%02X%02X" % (r, g, b)) + .05) / f < alvo and min(r, g, b) < 250:
+        r, g, b = (min(255, int(x + (255 - x) * .08) + 1) for x in (r, g, b))
+    return "#%02X%02X%02X" % (r, g, b)
+
 def proximos_dias(n=4):
     x = datetime.date.today() + datetime.timedelta(days=1); out = []
     while len(out) < n:
@@ -71,8 +78,11 @@ def montar(d, m0):
     m = dict(m0)
     if d.get("cor") or d.get("acento"):  # cores do cliente (DESIGN.md §3); acento escurecido até contraste >= 4.5 com branco
         v = dict(m0["vars"])
-        if d.get("cor"): v["h"] = v["hc"] = d["cor"]
+        escuro = _lum(v["bg"]) < .1  # modelo Mesa: fundo preto, por isso títulos e nome ficam claros
+        if d.get("cor") and not escuro: v["h"] = v["hc"] = d["cor"]
         if d.get("acento"): v["a"] = v["a2"] = contraste(d["acento"]); v["bt"] = "#fff"
+        if d.get("acento") and escuro: v["a2"] = aclarar(v["a"], v["bg"])
+        elif d.get("acento"): v["ae"] = aclarar(v["a"], v["h"])
         m["vars"] = v
     itens_raw = d.get("unidades") or d.get("servicos") or []
     itens = [(x["nome"], x.get("desc", ""), bool(x.get("img"))) for x in itens_raw]
@@ -82,6 +92,7 @@ def montar(d, m0):
     m["nome"] = d.get("marca") or d["nome"]; m["local"] = d.get("local", "")
     m["kicker"] = d.get("kicker", m["kicker"]); m["titulo"] = d.get("titulo", m["titulo"]); m["sub"] = d.get("sub", m["sub"])
     if d.get("cta1"): m["cta"] = d["cta1"]
+    if d.get("cta_curto"): m["cta_curto"] = d["cta_curto"]  # botão do cabeçalho e da barra
     ilus = " · imagens ilustrativas" if d.get("fotos_ilustrativas") else ""
     m["aviso_html"] = f'<b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/" style="color:inherit">Postigo Digital</a> para {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b>'
     m["titulo_pag"] = "Esboço"; m["rodape"] = "Esboço preparado pela Postigo Digital · postigodigital.pt"; m["beacon"] = BEACON
@@ -99,7 +110,7 @@ def montar(d, m0):
 
 def chega(titulo, linha1, linha2, dono="o pedido"):
     """Teste 19/12: mostra como chega ao dono o pedido feito no formulário ilustrativo."""
-    return (f'<div class="form chega" style="margin-top:16px;background:#fff;color:var(--tx);border-left:4px solid var(--a);gap:6px">'
+    return (f'<div class="form chega" style="margin-top:16px;--tx:#23261F;--h:#23261F;--sv:#5F5F58;--a2:var(--a);background:#fff;color:var(--tx);border-left:4px solid var(--a);gap:6px">'
             f'<div class="lbl" style="color:var(--a2)">Assim chega {e(dono)}</div>'
             f'<small class="nota">{e(titulo)} · agora</small><b style="font-size:15.5px">{e(linha1)}</b><span style="font-size:14.5px">{e(linha2)}</span>'
             f'<div style="display:flex;gap:8px;margin-top:4px"><span class="btn p" style="padding:8px 14px;font-size:14px">Aceitar</span><span class="btn o" style="padding:8px 14px;font-size:14px;color:var(--h)">Responder</span></div>'
@@ -130,7 +141,7 @@ def corpo(m, d, itens):
     if i == "loja":
         g = "".join(f'<div class="card rv">' + (f'<div class="foto" style="aspect-ratio:1;background-image:url({G.img(m, k + 1)})"></div>' if tem else "") + f'<div class="ct" style="padding:10px 12px"><b style="font:600 15px system-ui">{e(n)}</b><span style="font-size:14px">{e(ds)}</span></div></div>' for k, (n, ds, tem) in enumerate(itens))
         return f'''<section id="produtos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">{g}</div>{dest}
-<div class="ctas" style="grid-template-columns:1fr 1fr"><a class="btn p" href="#">Encomendar</a><a class="btn o" style="color:var(--h)" href="#">Visitar a loja</a></div>{chega("Nova mensagem pelo site", "Marta Reis", "Olá! Ainda têm " + n0 + "? Posso levantar amanhã?", "a encomenda")}</section>{promo}
+<div class="ctas" style="grid-template-columns:1fr 1fr"><a class="btn p" href="#">Encomendar</a><a class="btn o" style="color:var(--h)" href="#">Visitar a loja</a></div>{chega("Nova mensagem pelo site", "Marta Reis", d.get("msg_chega") or "Olá! Ainda têm " + n0 + "? Posso levantar amanhã?", "a encomenda")}</section>{promo}
 <section id="oferta" class="rv" style="background:var(--h);color:var(--bg)"><div class="k" style="color:#E6D3B3">Encomendas</div><h2 style="color:#fff">{e(d.get("t_dest", "Escolha por WhatsApp."))}</h2><div class="ctas"><a class="btn" style="background:#fff;color:var(--h)" href="#">Falar por WhatsApp</a></div></section>'''
     if i == "estudio":
         lista = "".join(f'<li><span><b>{e(n)}</b><small>{e(ds)}</small></span></li>' for n, ds, _ in itens)
@@ -140,15 +151,15 @@ def corpo(m, d, itens):
     if i == "obra":
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2>{chips(nomes, -1)}</section>
 <section id="obras" class="rv" style="padding-top:0"><div class="k">Trabalhos</div><h2>O que fazemos.</h2>{cartoes(m, itens, True)}{dest}</section>{promo}
-<section id="orcamento" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:var(--a)">Orçamento</div><h2 style="color:#fff">Conte-nos o trabalho.</h2><div class="form" style="background:#fff;color:var(--tx)"><div class="lbl">Tipo de trabalho</div>{chips(nomes[:3])}<div class="campo alto">Descreva o trabalho e a localidade</div><div class="campo">{G.ico("cam")} Juntar fotografias</div><a class="btn p" href="#">Pedir orçamento</a>{ilu}</div>{chega("Novo pedido de orçamento", "Pedro Alves · " + n0, (loc + " · " if loc else "") + "2 fotografias juntas", "o pedido")}</section>'''
+<section id="orcamento" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:var(--ae,var(--a))">Orçamento</div><h2 style="color:#fff">Conte-nos o trabalho.</h2><div class="form" style="background:#fff;color:var(--tx)"><div class="lbl">Tipo de trabalho</div>{chips(nomes[:3])}<div class="campo alto">Descreva o trabalho e a localidade</div><div class="campo">{G.ico("cam")} Juntar fotografias</div><a class="btn p" href="#">Pedir orçamento</a>{ilu}</div>{chega("Novo pedido de orçamento", "Pedro Alves · " + n0, (loc + " · " if loc else "") + "2 fotografias juntas", "o pedido")}</section>'''
     if i == "tecnico":
-        icos = ["alerta", "doc", "ok", "pessoas"]
+        icos = d.get("icos") or ["alerta", "doc", "ok", "pessoas"]  # "icos" no JSON: nomes de gerar_modelos.ICO
         gr = "".join(f'<div class="form" style="padding:14px;gap:6px">{G.ico(icos[k % 4])}<b style="font-size:15.5px">{e(n)}</b><span class="nota">{e(ds)}</span></div>' for k, (n, ds, _) in enumerate(itens))
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><div class="grid" style="grid-template-columns:1fr 1fr">{gr}</div>{dest}</section>{promo}
 <section id="como" class="rv" style="background:var(--c2)"><div class="k">Como funciona</div><h2>Três passos.</h2><ul class="lista"><li><span><b>1 · Diga-nos o que precisa</b><small>Com uma fotografia, se puder</small></span></li><li><span><b>2 · Combinamos o dia e a hora</b><small>Por WhatsApp ou telefone</small></span></li><li><span><b>3 · Orçamento antes de começar</b><small>Só avançamos com o seu acordo</small></span></li></ul>
 <div class="form" id="pedido" style="margin-top:18px"><div class="lbl">Fazer um pedido</div>{chips(nomes[:3])}<div class="campo">Localidade</div><div class="campo">{G.ico("cam")} Fotografia (opcional)</div><a class="btn p" href="#">Enviar pedido</a>{ilu}</div>{chega("Novo pedido", "Carla Dias · " + n0, (loc + " · " if loc else "") + "com fotografia", "o pedido")}</section>'''
     if i == "junta":
-        icos = ["alerta", "doc", "cal", "pessoas"]
+        icos = d.get("icos") or ["alerta", "doc", "cal", "pessoas"]
         gr = "".join(f'<a class="form" href="#pedido" style="padding:14px;gap:6px;text-decoration:none">{G.ico(icos[k % 4])}<b style="font-size:15.5px;color:var(--h)">{e(n)}</b><span class="nota">{e(ds)}</span></a>' for k, (n, ds, _) in enumerate(itens))
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><div class="grid" style="grid-template-columns:1fr 1fr">{gr}</div>{dest}</section>{promo}
 <section id="pedido" class="rv" style="background:var(--c2)"><div class="k">Pedido online</div><h2>Em 30 segundos.</h2><div class="form">{chips(nomes[:4])}<div class="campo">{G.ico("pin")} Localização</div><div class="campo">{G.ico("cam")} Juntar fotografia</div><a class="btn p" href="#">Enviar</a><div class="nota">Recebe um número de pedido e avisamos quando estiver resolvido. Formulário ilustrativo, só para o esboço.</div></div>{chega("Pedido n.º 0127", n0, "Com localização e fotografia · resposta registada", "o pedido à junta")}</section>'''

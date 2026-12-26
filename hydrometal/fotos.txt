@@ -1,5 +1,0 @@
-hero.jpg https://pd.w.org/2025/01/244678030828184e2.36723317.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wrought-iron_courtyard_gate_in_Adema_Bu%C4%87a_Street%2C_Cernica%2C_Mostar_%282026%29-bs.jpg/1920px-Wrought-iron_courtyard_gate_in_Adema_Bu%C4%87a_Street%2C_Cernica%2C_Mostar_%282026%29-bs.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Metal_spiral_staircase_on_the_side_of_a_warehouse%2C_Segeltorp%2C_Stockholm%2C_Sweden_julesvernex2.jpg/1920px-Metal_spiral_staircase_on_the_side_of_a_warehouse%2C_Segeltorp%2C_Stockholm%2C_Sweden_julesvernex2.jpg
-u3.jpg https://pd.w.org/2024/06/81366759a52e5bbe2.66690715.jpg
-u4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Openwell_Monoset_Pump.jpg/1920px-Openwell_Monoset_Pump.jpg

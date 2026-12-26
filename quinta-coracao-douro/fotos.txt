@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Horse_on_wetlands_%28Unsplash%29.jpg/1920px-Horse_on_wetlands_%28Unsplash%29.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Black_and_white_goat_%28Unsplash%29.jpg/1920px-Black_and_white_goat_%28Unsplash%29.jpg
-u2.jpg https://pd.w.org/2022/03/2036221fc0ad63af3.80570694.jpeg
-u3.jpg https://pd.w.org/2025/12/256693d10adbc2060.35260487.jpeg

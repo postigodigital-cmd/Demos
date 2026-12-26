@@ -1,5 +1,0 @@
-hero.jpg https://pd.w.org/2022/07/9062c8dc5ad6c8b6.75697175.jpeg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Paper-wrapped_bouquet_%28Unsplash%29.jpg/1920px-Paper-wrapped_bouquet_%28Unsplash%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Rural_bouquet_%28Unsplash%29.jpg/1920px-Rural_bouquet_%28Unsplash%29.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Weathered_Pots_%28Unsplash%29.jpg/1920px-Weathered_Pots_%28Unsplash%29.jpg
-u4.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Bouquet_%28Unsplash%29.jpg/1920px-The_Bouquet_%28Unsplash%29.jpg

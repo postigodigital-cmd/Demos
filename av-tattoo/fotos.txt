@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Matt_%2820363131853%29.jpg/1920px-Matt_%2820363131853%29.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/3/31/Tattoo_needle.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/19-Loading_rotary_tattoo_machine_needle_tip_with_ink.jpg/1920px-19-Loading_rotary_tattoo_machine_needle_tip_with_ink.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Forearm_Tattoo_%28Unsplash%29.jpg/1920px-Forearm_Tattoo_%28Unsplash%29.jpg

@@ -1,4 +1,10 @@
 {
+ "icos": [
+  "neve",
+  "chave",
+  "casa",
+  "loja"
+ ],
  "tipo": "empresas",
  "modelo": "tecnico",
  "nome": "Duarte Clima",
@@ -47,12 +53,6 @@
  "linguas": "PT · EN",
  "creditos": [
   {
-   "autor": "Alexarje",
-   "foto": "https://commons.wikimedia.org/wiki/File:Heat_pump_on_a_wall.jpg",
-   "licenca": "CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
-  },
-  {
    "autor": "Dinkun Chen",
    "foto": "https://commons.wikimedia.org/wiki/File:McQuay_AIR_CONDITIONING_AIR_CONDITIONER_INDOOR_UNIT_%282%29.jpg",
    "licenca": "CC BY-SA 4.0",
@@ -64,5 +64,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografia: Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons"
 }

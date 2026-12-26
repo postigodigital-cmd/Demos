@@ -1,9 +1,15 @@
 {
+ "icos": [
+  "doc",
+  "ok",
+  "cal",
+  "alerta"
+ ],
  "tipo": "instituicoes",
  "modelo": "junta",
  "nome": "União de Freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei",
- "marca": "Mogadouro",
- "local": "Mogadouro · Trás-os-Montes",
+ "marca": "Freguesia de Mogadouro",
+ "local": "Trás-os-Montes",
  "cor": "#2B3A55",
  "acento": "#A2602A",
  "kicker": "União de Freguesias · Mogadouro",
@@ -34,6 +40,7 @@
  ],
  "morada": "Mogadouro",
  "t_dest": "",
+ "cta1": "Comunicar ocorrência",
  "destaques": [
   "📝 Atestados e licenças",
   "🏐 Pavilhão gimnodesportivo",
@@ -50,5 +57,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografia: Reis Quarteu, CC BY-SA 4.0 · Wikimedia Commons"
 }

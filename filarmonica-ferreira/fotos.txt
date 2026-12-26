@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Concerto_de_Bandas_Filarm%C3%B3nicas_2026_06.jpg/1920px-Concerto_de_Bandas_Filarm%C3%B3nicas_2026_06.jpg
-u1.jpg https://pd.w.org/2022/01/79261dd47fcd8bc88.68090796.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Concerto_de_Bandas_Filarm%C3%B3nicas_2026_05.jpg/1920px-Concerto_de_Bandas_Filarm%C3%B3nicas_2026_05.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Concerto_de_Bandas_Filarm%C3%B3nicas_2026_02.jpg/1920px-Concerto_de_Bandas_Filarm%C3%B3nicas_2026_02.jpg

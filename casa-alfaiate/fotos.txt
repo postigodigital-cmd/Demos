@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Estrela_Mar%C3%A7o_2010-10.jpg/1920px-Estrela_Mar%C3%A7o_2010-10.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bekah_Russom_2017-04-02_%28Unsplash%29.jpg/1920px-Bekah_Russom_2017-04-02_%28Unsplash%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Queijo_Serra_da_Estrela.jpg/1920px-Queijo_Serra_da_Estrela.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gouveia_-_Portugal_%284418203156%29.jpg/1920px-Gouveia_-_Portugal_%284418203156%29.jpg

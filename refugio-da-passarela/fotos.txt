@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/SerraEstrela-MAR2007-2.JPG/1920px-SerraEstrela-MAR2007-2.JPG
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Take_a_seat_%28Unsplash%29.jpg/1920px-Take_a_seat_%28Unsplash%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Barlow_Ganj_dog_%28Unsplash%29.jpg/1920px-Barlow_Ganj_dog_%28Unsplash%29.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Gouveia_-_Portugal_%2853108607630%29.jpg/1920px-Gouveia_-_Portugal_%2853108607630%29.jpg

@@ -6,7 +6,7 @@
  "local": "Feteiras · São Miguel",
  "cor": "#1C1F22",
  "acento": "#8E6B3E",
- "kicker": "Estúdio de tatuagem · Feteiras, São Miguel",
+ "kicker": "Tatuagem · Feteiras, São Miguel",
  "titulo": "A vossa ideia, na pele.",
  "sub": "Tatuagens de linha fina por André Viveiros, nas Feteiras, ilha de São Miguel.",
  "k_serv": "Tatuagens",
@@ -60,5 +60,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografia: Tony Alter, CC BY 2.0 · Wikimedia Commons"
 }

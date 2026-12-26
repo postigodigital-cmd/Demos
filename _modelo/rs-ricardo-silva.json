@@ -1,4 +1,10 @@
 {
+ "icos": [
+  "neve",
+  "gota",
+  "tomada",
+  "chave"
+ ],
  "tipo": "empresas",
  "modelo": "tecnico",
  "nome": "RS Ricardo Silva Climatização & Obras",
@@ -50,5 +56,6 @@
    "licenca": "CC BY-SA 4.0",
    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
- ]
+ ],
+ "credito_imagem": "Fotografia: Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons"
 }
