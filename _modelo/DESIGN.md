@@ -86,3 +86,8 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - `node _modelo/reels/gerar.js todos` grava os vídeos 9:16 (1080×1920, 30 fps, sem som) e as imagens claras em `ig/dez3/`. Um só: `gerar.js reel-negocios-marcacoes`; só fotogramas para rever: `--fotos 1,5,9` (saem em /tmp/reels).
 - Os roteiros estão em `_modelo/reels/roteiros.js`: página de exemplo, legendas e toques, com tempos em segundos. O palco (`palco.html`) mostra a página real dentro de um telemóvel, com "Exemplo fictício" sempre à vista.
 - Só páginas `exemplo-*`: sem preços e sem nomes de prospetos.
+
+## Cenas desenhadas (26/12)
+- `node _modelo/reels/cenas/gerar.js <candeeiro|23h47|risco|posts>` grava em `ig/jan2/`. São ilustrações e histórias curtas, para alternar com os vídeos do telemóvel (`gerar.js`) e com os cartões de texto.
+- Os vídeos já levam som próprio (`som.py`, sintetizado, sem direitos de terceiros), porque a publicação automática não acrescenta música.
+- Mesmas regras: só a paleta da marca, nomes fictícios, "Exemplo fictício" à vista, sem preços. Números inventados dizem "exemplo ilustrativo".

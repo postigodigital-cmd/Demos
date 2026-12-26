@@ -1,0 +1,46 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Como nasce um esboço · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>
+#fo{position:absolute;left:170px;top:500px;width:740px;height:1090px;border-radius:52px;background:#fff;overflow:hidden;box-shadow:0 30px 70px rgba(30,50,39,.18)}
+#fo>*{position:absolute}#fo svg{left:0;top:0}
+.b{overflow:hidden}.b img{width:100%;height:100%;object-fit:cover;display:block}
+.x{color:#1E3227;white-space:nowrap}
+#am{position:absolute;left:170px;right:170px;top:1500px;display:flex;justify-content:center;gap:34px}#am u{width:104px;height:104px;border-radius:50%;border:7px solid #fff;box-shadow:0 10px 26px rgba(30,50,39,.28)}
+#ok{left:50px;right:50px;top:962px;background:#1E3227;color:#F6F1E6;border-radius:32px;padding:20px 36px;font:600 35px/1.25 D;opacity:0}#ok small{display:block;font:500 28px D;color:#CFD6CC;margin-top:6px}
+</style></head><body class="claro">
+<div id="fo">
+<div id="c0" style="inset:0;background:#FBF5EA"></div>
+<div class="b" id="h0" style="left:0;top:110px;width:740px;height:480px;background:#7A4A22"></div>
+<div class="b" id="h1" style="left:0;top:110px;width:740px;height:480px"><img src="../../../exemplo-negocio/img/hero.jpg"><div style="position:absolute;inset:0;background:linear-gradient(rgba(40,22,8,.1),rgba(40,22,8,.78))"></div></div>
+<div class="x" id="nome" style="left:44px;top:32px;font:700 40px L"></div>
+<div class="x" id="tit" style="left:44px;top:296px;font:700 66px/1.12 L"></div>
+<div class="bt" id="bot" style="left:44px;top:478px;padding:24px 38px;font-size:32px"></div>
+<div class="b" id="f0" style="left:44px;top:650px;width:314px;height:236px;border-radius:26px;background:#E3CFA8"></div><div class="b" id="f1" style="left:44px;top:650px;width:314px;height:236px;border-radius:26px"><img src="../../../exemplo-negocio/img/u1.jpg"></div>
+<div class="b" id="g0" style="left:382px;top:650px;width:314px;height:236px;border-radius:26px;background:#E3CFA8"></div><div class="b" id="g1" style="left:382px;top:650px;width:314px;height:236px;border-radius:26px"><img src="../../../exemplo-negocio/img/u2.jpg"></div>
+<div class="x" id="p1" style="left:44px;top:908px;font:600 34px D"></div><div class="x" id="p2" style="left:382px;top:908px;font:600 34px D"></div>
+<div class="x" id="p3" style="left:44px;top:990px;font:500 31px D;color:#6b6f62"></div>
+<svg id="lap" width="740" height="1090" viewBox="0 0 740 1090" fill="none" stroke="#4E5D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></svg>
+<div id="ok">Encomenda enviada ✓<small>6 pastéis de nata · sábado, às 10h</small></div>
+</div><div id="am"><u style="background:#7A4A22"></u><u style="background:#B4642D"></u><u style="background:#E3CFA8"></u><u style="background:#FBF5EA"></u></div>
+<div class="dedo"></div><div class="pe"><span class="lg"><img src="../../kit/logo.svg">postigo digital</span><span id="nt">Exemplo fictício</span></div>
+<script src="base.js"></script><script>
+const DUR=19.5;let s=11;const r=()=>((s=(s*16807)%2147483647)/2147483647-.5)*7;
+/* traço à mão: a linha passa por pontos ligeiramente fora do sítio */
+const lin=(x,y,a,b)=>{const n=Math.max(2,Math.round(Math.hypot(a-x,b-y)/90));let d='';let px,py;for(let i=0;i<=n;i++){const u=x+(a-x)*i/n+r(),v=y+(b-y)*i/n+r();d+=i?` Q${px} ${py} ${(px+u)/2} ${(py+v)/2}`:`M${u} ${v}`;px=u;py=v}return d+` L${px} ${py}`};
+const cx=(x,y,w,h)=>[lin(x,y,x+w,y),lin(x+w,y,x+w,y+h),lin(x+w,y+h,x,y+h),lin(x,y+h,x,y)];
+/* [início, duração, traços, segundo em que se apaga] */
+const G=[[.25,.35,[lin(44,58,300,58)],4.1],[.6,.5,[lin(620,44,690,44),lin(620,62,690,62),lin(620,80,690,80)],99],[.9,.8,[...cx(20,116,700,466)],7.7],[1.6,.4,[lin(24,120,716,578),lin(716,120,24,578)],7.7],[1.95,.4,[lin(48,330,470,330),lin(48,400,390,400)],4.7],[2.2,.35,cx(46,480,300,80),5.4],[2.4,.45,cx(46,652,310,232),7.9],[2.65,.45,cx(384,652,310,232),7.9],[2.9,.3,[lin(60,850,150,740),lin(150,740,230,810),lin(230,810,340,700)],7.9],[3,.3,[lin(400,850,490,740),lin(490,740,570,810),lin(570,810,680,700)],7.9],[3.1,.3,[lin(48,930,290,930),lin(386,930,600,930)],5.9],[3.25,.3,[lin(48,1010,560,1010)],12.2]];
+const P=[];for(const [a,d,ts,f] of G)ts.forEach((x,i)=>{const e=document.createElementNS('http://www.w3.org/2000/svg','path');e.setAttribute('d',x);q('#lap').append(e);const n=e.getTotalLength();e.style.strokeDasharray=n+' '+n;P.push({e,n,a:a-.8+d*i/ts.length,d:d/ts.length+.12,f})});
+const L=legendas(190,[[0,'Bastidores','Como nasce<br><i>um esboço.</i>'],[3.8,'1 · As palavras','O nome e o que faz,<br><i>sem rodeios.</i>'],[7.3,'2 · As cores','As cores<br><i>da sua casa.</i>'],[10.3,'3 · As fotografias','As suas fotografias,<br><i>em grande.</i>'],[13.2,'4 · O pedido','E um botão<br><i>que funciona.</i>'],[16.4,'Esboço grátis','O seu, em 48 horas.<br><i>Só avança se gostar.</i>']]);
+const esc=(id,x,t,a,d)=>{const n=Math.round(lim((t-a)/d)*x.replace(/<br>/g,'\n').length);q(id).innerHTML=x.replace(/<br>/g,'\n').slice(0,n).replace('\n','<br>')};
+const larg=(id,t,a,d=.8)=>q(id).style.clipPath='inset(0 '+100*(1-su((t-a)/d))+'% 0 0)';
+function em(t){L(t);
+  P.forEach(p=>{p.e.style.strokeDashoffset=p.n*(1-lim((t-p.a)/p.d));p.e.style.opacity=(t<p.a?0:1)*(1-pr(t,p.f,.4))});
+  esc('#nome','Forno do Largo',t,4,.8);esc('#tit','Acabados de sair<br>do forno.',t,4.6,1);esc('#bot','Encomendar',t,5.5,.5);esc('#p1','Folhados',t,5.8,.5);esc('#p2','Pastéis de nata',t,6,.4);esc('#p3','Todos os dias, das 7h às 19h',t,12.3,.7);
+  const c=su((t-8.2)/.6);q('#c0').style.opacity=c;larg('#h0',t,8.3);larg('#f0',t,8.6);larg('#g0',t,8.8);
+  q('#tit').style.color=t>8.6?'#fff':'#1E3227';q('#bot').style.background=t>8.8?'#B4642D':'transparent';q('#bot').style.color=t>8.8?'#fff':'#1E3227';
+  qa('#am u').forEach((u,i)=>{const e=mola((t-7.5-i*.12)/.5),o=pr(t,9.7,.3);u.style.opacity=t<7.5+i*.12?0:1-o;u.style.transform='translateY('+(200*(1-e))+'px)'});
+  larg('#h1',t,10.6,1);larg('#f1',t,11.3);larg('#g1',t,11.7);
+  const b=t>14.4&&t<14.65?.94:1;q('#bot').style.transform='scale('+b+')';ver(q('#ok'),t,14.7,null,90);
+  q('#nt').textContent=t>16.5?'postigodigital.pt':'Exemplo fictício';
+  q('.dedo').style.opacity=0;toque(t,14.5,350,1016);}
+</script></body></html>
