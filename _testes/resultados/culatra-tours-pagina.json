@@ -1,0 +1,48 @@
+{
+ "site": "https://www.culatratours.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.culatratours.pt/",
+ "emails": [
+  "apoio@consumidoronline.pt",
+  "cimaal@mail.telepac.pt",
+  "culatratours@gmail.com"
+ ],
+ "telefones": [
+  "+351912816849",
+  "+351968374764",
+  "289 823 135"
+ ],
+ "instagram": [
+  "https://www.instagram.com/culatratours/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/culatratours/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351968374764"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Culatra Tours",
+ "feito_com": null,
+ "imagens": [
+  "https://culatratours.com/img/facebook.jpg",
+  "https://www.culatratours.pt/images/event-01.jpg",
+  "https://www.culatratours.pt/images/event-02.jpg",
+  "https://www.culatratours.pt/images/event-03.jpg",
+  "https://www.culatratours.pt/images/event-04.jpg",
+  "https://www.culatratours.pt/images/event-05.jpg",
+  "https://www.culatratours.pt/images/event-06.jpg",
+  "https://www.culatratours.pt/images/event-07.jpg",
+  "https://www.culatratours.pt/images/event-08.jpg",
+  "https://www.culatratours.pt/images/deals/offer.jpg",
+  "https://www.culatratours.pt/images/partners/org_3edd7585-7923-ed11-b83d-000d3a2c21bb.png",
+  "https://www.culatratours.pt/images/partners/gay-hand.png"
+ ],
+ "viewport_telemovel": true
+}

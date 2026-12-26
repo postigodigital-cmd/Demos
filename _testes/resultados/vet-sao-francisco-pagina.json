@@ -1,0 +1,47 @@
+{
+ "site": "https://www.veterinariosantarem.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://veterinariosantarem.com/",
+ "emails": [
+  "geral@veterinariosantarem.com"
+ ],
+ "telefones": [
+  "+351243140332",
+  "214.307692",
+  "230.461538",
+  "243 140 332",
+  "285714286",
+  "912085858"
+ ],
+ "instagram": [
+  "https://www.instagram.com/veterinariosantarem/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/veterinario.santarem/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Veterinário em Santarém? Clínica Veterinária São Francisco de Assis",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://veterinariosantarem.com/wp-content/uploads/2024/09/23012024-IMG_7050-scaled.jpg",
+  "https://veterinariosantarem.com/wp-content/uploads/2026/12/IMG_3920-scaled.webp",
+  "https://veterinariosantarem.com/wp-content/uploads/2023/10/domicilios-clinica-veterinaria-servicos-caes-gatos-medicos-veterinarios-deslocacao-scaled.webp",
+  "https://tile.openstreetmap.org/17/62370/49986.png",
+  "https://tile.openstreetmap.org/17/62370/49987.png",
+  "https://tile.openstreetmap.org/17/62370/49988.png",
+  "https://tile.openstreetmap.org/17/62371/49986.png",
+  "https://tile.openstreetmap.org/17/62371/49987.png",
+  "https://tile.openstreetmap.org/17/62371/49988.png",
+  "https://tile.openstreetmap.org/17/62372/49986.png",
+  "https://tile.openstreetmap.org/17/62372/49987.png",
+  "https://tile.openstreetmap.org/17/62372/49988.png"
+ ],
+ "viewport_telemovel": true
+}

@@ -88,7 +88,7 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Só páginas `exemplo-*`: sem preços e sem nomes de prospetos.
 
 ## Opções novas do gerador (26/12)
-- `cta_curto`: texto do botão do cabeçalho e da barra. `icos`: ícones dos modelos Serviço técnico e Junta (nomes em `gerar_modelos.ICO`). `msg_chega`: mensagem de exemplo no modelo Loja. `inscricao`: textos do formulário no modelo Associação (por exemplo, reservas de visitas).
+- `cta_curto`: texto do botão do cabeçalho e da barra. `icos`: ícones dos modelos Serviço técnico e Junta (nomes em `gerar_modelos.ICO`). `msg_chega`: mensagem de exemplo no modelo Loja. `inscricao`: textos do formulário no modelo Associação (por exemplo, reservas de visitas). `passos` e `pedido`: textos dos três passos e do formulário no modelo Serviço técnico, para serviços sem fotografia (contabilidade, aulas de condução).
 - `creditos`: fotografias CC BY e CC BY-SA, com autor e licença no rodapé. `credito_imagem`: a mesma linha na imagem que vai na mensagem, quando a fotografia aparece nela.
 - No modelo Mesa (fundo preto) o nome e os títulos ficam claros mesmo com `cor` escura.
 

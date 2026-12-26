@@ -1,0 +1,50 @@
+{
+ "site": "https://clinicacoralentejo.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://clinicacoralentejo.pt/",
+ "emails": [
+  "agendamentos@clinicacoralentejo.pt",
+  "geral@clinicacoralentejo.pt"
+ ],
+ "telefones": [
+  "202204061",
+  "202501262",
+  "214.307692",
+  "230.461538",
+  "236233880",
+  "245 308 040"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://facebook.com/1205732092782522",
+  "https://facebook.com/134573966715447",
+  "https://facebook.com/196000683761123"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://clinicacoralentejo.pt/wp-content/plugins/creame-whatsapp-me/public/css/joinchat.min.css?ver=6.1.2"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Clinica Médica em Portalegre - Clinica Cor Alentejo",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://clinicacoralentejo.pt/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/06/urologia-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2025/01/Reumatologia-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/06/psiquiatria-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/06/psicologia-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/06/Otorrinolaringologia-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/06/Osteopatia-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/04/Ortopedia-580x360.jpeg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2022/06/neurologia-580x360.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2016/10/06-500x500.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2016/10/05-500x500.jpg",
+  "https://clinicacoralentejo.pt/wp-content/uploads/2016/10/04-500x500.jpg"
+ ],
+ "viewport_telemovel": true
+}

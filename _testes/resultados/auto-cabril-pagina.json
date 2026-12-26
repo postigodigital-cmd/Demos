@@ -1,0 +1,28 @@
+{
+ "site": "http://www.autocabril.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://autocabril.pt/",
+ "emails": [
+  "geral@autocabril.pt"
+ ],
+ "telefones": [
+  "259 374 421",
+  "916 569 459"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2014,
+ "titulo": "Escola de Condução AutoCabril",
+ "feito_com": null,
+ "imagens": [
+  "https://autocabril.pt/images/theme-pics/i006570.png"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,43 @@
+{
+ "site": "https://cerpros.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cerpros.pt/",
+ "emails": [
+  "geral@cerpros.pt"
+ ],
+ "telefones": [
+  "200341027",
+  "205377247",
+  "210000003",
+  "212707519",
+  "231382563",
+  "233310326"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cerpros_lda/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CERPROS"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "CLÍNICA CERPROS – A Clínica Cerpros em Portalegre oferece consultas médicas e especialidades com profissionais qualifica",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://cerpros.pt/wp-content/uploads/elementor/thumbs/phone-pmywazdqwi5h9mvct9kxj14sjl153t745d3hntzo3s.png",
+  "https://cerpros.pt/wp-content/uploads/elementor/thumbs/mail-pmyvxn27x1gop97q0dksof47t8h7mbalarf9y9kzmk.png",
+  "https://cerpros.pt/wp-content/uploads/elementor/thumbs/clock-pmywf5rxdi69sonlkl24s2aevf6eeq1fbs8sjf1994.png",
+  "https://cerpros.pt/wp-content/uploads/2022/10/slider1.jpg",
+  "https://cerpros.pt/wp-content/uploads/2022/11/1-1.png",
+  "https://cerpros.pt/wp-content/uploads/2022/11/2-1.png",
+  "https://cerpros.pt/wp-content/uploads/elementor/thumbs/phone-pmywazdr00ge72q1ys1tp48ntrro75gdf3v3r588wo.png",
+  "https://cerpros.pt/wp-content/uploads/2022/03/mail.png"
+ ],
+ "viewport_telemovel": true
+}

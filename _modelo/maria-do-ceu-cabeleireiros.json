@@ -1,0 +1,48 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Maria do Céu Cabeleireiros",
+ "marca": "Maria do Céu",
+ "local": "Viana do Castelo",
+ "cor": "#3A2A33",
+ "acento": "#9C5468",
+ "kicker": "Cabeleireiros e estética · Viana do Castelo",
+ "titulo": "O seu estilo, em boas mãos.",
+ "sub": "Corte, cor, tratamentos e noivas na Rua Cândido dos Reis.",
+ "k_serv": "Serviços",
+ "t_serv": "Para o dia a dia e para o grande dia.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "desc": "Mulher, homem e criança",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Brushing",
+   "desc": "Liso, brilhante e duradouro"
+  },
+  {
+   "nome": "Tratamentos",
+   "desc": "Cor e cabelo cuidados"
+  },
+  {
+   "nome": "Noivas",
+   "desc": "Penteado para o grande dia"
+  }
+ ],
+ "horario": [
+  "Segunda a sábado, 9h00–19h00",
+  "Telefone: 258 821 214"
+ ],
+ "morada": "Rua Cândido dos Reis 15, Viana do Castelo",
+ "cta1": "Marcar",
+ "destaques": [
+  "✂️ Corte e cor",
+  "👰 Noivas",
+  "💆 Tratamentos",
+  "📍 Viana do Castelo"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

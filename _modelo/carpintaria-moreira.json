@@ -1,0 +1,48 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Carpintaria Moreira",
+ "marca": "Carpintaria Moreira",
+ "local": "Oleirinhos · Bragança",
+ "cor": "#33291F",
+ "acento": "#A2602A",
+ "kicker": "Carpintaria e marcenaria · Bragança",
+ "titulo": "Madeira à medida da sua casa.",
+ "sub": "Empresa de família em Oleirinhos, desde 1994. Do desenho em 3D à montagem.",
+ "k_serv": "Serviços",
+ "t_serv": "Do desenho à montagem.",
+ "servicos": [
+  {
+   "nome": "Cozinhas",
+   "desc": "Por medida, com desenho em 3D",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escadas e carpintaria",
+   "desc": "Escadas, tetos e revestimentos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Roupeiros e armários",
+   "desc": "Portas de abrir ou de correr"
+  },
+  {
+   "nome": "Portas e pavimentos",
+   "desc": "Madeira maciça e outros materiais"
+  }
+ ],
+ "horario": [
+  "Telefone: 273 322 662"
+ ],
+ "morada": "Rua Principal 6, Oleirinhos, Bragança",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🪵 Desde 1994",
+  "📐 Desenho em 3D",
+  "🚪 Portas e pavimentos",
+  "📍 Bragança"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://escoladeconducaojl.pt/",
+ "data": "2026-12-26T18:00:45.379Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 93,
+ "boas_praticas": 96,
+ "seo": 40,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "3.3 s",
+ "tempo_total_bloqueio": "1,080 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

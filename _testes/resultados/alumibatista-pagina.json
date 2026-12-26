@@ -1,0 +1,41 @@
+{
+ "site": "https://www.alumibatista.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.alumibatista.com/",
+ "emails": [
+  "geral@alumibatista.com"
+ ],
+ "telefones": [
+  "+351 291 942 765",
+  "+351 965 014 428"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Alumibatista-Construções-LDA-521221181265962/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2016,
+ "titulo": "Alumibatista",
+ "feito_com": "Joomla! - Open Source Content Management",
+ "imagens": [
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/15003181_1158097477578326_159659023069111292_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/2.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/13040912_1018361221551953_1478260080681481744_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/13002338_1018361264885282_5218585798788950109_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/12357079_947652875289455_8289523366019839868_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/10827934_786591674728910_4733361164597513344_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/11289140_863132093741534_3441929203778285132_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/11426731_863131313741612_2864453674341243734_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/1167238_548986751822738_1836298856_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/11856325_893461817375228_1760284855874786351_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/11888162_893461917375218_5605700905532539684_o.jpg",
+  "https://www.alumibatista.com/images/ap-smart-layerslider/homepage3/1921050_947653145289428_2214002724364364201_o.jpg"
+ ],
+ "viewport_telemovel": true
+}

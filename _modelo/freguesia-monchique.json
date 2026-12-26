@@ -1,0 +1,63 @@
+{
+ "icos": [
+  "alerta",
+  "doc",
+  "doc",
+  "cal"
+ ],
+ "tipo": "instituicoes",
+ "modelo": "junta",
+ "nome": "Freguesia de Monchique",
+ "marca": "Freguesia de Monchique",
+ "local": "Monchique · Algarve",
+ "cor": "#2C4A33",
+ "acento": "#9A5B2C",
+ "kicker": "Freguesia · Serra de Monchique",
+ "titulo": "Monchique, mais perto de quem cá vive.",
+ "sub": "Pedidos, atas, editais e atendimento do presidente, a partir do telemóvel.",
+ "k_serv": "Balcão do cidadão",
+ "t_serv": "Tratar de assuntos à distância.",
+ "servicos": [
+  {
+   "nome": "Comunicar ocorrência",
+   "desc": "Com local e fotografia"
+  },
+  {
+   "nome": "Documentos",
+   "desc": "Pedidos e formulários"
+  },
+  {
+   "nome": "Atas e editais",
+   "desc": "Assembleia e executivo"
+  },
+  {
+   "nome": "Falar com o presidente",
+   "desc": "Quartas, 9h30–12h30"
+  }
+ ],
+ "horario": [
+  "Dias úteis, 9h00–12h30 e 14h00–16h00",
+  "Telefone: 282 912 871"
+ ],
+ "morada": "Rua D. Francisco Gomes do Avelar 8, Monchique",
+ "t_dest": "",
+ "cta1": "Comunicar ocorrência",
+ "destaques": [
+  "🗂️ Atas e editais",
+  "🛍️ Comércio local",
+  "🌿 Património e tradições",
+  "📍 Monchique"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Bextrel",
+   "foto": "https://commons.wikimedia.org/wiki/File:Monchique_-_19.09.2019.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Bextrel, CC BY-SA 4.0 · Wikimedia Commons"
+}

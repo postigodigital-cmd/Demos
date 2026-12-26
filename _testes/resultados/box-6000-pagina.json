@@ -1,0 +1,34 @@
+{
+ "site": "https://box6000.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://box6000.pt/",
+ "emails": [
+  "geral@box6000.pt"
+ ],
+ "telefones": [
+  "965 078 787",
+  "966 487 272"
+ ],
+ "instagram": [
+  "https://instagram.com/box6000_cb?utm_source=ig_profile_share&"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Box6000/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Box 6000 – Castelo Branco",
+ "feito_com": "WordPress 6.0.19",
+ "imagens": [
+  "https://box6000.pt/wp-content/uploads/2018/09/people-2599796_1920-377x700.jpg",
+  "https://box6000.pt/wp-content/uploads/2018/09/fitness-1517986_1920BW-377x700.jpg",
+  "https://box6000.pt/wp-content/uploads/2018/06/young-man-architect-in-office-PPMNPNG-min-428x417.jpg"
+ ],
+ "viewport_telemovel": true
+}

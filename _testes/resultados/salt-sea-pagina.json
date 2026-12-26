@@ -1,0 +1,36 @@
+{
+ "site": "https://saltsea.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://saltsea.pt/",
+ "emails": [
+  "comercial@saltsea.pt"
+ ],
+ "telefones": [
+  "+351 961 010 907"
+ ],
+ "instagram": [
+  "https://www.instagram.com/saltseaboattours"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Salt & Sea - Passeios na Ria Formosa Algarve Olhão Faro",
+ "feito_com": null,
+ "imagens": [
+  "https://saltsea.pt/images/img-social.png",
+  "https://saltsea.pt/downloads/pacotes/7/imagem.jpg",
+  "https://saltsea.pt/downloads/pacotes/42/imagem.jpg",
+  "https://saltsea.pt/downloads/pacotes/44/imagem.jpg",
+  "https://saltsea.pt/downloads/pacotes/45/imagem.jpg",
+  "https://saltsea.pt/images/livro.png",
+  "https://saltsea.pt/images/map-marker/01.png",
+  "https://saltsea.pt/images/map-marker/02.png"
+ ],
+ "viewport_telemovel": true
+}

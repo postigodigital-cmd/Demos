@@ -1,0 +1,30 @@
+{
+ "site": "https://www.sodinamica.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.sodinamica.pt/",
+ "emails": [
+  "admin@sodinamica.pt",
+  "geral@sodinamica.pt"
+ ],
+ "telefones": [
+  "291 742 404"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2021,
+ "titulo": "Sodinamica Funchal",
+ "feito_com": null,
+ "imagens": [
+  "https://www.sodinamica.pt/img/slide-3.jpg",
+  "https://www.sodinamica.pt/img/slide-31.jpg",
+  "https://www.sodinamica.pt/img/slide-32.jpg"
+ ],
+ "viewport_telemovel": true
+}

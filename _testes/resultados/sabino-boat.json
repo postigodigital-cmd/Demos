@@ -1,0 +1,16 @@
+{
+ "site": "https://www.sabinoboattours.com/",
+ "data": "2026-12-26T17:55:55.479Z",
+ "modo": "telemóvel",
+ "velocidade": 53,
+ "acessibilidade": 66,
+ "boas_praticas": 89,
+ "seo": 91,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "12.0 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0.274",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,38 @@
+{
+ "site": "https://www.natura-algarve.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.natura-algarve.com/",
+ "emails": [
+  "info@natura-algarve.com"
+ ],
+ "telefones": [
+  "+351 918 056 674",
+  "+351918056674",
+  "248195965",
+  "936160836"
+ ],
+ "instagram": [
+  "https://www.instagram.com/naturaalgarve"
+ ],
+ "facebook": [
+  "https://www.facebook.com/NaturaAlgarveBoatTrips/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351918056674"
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Natura Algarve | Eco & Boat Tours in Ria Formosa, Faro, Portugal",
+ "feito_com": null,
+ "imagens": [
+  "https://www.natura-algarve.com/wp-content/uploads/sites/7457/2024/07/DSC00950.jpg?w=700&h=700&zoom=2",
+  "https://www.natura-algarve.com/wp-content/uploads/sites/7457/2024/08/image.psd63.png",
+  "https://www.natura-algarve.com/wp-content/uploads/sites/7457/2024/08/image.psd64.png"
+ ],
+ "viewport_telemovel": true
+}

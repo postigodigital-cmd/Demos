@@ -1,0 +1,49 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "x-Smile Clínicas Dentárias",
+ "marca": "x-Smile",
+ "local": "Portalegre",
+ "cor": "#16405A",
+ "acento": "#1F7A8C",
+ "kicker": "Clínicas dentárias · Portalegre e Montemor-o-Novo",
+ "titulo": "Sorria com confiança.",
+ "sub": "Do check-up à ortodontia, com um plano de tratamento explicado passo a passo.",
+ "k_serv": "Tratamentos",
+ "t_serv": "Para toda a família.",
+ "servicos": [
+  {
+   "nome": "Check-up",
+   "desc": "Cuidado oral e prevenção",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Ortodontia",
+   "desc": "Metálica, estética ou transparente"
+  },
+  {
+   "nome": "Implantes",
+   "desc": "Implantes e próteses"
+  },
+  {
+   "nome": "Crianças",
+   "desc": "Odontopediatria"
+  }
+ ],
+ "horario": [
+  "Segunda a sexta, 9h00–18h30",
+  "Sábado, 9h00–18h00"
+ ],
+ "morada": "Portalegre e Montemor-o-Novo",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🦷 Check-up",
+  "😁 Ortodontia",
+  "👧 Odontopediatria",
+  "📍 Duas clínicas"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

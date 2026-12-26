@@ -1,0 +1,49 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Mestre André",
+ "marca": "Mestre André",
+ "local": "Funchal · Madeira",
+ "cor": "#1E3440",
+ "acento": "#A85A2A",
+ "kicker": "Caixilharia de alumínio · Funchal",
+ "titulo": "Mais luz, mais silêncio, mais casa.",
+ "sub": "Janelas, portas e guardas em vidro, com mais de 20 anos de experiência no Funchal.",
+ "k_serv": "Serviços",
+ "t_serv": "Do vidro partido à casa toda.",
+ "servicos": [
+  {
+   "nome": "Caixilharia em alumínio",
+   "desc": "Janelas, portas e portões",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Guardas em vidro",
+   "desc": "Escadas e varandas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Substituição de vidros",
+   "desc": "Partidos ou danificados",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Manutenção",
+   "desc": "Reparar o que já tem"
+  }
+ ],
+ "horario": [
+  "Telefone: 291 222 398"
+ ],
+ "morada": "Funchal, Madeira",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🪟 Janelas e portas",
+  "🔧 Reparações",
+  "🦟 Redes mosquiteiras",
+  "📍 Funchal"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.mccabeleireiros.com/",
+ "data": "2026-12-26T18:01:28.109Z",
+ "modo": "telemóvel",
+ "velocidade": 38,
+ "acessibilidade": 89,
+ "boas_praticas": 57,
+ "seo": 85,
+ "primeiro_conteudo": "14.8 s",
+ "maior_conteudo": "47.3 s",
+ "tempo_total_bloqueio": "220 ms",
+ "estabilidade_cls": "0.264",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

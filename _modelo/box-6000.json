@@ -1,0 +1,67 @@
+{
+ "cta_curto": "Experimentar",
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Box 6000",
+ "marca": "Box 6000",
+ "local": "Castelo Branco",
+ "cor": "#20262B",
+ "acento": "#B4472A",
+ "kicker": "Treino funcional · Castelo Branco",
+ "titulo": "Treinar em grupo, evoluir ao seu nível.",
+ "sub": "Aulas em grupo, com treinador, das 7h15 às 20h30.",
+ "k_serv": "Aulas",
+ "t_serv": "Por onde começar.",
+ "servicos": [
+  {
+   "nome": "Fundamentos",
+   "desc": "Para quem está a começar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Class",
+   "desc": "O treino do dia, em grupo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Open Box",
+   "desc": "Para atletas com experiência",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Segunda a sexta, 7h15–20h30",
+  "Telefone: 965 078 787"
+ ],
+ "morada": "Travessa do Terminal, Castelo Branco",
+ "cta1": "Marcar aula experimental",
+ "menu": [
+  [
+   "atividades",
+   "Aulas"
+  ],
+  [
+   "inscricao",
+   "Experimentar"
+  ]
+ ],
+ "inscricao": {
+  "k": "Experimentar",
+  "t": "Marque a sua aula.",
+  "lbl": "Aula",
+  "campo": "Telemóvel e hora preferida",
+  "b": "Marcar aula",
+  "chega": "Nova marcação",
+  "linha2": "Terça, 18h30 · primeira aula",
+  "dono": "a marcação"
+ },
+ "destaques": [
+  "🏋️ Treino funcional",
+  "👥 Aulas em grupo",
+  "🌅 Desde as 7h15",
+  "📍 Castelo Branco"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}
