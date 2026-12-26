@@ -103,8 +103,9 @@ def montar(d, m0):
     m["selos"] = f'<div class="selos">{sel}</div>' if sel else ""
     info = []
     if d.get("morada") or d.get("local"): info.append(("pin", d.get("morada") or d["local"]))
-    for h in d.get("horario", []): info.append(("rel", h))
-    info.append(("tel", "WhatsApp e telefone"))
+    linhas = d.get("horario", []); fone = [h for h in linhas if h.startswith("Telefone")]
+    info += [("rel", h) for h in linhas if h not in fone] + [("tel", h) for h in fone]
+    info.append(("msg", "WhatsApp") if fone else ("tel", "WhatsApp e telefone"))
     m["info"] = info[:5]
     return m, itens
 
@@ -146,7 +147,7 @@ def corpo(m, d, itens):
     if i == "estudio":
         lista = "".join(f'<li><span><b>{e(n)}</b><small>{e(ds)}</small></span></li>' for n, ds, _ in itens)
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><ul class="lista">{lista}</ul>{dest}</section>{promo}
-<section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div>{chips(nomes[:4])}<div class="lbl">Dia</div>{chips(dchips, 1)}<div class="lbl">Hora</div>{chips(["10h00", "11h30", "14h30", "16h00"], 2, (0,))}<a class="btn p" href="#">Pedir marcação</a>{ilu}</div>{chega("Nova marcação", "Sofia Lopes · " + n0, dchips[2] + " · 10h00", "a marcação")}</section>
+<section id="marcar" class="rv" style="background:var(--c2)"><div class="k">Marcar</div><h2>Escolha o dia e a hora.</h2><div class="form"><div class="lbl">Serviço</div>{chips(nomes[:4])}<div class="lbl">Dia</div>{chips(dchips, 1)}<div class="lbl">Hora</div>{chips(["10h00", "11h30", "14h30", "16h00"], 2, (0,))}<a class="btn p" href="#">Pedir marcação</a>{ilu}</div>{chega("Nova marcação", "Sofia Lopes · " + n0, dchips[1] + " · 14h30", "a marcação")}</section>
 <section id="estudio" class="rv"><div class="foto" style="border-radius:var(--r);background-image:url({G.img(m, 1)})"></div></section>'''
     if i == "obra":
         return f'''<section id="servicos" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2>{chips(nomes, -1)}</section>

@@ -1,1 +1,3 @@
 hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Woman_hand_steering_wheel_%28Unsplash%29.jpg/1920px-Woman_hand_steering_wheel_%28Unsplash%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Car_countryside_road_Edinburgh_%28Unsplash%29.jpg/1920px-Car_countryside_road_Edinburgh_%28Unsplash%29.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Car_dashboard_on_highway_%28Unsplash%29.jpg/1920px-Car_dashboard_on_highway_%28Unsplash%29.jpg
