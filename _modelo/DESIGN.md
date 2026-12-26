@@ -31,7 +31,7 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 - **Topo:** fotografia a toda a largura com gradiente escuro em baixo, etiqueta pequena em maiúsculas espaçadas, título curto (até ~8 palavras), subtítulo de uma ou duas linhas e dois botões (principal + WhatsApp).
 - **Cartões:** cantos de 16 px, borda `#ebe3d4`, fotografia 16:10 por cima.
 - **Barra fixa em baixo** (aparece depois do topo): ação principal + WhatsApp.
-- **Cabeçalho numa só linha** a 360 px: nome (com mais de 19 letras passa para letra menor em duas linhas, para se ler inteiro) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
+- **Cabeçalho numa só linha** a 360 px: nome (com mais de 16 letras passa para letra menor em duas linhas, para se ler inteiro) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
 
 ## 4. Conteúdo: o que entra e o que não entra
 

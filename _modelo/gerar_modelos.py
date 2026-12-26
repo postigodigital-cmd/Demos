@@ -127,7 +127,7 @@ def pagina(m, corpo, css_extra=""):
 <link rel="preload" as="image" href="{img(m,0)}" fetchpriority="high">
 <title>{e(m["nome"])} · {m.get("titulo_pag") or ("Modelo "+e(m["modelo"]))} · Postigo Digital</title><style>{varcss}{BASE}{CAL_CSS}{css_extra}</style></head><body>
 <div class="aviso">{m.get("aviso_html") or ('<b>Modelo "'+e(m["modelo"])+'"</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b>')}</div>
-<header><a class="marca{" cp" if len(m["nome"]) > 19 else ""}" href="#">{e(m["nome"])}</a><span class="lg">PT · EN</span><a class="hb" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false"><i></i></button></header>
+<header><a class="marca{" cp" if len(m["nome"]) > 16 else ""}" href="#">{e(m["nome"])}</a><span class="lg">PT · EN</span><a class="hb" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false"><i></i></button></header>
 <div class="gav" inert><nav aria-label="Secções"><button class="x" type="button" aria-label="Fechar">×</button>{menu}<a href="#contactos">Contactos</a><span class="lgd">PT · EN</span></nav></div>
 <main>
 {corpo}
