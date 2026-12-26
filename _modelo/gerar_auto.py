@@ -15,7 +15,8 @@ e = html.escape
 
 POR_TIPO = {"alojamentos": ["refugio", "luminosa"], "restauracao": ["balcao", "mesa"], "comercio": ["loja", "estudio"],
             "empresas": ["obra", "tecnico"], "instituicoes": ["junta", "associacao"]}
-BEACON = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a3b89414fee64e46a75b1ccb7246c2ec"}'></script><!-- End Cloudflare Web Analytics -->"""
+# As visitas da Postigo não contam: abrir uma vez qualquer esboço com ?nos=1 marca esse navegador (?nos=0 desmarca).
+BEACON = """<!-- Cloudflare Web Analytics --><script>(function(){var n;try{var q=/[?&]nos=([01])/.exec(location.search);if(q)q[1]==='1'?localStorage.setItem('pd_nos','1'):localStorage.removeItem('pd_nos');n=localStorage.getItem('pd_nos')}catch(x){}if(!n)document.write("<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\\"token\\": \\"a3b89414fee64e46a75b1ccb7246c2ec\\"}'><\\/script>")})()</script><!-- End Cloudflare Web Analytics -->"""
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelos-usados.json")
@@ -117,6 +118,16 @@ def chega(titulo, linha1, linha2, dono="o pedido"):
             f'<div style="display:flex;gap:8px;margin-top:4px"><span class="btn p" style="padding:8px 14px;font-size:14px">Aceitar</span><span class="btn o" style="padding:8px 14px;font-size:14px;color:var(--h)">Responder</span></div>'
             f'<div class="nota">Chega por email e WhatsApp, com tudo para responder. Nomes e dados ilustrativos.</div></div>')
 
+def gostou(marca, slug, frase="Adaptamos às vossas fotografias, sem custo. Só avança se gostar."):
+    """26/12: único botão do esboço que funciona. Abre o WhatsApp da Postigo com o nome do negócio e a referência E-<slug>.
+    Tem as cores da Postigo, para não se confundir com os botões ilustrativos do negócio."""
+    from urllib.parse import quote
+    txt = quote(f"Olá! Vi o esboço de site “{marca}” e gostava de saber mais. (ref. E-{slug})")
+    return (f'<section id="gostou" style="background:#22392D;color:#FBF8F0;text-align:center;padding:34px 22px">'
+            f'<div style="font:600 24px/1.25 Georgia,serif;color:#FBF8F0">Gostou do esboço?</div>'
+            f'<p style="font:16px/1.5 system-ui,sans-serif;color:#E4E6DB;margin:8px auto 18px;max-width:30em">{e(frase)}</p>'
+            f'<a href="https://wa.me/351923225607?text={txt}" target="_blank" rel="noopener" style="display:inline-block;background:#E9B15B;color:#22261F;font:600 16px system-ui,sans-serif;text-decoration:none;padding:14px 22px;border-radius:12px">Falar com a Postigo Digital</a></section>')
+
 def corpo(m, d, itens):
     i = m["id"]; nomes = [n for n, _, _ in itens]
     dest = f'<div class="chips" style="margin-top:14px">' + "".join(f"<span>{e(x)}</span>" for x in d.get("destaques", [])) + "</div>" if d.get("destaques") else ""
@@ -200,6 +211,7 @@ def gerar(d, saida, forcado=None):
             usados.add(k); menu.append((a, k))
         m["menu"] = menu
     pag = G.pagina(m, m0["hero"](m) + corpo_html, m0["hcss"])
+    pag = pag.replace("<footer>", gostou(m["nome"], slug, *([d["gostou"]] if d.get("gostou") else [])) + "<footer>", 1)
     os.makedirs(saida, exist_ok=True)
     open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(pag)
     reg = registo(); reg[slug] = m0["id"]
