@@ -1,0 +1,28 @@
+{
+ "site": "http://www.oficinarpauto.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.oficinarpauto.pt/",
+ "emails": [
+  "antonio@oficinarpauto.pt"
+ ],
+ "telefones": [
+  "+351 232 451 305",
+  "+351 969 526 030"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "",
+ "feito_com": null,
+ "imagens": [
+  "http://www.oficinarpauto.pt/gallery_gen/2e95fc8cb74862e1f15c2367eb5fa836_134x83.75.png"
+ ],
+ "viewport_telemovel": true
+}

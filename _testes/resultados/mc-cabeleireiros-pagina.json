@@ -1,0 +1,47 @@
+{
+ "site": "https://www.mccabeleireiros.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.mccabeleireiros.com/",
+ "emails": [
+  "geral@mccabeleireiros.com"
+ ],
+ "telefones": [
+  "+351 258 821 214",
+  "250351852",
+  "922624396"
+ ],
+ "instagram": [
+  "https://www.instagram.com/mccabeleireiro/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/mariadoceucabeleireiros1"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://mccabeleireiros.com/wp-content/cache/min/1/wp-content/plugins/wp-whatsapp/assets/dist/css/style.css?ver=1797743096",
+  "https://mccabeleireiros.com/wp-content/plugins/wp-whatsapp/assets/dist/css/style.css?ver=3.8.2"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Maria do Céu - MC Cabeleireiros",
+ "feito_com": "WordPress 6.9.12",
+ "imagens": [
+  "https://mccabeleireiros.com/wp-content/uploads/2026/06/capaface_MCCabeleireiros.jpg",
+  "https://mccabeleireiros.com/wp-content/plugins/revslider/admin/assets/images/dummy.png",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/02/tesouraCabelo.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2018/03/banner.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/IMG_1137-scaled.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/IMG_7477-550x550.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/maria-do-ceu-4.3-e1706601500264-550x550.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/JCF_1195-550x550.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/31bbea02-9679-4133-9be6-a2ce3d558a45-550x550.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/IMG_6752-550x550.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/IMG_0177-scaled-e1706602008171-550x550.jpg",
+  "https://mccabeleireiros.com/wp-content/uploads/2024/01/IMG_1137-550x550.jpg"
+ ],
+ "viewport_telemovel": true
+}

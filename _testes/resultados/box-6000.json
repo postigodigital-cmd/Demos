@@ -1,0 +1,16 @@
+{
+ "site": "https://box6000.pt/",
+ "data": "2026-12-26T18:05:05.120Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 90,
+ "boas_praticas": 93,
+ "seo": 92,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "21.4 s",
+ "tempo_total_bloqueio": "90 ms",
+ "estabilidade_cls": "0.001",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

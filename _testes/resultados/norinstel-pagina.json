@@ -1,0 +1,7 @@
+{
+ "site": "http://www.norinstelnor.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "http://www.norinstelnor.pt/",
+ "erro": "<urlopen error [Errno 101] Network is unreachable>"
+}

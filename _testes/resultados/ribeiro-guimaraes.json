@@ -1,0 +1,16 @@
+{
+ "site": "http://www.ribeiroguimaraes.pt/",
+ "data": "2026-12-26T18:10:25.058Z",
+ "modo": "telemóvel",
+ "velocidade": 100,
+ "acessibilidade": 100,
+ "boas_praticas": 79,
+ "seo": 82,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "1.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

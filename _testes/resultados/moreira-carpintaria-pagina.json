@@ -1,0 +1,44 @@
+{
+ "site": "https://moreiracarpintaria.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://moreiracarpintaria.pt/",
+ "emails": [
+  "geral@moreiracarpintaria.pt",
+  "moreira-mc@hotmail.com"
+ ],
+ "telefones": [
+  "212707519",
+  "231382563",
+  "273 322 662",
+  "914031309",
+  "934 457 469",
+  "936 082 712"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2015,
+ "titulo": "Carpintaria Moreira | Trabalhos com madeira",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos1.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2026/06/Design-sem-nome-19.png",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos2.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos3.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos4.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2025/09/2-2.png",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos5.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos6.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos7.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/servicos8.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/cozinhas1.jpg",
+  "https://moreiracarpintaria.pt/wp-content/uploads/2022/11/cozinhas2.jpg"
+ ],
+ "viewport_telemovel": true
+}

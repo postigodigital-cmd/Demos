@@ -1,0 +1,45 @@
+{
+ "site": "http://www.josecasantos.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.josecasantos.pt/",
+ "emails": [
+  "josecarlosalmeidasantos@gmail.com"
+ ],
+ "telefones": [
+  "208448668",
+  "222065608",
+  "231046652",
+  "232452567",
+  "243667655",
+  "253858808"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100003184768763"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "José C A Santos | Oficina Auto Crew Viseu - Reparações Elétricas",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/878-240w.jpg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/31fd273b-ac19-48f5-b0c1-70b835cc7337-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/6cd708bb-7f6a-4fe6-a0d5-9e89dde2188b-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/96a11baf-138b-402e-9274-ac63ca1f503d-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/a1966641-ff78-4476-be5c-8a189467e439-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/b7c2f20c-3af1-44ef-9b9d-1e89205ecd3c-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/c73d28e6-948f-40e0-97de-4a85f4b31cd4-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/e0d40723-f0c6-4d19-95bb-875ad3d94bbd-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/f12664f7-6efc-4f1d-a3e1-8978b14e8c3d-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/f7e21b73-6474-4f40-81f8-d90f5cca287a-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/fa016436-31ed-4aaf-99ad-a82b184e8444-640w.jpeg",
+  "https://le-de.cdn-website.com/6f871ef88e28408e935dd5e7d05306cf/dms3rep/multi/opt/878-640w.jpg"
+ ],
+ "viewport_telemovel": true
+}
