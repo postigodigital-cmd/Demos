@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Quanto custa uma cozinha? · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>.leg .t{font-size:104px}svg{position:absolute;inset:0}body{background:radial-gradient(#ffffff0d 2px,transparent 3px) 0 0/54px 54px,#1E3227}
+.ch{position:absolute;width:438px;height:86px;border-radius:26px;display:flex;align-items:center;justify-content:center;font:600 36px/1 D;opacity:0;border:3px dashed #8FA294;color:#CFD6CC}.ch.on{background:#E9B25A;border:0;color:#1E3227}
+.dois{display:flex;gap:18px}.dois span{flex:1}.cartao .sec{background:none;color:#1E3227;box-shadow:inset 0 0 0 3px #1E3227}</style></head><body>
+<svg viewBox="0 0 1080 1920" stroke-linejoin="round"><g class="cor"><rect x="90" y="790" width="900" height="770" fill="#F1E3C2"/><path d="M90 1500 H990 V1560 H90Z" fill="#8A5E2B"/><rect x="410" y="850" width="260" height="220" fill="#BFD3CF"/><path d="M410 1070 q80 -70 150 -30 t110 -20 v50Z" fill="#57735F"/></g>
+<g class="cor"><rect x="110" y="1230" width="860" height="270" fill="#57735F"/><rect x="96" y="1196" width="888" height="38" fill="#F6F1E6"/></g>
+<g class="cor"><rect x="110" y="850" width="260" height="220" fill="#2F4A3A"/><rect x="710" y="850" width="260" height="220" fill="#2F4A3A"/></g>
+<g class="cor"><rect x="440" y="1250" width="200" height="230" fill="#0F1A14"/><rect x="466" y="1310" width="148" height="110" rx="8" fill="#E9B25A"/><path d="M150 1196 v-60 h70 v60Z" fill="#C98B3B"/><circle cx="165" cy="1118" r="26" fill="#57735F"/><circle cx="205" cy="1110" r="30" fill="#57735F"/><path d="M480 1196 v-58 h110 v58Z" fill="#A87420"/></g>
+<g id="tra" fill="none" stroke="#CFD6CC" stroke-width="5"><rect x="90" y="790" width="900" height="770"/><path d="M90 1500H990"/><rect x="410" y="850" width="260" height="220"/><path d="M540 850V1070"/><rect x="110" y="850" width="260" height="220"/><path d="M240 850V1070"/><rect x="710" y="850" width="260" height="220"/><path d="M840 850V1070"/><rect x="96" y="1196" width="888" height="38"/><rect x="110" y="1234" width="860" height="266"/><path d="M275 1234V1500M440 1234V1500M640 1234V1500M805 1234V1500"/><rect x="466" y="1310" width="148" height="110" rx="8"/><path d="M240 1290v50M310 1290v50M770 1290v50M840 1290v50"/><path d="M850 1196v-70q0 -34 -34 -34t-34 34v14"/></g></svg>
+<div class="ch" style="left:90px;top:560px"></div><div class="ch" style="left:552px;top:560px"></div><div class="ch" style="left:90px;top:664px"></div><div class="ch" style="left:552px;top:664px"></div>
+<div class="cartao" style="top:960px"><small>Novo pedido de orçamento</small><h3 style="margin-top:6px">Remodelar cozinha</h3><div class="ln">Viseu · 10 m²<small>próximo mês</small></div><div class="ln">3 fotografias<small>juntas ao pedido</small></div><div class="dois"><span class="bt">Ligar</span><span class="bt sec">Marcar visita</span></div></div>
+<div class="dedo"></div><div class="pe" style="top:1700px;color:#CFD6CC"><span class="lg" style="color:#F6F1E6"><img src="../../kit/logo.svg">postigo digital</span><span id="nt"></span></div>
+<script src="base.js"></script><script>
+const DUR=18.5,L=legendas(210,[[0,'Para empresas e ofícios','“Quanto custa<br><i>uma cozinha?”</i>'],[2.7,'','Depende.<br><i>Faltam respostas.</i>'],[6.2,'','O seu site<br><i>pergunta por si.</i>'],[12.2,'Do seu lado','O pedido<br><i>chega completo.</i>'],[15.6,'','Já dá para<br><i>fazer contas.</i>']]);
+const C=[['Como está agora?','3 fotografias'],['Que tamanho?','10 m²'],['Onde?','Viseu'],['Para quando?','Próximo mês']],R=[6.9,8.2,9.5,10.8];
+qa('#tra>*').forEach(e=>{e.dataset.c=e.getTotalLength()});
+function em(t){L(t);
+  qa('#tra>*').forEach((e,i)=>{const c=+e.dataset.c,k=Math.max(t<=0?.35:0,.35+.65*su((t-i*.06)/1.3));e.setAttribute('stroke-dasharray',`${c*k} ${c}`)});
+  q('#tra').setAttribute('stroke',t>10.8?'#1E3227':'#CFD6CC');
+  qa('.ch').forEach((e,i)=>{const on=t>=R[i],m=mola((t-R[i])/.5);e.classList.toggle('on',on);e.textContent=C[i][+on];e.style.opacity=pr(t,3+i*.45,.3);e.style.transform=on?`scale(${.85+.15*m})`:`rotate(${1.2*Math.sin(t*6+i)}deg)`});
+  qa('.cor').forEach((e,i)=>{const k=pr(t,R[i],.7);e.style.opacity=k;e.setAttribute('transform',`translate(0 ${-26*(1-k)})`)});
+  ver(q('.cartao'),t,12.5,15.4,120);q('.dedo').style.opacity=0;toque(t,14.5,340,1384);q('#nt').textContent=t>15.9?'postigodigital.pt':'Exemplo fictício'}
+</script></body></html>

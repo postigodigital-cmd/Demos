@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>A folha voou · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>.leg .t{font-size:104px}svg{position:absolute;inset:0}
+#qd{position:absolute;left:130px;top:680px;width:820px;height:800px;background:#C9A063;border:26px solid #5B4520;border-radius:12px}
+#fo{position:absolute;left:290px;top:760px;width:500px;height:620px;background:#fff;color:#1E3227;padding:52px 46px;box-shadow:0 16px 34px rgba(30,50,39,.3);transform-origin:250px 0}#fo h4{font:700 42px/1.2 L;margin-bottom:22px}#fo p{font:italic 500 42px/1 L;color:#4E5D53;padding:20px 0 14px;border-bottom:3px solid #DDD5C4;height:80px}
+#pi{position:absolute;left:522px;top:744px;width:36px;height:36px;border-radius:50%;background:#1E3227;box-shadow:0 6px 8px rgba(0,0,0,.3)}
+#vg{position:absolute;left:90px;top:560px;display:flex;align-items:center;gap:26px;background:#1E3227;color:#F6F1E6;border-radius:32px;padding:22px 36px;font:600 36px D;opacity:0}#vg b{font:700 76px/1 L;color:#E9B25A;min-width:92px;text-align:center;font-variant-numeric:lining-nums tabular-nums}</style></head><body class="claro">
+<svg id="mt" viewBox="0 0 1080 1920"><circle cx="850" cy="800" r="84" fill="#F1C983"/><path d="M0 1080 Q260 900 520 1010 T1080 900 V1920 H0Z" fill="#C9D2C0"/><path d="M0 1250 Q300 1130 640 1220 T1080 1130 V1920 H0Z" fill="#8FA58F"/><path d="M0 1480 Q400 1380 1080 1470 V1920 H0Z" fill="#57735F"/><path d="M0 1640 H1080 V1920 H0Z" fill="#2F4A3A"/>
+<path id="ca" d="M60 1580 C400 1640 960 1600 960 1480 C960 1370 240 1440 220 1330 C200 1230 700 1290 800 1130" fill="none" stroke="#F1E3C2" stroke-width="34" stroke-linecap="round"/><g id="fl"></g><g id="ge"></g></svg>
+<div id="qd"></div><div id="fo"><h4>Caminhada da Primavera</h4><p>Lurdes P.</p><p>José F.</p><p>Maria do Céu</p><p></p></div><div id="pi"></div>
+<div id="vg"><b id="nv">24</b><span id="tv">vagas livres</span></div>
+<div class="cartao" style="top:830px"><small>Associação · inscrições abertas</small><h3 style="margin-top:6px">Caminhada da Primavera</h3><div class="ln">Domingo, 9h<small>Largo da Feira</small></div><div class="ln">Vagas<b id="vc">24</b></div><span class="bt">Inscrever</span></div>
+<div class="dedo"></div><div class="pe" style="top:1700px;color:#CFD6CC"><span class="lg" style="color:#F6F1E6"><img src="../../kit/logo.svg">postigo digital</span><span id="nt"></span></div>
+<script src="base.js"></script><script>
+const DUR=18.5,L=legendas(210,[[0,'Para associações e juntas','A folha<br><i>das inscrições…</i>'],[2.3,'','…voou<br><i>com o vento.</i>'],[4.7,'No site','A lista<br><i>fica no lugar.</i>'],[8.3,'','Cada inscrição<br><i>conta uma vaga.</i>'],[12.6,'','Esgotou? Abre<br><i>a lista de espera.</i>'],[15.4,'','E no domingo,<br><i>é só caminhar.</i>']]);
+const cam=q('#ca'),T=cam.getTotalLength(),K=['#1E3227','#C98B3B','#F6F1E6','#A87420'];
+q('#ge').innerHTML=Array.from({length:24},(_,i)=>`<g class="p"><path d="M-13 0 q0 -40 13 -40 t13 40Z" fill="${K[i%4]}"/><circle cy="-52" r="13" fill="${K[(i+1)%4]}"/></g>`).join('');
+let s=5;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;q('#fl').innerHTML=Array.from({length:46},()=>`<circle cx="${rnd()*1080|0}" cy="${1500+rnd()*130|0}" r="${5+rnd()*5}" fill="${rnd()>.5?'#F6F1E6':'#E9B25A'}"/>`).join('');
+const quando=i=>i?8.7+3.4*(i/23):7.2;
+function em(t){L(t);const v=su((t-2.1)/1.5),o=pr(t,4.3,.4);
+  q('#fo').style.transform=`translate(${1100*v*v}px,${60*v+70*Math.sin(v*7)}px) rotate(${t<2.1?(1+t*1.6)*Math.sin(t*6):8+70*v}deg)`;q('#pi').style.transform=`translateY(${900*su((t-2.1)/.8)}px)`;
+  ['#qd','#fo','#pi'].forEach(e=>q(e).style.opacity=1-o);q('#mt').style.opacity=t<=0?0:o;
+  document.querySelector('.pe').style.color=o>.5?'#CFD6CC':'#4E5D53';q('.lg').style.color=o>.5?'#F6F1E6':'#1E3227';
+  const anda=t>15.2?(t-15.2)*34:0;let n=24;qa('.p').forEach((e,i)=>{const a=quando(i);if(t>=a)n--;const d=T*(.93-i*.0375)+anda,p=cam.getPointAtLength(Math.min(T,d)),k=mola((t-a)/.5);e.style.opacity=t<a?0:d>T?Math.max(0,1-(d-T)/40):1;e.setAttribute('transform',`translate(${p.x} ${p.y+6-(t>15.2?7*Math.abs(Math.sin(t*7+i)):0)}) scale(${1.25*k})`)});
+  q('#nv').textContent=n;q('#vc').textContent=t>=7.2?23:24;q('#tv').textContent=n?(n==1?'vaga livre':'vagas livres'):'vagas · lista de espera aberta';ver(q('#vg'),t,8.4,15.3,20);
+  ver(q('.cartao'),t,5,8.1,120);const b=q('.cartao .bt');b.classList.toggle('on',t>=7.2);b.textContent=t>=7.2?'Inscrição feita ✓':'Inscrever';
+  q('.dedo').style.opacity=0;toque(t,7.2,540,1215);q('#nt').textContent=t>15.6?'postigodigital.pt':'Exemplo fictício'}
+</script></body></html>

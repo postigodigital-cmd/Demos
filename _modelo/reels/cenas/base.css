@@ -12,3 +12,8 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family
 .pe{position:absolute;left:90px;right:90px;top:1640px;display:flex;justify-content:space-between;align-items:center;font:500 30px D;color:var(--p)}
 .bt{display:inline-block;font:600 34px/1 D;padding:26px 40px;border-radius:50px;background:#E9B25A;color:#1E3227}
 .dedo{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:rgba(233,178,90,.5);border:5px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.35);opacity:0}
+/* cartão de ecrã partilhado pelas cenas de março */
+.cartao{position:absolute;left:170px;width:740px;background:#F6F1E6;border-radius:40px;padding:42px 44px;color:#1E3227;box-shadow:0 30px 70px rgba(6,12,9,.5);opacity:0}
+.cartao h3{font:700 46px/1.15 L;margin-bottom:22px}.cartao small{font:500 30px D;color:#5d6156}
+.cartao .ln{border-top:2px solid #DDD5C4;padding:24px 0;display:flex;justify-content:space-between;align-items:center;font:600 36px D}
+.cartao .bt{display:block;text-align:center;margin-top:14px;background:#1E3227;color:#F6F1E6}.cartao .bt.on{background:#E9B25A;color:#1E3227}
