@@ -192,6 +192,9 @@ function pn(s){return $(s).value.trim().split(' ')[0]}
 function troca(l){$$('[data-en]').forEach(function(e){if(e.dataset.pt==null)e.dataset.pt=e.textContent;e.textContent=l=='en'?e.dataset.en:e.dataset.pt});$$('[data-ph-en]').forEach(function(e){e.placeholder=l=='en'?e.dataset.phEn:e.dataset.phPt})}
 $$('.lang button').forEach(function(b){b.onclick=function(){document.body.className=b.dataset.l;document.documentElement.lang=b.dataset.l;troca(b.dataset.l);$$('.lang button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.cal').forEach(function(c){c._r&&c._r()});document.dispatchEvent(new Event('lang'))}});
 var vlt=$('#voltar');if(vlt)vlt.onclick=function(e){if(document.referrer&&history.length>1){e.preventDefault();history.back()}};
+/* ?tab=mar abre logo esse separador; ?ref=G-AL1 (vindo das páginas de anúncios) segue na mensagem de WhatsApp */
+setTimeout(function(){var q=new URLSearchParams(location.search),k=q.get('tab')||'',b=/^[a-z]+$/.test(k)&&$('.tabs [data-tab='+k+']');if(b)b.click();
+var o=q.get('ref')||'';if(/^[A-Z]{1,2}(-[A-Z]{2}[0-9]?)?$/.test(o))$$('a[href*="wa.me/351923225607"]').forEach(function(a){a.href+=encodeURIComponent(' (ref. '+o+')')})},0);
 if($('.lang')&&(/[?&]l=en/.test(location.search)||/^en\b/i.test(navigator.language||'')&&!/[?&]l=pt/.test(location.search))){$('.lang button[data-l=en]').click()}
 /* chips e opções: um grupo por contentor */
 $$('.chips,.opcoes').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip,.opc');if(!b||b.disabled)return;e.preventDefault();if(g.hasAttribute('data-multi')){b.classList.toggle('on')}else{$$('.chip,.opc',g).forEach(function(x){x.classList.toggle('on',x===b)})}g.dispatchEvent(new CustomEvent('escolha',{detail:b}))})});
