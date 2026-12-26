@@ -1,0 +1,39 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>A padaria já fechou · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>
+.leg .t{font-size:104px}svg{position:absolute;inset:0}#cam{position:absolute;inset:0;transform-origin:400px 1290px}
+#n{opacity:1}.cx{position:absolute;left:190px;width:700px;background:#F6F1E6;border-radius:40px;padding:42px 44px;color:#4E5D53;box-shadow:0 30px 70px rgba(6,12,9,.5);opacity:0}
+.cx h3{font:700 44px/1.15 L;color:#1E3227;margin-bottom:22px}
+.ln{border-top:2px solid #DDD5C4;padding:22px 0;display:flex;justify-content:space-between;align-items:center;font:600 36px D;color:#1E3227}.ln small{font:500 30px D;color:#5d6156}
+.qt{display:flex;gap:22px;align-items:center}.qt u{width:58px;height:58px;border-radius:50%;border:3px solid #1E3227;display:grid;place-items:center;text-decoration:none;font:600 36px/1 D}
+.cx .bt{display:block;text-align:center;margin-top:14px;background:#1E3227;color:#F6F1E6}
+</style></head><body><div id="cam"><svg viewBox="0 0 1080 1920"><defs>
+<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101C15"/><stop offset="1" stop-color="#2F4A3A"/></linearGradient>
+<linearGradient id="man" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F1E6"/><stop offset=".45" stop-color="#F8E7C4"/><stop offset=".8" stop-color="#F1C983"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#ceu)"/><rect id="dia" width="1080" height="1920" fill="url(#man)"/><g id="estrelas" fill="#F6F1E6"></g>
+<path d="M0 1180 Q300 1060 620 1140 T1080 1080 V1920 H0Z" fill="#22392C"/>
+<rect x="110" y="860" width="860" height="700" fill="#57735F"/><rect x="90" y="836" width="900" height="34" rx="6" fill="#0F1A14"/>
+<text x="540" y="958" text-anchor="middle" font-family="L" font-weight="700" font-size="58" fill="#F6F1E6">Padaria Trigo Velho</text>
+<rect x="160" y="1100" width="480" height="350" fill="#14231B"/><rect id="vit" x="160" y="1100" width="480" height="350" fill="#FBE3B0"/>
+<rect x="160" y="1418" width="480" height="32" fill="#8A5E2B"/><g id="sacos"></g><rect x="160" y="1100" width="480" height="350" fill="none" stroke="#0F1A14" stroke-width="14"/>
+<rect x="710" y="1100" width="200" height="460" fill="#0F1A14"/><rect id="vp" x="734" y="1126" width="152" height="280" fill="#FBE3B0"/><circle cx="872" cy="1450" r="11" fill="#E9B25A"/>
+<path d="M810 1150 L756 1206 M810 1150 L864 1206" stroke="#F6F1E6" stroke-width="4"/><rect x="742" y="1202" width="136" height="60" rx="8" fill="#F6F1E6"/><text id="tab" x="810" y="1243" text-anchor="middle" font-family="D" font-weight="700" font-size="30" fill="#1E3227"></text>
+<g id="toldo"></g><rect y="1560" width="1080" height="360" fill="#0F1A14"/><rect y="1560" width="1080" height="14" fill="#2F4A3A"/></svg></div>
+<div class="cx" id="c1" style="top:900px"><h3>A sua encomenda</h3><div class="ln">Broa de milho<span class="qt"><u>−</u><b id="qt">0</b><u>+</u></span></div><div class="ln"><small>Levantar</small>sábado, 10h–12h</div><span class="bt">Fazer encomenda</span></div>
+<div class="cx" id="c2" style="top:900px"><h3>Para levantar hoje</h3><div class="ln">Marta<small>2 broas · 10h–12h</small></div><div class="ln">João<small>1 pão de forma · 10h–12h</small></div><div class="ln">Rita<small>6 pastéis de nata · 15h–17h</small></div></div>
+<div class="dedo"></div><div class="pe" style="top:1700px;color:#CFD6CC"><span class="lg" style="color:#F6F1E6"><img src="../../kit/logo.svg">postigo digital</span><span id="nt"></span></div>
+<script src="base.js"></script><script>
+const DUR=14.5;let s=11;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+q('#estrelas').innerHTML=Array.from({length:40},()=>`<circle cx="${rnd()*1080|0}" cy="${rnd()*800|0}" r="${1+rnd()*2.4}" opacity="${.25+rnd()*.5}"/>`).join('');
+q('#toldo').innerHTML=Array.from({length:10},(_,i)=>{const x=110+i*86;return `<path d="M${x} 1000 h86 v62 a43 36 0 0 1 -86 0Z" fill="${i%2?'#F6F1E6':'#C98B3B'}"/>`}).join('');
+q('#sacos').innerHTML=['Marta','João','Rita'].map((n,i)=>{const x=184+i*150;return `<g class="saco"><path d="M${x} 1240 l11 -12 11 12 11 -12 11 12 11 -12 11 12 11 -12 11 12 11 -12 11 12 11 -12 11 12 V1418 H${x}Z" fill="#D9A866"/><path d="M${x+104} 1246 l28 -6 V1418 h-28Z" fill="#C08F4E"/><rect x="${x+12}" y="1300" width="108" height="56" rx="6" fill="#F6F1E6"/><text x="${x+66}" y="1339" text-anchor="middle" font-family="L" font-weight="700" font-size="30" fill="#1E3227">${n}</text></g>`}).join('');
+const mix=(a,b,k)=>'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*k))+')';
+const L=legendas(210,[[0,'Para negócios locais','A padaria<br><i>já fechou.</i>'],[2.7,'21h40','E alguém ainda<br><i>quer broa.</i>'],[6.7,'De manhã','A lista<br><i>já está feita.</i>'],[10.4,'','E cada saco<br><i>já tem nome.</i>']]);
+function em(t){L(t);const k=su((t-6.3)/1),z=su((t-6.65)/.1);
+  document.body.style.setProperty('--h',mix([246,241,230],[30,50,39],z));document.body.style.setProperty('--a',mix([233,178,90],[138,92,18],z));
+  q('#dia').style.opacity=k;q('#estrelas').style.opacity=1-k;const l=t<.9?1:Math.max(1-pr(t,.9,.25),k);q('#vit').style.opacity=l;q('#vp').style.opacity=l;q('#tab').textContent=t<6.9?'Fechado':'Aberto';
+  ver(q('#c1'),t,2.9,6.5,120);q('#qt').textContent=t<3.8?0:t<4.3?1:2;const en=t>=5.6,b=q('#c1 .bt');b.textContent=en?'Encomenda recebida ✓':'Fazer encomenda';b.style.background=en?'#E9B25A':'#1E3227';b.style.color=en?'#1E3227':'#F6F1E6';
+  ver(q('#c2'),t,7,10.3,80);qa('#c2 .ln').forEach((e,i)=>e.style.opacity=pr(t,7.5+i*.5,.3));
+  q('#cam').style.transform=`translateX(${60*su((t-10.1)/1.1)}px) scale(${1+.4*su((t-10.1)/1.1)})`;
+  qa('.saco').forEach((e,i)=>{const a=10.7+i*.35,p=mola((t-a)/.6);e.style.opacity=t<a?0:pr(t,a,.15);e.setAttribute('transform',`translate(0 ${-150*(1-p)})`)});
+  q('.dedo').style.opacity=0;toque(t,3.8,803,1057)||toque(t,4.3,803,1057)||toque(t,5.6,540,1290);q('#nt').textContent=t>10.8?'postigodigital.pt':'Exemplo fictício'}
+</script></body></html>

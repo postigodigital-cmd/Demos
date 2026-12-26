@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>A casa que responde · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>
+.leg .t{font-size:104px}svg.c{position:absolute;inset:0}
+.b{position:absolute;padding:24px 28px;border-radius:34px;font:600 32px/1.2 D;opacity:0;box-shadow:0 14px 34px rgba(30,50,39,.22);white-space:nowrap}
+.pg{background:#1E3227;color:#F6F1E6}.rs{background:#E9B25A;color:#1E3227}
+#g{position:absolute;left:210px;top:800px;width:660px;background:#1E3227;border-radius:44px;padding:44px;box-shadow:0 30px 70px rgba(30,50,39,.45);opacity:0}
+#g small{font:500 30px D;color:#CFD6CC}#g h3{font:700 54px/1.15 L;color:#F6F1E6;margin:6px 0 32px}
+.gr{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gr span{background:#2F4A3A;border-radius:24px;padding:34px 28px;font:600 36px/1 D;color:#F6F1E6}.gr .on{background:#E9B25A;color:#1E3227}
+</style></head><body class="claro"><svg class="c" viewBox="0 0 1080 1920">
+<circle cx="860" cy="760" r="90" fill="#F1C983"/><path d="M0 1400 Q260 1270 560 1350 T1080 1290 V1920 H0Z" fill="#C9D2C0"/><rect y="1560" width="1080" height="360" fill="#2F4A3A"/>
+<rect x="730" y="800" width="60" height="140" fill="#57735F"/><path d="M80 970 L540 700 L1000 970Z" fill="#1E3227"/><rect x="130" y="960" width="820" height="600" fill="#1E3227"/>
+<g id="qts"><rect x="152" y="976" width="378" height="276"/><rect x="550" y="976" width="378" height="276"/><rect x="152" y="1272" width="378" height="276"/><rect x="550" y="1272" width="378" height="276"/></g>
+<!-- quarto --><rect x="180" y="1170" width="230" height="50" rx="10" fill="#F6F1E6"/><rect x="180" y="1206" width="230" height="46" fill="#A87420"/><rect x="172" y="1130" width="18" height="122" fill="#5B4520"/><rect x="196" y="1146" width="70" height="34" rx="14" fill="#fff"/>
+<!-- sala de cima: relógio e mala --><circle cx="850" cy="1160" r="42" fill="#F6F1E6" stroke="#1E3227" stroke-width="7"/><path d="M850 1160v-24M850 1160l17 10" stroke="#1E3227" stroke-width="6" stroke-linecap="round"/><path d="M610 1168v-22h50v22" fill="none" stroke="#1E3227" stroke-width="8"/><rect x="580" y="1168" width="110" height="84" rx="10" fill="#A87420"/><path d="M604 1168v84M666 1168v84" stroke="#5B4520" stroke-width="6"/>
+<!-- salamandra --><rect x="222" y="1272" width="26" height="120" fill="#14231B"/><rect x="180" y="1390" width="112" height="134" rx="10" fill="#14231B"/><rect x="198" y="1410" width="76" height="66" rx="8" id="fogo"/><path d="M190 1524v24M282 1524v24" stroke="#14231B" stroke-width="12"/><g fill="#8A5E2B"><circle cx="350" cy="1528" r="20"/><circle cx="392" cy="1528" r="20"/><circle cx="371" cy="1494" r="20"/></g><g fill="#D9A866"><circle cx="350" cy="1528" r="11"/><circle cx="392" cy="1528" r="11"/><circle cx="371" cy="1494" r="11"/></g>
+<!-- entrada --><rect x="770" y="1346" width="120" height="202" rx="6" fill="#5B4520"/><circle cx="790" cy="1452" r="9" fill="#E9B25A"/><rect x="690" y="1420" width="52" height="66" rx="8" fill="#1E3227"/><circle cx="716" cy="1444" r="8" fill="#E9B25A"/><path d="M716 1448v20" stroke="#E9B25A" stroke-width="7" stroke-linecap="round"/></svg>
+<div id="bs"></div>
+<div id="g"><small>Guia do hóspede</small><h3>Casa do Freixo</h3><div class="gr"><span>Chegada</span><span>Wi-Fi</span><span>Regras</span><span>A casa</span><span>Por perto</span><span>Saída</span></div></div>
+<div class="dedo"></div><div class="pe" style="top:1700px;color:#CFD6CC"><span class="lg" style="color:#F6F1E6"><img src="../../kit/logo.svg">postigo digital</span><span id="nt"></span></div>
+<script src="base.js"></script><script>
+const DUR=15,L=legendas(210,[[0,'Para alojamentos','Os hóspedes<br><i>chegaram.</i>'],[2.4,'','E chegam também<br><i>as perguntas.</i>'],[6,'','E se a casa<br><i>respondesse?</i>'],[10.2,'Guia do hóspede','Está tudo<br><i>num só link.</i>']]);
+/* esquerda, topo, pergunta, segundo, resposta, divisão */
+const B=[[566,1296,'Onde está a chave?',1,'No cofre, à porta',3],[176,1000,'Qual é o Wi-Fi?',2.6,'Rede CasaDoFreixo',0],[176,1296,'E o aquecimento?',3.5,'Lenha no alpendre',2],[566,1000,'Saímos a que horas?',4.4,'Até às 11h',1]];
+q('#bs').innerHTML=B.map(b=>`<div class="b pg" style="left:${b[0]}px;top:${b[1]-20}px">${b[2]}</div><div class="b rs" style="left:${b[0]}px;top:${b[1]-20}px">${b[4]}</div>`).join('');
+const mix=(a,b,k)=>'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*k))+')';
+function em(t){L(t);
+  B.forEach((b,i)=>{const [p,r]=[qa('.pg')[i],qa('.rs')[i]],a=10.5+i*.5,k=pr(t,b[3],.3),o=pr(t,6,.3);p.style.opacity=k*(1-o);p.style.transform=`scale(${.6+.4*mola((t-b[3])/.5)}) rotate(${Math.sin(t*9+i)*(t<6?1.2:0)}deg)`;
+    r.style.opacity=pr(t,a,.2);r.style.transform=`scale(${.6+.4*mola((t-a)/.5)})`;
+    qa('#qts rect')[b[5]].setAttribute('fill',mix([169,184,166],[251,230,186],pr(t,a,.4)))});
+  q('#fogo').setAttribute('fill',t>11.5?mix([233,140,50],[245,190,90],.5+.5*Math.sin(t*14)):'#2F4A3A');
+  ver(q('#g'),t,6.4,10.1,140);qa('.gr span').forEach((e,i)=>{e.style.opacity=pr(t,6.8+i*.14,.3);e.classList.toggle('on',i==1&&t>=8.6);if(i==1)e.textContent=t>=8.6?'CasaDoFreixo':'Wi-Fi'});
+  q('.dedo').style.opacity=0;toque(t,8.6,700,1025);q('#nt').textContent=t>10.6?'postigodigital.pt':'Exemplo fictício'}
+</script></body></html>

@@ -1,10 +1,12 @@
 #!/usr/bin/env node
-/* Cenas desenhadas (reels, stories e posts) de janeiro de 2027.
-   node _modelo/reels/cenas/gerar.js <candeeiro|23h47|risco|posts> [--fotos 1,4.5]   Saída: ig/jan2/
+/* Cenas desenhadas (reels, stories e posts), uma história por serviço.
+   node _modelo/reels/cenas/gerar.js <cena|posts> [--fotos 1,4.5]   Saída: ig/jan2/ ou, nas cenas de FEV, ig/fev/
    O som vem de som.py (sintetizado, sem direitos de terceiros). Precisa de playwright, ffmpeg e numpy. */
 const http=require('http'),fs=require('fs'),path=require('path'),{spawn,execFileSync}=require('child_process'),{chromium}=require('playwright');
-const RAIZ=path.resolve(__dirname,'../../..'),SAI=path.join(RAIZ,'ig/jan2'),FPS=30;
+const RAIZ=path.resolve(__dirname,'../../..'),FPS=30;
 const NOMES={candeeiro:'story-juntas-candeeiro','23h47':'reel-alojamentos-23h47',risco:'reel-bastidores-esboco-claro'};
+const FEV={encomendas:'story-negocios-encomendas',guia:'story-alojamentos-guia-claro',documentos:'story-juntas-documentos'};Object.assign(NOMES,FEV);
+const SAI=path.join(RAIZ,FEV[process.argv[2]]?'ig/fev':'ig/jan2');
 const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.jpg':'image/jpeg','.woff2':'font/woff2'};
 const srv=http.createServer((q,r)=>{const p=path.join(RAIZ,decodeURIComponent(new URL(q.url,'http://x').pathname));if(!p.startsWith(RAIZ)){r.writeHead(403);return r.end()}
   fs.readFile(p,(e,b)=>{r.writeHead(e?404:200,{'content-type':T[path.extname(p)]||'application/octet-stream'});r.end(e?'':b)})});
