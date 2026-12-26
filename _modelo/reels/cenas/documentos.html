@@ -1,0 +1,36 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Três viagens · Postigo Digital</title><link rel="stylesheet" href="base.css">
+<style>
+.leg .t{font-size:104px}svg.m{position:absolute;inset:0}
+.nt{position:absolute;left:90px;top:700px;padding:24px 34px;border-radius:32px;background:#F6F1E6;color:#1E3227;font:600 38px/1.2 D;box-shadow:0 14px 34px rgba(6,12,9,.45);opacity:0}.nt small{display:block;font:500 28px D;color:#5d6156;margin-bottom:6px}
+.cx{position:absolute;left:190px;top:800px;width:700px;background:#F6F1E6;border-radius:40px;padding:44px;color:#4E5D53;box-shadow:0 30px 70px rgba(6,12,9,.55);opacity:0}
+.cx small{font:500 30px D;color:#5d6156}.cx h3{font:700 46px/1.15 L;color:#1E3227;margin:4px 0 26px}
+.it{display:flex;align-items:center;gap:22px;border-top:2px solid #DDD5C4;padding:24px 0;font:600 36px D;color:#1E3227}.it u{width:46px;height:46px;border-radius:50%;border:4px solid #b9b3a4;flex:none;display:grid;place-items:center}.it.on u{background:#E9B25A;border-color:#E9B25A}.it svg{opacity:0}.it.on svg{opacity:1}
+.cx .bt{display:block;text-align:center;margin-top:14px;background:#1E3227;color:#F6F1E6}
+</style></head><body><svg class="m" viewBox="0 0 1080 1920"><g id="campos"></g>
+<g fill="none" stroke="#4A6654" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"><path d="M-40 1450 H560 V1180 H820 V1000"/><path d="M560 1450 H1120"/><path d="M820 1180 H1120"/><path d="M560 1180 H200 V900 H-40"/></g>
+<g id="tr" fill="none" stroke="#E9B25A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"></g>
+<g id="casa"><path d="M130 1330 L220 1252 L310 1330Z" fill="#C98B3B"/><rect x="148" y="1328" width="144" height="104" fill="#F6F1E6"/><rect x="202" y="1362" width="38" height="70" fill="#5B4520"/></g>
+<g id="junta"><path d="M700 850 L820 772 L940 850Z" fill="#C98B3B"/><rect x="716" y="848" width="208" height="150" fill="#F6F1E6"/><g fill="#1E3227"><rect x="738" y="878" width="34" height="48"/><rect x="868" y="878" width="34" height="48"/><rect x="796" y="910" width="48" height="88"/></g><path d="M820 772v-86" stroke="#F6F1E6" stroke-width="7"/><path id="band" fill="#E9B25A"/><text x="820" y="842" text-anchor="middle" font-family="L" font-weight="700" font-size="34" fill="#1E3227">Junta</text></g>
+<circle id="eu" r="25" fill="#fff" stroke="#E9B25A" stroke-width="11"/></svg>
+<div class="nt" id="a1"><small>1.ª ida</small>Falta a prova de morada</div><div class="nt" id="a2"><small>2.ª ida</small>Ainda não está pronto</div><div class="nt" id="a3"><small>3.ª ida</small>Aqui está o atestado</div><div class="nt" id="a4"><small>Mensagem da junta</small>O atestado está pronto</div>
+<div class="cx"><small>O que vai precisar</small><h3>Atestado de residência</h3><div class="it">Cartão de cidadão</div><div class="it">Comprovativo de morada</div><span class="bt">Enviar pedido</span></div>
+<div class="dedo"></div><div class="pe" style="top:1700px"><span class="lg"><img src="../../kit/logo.svg">postigo digital</span><span id="nt"></span></div>
+<script src="base.js"></script><script>
+const DUR=15.5;let s=23;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+const livre=(x,y)=>!(Math.abs(y-1450)<75||(Math.abs(x-560)<75&&y>1100)||Math.abs(y-1180)<75||(Math.abs(x-820)<170&&y<1200)||(x>90&&x<350&&y>1200)||(Math.abs(x-200)<75&&y<1200)||(Math.abs(y-900)<75&&x<250));
+let h='';for(let i=0;i<150;i++){const x=rnd()*1080|0,y=660+rnd()*980|0,r=16+rnd()*16|0;if(livre(x,y))h+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${rnd()>.5?'#2F4A3A':'#294132'}"/>`}q('#campos').innerHTML=h;
+qa('.it').forEach(e=>e.innerHTML='<u><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#1E3227" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14l6 6L22 7"/></svg></u>'+e.textContent);
+/* cada viagem é um traço ao lado do anterior: [início, fim, desvio, sentido] */
+const V=[[.5,1.3,-15,1],[1.9,2.5,-7.5,0],[2.6,3.2,0,1],[3.7,4.2,7.5,0],[4.3,4.9,15,1],[11.9,13.1,0,1]];
+q('#tr').innerHTML=V.map(([, ,d])=>`<path d="M220 ${1450+d} H${560+d} V${1180+d} H${820+d} V1020" stroke-width="${d||0?7:7}"/>`).join('');
+const P=qa('#tr path'),C=P.map(p=>p.getTotalLength());P[5].setAttribute('stroke-width',14);
+const L=legendas(210,[[0,'Para juntas de freguesia','Um atestado,<br><i>três viagens.</i>'],[5.7,'No telemóvel','E se soubesse<br><i>antes de sair?</i>'],[9.7,'Na junta','O pedido chega<br><i>completo.</i>'],[11.8,'','E faz-se<br><i>uma só viagem.</i>']]);
+function em(t){L(t);let pos=null;
+  V.forEach(([a,b,,ida],i)=>{const k=su((t-a)/(b-a)),c=C[i];P[i].style.opacity=t<a?0:i<5?1-pr(t,5.7,.5):1;P[i].setAttribute('stroke-dasharray',`${c*k} ${c+50}`);P[i].setAttribute('stroke-dashoffset',ida?0:-c*(1-k));
+    if(t>=a)pos=P[i].getPointAtLength(ida?c*k:c*(1-k))});
+  if(!pos||(t>5.9&&t<11.9))pos={x:220,y:1450};q('#eu').setAttribute('cx',pos.x);q('#eu').setAttribute('cy',pos.y);q('#eu').style.opacity=t>5.5&&t<5.9?1-pr(t,5.5,.3):t>=5.9?pr(t,5.9,.3):1;
+  q('#band').setAttribute('d',`M820 688 q32 ${10*Math.sin(t*5)} 64 0 v36 q-32 ${10*Math.sin(t*5+1)} -64 0Z`);
+  ver(q('#a1'),t,1.2,2.55,20,.25);ver(q('#a2'),t,3.1,4.25,20,.25);ver(q('#a3'),t,4.8,5.8,20,.25);ver(q('#a4'),t,10.1,null,40);
+  ver(q('.cx'),t,6,9.6,140);qa('.it').forEach((e,i)=>e.classList.toggle('on',t>=7+i*.6));const en=t>=8.7,b=q('.cx .bt');b.textContent=en?'Pedido recebido ✓':'Enviar pedido';b.style.background=en?'#E9B25A':'#1E3227';b.style.color=en?'#1E3227':'#F6F1E6';
+  q('.dedo').style.opacity=0;toque(t,7,257,993)||toque(t,7.6,257,1088)||toque(t,8.7,540,1195);q('#nt').textContent=t>12.2?'postigodigital.pt':'Exemplo fictício'}
+</script></body></html>

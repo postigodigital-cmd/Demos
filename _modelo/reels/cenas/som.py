@@ -36,6 +36,24 @@ elif cena=='23h47':
     for t in (.7,3.4,5.3):aviso(t,.3,76,72)
     for i in range(3):toque(9.6+i*.22)
     toque(11.4);sopro(12.5,1.4);aviso(13.9,.32,81,86);toque(15.8);por(efe,16,marimba(86),.25)
+elif cena=='encomendas':
+    musica(0,6.3,[Bm,G],.42,.11,.1);musica(6.7,10.2,[G,A],.36,.15,.09);musica(10.4,dur-.7,[up(D),up(G)],.3,.2,.1)
+    por(efe,.9,ruido(.1,100,900)*np.exp(-tt(.1)*22),.16);sopro(2.8)
+    for t in (3.8,4.3,5.6):toque(t)
+    aviso(5.8);sopro(6.3,1)
+    for i in range(3):por(efe,7.5+i*.5,marimba([74,78,81][i]),.2);por(efe,10.95+i*.35,ruido(.14,200,2600)*np.exp(-tt(.14)*24),.16);por(efe,10.95+i*.35,marimba([81,86,90][i]),.2)
+    sopro(10.1,1)
+elif cena=='guia':
+    musica(0,5.9,[G,Em],.4,.1,.1);musica(6.2,10,[G,A],.36,.15,.09);musica(10.3,dur-.7,[up(D),up(G)],.3,.2,.1)
+    for t in (1,2.6,3.5,4.4):aviso(t,.24,76,72)
+    sopro(6.2,.8);toque(8.6);aviso(8.7,.24)
+    for i in range(4):por(efe,10.5+i*.5,marimba([78,81,86,90][i]),.24)
+elif cena=='documentos':
+    musica(0,5.6,[Bm,Em],.3,.1,.1);musica(6,9.6,[G,A],.36,.14,.09);musica(9.8,11.8,[A],.36,.13,.09);musica(11.9,dur-.7,[up(D),up(G)],.3,.2,.1)
+    for a,b in ((.5,1.3),(1.9,2.5),(2.6,3.2),(3.7,4.2),(4.3,4.9),(11.9,13.1)):
+        for t in np.arange(a,b,.13):por(efe,t,ruido(.05,150,1100)*np.exp(-tt(.05)*70),.12)
+    for t in (1.3,3.2):por(efe,t,marimba(64),.24);por(efe,t+.14,marimba(59),.24)
+    aviso(4.9,.2,74,74);sopro(6);toque(7);toque(7.6);toque(8.7);aviso(8.9);aviso(10.1);aviso(13.1,.3,81,86)
 else:
     musica(3.8,dur-.8,[up(D),up(Bm),up(G),up(A)],.3,.19,.09)
     for a,d in ((.25,.35),(.6,.5),(.9,.8),(1.7,.6),(2.35,.4),(2.75,.45),(3.2,.35)):lapis(max(0,a-.8),d)
