@@ -38,7 +38,7 @@ associacao-0.jpg https://pd.w.org/2025/01/495679b10266e7503.21154455.jpg
 associacao-1.jpg https://pd.w.org/2025/01/375678e0ba411a6d6.32013871.jpg
 associacao-2.jpg https://pd.w.org/2026/08/5516a90fbdc4f4a77.41742555.jpeg
 associacao-3.jpg https://pd.w.org/2025/09/31268c59ac0ad0ba9.11127705.jpeg
-refugio-0b.jpg https://pd.w.org/2024/04/3696622bddf6310b9.40361487.jpg
+refugio-0b.jpg https://pd.w.org/2023/07/1264b7706fd91b16.42330373.jpeg
 refugio-1b.jpg https://pd.w.org/2025/10/73768e6b19bcddad2.74374366.jpeg
 refugio-2b.jpg https://pd.w.org/2025/08/5568af87675e9697.13706324.jpeg
 luminosa-0b.jpg https://pd.w.org/2026/07/5616a682af317a203.25296981-rotated.jpeg
