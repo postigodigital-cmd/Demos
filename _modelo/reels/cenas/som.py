@@ -54,6 +54,34 @@ elif cena=='documentos':
         for t in np.arange(a,b,.13):por(efe,t,ruido(.05,150,1100)*np.exp(-tt(.05)*70),.12)
     for t in (1.3,3.2):por(efe,t,marimba(64),.24);por(efe,t+.14,marimba(59),.24)
     aviso(4.9,.2,74,74);sopro(6);toque(7);toque(7.6);toque(8.7);aviso(8.9);aviso(10.1);aviso(13.1,.3,81,86)
+elif cena=='marcacoes':
+    musica(0,5.5,[Bm,G],.4,.08,.09);musica(5.8,10.2,[G,A],.36,.15,.09);musica(10.4,dur-.8,[up(D),up(G),up(A)],.3,.2,.1)
+    x=ruido(dur,250,1400);por(efe,0,x*(.8+.2*np.sin(2*np.pi*.41*tt(dur)[:len(x)])),.035)
+    for t in (0,1.7,3.4):
+        for j in range(6):por(efe,t+.05+j*.16,marimba(88 if j%2 else 84,.3),.17)
+    toque(7.6);toque(8.9);aviso(9)
+    for t in (11.4,12.1,12.8):aviso(t,.24,81,86)
+elif cena=='orcamento':
+    lapis(.05,.7);lapis(.8,.6);lapis(1.5,.5);musica(1.8,6,[Bm,G],.42,.1,.1);musica(6.2,12,[G,A],.36,.15,.09);musica(12.2,dur-.8,[up(D),up(G),up(A)],.3,.2,.1)
+    for i in range(4):por(efe,3+i*.45,marimba(64+i%2*2),.2);aviso(6.9+i*1.3,.24,[74,76,78,81][i],[78,81,83,86][i])
+    aviso(12.6);toque(14.5)
+elif cena=='checkin':
+    x=ruido(dur,900,7000);por(efe,0,x*np.interp(tt(dur)[:len(x)],[0,9.6,11,dur],[1,1,.35,.25]),.05)
+    musica(0,4.2,[Bm],.5,.08,.12);musica(4.6,9.3,[G,A],.36,.14,.09);musica(9.9,dur-.7,[up(D),up(G)],.3,.2,.1)
+    lapis(.7,1.4);lapis(2.1,1.4)
+    for i in range(3):por(efe,5.5+i*.7,marimba([74,78,81][i]),.22)
+    toque(8);aviso(8.1);sopro(9.8,.9)
+    for i in range(8):por(efe,10.8+i*.18,ruido(.05,150,900)*np.exp(-tt(.05)*60),.1)
+elif cena=='inscricoes':
+    musica(0,2.2,[G],.42,.12,.09);sopro(1.9,1.8);sopro(2.3,1.2);musica(4.6,8.2,[G,A],.36,.15,.09);musica(8.4,dur-.8,[up(D),up(G),up(A),up(D)],.3,.18,.1)
+    por(efe,2.15,ruido(.1,300,3000)*np.exp(-tt(.1)*40),.2);toque(7.2);aviso(7.3)
+    for i in range(1,24):por(efe,8.7+3.4*i/23,marimba([74,78,81,86][i%4],.5),.12)
+    aviso(12.7,.28,81,86)
+elif cena=='menu':
+    musica(0,2.9,[up(G)],.3,.17,.09);musica(5,8.4,[G,A],.36,.14,.09);musica(8.6,dur-.7,[up(D),up(G)],.3,.2,.1)
+    for i in range(8):por(efe,.55+i*.31,ruido(.12,1200,5200)*np.exp(-tt(.12)*30),.13)
+    por(efe,3.1,marimba(64),.28);por(efe,3.3,marimba(59),.28);toque(6.8);aviso(6.9,.22,74,71)
+    for i in range(3):lapis(9.7+i*.3,.35);por(efe,10+i*.3,marimba([78,81,86][i]),.2)
 else:
     musica(3.8,dur-.8,[up(D),up(Bm),up(G),up(A)],.3,.19,.09)
     for a,d in ((.25,.35),(.6,.5),(.9,.8),(1.7,.6),(2.35,.4),(2.75,.45),(3.2,.35)):lapis(max(0,a-.8),d)

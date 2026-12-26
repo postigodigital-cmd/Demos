@@ -88,6 +88,6 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Só páginas `exemplo-*`: sem preços e sem nomes de prospetos.
 
 ## Cenas desenhadas (26/12)
-- `node _modelo/reels/cenas/gerar.js <candeeiro|23h47|risco|posts>` grava em `ig/jan2/`. As cenas de fevereiro (`encomendas|guia|documentos`) gravam em `ig/fev/`. São ilustrações e histórias curtas, para alternar com os vídeos do telemóvel (`gerar.js`) e com os cartões de texto.
+- `node _modelo/reels/cenas/gerar.js <candeeiro|23h47|risco|posts>` grava em `ig/jan2/`. As cenas de fevereiro (`encomendas|guia|documentos`) gravam em `ig/fev/`. As de março (`marcacoes|orcamento|checkin|inscricoes|menu`) gravam em `ig/mar/`. São ilustrações e histórias curtas, para alternar com os vídeos do telemóvel (`gerar.js`) e com os cartões de texto.
 - Os vídeos já levam som próprio (`som.py`, sintetizado, sem direitos de terceiros), porque a publicação automática não acrescenta música.
 - Mesmas regras: só a paleta da marca, nomes fictícios, "Exemplo fictício" à vista, sem preços. Números inventados dizem "exemplo ilustrativo".
