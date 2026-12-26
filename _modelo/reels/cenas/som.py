@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Som das cenas, sintetizado aqui (sem direitos de terceiros). python3 som.py <cena> <segundos> <saida.wav>"""
+import sys,wave
+import numpy as np
+SR=48000;cena,dur,saida=sys.argv[1],float(sys.argv[2]),sys.argv[3]
+N=int(dur*SR);mus=np.zeros(N,np.float32);efe=np.zeros(N,np.float32);rng=np.random.default_rng(4)
+def por(b,t,x,v=1.):
+    i=int(t*SR);x=x[:max(0,N-i)];b[i:i+len(x)]+=(x*v).astype(np.float32)
+tt=lambda d:np.arange(int(d*SR))/SR
+hz=lambda n:440*2**((n-69)/12)
+def marimba(n,d=1.3):
+    t=tt(d);f=hz(n);return (np.sin(2*np.pi*f*t)*np.exp(-t*4.2)+.22*np.sin(2*np.pi*f*3.93*t)*np.exp(-t*16)+.12*np.sin(2*np.pi*f*2*t)*np.exp(-t*7))*np.minimum(1,t/.004)
+def fundo(ns,d):
+    t=tt(d);e=np.minimum(1,t/.9)*np.minimum(1,(d-t)/.9);return sum(np.sin(2*np.pi*hz(n)*t+k)+.4*np.sin(2*np.pi*hz(n)*1.003*t) for k,n in enumerate(ns))*e/len(ns)
+def ruido(d,lo,hi):
+    n=int(d*SR);F=np.fft.rfft(rng.standard_normal(n));f=np.fft.rfftfreq(n,1/SR);F[(f<lo)|(f>hi)]=0;x=np.fft.irfft(F,n);return x/np.abs(x).max()
+def toque(t):x=tt(.09);por(efe,t,np.sin(2*np.pi*(900-3500*x)*x)*np.exp(-x*55),.5)
+def aviso(t,v=.32,a=79,b=84):por(efe,t,marimba(a,.9),v);por(efe,t+.12,marimba(b,1.1),v)
+def lapis(t,d):x=ruido(d,1800,6500);u=np.linspace(0,1,len(x));por(efe,t,x*np.sin(np.pi*u)**.5*(.65+.35*np.sin(2*np.pi*9*d*u)),.075)
+def sopro(t,d=.6):x=ruido(d,300,2200);u=np.linspace(0,1,len(x));por(efe,t,x*np.sin(np.pi*u)**2,.12)
+def musica(a,b,acordes,passo,v=.2,vf=.09):
+    comp=passo*8;t=a;k=0
+    while t<b-.2:
+        ac=acordes[k%len(acordes)];d=min(comp+.9,b-t+.9);por(mus,t,fundo([n-12 for n in ac],d),vf)
+        for j,i in enumerate([0,2,1,3,2,1,3,2]):
+            if t+j*passo<b:por(mus,t+j*passo,marimba((ac+[ac[0]+12])[i]),v*(1 if j%4==0 else .7))
+        t+=comp;k+=1
+D,Bm,G,A,Em=[62,66,69],[59,62,66],[55,59,62],[57,61,64],[52,55,59]
+up=lambda c:[n+12 for n in c]
+if cena=='candeeiro':
+    musica(0,6.3,[Bm,G],.42,.11,.1);musica(6.3,10.2,[A],.42,.13,.09);musica(10.4,dur-.6,[up(D),up(G)],.3,.2,.1)
+    for t in (.4,.8,1.2,10.2,10.38):por(efe,t,ruido(.12,100,900)*np.exp(-tt(.12)*20),.13)
+    sopro(2.8);aviso(4.6,.2,74,74);toque(5.6);aviso(6.8);por(efe,8.3,marimba(76),.25);aviso(10.6,.3,81,86)
+elif cena=='23h47':
+    musica(0,7.4,[Bm,Em],.5,.08,.12);sopro(7.6,1.1);musica(8.7,12.7,[G,A],.36,.15,.1);musica(12.9,dur-.8,[up(D),up(G),up(A),up(D)],.3,.2,.1)
+    for t in (.7,3.4,5.3):aviso(t,.3,76,72)
+    for i in range(3):toque(9.6+i*.22)
+    toque(11.4);sopro(12.5,1.4);aviso(13.9,.32,81,86);toque(15.8);por(efe,16,marimba(86),.25)
+else:
+    musica(3.8,dur-.8,[up(D),up(Bm),up(G),up(A)],.3,.19,.09)
+    for a,d in ((.25,.35),(.6,.5),(.9,.8),(1.7,.6),(2.35,.4),(2.75,.45),(3.2,.35)):lapis(max(0,a-.8),d)
+    for t0,n in ((4,9),(4.6,12),(5.5,6),(5.9,8)):
+        for i in range(n):por(efe,t0+i*.085,ruido(.02,1500,5000)*np.exp(-tt(.02)*160),.1)
+    for i in range(4):por(efe,7.55+i*.12,marimba([74,78,81,86][i]),.22)
+    sopro(8.3,.8);sopro(10.6,1);toque(14.5);aviso(14.75,.3,81,86)
+# pequena sala e fecho suave
+x=mus+efe
+for d,g in ((.043,.16),(.071,.12),(.113,.08)):k=int(d*SR);x[k:]+=g*x[:-k].copy()
+x*=np.minimum(1,(dur-np.arange(N)/SR)/.9);x=np.tanh(x*1.6);x*=.7/np.abs(x).max()
+with wave.open(saida,'wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((x*32767).astype('<i2').tobytes())
