@@ -12,6 +12,7 @@
 #   "documentos", "ocorrencias": listas de opções do formulário
 #   "atende":    com quem se marca atendimento; "abre": formulário que aparece primeiro
 #   "avisos":    [{tipo: aviso|edital|agenda, titulo, desc}]  (se faltar: exemplos, sempre marcados como exemplos)
+#   "urgente":   [título, texto]  aviso urgente por baixo da fotografia, sempre com a etiqueta "Exemplo de aviso urgente"; sem lugares reais
 #   "brasao":    {"de", "fonte", "licenca"?, "url"?}  usa img/brasao.png (400 px, fundo transparente) no ícone e img/brasao-p.png (132 px) no topo; a fonte vai no rodapé
 #   "uteis":     [[número, para que serve], ...]  números úteis (se faltar: os do continente)
 #   "lugares":   {"titulo", "texto", "itens": [{nome, desc, img?}]}  só com factos verificados
@@ -44,6 +45,7 @@ section{padding:52px 0}.lead{color:#525B63;max-width:58ch}
 .hero{padding:16px 0 44px}.hero .g{display:grid;gap:22px}
 .hero .fo{height:220px;border-radius:20px;background:#C9CFD3 center/cover;box-shadow:inset 0 0 0 1px rgba(20,25,30,.12)}
 .hero .tx p{color:#525B63;font-size:1.0625rem;margin-top:12px;max-width:44ch}
+.hero .urg{display:flex;gap:12px;margin-bottom:22px;padding:14px 16px;border:1px solid #E3AAA4;border-radius:14px;background:#FDEEEC;max-width:560px}.urg .ico{stroke:#A8201A;margin-top:2px}.urg small{display:block;font-size:.8125rem;font-weight:600;color:#A8201A}.urg b{display:block;color:#14191E;line-height:1.3;margin-top:2px}.hero .tx .urg p{margin-top:4px;font-size:.9375rem;line-height:1.45;color:#3B4249}
 .est{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.9375rem}.est i{flex:none;width:11px;height:11px;border-radius:50%;margin-top:6px;background:#8A929A}.est.ab i{background:#2B7D46}
 .serv{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
 .serv a{display:flex;flex-direction:column;height:100%;min-height:136px;padding:16px;border-radius:16px;background:var(--c);text-decoration:none;transition:background .15s}
@@ -212,6 +214,9 @@ def pagina(d, slug, A):
     if d.get("brasao"):
         z = d["brasao"]; bra = '<img src="img/brasao-p.png" width="42" height="44" alt="">'
         cred += f'<br><span>Brasão da freguesia: <a href="{e(z["fonte"])}" rel="noopener">{e(z["de"])}</a>' + (f' (<a href="{e(z["url"])}" rel="noopener">{e(z["licenca"])}</a>)' if z.get("licenca") else "") + "</span>"
+    urg = ""
+    if d.get("urgente"):
+        t, x = d["urgente"]; urg = f'<div class="urg" role="note">{G.ico("alerta")}<div><small>Exemplo de aviso urgente</small><b>{e(t)}</b><p>{e(x)}</p></div></div>'
     ilus = " · fotografias ilustrativas" if d.get("fotos_ilustrativas") else ""
     menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
     js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0)))
@@ -222,7 +227,7 @@ def pagina(d, slug, A):
 <header><div class="w"><a class="marca" href="#topo">{bra}<span class="nm">{topo}</span></a><a class="btn p" href="#balcao" aria-label="Balcão online">Balcão<span class="ol">online</span></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
-<div class="hero"><div class="w"><div class="g"><div class="fo" style="{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}"></div><div class="tx"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div></div><ul class="serv">{serv}</ul></div></div>
+<div class="hero"><div class="w"><div class="g"><div class="fo" style="{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}"></div><div class="tx">{urg}<h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div></div><ul class="serv">{serv}</ul></div></div>
 <section id="balcao"><div class="w"><h2>Balcão online</h2><p class="lead">Experimente: escolha um pedido e veja como chega à junta.</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que quer tratar?</legend><div class="abas">{abas}</div></fieldset>
 <fieldset data-de="ocorrencia"><legend>O que aconteceu?</legend>{radios("oc", d.get("ocorrencias") or ["Iluminação pública", "Buraco na via", "Lixo ou monos", "Outra"])}</fieldset>
