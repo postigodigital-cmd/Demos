@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quintadocirco.pt/sitemap.xml
