@@ -31,6 +31,7 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 - **Topo:** fotografia a toda a largura com gradiente escuro em baixo, etiqueta pequena em maiúsculas espaçadas, título curto (até ~8 palavras), subtítulo de uma ou duas linhas e dois botões (principal + WhatsApp).
 - **Cartões:** cantos de 16 px, borda `#ebe3d4`, fotografia 16:10 por cima.
 - **Barra fixa em baixo** (aparece depois do topo): ação principal + Contactar (abre WhatsApp, Ligar, Como chegar). No computador é um botão no canto. Ver §8.
+- **Cabeçalho (27/12):** logótipo, nome e etiqueta; no telemóvel o botão do cabeçalho sai, porque o mesmo botão já está na fotografia e na barra de baixo.
 - **Cabeçalho numa só linha** a 360 px: nome (com mais de 16 letras passa para letra menor em duas linhas, para se ler inteiro) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
 
 ## 4. Conteúdo: o que entra e o que não entra
@@ -141,3 +142,7 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 - Os avisos e eventos de exemplo dizem sempre "exemplo". Se não servirem ao negócio, trocar ou retirar com `false`. No modelo Associação com `inscricao` própria (visitas, passeios) já não aparecem.
 - Os formulários experimentam-se: escolhem-se opções, o cartão "Assim chega" acompanha, e nada é enviado nem guardado. Ligar e Como chegar só funcionam com o telefone e a morada verdadeiros do cliente.
 - No computador a página ocupa a largura toda, com o conteúdo numa coluna de 1000 px.
+- Logótipo (Francisco, 27/12: "falta o espaço para o logo"): `logo` no JSON (por exemplo `img/logo.png`, quadrado, até 400 px); sem ele ficam as iniciais na cor do cliente. Usar o logótipo do próprio negócio só no esboço para ele. Serve também para o ícone de instalar.
+- "Ouvir a página" fica em cima da fotografia, à esquerda (Francisco, 27/12).
+- Calendário (Francisco, 27/12: não gostava da apresentação anterior): nos alojamentos escolhe-se a chegada e a saída e contam-se as noites; as noites ocupadas são inventadas. Nas marcações, os dias são quadrados com dia da semana, número e mês.
+- `modelos/index.html` mostra só os 10 modelos em uso. Depois de mudar as aberturas, correr `node _modelo/topos.js` para refazer as miniaturas.

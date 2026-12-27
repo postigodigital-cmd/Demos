@@ -20,7 +20,6 @@ POR_TIPO = {"alojamentos": ["refugio", "luminosa"], "restauracao": ["balcao", "m
             "empresas": ["obra", "tecnico"], "instituicoes": ["junta", "associacao"]}
 # As visitas da Postigo não contam: abrir uma vez qualquer esboço com ?nos=1 marca esse navegador (?nos=0 desmarca).
 BEACON = """<!-- Cloudflare Web Analytics --><script>(function(){var n;try{var q=/[?&]nos=([01])/.exec(location.search);if(q)q[1]==='1'?localStorage.setItem('pd_nos','1'):localStorage.removeItem('pd_nos');n=localStorage.getItem('pd_nos')}catch(x){}if(!n)document.write("<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\\"token\\": \\"a3b89414fee64e46a75b1ccb7246c2ec\\"}'><\\/script>")})()</script><!-- End Cloudflare Web Analytics -->"""
-DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 
 REGISTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelos-usados.json")
 
@@ -61,7 +60,7 @@ def aclarar(c, fundo, alvo=4.6):
         r, g, b = (min(255, int(x + (255 - x) * .08) + 1) for x in (r, g, b))
     return "#%02X%02X%02X" % (r, g, b)
 
-def proximos_dias(n=4):
+def proximos_dias(n=4):  # usado também por modelo_freguesia.py
     x = datetime.date.today() + datetime.timedelta(days=1); out = []
     while len(out) < n:
         if x.weekday() < 6: out.append(x)
@@ -105,8 +104,8 @@ def montar(d, m0):
         m["rodape"] += '<br><span style="overflow-wrap:anywhere">Fotografias (recortadas ou reduzidas), Wikimedia Commons: ' + "; ".join(f'{lk(c["foto"], c["autor"])} ({lk(c["url"], c["licenca"])})' for c in d["creditos"]) + '</span>'
     sel = "".join(f'<span class="selo"><em>★</em><b>{e(str(a["nota"]))}</b><span>{e(a["fonte"])}{(" · " + e(str(a["total"])) + " avaliações") if a.get("total") else ""}</span></span>' for a in d.get("avaliacoes", []))
     m["selos"] = f'<div class="selos">{sel}</div>' if sel else ""
-    for k in ("anima", "etiqueta", "hero_pos", "destaque", "foto_topo"): m.pop(k, None)  # os do modelo são do negócio fictício
-    for k in ("anima", "etiqueta", "hero_pos", "destaque"):
+    for k in ("anima", "etiqueta", "hero_pos", "destaque", "foto_topo", "logo"): m.pop(k, None)  # os do modelo são do negócio fictício
+    for k in ("anima", "etiqueta", "hero_pos", "destaque", "logo"):
         if k in d: m[k] = d[k]
     if m["id"] == "associacao" and "destaque" not in d and (d.get("inscricao") or d.get("tipo", "instituicoes") != "instituicoes"):
         m["destaque"] = False  # o exemplo fala de ensaios: não serve a visitas, passeios ou ginásios
@@ -137,16 +136,17 @@ def corpo(m, d, itens):
     t_serv = d.get("t_serv") or d.get("t_unid") or "O que fazemos"
     k_serv = d.get("k_serv") or d.get("k_unid") or "Serviços"
     ilu = '<div class="nota" style="margin-top:8px">Formulário ilustrativo, só para o esboço.</div>'
-    dias = proximos_dias(); dchips = [f"{DIAS[x.weekday()]} {x.day}" for x in dias]
+    dchips = X.dias()
     loc = d.get("local") or m.get("local") or ""; n0 = nomes[0] if nomes else ""
     if i in ("refugio", "luminosa"):
+        cal, est = X.calendario(d["nome"])
         preco = f'<div class="card" style="padding:14px 16px;margin-bottom:14px"><span class="nota">desde </span><b style="font:var(--fw) 26px var(--ft);color:var(--h)">{e(d["preco"])}</b><span class="nota"> /noite · preço ilustrativo</span></div>' if d.get("preco") else ""
         return f'''<section id="casa" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2>{cartoes(m, itens, True)}{dest}</section>
-<section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>Escolha as datas.</h2>{preco}<div class="duo">{G.calendario(d["nome"])}{chega("Novo pedido de reserva", "Ana Martins · 3 noites", "2 adultos · sem comissões de plataformas", "a reserva")}</div></section>{promo}
+<section id="reservar" class="rv" style="background:var(--c2)"><div class="k">Reservar</div><h2>Escolha as datas.</h2>{preco}<div class="duo">{cal}{chega("Novo pedido de reserva", "Ana Martins · {0}", "{1} · 2 adultos · sem comissões de plataformas", "a reserva", est)}</div></section>{promo}
 <section id="perto" class="rv" style="padding-top:0"><div class="foto" style="border-radius:var(--r);background-image:url({G.img(m, 0)})"></div><p class="lead" style="margin-top:12px">{e(d.get("t_dest", "Reserve diretamente connosco, sem comissões."))}</p></section>'''
     if i == "balcao":
         return f'''<section id="menu" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2>{cartoes(m, itens, True)}{dest}</section>{promo}
-<section id="encomendar" class="rv" style="background:var(--c2)"><div class="k">Encomendas</div><h2>{e(d.get("t_dest", "Encomende e levante à hora certa."))}</h2><div class="duo"><div class="form"><div class="lbl">1 · O que quer</div>{chips(nomes[:4])}<div class="lbl">2 · Quando levanta</div>{chips(dchips, 1, dias=True)}<div class="campo">Nome e telemóvel</div><a class="btn p" href="#">Enviar encomenda</a><div class="nota">Confirmamos por WhatsApp. Formulário ilustrativo, só para o esboço.</div></div>{chega("Nova encomenda", "Rita Costa · {0}", "Levanta {1} · telemóvel incluído", "a encomenda", (n0, dchips[1]))}</div></section>'''
+<section id="encomendar" class="rv" style="background:var(--c2)"><div class="k">Encomendas</div><h2>{e(d.get("t_dest", "Encomende e levante à hora certa."))}</h2><div class="duo"><div class="form"><div class="lbl">1 · O que quer</div>{chips(nomes[:4])}<div class="lbl">2 · Quando levanta</div>{chips(dchips, 1, dias=True)}<div class="lbl">3 · A que horas</div>{chips(["9h00", "11h00", "16h00", "18h00"], 1)}<div class="campo">Nome e telemóvel</div><a class="btn p" href="#">Enviar encomenda</a><div class="nota">Confirmamos por WhatsApp. Formulário ilustrativo, só para o esboço.</div></div>{chega("Nova encomenda", "Rita Costa · {0}", "Levanta {1} às {2} · telemóvel incluído", "a encomenda", (n0, dchips[1], "11h00"))}</div></section>'''
     if i == "mesa":
         lista = "".join(f'<li><span><b>{e(n)}</b><small>{e(ds)}</small></span></li>' for n, ds, _ in itens)
         return f'''<section id="menu" class="rv"><div class="k">{e(k_serv)}</div><h2>{e(t_serv)}</h2><ul class="lista">{lista}</ul>{dest}</section>{promo}
