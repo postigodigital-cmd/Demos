@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-saoteotonio.pt/",
+ "data": "2026-12-26T18:47:28.639Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 77,
+ "boas_praticas": 100,
+ "seo": 82,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "18.0 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

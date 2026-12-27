@@ -1,0 +1,39 @@
+{
+ "site": "https://www.jf-ribeirinha.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-ribeirinha.com/",
+ "emails": [],
+ "telefones": [
+  "292 949 285"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Freguesia-da-Ribeirinha-303341439705730"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Freguesia da Ribeirinha",
+ "feito_com": "Joomla! - Open Source Content Management",
+ "imagens": [
+  "https://www.jf-ribeirinha.com/images/slide01/01.jpg",
+  "https://www.jf-ribeirinha.com/images/slide01/02.jpg",
+  "https://www.jf-ribeirinha.com/images/slide01/03.jpg",
+  "https://www.jf-ribeirinha.com/images/brasao.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/Paula.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/Eusebio.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/AnaRita.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/sbettencourt.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/SilviaEscob.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/CarlosFaria.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/MarioFialho.jpg",
+  "https://www.jf-ribeirinha.com/images/composicao/lmendonca.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

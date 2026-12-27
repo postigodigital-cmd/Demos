@@ -3,7 +3,8 @@
 #
 # Campos opcionais no JSON:
 #   "tipo":   alojamentos | restauracao | comercio | empresas | instituicoes   (se faltar: "unidades" => alojamentos; senão comercio)
-#   "modelo": id de um dos 10 modelos (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) para forçar
+#   "modelo": id de um dos 10 modelos (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) para forçar;
+#             "freguesia" é o 2.º modelo de junta (modelo_freguesia.py) e só se usa forçado
 # Sem "modelo", os 2 modelos do tipo ALTERNAM (decisão do Francisco, 16/12): um prospeto novo recebe o modelo do tipo que foi
 # menos usado até agora (empate: decide o nome). O registo fica em _modelo/modelos-usados.json (slug -> modelo), por isso
 # gerar outra vez o mesmo slug dá sempre o mesmo modelo.
@@ -191,6 +192,13 @@ def corpo(m, d, itens):
 
 def gerar(d, saida, forcado=None):
     slug = os.path.basename(os.path.normpath(saida))
+    if (forcado or d.get("modelo") or registo().get(slug)) == "freguesia":  # 2.º modelo de junta, com página própria (26/12)
+        import modelo_freguesia
+        os.makedirs(saida, exist_ok=True)
+        open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(d, slug, sys.modules[__name__]))
+        reg = registo(); reg[slug] = "freguesia"
+        json.dump(dict(sorted(reg.items())), open(REGISTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return "freguesia"
     m0 = escolher(d, forcado, slug)
     m, itens = montar(d, m0)
     corpo_html = corpo(m, d, itens)

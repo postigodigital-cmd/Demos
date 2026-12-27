@@ -1,0 +1,36 @@
+{
+ "site": "https://www.correlha.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.correlha.pt/",
+ "emails": [
+  "geral@correlha.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "258 741 925",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Freguesia de Correlhã, uma freguesia com identidade...",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.correlha.pt/wp-content/uploads/2016/02/header04.jpg",
+  "https://www.correlha.pt/wp-content/uploads/2017/06/cropped-heraldica_correlha_1_1280_720.png",
+  "https://www.correlha.pt/wp-content/uploads/2017/06/heraldica_correlha_LIGHT.png",
+  "https://www.correlha.pt/wp-content/uploads/2024/03/DIM2024-550x400.jpg",
+  "https://www.correlha.pt/wp-content/uploads/2024/03/CapelaSTiagoCorrelha-550x400.jpg",
+  "https://www.correlha.pt/wp-content/uploads/2021/12/4-550x400.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

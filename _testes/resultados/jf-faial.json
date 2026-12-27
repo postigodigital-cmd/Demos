@@ -1,0 +1,16 @@
+{
+ "site": "https://freguesia-faial.pt/",
+ "data": "2026-12-26T18:47:48.595Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 90,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "3.1 s",
+ "maior_conteudo": "10.4 s",
+ "tempo_total_bloqueio": "130 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

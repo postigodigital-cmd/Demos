@@ -118,3 +118,11 @@ sabores-do-dao http://www.saboresdodao.pt/
 moreira-carpintaria https://moreiracarpintaria.pt/
 norinstel http://www.norinstelnor.pt/
 egisaer http://www.egisaer.pt/
+jf-alcanede https://jfalcanede.pt/
+jf-correlha https://www.correlha.pt/
+jf-proencavelha https://www.jf-proencavelha.pt/
+jf-scatarinafbispo https://jf-santacatarinafbispo.pt/
+jf-saoteotonio https://www.jf-saoteotonio.pt/
+jf-faial https://freguesia-faial.pt/
+jf-ribeirinhafaial https://www.jf-ribeirinha.com/
+jf-smamoreiras https://www.jf-saomartinhodasamoreiras.pt/

@@ -49,6 +49,7 @@ else:
         if u in vis or re.search(r"logo|icon|favicon|sprite|avatar|flag|badge|payment|2020|2030|reclama|pme|selo|premio|award|thumb-?\d{2}x", u, re.I): continue
         vis.add(u); lista.append(u)
     out["imagens"] = lista[:12]
+    out["acessibilidade"] = tem(r"acessibilidade") or bool(re.search(r"declara[cç][aã]o de acessibilidade", tudo, re.I))  # juntas e outras entidades públicas
     out["viewport_telemovel"] = bool(re.search(r'name=["\']viewport', txt, re.I))
 os.makedirs("_testes/resultados", exist_ok=True)
 json.dump(out, open(f"_testes/resultados/{slug}-pagina.json", "w"), ensure_ascii=False, indent=1)

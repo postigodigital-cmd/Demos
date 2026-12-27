@@ -99,3 +99,10 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - **Bloco "Gostou do esboço?" (26/12):** o único botão que funciona no esboço. Abre o WhatsApp 923 225 607 com o nome do negócio e a referência `E-<slug>`. O gerador junta-o antes do rodapé; `gostou` no JSON troca a frase. Para esboços já gerados: `python3 _modelo/juntar_botao.py <slug> ...`.
 - **Contagem sem as nossas visitas (26/12):** abrir uma vez qualquer esboço com `?nos=1` marca esse navegador e deixa de contar (`?nos=0` desmarca). Os esboços antigos sem o bloco continuam a contar tudo.
 - **Vídeo do esboço (26/12):** `node _modelo/reels/esboco.js <slug> ...` grava `<slug>/<slug>-tm.mp4`, 13 segundos, 720x1280, sem som, com os créditos das fotografias no rodapé.
+
+## Segundo modelo de junta: "freguesia" (26/12)
+- `"modelo": "freguesia"` no JSON, com o mesmo comando `gerar_auto.py`. Só se usa forçado: o modelo "junta" continua a ser o das instituições pequenas. O código está em `_modelo/modelo_freguesia.py`, com a lista de campos no topo do ficheiro.
+- Escolher este modelo quando a junta tem atendimento em mais do que um sítio, requerimentos em PDF, muitas publicações ou património para mostrar.
+- O balcão online experimenta-se (ocorrência, documento, atendimento) e mostra ao lado como chega à junta. Nada é enviado nem guardado, e a página diz isso.
+- Topo (Francisco, 27/12: o nome numa moldura dava um ar antigo): fotografia de cantos redondos ao lado do título, letra sem serifa e quatro cartões de serviço. O nome da terra vai no título e no cabeçalho, nunca numa placa ou moldura. Lugares, festas, horários e documentos só entram se estiverem no site da própria junta; os avisos são sempre exemplos.
+- Se a junta já tem balcão virtual próprio (por exemplo, sites da GESAutarquia ou da GesGov), não é bom prospeto para este esboço.

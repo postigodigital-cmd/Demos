@@ -1,0 +1,31 @@
+{
+ "site": "https://www.jf-saoteotonio.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-saoteotonio.pt/",
+ "emails": [],
+ "telefones": [
+  "283 101 530",
+  "283 109 446",
+  "283 300 000",
+  "283 320 130",
+  "283 320 800",
+  "283 320 900"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/fsaoteotonio/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Junta de Freguesia de São Teotónio",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
