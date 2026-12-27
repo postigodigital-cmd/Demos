@@ -1,7 +1,7 @@
 # 10 modelos de esboço (pendente 56): 2 por tipo, com negócios fictícios e fotos livres (CC0).
 # Uso: python3 _modelo/gerar_modelos.py   -> modelos/<id>/index.html + modelos/index.html (comparação)
 # Os geradores atuais (gerar.py, gerar_local.py) não mudam: o Francisco escolhe primeiro quais modelos ficam.
-import html, os, sys
+import html, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import extras as X  # peças comuns de 27/12 (movimento, contactos, aviso, calendário, acompanhar, instalar)
 e = html.escape
@@ -293,6 +293,10 @@ def gerar_demos():
     os.makedirs(RAIZ, exist_ok=True)
     for m in MODELOS:
         d = os.path.join(RAIZ, m["id"]); os.makedirs(d, exist_ok=True)
+        if m["id"] == "junta":  # o modelo das juntas é o "freguesia" (Francisco, 27/12); a entrada antiga em MODELOS só serve os esboços já feitos com ela
+            import gerar_auto, modelo_freguesia
+            j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelo-junta.json"), encoding="utf-8"))
+            open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(j, "junta", gerar_auto)); modelo_freguesia.instalavel(j, d); continue
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(m, m["hero"](m) + corpo(m), m["hcss"])); X.ficheiros(m, d)
 
     linhas = ""
@@ -304,7 +308,7 @@ def gerar_demos():
     body{{font:16px/1.5 system-ui,sans-serif;background:#F3EEE3;color:#1E3227;margin:0;padding:24px 16px 60px}}main{{max-width:760px;margin:0 auto}}h1{{font:600 28px/1.2 Georgia,serif;margin:0 0 6px}}p{{margin:0 0 18px;color:#4E5D53;max-width:60ch}}
     h2{{font:600 20px Georgia,serif;margin:30px 0 10px}}.row{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.m{{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:#1E3227;border:1px solid #e2d9c6}}
     .m img{{display:block;width:100%;height:auto;background:#ddd5c4}}.m b{{display:block;padding:12px 14px 0;font-size:17px}}.m span{{display:block;padding:0 14px 14px;font-size:14px;color:#5B695F}}</style></head><body><main>
-    <h1>10 modelos de esboço</h1><p>Dois modelos por setor. Cada esboço novo usa um deles, à vez, para não saírem todos iguais. Carregue num modelo para o abrir.</p>{linhas}</main></body></html>'''
+    <h1>10 modelos de esboço</h1><p>Dois modelos por setor. Cada esboço novo usa um deles, à vez, para não saírem todos iguais. Nas instituições, as juntas usam o modelo Junta e as restantes o modelo Associação. Carregue num modelo para o abrir.</p>{linhas}</main></body></html>'''
     open(os.path.join(RAIZ, "index.html"), "w", encoding="utf-8").write(idx)
     print("ok", len(MODELOS), "modelos")
 

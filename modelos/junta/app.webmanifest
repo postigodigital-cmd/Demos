@@ -1,13 +1,13 @@
 {
  "id": "/junta/",
- "name": "Junta de Freguesia de Vale do Freixo (esboço)",
- "short_name": "Junta de Freguesia de Vale do Freixo",
+ "name": "Freguesia de Vale do Freixo (esboço)",
+ "short_name": "Vale do Freixo",
  "lang": "pt-PT",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#F4F6F4",
- "theme_color": "#F4F6F4",
+ "background_color": "#FFFFFF",
+ "theme_color": "#FFFFFF",
  "icons": [
   {
    "src": "img/app-192.png",

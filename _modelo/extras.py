@@ -5,10 +5,9 @@
 import datetime, html, json, os
 e = html.escape
 
-USA = {  # peças que só fazem sentido em alguns setores (abertura, etiqueta e contactos são de todos)
+USA = {  # peças que só fazem sentido em alguns setores (abertura, etiqueta, ouvir e contactos são de todos)
     "destaque": {"balcao", "mesa", "loja", "estudio", "junta", "associacao"},
     "instalar": {"balcao", "loja", "estudio", "junta", "associacao"},
-    "ouvir": {"junta", "associacao"},
 }
 DESTAQUE = {  # exemplos, sempre com a etiqueta "Exemplo de aviso"; "destaque": [título, texto] no JSON troca, false retira
     "balcao": ("Encomendas para domingo até sexta ao meio-dia", "Assim conseguimos ter tudo pronto a horas."),
@@ -51,7 +50,7 @@ CSS = """
 @keyframes cai{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.95}50%{transform:translate(var(--x),38vh) rotate(170deg) rotateX(50deg)}90%{opacity:.9}100%{transform:translate(calc(var(--x)*.4),78vh) rotate(380deg);opacity:0}}
 .par{position:absolute;right:8px;top:8px;z-index:3;width:44px;height:44px;border:0;background:none;padding:8px;cursor:pointer}.par svg{display:block;width:28px;height:28px;border-radius:50%;background:rgba(10,16,22,.55);fill:none;stroke:#fff;stroke-width:2;padding:5px}.par .p2,.parado .p1{display:none}.parado .p2{display:block;fill:#fff}.parado .ft,.parado .mov *{animation-play-state:paused}
 .dst{padding:20px 20px 0}.dst>div{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--cb);border:1.5px solid var(--a2)}.dst small{display:block;font:600 12.5px system-ui,sans-serif;color:var(--a2)}.dst b{display:block;line-height:1.3;margin:2px 0;color:var(--tx)}.dst p{font-size:15px;color:var(--sv)}.dst.novo>div{animation:novo 1.6s ease-out}@keyframes novo{from{box-shadow:0 0 0 7px var(--a2)}to{box-shadow:0 0 0 0 transparent}}
-.bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}.ouve{position:absolute;left:8px;top:8px;z-index:3}.ouve[hidden]{display:none}.ouve .bt2{border-color:rgba(255,255,255,.55);background:rgba(10,16,22,.68);color:#fff;border-radius:99px;min-height:44px;padding:8px 16px 8px 12px;font-size:14.5px}.ouve .ico{stroke:#fff;width:20px;height:20px}
+.bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}.ouve{position:absolute;left:8px;top:8px;z-index:3}.ouve[hidden]{display:none}.ouve .bt2{position:relative;isolation:isolate;border:0;background:none;color:#20252B;min-height:44px;padding:0 13px 0 11px;gap:6px;font-size:13.5px;font-weight:500}.ouve .bt2:before{content:"";position:absolute;z-index:-1;inset:6px 0;border-radius:99px;background:rgba(255,255,255,.56);box-shadow:0 0 0 1px rgba(20,25,30,.08);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.ouve .ico{stroke:#20252B;width:17px;height:17px}
 .form .chips span,.form .chips button{display:inline-flex;align-items:center;min-height:44px}.chips button{border:1px solid var(--ln);border-radius:99px;padding:8px 13px;font:500 14px system-ui,sans-serif;background:var(--cb);color:var(--tx);cursor:pointer}.chips button.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips button:disabled{opacity:.45;text-decoration:line-through;cursor:default}
 input.campo,textarea.campo{width:100%;min-height:48px;color:var(--tx);resize:vertical}.campo::placeholder{color:var(--sv);opacity:1}input.campo:focus-visible,textarea.campo:focus-visible,label.campo:focus-within{outline:3px solid var(--a2);outline-offset:1px}
 label.campo,button.campo{position:relative;display:block;width:100%;min-height:48px;text-align:left;cursor:pointer}label.campo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:0;cursor:pointer}
@@ -116,7 +115,8 @@ def destaque(m):
     return f'<div class="dst" id="destaque"><div>{ico("alerta" if i == "junta" else "msg")}<div><small>Exemplo de aviso</small><b>{e(t)}</b><p>{e(x)}</p></div></div></div>'
 
 def ouvir(m):
-    return f'<div class="ouve" hidden><button class="bt2" type="button">{ico("som")}<span>Ouvir a página</span></button></div>' if m["id"] in USA["ouvir"] else ""
+    """Etiqueta discreta sobre a fotografia (Francisco, 27/12): branco translúcido e letra escura, que se lê sobre qualquer imagem."""
+    return f'<div class="ouve" hidden><button class="bt2" type="button">{ico("som")}<span>Ouvir a página</span></button></div>'
 
 def publicar(m):
     """Do lado do dono: muda o aviso em destaque. Só muda na página aberta."""

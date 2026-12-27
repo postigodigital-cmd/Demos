@@ -17,7 +17,7 @@ Os esboços novos usam `gerar_auto.py` (10 modelos, 2 por tipo, com menu ☰). `
 | --- | --- | --- |
 | Alojamentos | `python3 _modelo/gerar.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_unid, t_unid, unidades[{nome,desc,img}], preco, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
 | Negócios, empresas, instituições | `python3 _modelo/gerar_local.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_serv, t_serv, servicos[{nome,desc,img?}], marcacoes, t_marcar?, horario[], morada, linguas, cta1, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
-| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Alterna os 2 modelos do tipo: um prospeto novo recebe o que foi menos usado (registo em `_modelo/modelos-usados.json`; o mesmo slug dá sempre o mesmo modelo). `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) ou `--modelo <id>` na linha de comandos |
+| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Alterna os 2 modelos do tipo: um prospeto novo recebe o que foi menos usado (registo em `_modelo/modelos-usados.json`; o mesmo slug dá sempre o mesmo modelo). `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, freguesia, associacao) ou `--modelo <id>` na linha de comandos |
 | Imagem para a mensagem | `python3 _modelo/teaser2.py <slug> <pasta>` | gera `<slug>-email.png` e `<slug>-ig.jpg` (aprovado a 3/12, não mexer) |
 | Kit de parceiro | `_modelo/kit/gerar_kit.py` | — |
 
@@ -67,7 +67,7 @@ Todos têm o menu ☰ (pendente 41): gaveta lateral com as secções, PT · EN p
 | Restauração | Balcão (bloco de cor + 3 fotos, encomendas com hora de levantamento) | Mesa (escuro e elegante, menu e reserva de mesa) |
 | Comércio e serviços | Loja (foto com cartão, grelha de produtos, vales de oferta) | Estúdio (claro, lista de serviços com duração, marcação dia/hora) |
 | Empresas | Obra (foto de obra, galeria de trabalhos, orçamento com fotos) | Serviço técnico (azul, 3 passos, pedido de assistência, zonas) |
-| Instituições | Junta (serviços online, ocorrência em 30 s, avisos) | Associação (atividades, agenda, inscrições, ser sócio) |
+| Instituições | Junta (balcão online que se experimenta, avisos, agenda; código em `modelo_freguesia.py`) | Associação (atividades, agenda, inscrições, ser sócio) |
 
 ## 7. Exemplos dos serviços online (13/12)
 
@@ -108,9 +108,11 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - O mapa é um desenho com a etiqueta "Mapa ilustrativo".
 - Medir antes de fechar uma mudança nos modelos: Lighthouse em telemóvel, desempenho e acessibilidade ≥ 95.
 
-## Segundo modelo de junta: "freguesia" (26/12)
-- `"modelo": "freguesia"` no JSON, com o mesmo comando `gerar_auto.py`. Só se usa forçado: o modelo "junta" continua a ser o das instituições pequenas. O código está em `_modelo/modelo_freguesia.py`, com a lista de campos no topo do ficheiro.
-- Escolher este modelo quando a junta tem atendimento em mais do que um sítio, requerimentos em PDF, muitas publicações ou património para mostrar.
+## Modelo das juntas: "freguesia" (26/12; modelo oficial desde 27/12)
+- É o modelo de todas as juntas (Francisco, 27/12). `gerar_auto.py` escolhe-o sozinho quando o tipo é `instituicoes` e o nome tem "Junta", "Freguesia" ou "União de Freguesias"; as outras instituições usam o modelo Associação. O modelo "junta" antigo fica só para regenerar esboços já feitos com ele. O código está em `_modelo/modelo_freguesia.py`, com a lista de campos no topo do ficheiro. O exemplo de `modelos/junta/` usa `_modelo/modelo-junta.json`.
+- Um JSON simples chega (nome, local, cor, acento, hero, titulo, sub): sem brasão aparecem as iniciais, e a abertura é a fotografia a toda a largura (`"abertura": "arredondada"` dá a outra).
+- Calendário (27/12): os dias e as horas do atendimento são quadros, sem fins de semana nem feriados nacionais; a confirmação do atendimento junta-se ao calendário do telemóvel; na agenda, o quadro da data leva sempre "exemplo", porque as festas são verdadeiras e a data não.
+- Rende mais quando a junta tem atendimento em mais do que um sítio, requerimentos em PDF, muitas publicações ou património para mostrar.
 - O balcão online experimenta-se (ocorrência, documento, atendimento) e mostra ao lado como chega à junta. Nada é enviado nem guardado, e a página diz isso.
 - Ocorrência com localização atual (Francisco, 27/12): o botão pede a posição ao navegador só quando se carrega nele; aparece no resumo do pedido com ligação ao mapa. Nada é enviado nem guardado.
 - Evoluções de 27/12: fotografia na ocorrência (só no aparelho), contacto para resposta, "Já fez um pedido?" (n.º 127, inventado), telefone, email e morada clicáveis e números úteis (nas ilhas, `uteis` no JSON: não usar SNS 24 nem E-REDES). Avisos por email, inglês e eventos das associações ficam de fora: são as ideias dos seguimentos.
@@ -128,14 +130,14 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 
 | Peça | Modelos | Porquê |
 | --- | --- | --- |
-| Fotografia de abertura a toda a largura, com movimento e botão para parar | todos | quatro formas diferentes, para não serem iguais: texto sobre a foto (Refúgio, Mesa, Obra, Associação), foto que se desfaz no fundo claro (Luminosa, Estúdio), foto que entra num bloco de cor (Balcão, Serviço técnico), cartão sobre a foto (Loja, Junta) |
+| Fotografia de abertura a toda a largura, com movimento e botão para parar | todos | quatro formas diferentes, para não serem iguais: texto sobre a foto (Refúgio, Mesa, Obra, Associação), foto que se desfaz no fundo claro (Luminosa, Estúdio), foto que entra num bloco de cor (Balcão, Serviço técnico), cartão sobre a foto (Loja); a Junta tem página própria |
 | Etiqueta por baixo do nome | todos | o local, ou `etiqueta`; não aparece se repetir o nome |
 | Contactos num botão | todos | na barra que já existia, para não haver dois botões por cima da página |
 | Aviso em destaque e publicar pelo telemóvel | Balcão, Mesa, Loja, Estúdio, Junta, Associação | quem muda horários, vagas ou novidades; alojamentos e empresas têm pouco para avisar |
 | Juntar ao calendário | Refúgio, Luminosa, Balcão, Mesa, Estúdio, Associação | só onde há data; o evento chama-se sempre "Exemplo: …" |
 | Acompanhar o pedido | Balcão, Loja, Obra, Serviço técnico, Junta | só onde o pedido passa por fases; "Aceitar" no cartão do dono faz avançar o que o cliente vê |
 | Instalar no telemóvel | Balcão, Loja, Estúdio, Junta, Associação | sítios a que se volta muitas vezes. Nunca "app" sem mais |
-| Ouvir a página | Junta, Associação | usa a voz do próprio telemóvel, sem serviços |
+| Ouvir a página | todos | usa a voz do próprio telemóvel, sem serviços |
 | Notificações | nenhum | precisam de um serviço próprio e de o cliente instalar o site; nestes setores o lembrete por WhatsApp faz o mesmo |
 
 - Campos novos, todos opcionais: `anima` (aves, aves-claras, petalas, folhas; sem ele, só a aproximação lenta), `etiqueta`, `hero_pos`, `destaque` ([título, texto], ou `false`), `agenda` no modelo Associação ([[nome, descrição, dia 1-7, "21:00"], ...], ou `false`), `telefone`. Usar `anima` só quando a fotografia tem céu ou jardim, nunca em interiores.
@@ -143,6 +145,6 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 - Os formulários experimentam-se: escolhem-se opções, o cartão "Assim chega" acompanha, e nada é enviado nem guardado. Ligar e Como chegar só funcionam com o telefone e a morada verdadeiros do cliente.
 - No computador a página ocupa a largura toda, com o conteúdo numa coluna de 1000 px.
 - Logótipo (Francisco, 27/12: "falta o espaço para o logo"): `logo` no JSON (por exemplo `img/logo.png`, quadrado, até 400 px); sem ele ficam as iniciais na cor do cliente. Usar o logótipo do próprio negócio só no esboço para ele. Serve também para o ícone de instalar.
-- "Ouvir a página" fica em cima da fotografia, à esquerda (Francisco, 27/12).
+- "Ouvir a página" fica em cima da fotografia, à esquerda, em todos os modelos. Etiqueta discreta, em branco translúcido com letra escura: sem fundo escuro nem cor de destaque (Francisco, 27/12).
 - Calendário (Francisco, 27/12: não gostava da apresentação anterior): nos alojamentos escolhe-se a chegada e a saída e contam-se as noites; as noites ocupadas são inventadas. Nas marcações, os dias são quadrados com dia da semana, número e mês.
 - `modelos/index.html` mostra só os 10 modelos em uso. Depois de mudar as aberturas, correr `node _modelo/topos.js` para refazer as miniaturas.

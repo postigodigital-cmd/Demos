@@ -4,7 +4,7 @@
 # Campos opcionais no JSON:
 #   "tipo":   alojamentos | restauracao | comercio | empresas | instituicoes   (se faltar: "unidades" => alojamentos; senão comercio)
 #   "modelo": id de um dos 10 modelos (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) para forçar;
-#             "freguesia" é o 2.º modelo de junta (modelo_freguesia.py) e só se usa forçado
+#             "freguesia" (modelo_freguesia.py) é o modelo das juntas e escolhe-se sozinho; "junta" é o antigo, só para esboços já feitos
 # Sem "modelo", os 2 modelos do tipo ALTERNAM (decisão do Francisco, 16/12): um prospeto novo recebe o modelo do tipo que foi
 # menos usado até agora (empate: decide o nome). O registo fica em _modelo/modelos-usados.json (slug -> modelo), por isso
 # gerar outra vez o mesmo slug dá sempre o mesmo modelo.
@@ -17,7 +17,7 @@ from extras import chega
 e = html.escape
 
 POR_TIPO = {"alojamentos": ["refugio", "luminosa"], "restauracao": ["balcao", "mesa"], "comercio": ["loja", "estudio"],
-            "empresas": ["obra", "tecnico"], "instituicoes": ["junta", "associacao"]}
+            "empresas": ["obra", "tecnico"], "instituicoes": ["associacao"]}  # as juntas levam sempre o modelo "freguesia" (e_junta)
 # As visitas da Postigo não contam: abrir uma vez qualquer esboço com ?nos=1 marca esse navegador (?nos=0 desmarca).
 BEACON = """<!-- Cloudflare Web Analytics --><script>(function(){var n;try{var q=/[?&]nos=([01])/.exec(location.search);if(q)q[1]==='1'?localStorage.setItem('pd_nos','1'):localStorage.removeItem('pd_nos');n=localStorage.getItem('pd_nos')}catch(x){}if(!n)document.write("<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\\"token\\": \\"a3b89414fee64e46a75b1ccb7246c2ec\\"}'><\\/script>")})()</script><!-- End Cloudflare Web Analytics -->"""
 
@@ -29,6 +29,10 @@ def registo():
     except FileNotFoundError:
         return {}
 
+def e_junta(d):
+    n = f'{d["nome"]} {d.get("marca", "")}'.lower()
+    return d.get("tipo") == "instituicoes" and ("freguesia" in n or n.startswith("junta "))
+
 def escolher(d, forcado=None, slug=None):
     reg = registo()
     mid = forcado or d.get("modelo") or (reg.get(slug) if slug else None)
@@ -36,7 +40,9 @@ def escolher(d, forcado=None, slug=None):
         tipo = d.get("tipo") or ("alojamentos" if "unidades" in d else "comercio")
         ids = POR_TIPO[tipo]
         usos = [sum(1 for v in reg.values() if v == x) for x in ids]
-        if usos[0] != usos[1]:
+        if len(ids) == 1:
+            mid = ids[0]
+        elif usos[0] != usos[1]:
             mid = ids[0] if usos[0] < usos[1] else ids[1]
         else:
             mid = ids[int(hashlib.md5(d["nome"].encode("utf-8")).hexdigest(), 16) % 2]
@@ -196,7 +202,7 @@ def corpo(m, d, itens):
 
 def gerar(d, saida, forcado=None):
     slug = os.path.basename(os.path.normpath(saida))
-    if (forcado or d.get("modelo") or registo().get(slug)) == "freguesia":  # 2.º modelo de junta, com página própria (26/12)
+    if (forcado or d.get("modelo") or registo().get(slug) or ("freguesia" if e_junta(d) else "")) == "freguesia":  # modelo das juntas, com página própria (27/12)
         import modelo_freguesia
         os.makedirs(saida, exist_ok=True)
         open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(d, slug, sys.modules[__name__]))
