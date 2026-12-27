@@ -115,6 +115,10 @@
  },
  "abertura": "cheia",
  "anima": "aves",
+ "ipma": [
+  "Vento",
+  null
+ ],
  "urgente": [
   "Estrada cortada por queda de pedras",
   "Não passe a sinalização e siga pelo desvio. Em emergência, ligue 112."

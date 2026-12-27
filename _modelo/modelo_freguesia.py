@@ -6,6 +6,7 @@
 # Campos próprios no JSON (além de nome, marca, local, cor, acento, hero, titulo, sub, morada, horario, creditos):
 #   "placa":     nome da terra, sem "Freguesia de" (se faltar: tirado da marca). O título deve trazer este nome
 #   "prep":      "Freguesia da" ou "Freguesia do" quando o nome o pede; "placa_curta": nome para o topo no telemóvel
+#   "ipma":      [aviso do tempo, perigo de incêndio] de exemplo, a condizer com "urgente"; nas ilhas o segundo é null
 #   "anima":     movimento sobre a fotografia de abertura: aves, aves-claras, petalas ou folhas; sem o campo, só a aproximação lenta da fotografia
 #   "etiqueta":  linha pequena por baixo do nome; sem o campo, concelho · região (de "local")
 #   "abertura":  "cheia" = fotografia a toda a largura com o título por cima; sem o campo = fotografia arredondada ao lado do título
@@ -78,6 +79,9 @@ form .btn{width:100%}
 .fases{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 12px;font-size:.8125rem;color:#525B63}.fases li{border-top:4px solid #CBD2D6;padding-top:7px}.fases li.on{border-color:#2B7D46;color:#20252B;font-weight:600}
 .filt{display:flex;flex-wrap:wrap;gap:4px;margin:20px 0 8px;padding:4px;border-radius:14px;background:var(--c2);max-width:460px}.filt button{flex:1 1 auto;min-height:44px;padding:8px 6px;border:0;border-radius:10px;background:none;font-size:.9375rem;font-weight:600;cursor:pointer}.filt button[aria-pressed=true]{background:var(--h);color:#fff}
 .av{list-style:none}.av li{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid #DDE1E4}.av em{font-style:normal;font-size:.875rem;color:var(--a);font-weight:600;padding-top:1px}.av b{display:block}.av span{color:#525B63;font-size:.9375rem}
+.cal{display:flex;align-items:center;gap:8px;padding:0;font-size:.9375rem}.cal .ico{width:20px;height:20px}.av .novo{background:var(--c);margin:0 -12px;padding:15px 12px;border-radius:12px}.avd{display:grid;gap:30px}.avd>div{min-width:0}.acs{display:grid;gap:10px;margin-top:20px}.acs .aqui{margin:0}.acs + .nota{margin-top:10px}.aqui[aria-pressed=true]{background:var(--c2)}
+.ipma .nota{margin-bottom:-12px}.ipma ul{list-style:none;display:grid;gap:12px;margin-bottom:12px}.ipma li{display:flex;gap:12px;font-size:.9375rem}.ipma li b{display:block}.ipma i{flex:none;width:14px;height:14px;margin-top:5px;border-radius:50%;border:1px solid rgba(20,25,30,.35)}.am{background:#F6D32D}.ve{background:#3E9B57}.la{background:#E0701B}.ipma a{display:flex;width:max-content;align-items:center;min-height:44px}#publicar h3{font-size:1rem;color:var(--h)}.sim{display:flex;gap:10px;align-items:center;min-height:44px;font-size:.9375rem;cursor:pointer}.sim input{flex:none;width:22px;height:22px;accent-color:var(--h)}
+.ler{display:inline-flex;align-items:center;gap:8px}.ler svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}#acesso .btn{margin-right:10px}
 .lug{display:grid;gap:20px;margin-top:22px}.lug .fo{aspect-ratio:3/2;border-radius:16px;background:#C9CFD3 center/cover;margin-bottom:10px}.lug b{display:block;color:var(--h);font-size:1.0625rem}.lug span{color:#525B63}
 #acesso{background:var(--h);color:#fff;padding:38px 0}#acesso h2{color:#fff}#acesso p{max-width:58ch}#acesso .btn{margin-top:16px;background:#fff;color:var(--h)}
 .info{display:grid;gap:12px;margin-top:14px}.info div{display:flex;gap:12px;align-items:flex-start}
@@ -92,9 +96,10 @@ footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63
 .fala>div{display:none;width:min(300px,calc(100vw - 32px));margin-bottom:12px;padding:8px;border-radius:18px;background:#fff;border:1px solid #DDE1E4;box-shadow:0 12px 36px rgba(20,25,30,.22)}.fala.on>div{display:block}.fala p{padding:8px 12px 6px;font-weight:700;color:var(--h)}.fala a{display:flex;gap:12px;align-items:center;min-height:52px;padding:8px 12px;border-radius:12px;color:#14191E;text-decoration:none}.fala a:hover{background:var(--c)}.fala a .ico{stroke:var(--a)}.fala a b{display:block;font-size:1rem;line-height:1.25}.fala a small{display:block;font-size:.8125rem;color:#525B63;overflow-wrap:anywhere}@media print{.fala,.par{display:none}}
 .hero.ch{padding-top:0}.capa{display:flex;align-items:flex-end;min-height:clamp(430px,72vh,640px);min-height:clamp(430px,72svh,640px);background:#33404A center/cover;position:relative}.capa:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,22,0) 30%,rgba(10,16,22,.5) 58%,rgba(10,16,22,.84))}.capa:before{z-index:1}.capa .w{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:62px}.capa h1{color:#fff}.capa p{color:#fff;font-size:1.0625rem;margin-top:10px;max-width:44ch}.ch .ln{position:relative;margin-top:-36px}.ch .urg{margin-bottom:0;box-shadow:0 8px 24px rgba(20,25,30,.12)}.ch .urg p{margin-top:4px;font-size:.9375rem;line-height:1.45;color:#3B4249}
 header .btn{gap:.28em}.marca img{flex:none;width:42px;height:44px;object-fit:contain}.nm{overflow:hidden;text-overflow:ellipsis}.marca i{display:none}@media(max-width:619px){.ol{display:none}.marca{white-space:normal;line-height:1.15}.marca span span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
-@media(min-width:620px){.inst{grid-template-columns:72px 1fr;gap:28px}.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:620px){.acs{grid-template-columns:1fr 1fr}.inst{grid-template-columns:72px 1fr;gap:28px}.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:960px){body{padding-bottom:0}section{padding:76px 0}
 .capa{min-height:clamp(480px,74vh,760px)}.capa .w{padding-bottom:84px}.capa:before{background:linear-gradient(90deg,rgba(10,16,22,.5),rgba(10,16,22,0) 62%),linear-gradient(180deg,rgba(10,16,22,0) 34%,rgba(10,16,22,.68))}.capa h1{max-width:16ch}.capa p{font-size:1.25rem}.ch .ln{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:40px;align-items:end;margin-top:-44px}.ch .est{margin:0 0 4px}
+.avd{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start}.avd .col{margin-top:20px}
 .hero{padding:32px 0 72px}.hero.ch{padding-top:0}.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.hero .fo{height:420px;order:2}.hero .tx p{font-size:1.1875rem}.serv{gap:16px;margin-top:36px}.serv a{min-height:156px;padding:20px}
 .duas{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}form{padding:28px}.lug.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.par,.mov{display:none}}
@@ -108,6 +113,10 @@ AVISOS = [{"tipo": "aviso", "titulo": "Corte de água para reparação", "desc":
           {"tipo": "edital", "titulo": "Reunião da Assembleia de Freguesia", "desc": "Edital e ordem de trabalhos"},
           {"tipo": "agenda", "titulo": "Caminhada da primavera", "desc": "Domingo, com inscrição online"},
           {"tipo": "aviso", "titulo": "Limpeza de terrenos", "desc": "Prazos e regras deste ano"}]
+SOM = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>'
+SW = """// Só mostra o aviso de exemplo pedido na página; não guarda nem recebe nada.
+self.addEventListener('notificationclick',function(x){x.notification.close();x.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(function(l){for(var c of l)if(c.url.indexOf(self.registration.scope)===0)return c.focus();return clients.openWindow('./')}))});
+"""
 UTEIS = [("112", "Emergência"), ("808 24 24 24", "SNS 24"), ("800 506 506", "E-REDES, avarias de eletricidade")]  # continente; nas ilhas usar "uteis" no JSON
 NOMES = {"aviso": "Aviso", "edital": "Edital", "agenda": "Agenda"}
 
@@ -147,15 +156,43 @@ fi.onchange=function(){var a=fi.files[0];if(!a)return;var i=new Image();i.alt='F
 i.onload=function(){if(img)URL.revokeObjectURL(img.src);img=i;q('#r-foto dd').replaceChildren(i);fb.textContent='Trocar a fotografia';fn.textContent='Fotografia junta ao pedido. '+f0;fx.hidden=false;q('#foto-b').classList.add('on');limpa();pinta()};
 i.onerror=function(){URL.revokeObjectURL(i.src);semFoto('Não foi possível abrir esta imagem. Escolha outra.')};i.src=URL.createObjectURL(a)};
 fx.onclick=function(){semFoto();fi.focus()};
-q('#estado').onsubmit=function(x){x.preventDefault();var o=q('#est-r');if(q('#num').value.replace(/[^0-9]/g,'')!=='127'){o.innerHTML='<p>Neste esboço só existe o pedido n.º 127.</p>';return}
-o.innerHTML='<ol class="fases"><li class="on">Recebido</li><li class="on">Em análise</li><li>Resolvido</li></ol><p><b>Pedido n.º 127, em análise.</b> Iluminação pública, Rua da Escola. É um exemplo inventado.</p>'};
+var ped=null;q('#estado').onsubmit=function(x){x.preventDefault();var o=q('#est-r'),n=q('#num').value.replace(/[^0-9]/g,''),k=n==='128'&&ped?ped:n==='127'?{e:2,t:'Iluminação pública, Rua da Escola',n:'É um exemplo inventado.'}:null;o.textContent='';
+var pp=d.createElement('p');if(!k){pp.textContent='Neste esboço existe o pedido n.º 127'+(ped?' e o seu, o n.º 128.':'. Envie um pedido no formulário para ver o seu.');o.append(pp);return}
+var ol=d.createElement('ol');ol.className='fases';['Recebido','Em análise','Resolvido'].forEach(function(z,j){var l=d.createElement('li');l.textContent=z;if(j<k.e)l.className='on';ol.append(l)});
+var bb=d.createElement('b');bb.textContent='Pedido n.º '+n+', '+(k.e>1?'em análise':'recebido')+'.';pp.append(bb,' '+k.t+'. '+k.n);o.append(ol,pp)};
 var ds=[],hj=new Date();for(var n=1;ds.length<3;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n),w0=['','segunda','terça','quarta','','sexta',''][x.getDay()];if(w0)ds.push(w0+', '+x.getDate())}
 qa('[name=dia]').forEach(function(x,k){x.value=ds[k];x.nextSibling.nodeValue=ds[k]});
 function limpa(){q('#feito').hidden=true;q('#feito').textContent='';q('#fases').hidden=true}
 f.addEventListener('input',function(){limpa();pinta()});
 f.addEventListener('submit',function(x){x.preventDefault();pinta();q('#fases').hidden=false;var o=q('#feito');o.hidden=false;
-o.textContent='É assim que a pessoa vê a confirmação: “Pedido n.º 127 recebido. Avisamos quando houver novidades.” Neste esboço, nada foi enviado.'});
+o.textContent='É assim que a pessoa vê a confirmação: “Pedido n.º 128 recebido. Avisamos quando houver novidades.” Neste esboço, nada foi enviado.';
+var hh=new Date();ped={e:1,t:q('#r-assunto').textContent+(v('tipo')==='ocorrencia'?', '+(f.local.value||'Rua da Escola'):''),n:'Registado às '+hh.getHours()+'h'+('0'+hh.getMinutes()).slice(-2)+', só neste aparelho.'};q('#num').value='128';q('#est-r').textContent=''});
 d.addEventListener('click',function(x){var a=x.target.closest('[data-abre]');if(!a)return;f.querySelector('[name=tipo][value='+a.dataset.abre+']').checked=true;limpa();pinta()});pinta();
+function domingo(){var x=new Date();x.setDate(x.getDate()+(7-x.getDay()||7));return x}
+function cal(t){var x=domingo(),dd=x.getFullYear()+('0'+(x.getMonth()+1)).slice(-2)+('0'+x.getDate()).slice(-2),a=dd+'T100000',z=dd+'T120000',n='Exemplo: '+t,de='Data e hora de exemplo, de um esboço da Postigo Digital.';
+if(/Android/.test(navigator.userAgent)){open('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(n)+'&dates='+a+'/'+z+'&details='+encodeURIComponent(de),'_blank','noopener');return}
+var c=function(y){return y.replace(/([\\,;])/g,'\\$1')},l=d.createElement('a');l.href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Postigo Digital//Esboco//PT','BEGIN:VEVENT','UID:'+Date.now()+'@demo.postigodigital.pt','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+a,'DTEND:'+z,'SUMMARY:'+c(n),'DESCRIPTION:'+c(de),'END:VEVENT','END:VCALENDAR',''].join('\r\n')],{type:'text/calendar'}));l.download='exemplo.ics';d.body.append(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(l.href)},9e3)}
+q('.av').addEventListener('click',function(x){var b=x.target.closest('.cal');if(b)cal(b.closest('li').querySelector('b').textContent)});
+var ss=window.speechSynthesis,vz=0,lb=qa('[data-ler]');function cala(){vz++;if(ss)ss.cancel();lb.forEach(function(b){b.setAttribute('aria-pressed','false');b.querySelector('span').textContent=b.dataset.ler==='avisos'?'Ouvir os avisos':'Ouvir a página'})}
+function tx(e){return e?e.textContent.replace(/\s+/g,' ').trim():''}
+if(!ss||!window.SpeechSynthesisUtterance)lb.forEach(function(b){b.hidden=true});else{ss.getVoices();addEventListener('pagehide',cala)}
+lb.forEach(function(b){b.onclick=function(){var on=b.getAttribute('aria-pressed')==='true';cala();if(on)return;var k=vz,L=[],u=q('.urg');if(u)L.push('Exemplo de aviso urgente. '+tx(u.querySelector('b')),tx(u.querySelector('p')));
+if(b.dataset.ler!=='avisos'){L.unshift(tx(q('h1')),tx(q('.hero h1 + p')))}
+qa('.av li').forEach(function(l){if(!l.hidden)L.push(tx(l.querySelector('em'))+'. '+tx(l.querySelector('b'))+'. '+tx(l.querySelector('b + span')))});
+if(b.dataset.ler!=='avisos')L.push('Contactos.'),qa('#contactos .w > .info span').forEach(function(z){L.push(tx(z))});
+var V=ss.getVoices(),w=V.filter(function(z){return/^pt[-_]PT/i.test(z.lang)})[0]||V.filter(function(z){return/^pt/i.test(z.lang)})[0];
+if(V.length&&!w){q('#ler-r').textContent='Este aparelho não tem uma voz em português instalada.';return}q('#ler-r').textContent='';
+b.setAttribute('aria-pressed','true');b.querySelector('span').textContent='Parar a leitura';
+L.forEach(function(t,j){var y=new SpeechSynthesisUtterance(t);y.lang='pt-PT';if(w)y.voice=w;y.rate=.95;var fim=function(){if(k===vz&&j===L.length-1)cala()};y.onend=fim;y.onerror=fim;ss.speak(y)})}});
+var nb=q('#notif'),nr=q('#notif-r');nb.onclick=function(){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+if(!('Notification' in window)||!('serviceWorker' in navigator)){nr.textContent=ios?'No iPhone ou iPad, instale primeiro o site no ecrã principal e abra-o por aí.':'Este navegador não mostra avisos. Experimente no Chrome do telemóvel.';return}
+nr.textContent='À espera da sua autorização…';Notification.requestPermission().then(function(p){if(p!=='granted'){nr.textContent='Sem autorização, não chegam avisos. Pode mudar isso nas definições do navegador.';return}
+return navigator.serviceWorker.register('sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(g){var u=q('.urg');
+return g.showNotification('Exemplo: '+tx(u?u.querySelector('b'):q('.av b')),{body:tx(u?u.querySelector('p'):q('.av b + span')),icon:'img/app-192.png',lang:'pt-PT',tag:'exemplo'})}).then(function(){nr.textContent='Aviso de exemplo mostrado. Veja nas notificações do aparelho.'})}).catch(function(){nr.textContent='Não foi possível mostrar o aviso neste aparelho.'})};
+var pu=q('#publicar');pu.onsubmit=function(x){x.preventDefault();var t=pu.titulo.value.trim(),o=q('#pub-r');if(!t){o.textContent='Escreva o título do aviso.';pu.titulo.focus();return}
+var k=pu.querySelector('[name=pt]:checked').value,g=pu.urgente.checked,l=d.createElement('li'),em=d.createElement('em'),dv=d.createElement('div'),b=d.createElement('b'),y=d.createElement('span');l.dataset.t=k.toLowerCase();l.className='novo';em.textContent=k;b.textContent=t;y.textContent=pu.texto.value.trim()||'Publicado agora, neste esboço';dv.append(b,y);l.append(em,dv);q('.av').prepend(l);q('.filt button').click();
+if(g){var u=q('.urg');if(u){u.querySelector('b').textContent=t;u.querySelector('p').textContent=y.textContent}}
+o.textContent='Publicado'+(g?' na lista e no topo da página':' na lista')+'. Só aparece neste aparelho e desaparece quando fechar a página.';pu.reset()};
 qa('.filt button').forEach(function(b){b.onclick=function(){qa('.filt button').forEach(function(y){y.setAttribute('aria-pressed',String(y===b))});
 qa('.av li').forEach(function(l){l.hidden=b.value!=='todos'&&l.dataset.t!==b.value})}});
 q('#letra').onclick=function(){var m=d.documentElement.classList.toggle('maior');this.setAttribute('aria-pressed',String(m));this.textContent=m?'Voltar à letra normal':'Aumentar a letra'};
@@ -169,10 +206,10 @@ var w=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday)+1,h=p.hour+
 es.classList.toggle('ab',!!ab);es.querySelector('b').textContent=ab?'Pelo horário, a secretaria está aberta até às '+ab[2].replace(/^0/,'').replace(':','h')+'.':'Fora do horário da secretaria.';
 es.querySelector('span span').textContent=ab?'':' Os pedidos online ficam registados.'}catch(z){}}
 var pa=q('.par');pa.onclick=function(){var z=pa.parentNode.classList.toggle('parado');pa.setAttribute('aria-pressed',String(z));pa.setAttribute('aria-label',z?'Retomar a animação':'Parar a animação')};
-var fa=q('.fala'),fb=fa.querySelector('button');function fal(v){fa.classList.toggle('on',v);fb.setAttribute('aria-expanded',String(v));fb.setAttribute('aria-label',v?'Fechar contactos':'Contactar a junta')}
+var fa=q('.fala'),fo=fa.querySelector('button');function fal(v){fa.classList.toggle('on',v);fo.setAttribute('aria-expanded',String(v));fo.setAttribute('aria-label',v?'Fechar contactos':'Contactar a junta')}
 function ver(){fa.classList.toggle('ver',scrollY>120)}addEventListener('scroll',ver,{passive:true});ver();
-fb.onclick=function(){fal(!fa.classList.contains('on'))};d.addEventListener('click',function(x){if(!fa.contains(x.target)||x.target.closest('.fala a'))fal(false)});
-d.addEventListener('keydown',function(x){if(x.key==='Escape'&&fa.classList.contains('on')){fal(false);fb.focus()}})})()"""
+fo.onclick=function(){fal(!fa.classList.contains('on'))};d.addEventListener('click',function(x){if(!fa.contains(x.target)||x.target.closest('.fala a'))fal(false)});
+d.addEventListener('keydown',function(x){if(x.key==='Escape'&&fa.classList.contains('on')){fal(false);fo.focus()}})})()"""
 
 def iniciais(nome):
     """São Teotónio -> ST; Correlhã -> C (sem "de", "da", "do", "a")."""
@@ -187,6 +224,7 @@ def instalavel(d, saida):
                "background_color": "#FFFFFF", "theme_color": "#FFFFFF",
                "icons": [{"src": f"img/app-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": p} for n in (192, 512) for p in ("any", "maskable")]},
               open(os.path.join(saida, "app.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(saida, "sw.js"), "w", encoding="utf-8").write(SW)
     os.makedirs(os.path.join(saida, "img"), exist_ok=True)
     if all(os.path.exists(os.path.join(saida, f"img/app-{n}.png")) for n in (180, 192, 512)): return
     from PIL import Image, ImageDraw, ImageFont
@@ -215,8 +253,11 @@ def pagina(d, slug, A):
     # três próximos dias úteis; sem "quinta", que se confunde com a propriedade. O script refaz a lista quando a página abre.
     dias = [x for x in A.proximos_dias(7) if x.weekday() < 5 and x.weekday() != 3][:3]
     dn = [f'{["segunda", "terça", "quarta", "", "sexta"][x.weekday()]}, {x.day}' for x in dias]
+    tempo, fg = d.get("ipma") or ["Chuva", "reduzido"]
+    inc = f'<li><i class="{"ve" if fg == "reduzido" else "la"}"></i><span><b>Perigo de incêndio {e(fg)}</b>Hoje, neste concelho</span></li>' if fg else ""
     avs = d.get("avisos") or AVISOS
-    av = "".join(f'<li data-t="{a["tipo"]}"><em>{NOMES[a["tipo"]]}</em><div><b>{e(a["titulo"])}</b><span>{e(a["desc"])}</span></div></li>' for a in avs)
+    cal = f'<button class="tira cal" type="button">{G.ico("cal")}Juntar ao calendário</button>'
+    av = "".join(f'<li data-t="{a["tipo"]}"><em>{NOMES[a["tipo"]]}</em><div><b>{e(a["titulo"])}</b><span>{e(a["desc"])}</span>' + (cal if a["tipo"] == "agenda" else "") + '</div></li>' for a in avs)
     filt = '<button type="button" value="todos" aria-pressed="true">Todos</button>' + "".join(f'<button type="button" value="{k}" aria-pressed="false">{n}</button>' for k, n in (("aviso", "Avisos"), ("edital", "Editais"), ("agenda", "Agenda")) if any(a["tipo"] == k for a in avs))
     lug = ""
     if d.get("lugares"):
@@ -282,11 +323,14 @@ def pagina(d, slug, A):
 <button class="btn p" type="submit">Enviar pedido</button><p class="nota">Formulário de demonstração: nada é enviado nem guardado. Dias, horas e documentos são exemplos.</p></form>
 <div class="col"><div class="recibo chega"><h3>Assim chega o pedido à junta</h3><dl><div><dt>Pedido</dt><dd id="r-pedido">Ocorrência</dd></div><div><dt>Assunto</dt><dd id="r-assunto">Iluminação pública</dd></div><div><dt id="r-extra-t">Local</dt><dd id="r-extra">Rua da Escola</dd></div><div><dt>Nome</dt><dd id="r-nome">Maria Santos</dd></div><div><dt>Contacto</dt><dd id="r-resp">maria@exemplo.pt</dd></div><div id="r-foto" hidden><dt>Fotografia</dt><dd></dd></div></dl>
 <ol class="fases" id="fases" hidden><li class="on">Recebido</li><li>Em análise</li><li>Resolvido</li></ol><p id="feito" role="status" hidden></p><p class="nota" style="margin-top:14px">Chega por email, já organizado para responder. O nome e o contacto são inventados.</p></div>
-<form class="estado" id="estado" autocomplete="off"><div><h3>Já fez um pedido?</h3><p>Com o número, vê em que ponto está, sem telefonar para a junta.</p></div><div><label class="lb" for="num">Número do pedido</label><div class="lin"><input class="cp" id="num" inputmode="numeric" value="127"><button class="btn p" type="submit">Ver estado</button></div></div><div id="est-r" role="status"></div></form></div>
+<form class="estado" id="estado" autocomplete="off"><div><h3>Já fez um pedido?</h3><p>Com o número, vê em que ponto está, sem telefonar para a junta. Experimente: envie um pedido e procure-o aqui.</p></div><div><label class="lb" for="num">Número do pedido</label><div class="lin"><input class="cp" id="num" inputmode="numeric" value="127"><button class="btn p" type="submit">Ver estado</button></div></div><div id="est-r" role="status"></div></form></div>
 </div></div></section>
-<section id="avisos"><div class="w"><h2>Avisos, editais e agenda</h2><p class="lead">Cada publicação fica no seu sítio e continua fácil de encontrar meses depois.</p><div class="filt" role="group" aria-label="Filtrar publicações">{filt}</div><ul class="av">{av}</ul><p class="nota" style="margin-top:12px">{d.get("nota_avisos") or "Publicações de exemplo, só para o esboço."}</p></div></section>
+<section id="avisos"><div class="w"><h2>Avisos, editais e agenda</h2><p class="lead">Cada publicação fica no seu sítio e continua fácil de encontrar meses depois.</p><div class="avd"><div><div class="filt" role="group" aria-label="Filtrar publicações">{filt}</div><ul class="av">{av}</ul><p class="nota" style="margin-top:12px">{d.get("nota_avisos") or "Publicações de exemplo, só para o esboço."}</p>
+<div class="acs"><button class="aqui" type="button" data-ler="avisos" aria-pressed="false">{SOM}<span>Ouvir os avisos</span></button><button class="aqui" id="notif" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/></svg><span>Receber avisos</span></button></div><p class="nota" id="notif-r" role="status">Ao carregar, o telemóvel pede autorização e mostra um aviso de exemplo. Não fica nenhuma inscrição.</p></div>
+<div class="col"><div class="recibo ipma"><h3>{"Tempo e perigo de incêndio" if inc else "Avisos do tempo"}</h3><ul><li><i class="am"></i><span><b>Aviso amarelo</b>{e(tempo)}, até às 18h00</span></li>{inc}</ul><p class="nota">Valores inventados. No site final, a informação pode chegar sozinha dos dados do IPMA, com a fonte e a hora. <a href="https://www.ipma.pt/" target="_blank" rel="noopener noreferrer">Ver a informação oficial</a></p></div>
+<form id="publicar" autocomplete="off"><div><h3>Do lado da junta: publicar um aviso</h3><p class="nota">Escreve-se no telemóvel e fica logo online. Experimente.</p></div><fieldset><legend>Tipo</legend>{radios("pt", ["Aviso", "Edital", "Agenda"])}</fieldset><div><label class="lb" for="titulo">Título</label><input class="cp" id="titulo" name="titulo" maxlength="80" placeholder="Rua cortada para obras"></div><div><label class="lb" for="texto">Texto curto</label><input class="cp" id="texto" name="texto" maxlength="140" placeholder="Amanhã, das 9h00 às 13h00"></div><label class="sim"><input type="checkbox" name="urgente"><span>É urgente: mostrar também no topo</span></label><button class="btn p" type="submit">Publicar</button><p id="pub-r" class="nota" role="status">Neste esboço, nada é enviado nem guardado.</p></form></div></div></div></section>
 {lug}
-<section id="acesso"><div class="w"><h2>Para todos lerem e usarem</h2><p>Letra legível, bom contraste e navegação pelo teclado. No site final, a declaração de acessibilidade fica aqui, sempre à vista.</p><button class="btn" id="letra" type="button" aria-pressed="false">Aumentar a letra</button></div></section>
+<section id="acesso"><div class="w"><h2>Para todos lerem e usarem</h2><p>Letra legível, bom contraste e navegação pelo teclado. No site final, a declaração de acessibilidade fica aqui, sempre à vista.</p><button class="btn" id="letra" type="button" aria-pressed="false">Aumentar a letra</button><button class="btn ler" type="button" data-ler="pagina" aria-pressed="false">{SOM}<span>Ouvir a página</span></button><p id="ler-r" role="status"></p></div></section>
 <section id="instalar"><div class="w inst"><img src="img/app-192.png" width="72" height="72" alt="" loading="lazy"><div><h2>A junta no ecrã do telemóvel</h2><p>O site instala-se em segundos e abre como uma app, com o ícone da freguesia. Sem passar por uma loja.</p><button class="aqui" id="inst" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg><span>Instalar no telemóvel</span></button><p id="inst-r" role="status"></p></div></div></section>
 <section id="contactos"><div class="w"><h2>Contactos</h2><div class="info">{inf}</div><div class="uteis"><h3>Números úteis</h3><div class="info">{uteis}</div></div></div></section>
 {A.gostou(marca, slug, *([d["gostou"]] if d.get("gostou") else []))}</main>

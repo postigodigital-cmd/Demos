@@ -128,6 +128,10 @@
  },
  "abertura": "cheia",
  "anima": "aves-claras",
+ "ipma": [
+  "Tempo quente",
+  "muito elevado"
+ ],
  "urgente": [
   "Perigo de incêndio rural muito elevado",
   "Não faça queimas nem queimadas nestes dias. Se vir fumo ou fogo, ligue 112."
