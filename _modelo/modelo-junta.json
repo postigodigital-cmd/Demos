@@ -1,0 +1,28 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "demo": true,
+ "aviso_html": "<b>Modelo \"Junta\"</b> · freguesia fictícia · fotografias ilustrativas · <b>tudo ajustável</b>",
+ "nome": "Freguesia de Vale do Freixo",
+ "marca": "Freguesia de Vale do Freixo",
+ "placa": "Vale do Freixo",
+ "etiqueta": "Beira Alta",
+ "local": "Beira Alta",
+ "cor": "#1F4D3A",
+ "acento": "#A3482B",
+ "hero": "../img/junta-0b.jpg",
+ "anima": "aves",
+ "titulo": "A junta, aberta a qualquer hora.",
+ "sub": "Comunicar um problema, pedir um atestado ou marcar atendimento, sem sair de casa.",
+ "urgente": ["Corte de água amanhã, das 9h00 às 13h00", "Reparação na rede. O abastecimento volta durante a tarde."],
+ "morada": "Largo da Junta 1, Vale do Freixo",
+ "horario": ["Secretaria: dias úteis, 9h00–12h30 e 14h00–17h30"],
+ "horas": [["1-5", "09:00", "12:30"], ["1-5", "14:00", "17:30"]],
+ "lugares": {
+  "titulo": "A freguesia, para quem vive e visita",
+  "itens": [
+   {"nome": "A igreja matriz", "desc": "Horários das celebrações e história.", "img": "../img/junta-2.jpg"},
+   {"nome": "A alameda", "desc": "O passeio de sempre, à sombra.", "img": "../img/junta-1b.jpg"}
+  ]
+ }
+}

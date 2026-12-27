@@ -2,13 +2,12 @@
 # contactos num só botão, aviso em destaque que se muda pelo telemóvel, ouvir a página, juntar ao calendário,
 # acompanhar o pedido e instalar no telemóvel. Quem usa o quê está em USA; a razão de cada escolha está no DESIGN.md §8.
 # Nada é enviado nem guardado: tudo se passa na página de quem está a ver o esboço, e a página diz isso.
-import html, json, os
+import datetime, html, json, os
 e = html.escape
 
-USA = {  # peças que só fazem sentido em alguns setores (abertura, etiqueta e contactos são de todos)
+USA = {  # peças que só fazem sentido em alguns setores (abertura, etiqueta, ouvir e contactos são de todos)
     "destaque": {"balcao", "mesa", "loja", "estudio", "junta", "associacao"},
     "instalar": {"balcao", "loja", "estudio", "junta", "associacao"},
-    "ouvir": {"junta", "associacao"},
 }
 DESTAQUE = {  # exemplos, sempre com a etiqueta "Exemplo de aviso"; "destaque": [título, texto] no JSON troca, false retira
     "balcao": ("Encomendas para domingo até sexta ao meio-dia", "Assim conseguimos ter tudo pronto a horas."),
@@ -21,7 +20,7 @@ DESTAQUE = {  # exemplos, sempre com a etiqueta "Exemplo de aviso"; "destaque": 
 # O que acontece depois de carregar no botão do formulário. fases = acompanhar o pedido; cal = [grupo do dia, grupo da hora, título]
 FORM = {
     "refugio": {"ok": "Pedido de reserva recebido. Confirmamos por email ou WhatsApp.", "cal": ["estadia", None, "Estadia"], "sim": "Reserva confirmada."},
-    "balcao": {"ok": "Encomenda n.º 127 recebida.", "fases": ["Recebida", "A preparar", "Pronta"], "cal": [1, 1, "Levantar encomenda"]},
+    "balcao": {"ok": "Encomenda n.º 127 recebida.", "fases": ["Recebida", "A preparar", "Pronta"], "cal": [1, 2, "Levantar encomenda"]},
     "mesa": {"ok": "Pedido de mesa recebido.", "cal": [0, 1, "Mesa reservada"], "sim": "Mesa confirmada."},
     "loja": {"ok": "Encomenda n.º 127 recebida.", "fases": ["Recebida", "A preparar", "Pronta"]},
     "estudio": {"ok": "Pedido de marcação recebido.", "cal": [1, 2, "Marcação"], "sim": "Marcação confirmada."},
@@ -34,10 +33,13 @@ FORM["luminosa"] = FORM["refugio"]
 
 ICO = {
     "som": '<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>',
+    "cal+": '<path d="M20 11V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h6M4 10h16M9 3v4M15 3v4M18 15v6M15 18h6"/>',
     "tlm": '<rect x="7" y="3" width="10" height="18" rx="2.500"/><path d="M11 18h2"/>',
 }
 
 CSS = """
+.cab{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:var(--hc);text-decoration:none}.cab .marca{flex:1}.logo{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:min(var(--r2),12px);overflow:hidden;background:var(--h);color:var(--bg);font:700 16px/1 system-ui,sans-serif;letter-spacing:.02em}.logo.im{background:none}.logo img{width:100%;height:100%;object-fit:contain}
+@media(max-width:420px){header .hb{display:none}}
 .marca{display:flex;flex-direction:column;justify-content:center;min-height:44px}.nm{display:block;overflow:hidden;text-overflow:ellipsis}.marca.cp .nm{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .sb{display:block;font:500 12.5px/1.3 system-ui,sans-serif;letter-spacing:0;color:var(--sv);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mexe{position:relative;overflow:hidden;isolation:isolate}.ft{position:absolute;inset:0;background:#8a8a84 center/cover;animation:zoom 22s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.09)}}
@@ -48,19 +50,25 @@ CSS = """
 @keyframes cai{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.95}50%{transform:translate(var(--x),38vh) rotate(170deg) rotateX(50deg)}90%{opacity:.9}100%{transform:translate(calc(var(--x)*.4),78vh) rotate(380deg);opacity:0}}
 .par{position:absolute;right:8px;top:8px;z-index:3;width:44px;height:44px;border:0;background:none;padding:8px;cursor:pointer}.par svg{display:block;width:28px;height:28px;border-radius:50%;background:rgba(10,16,22,.55);fill:none;stroke:#fff;stroke-width:2;padding:5px}.par .p2,.parado .p1{display:none}.parado .p2{display:block;fill:#fff}.parado .ft,.parado .mov *{animation-play-state:paused}
 .dst{padding:20px 20px 0}.dst>div{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--cb);border:1.5px solid var(--a2)}.dst small{display:block;font:600 12.5px system-ui,sans-serif;color:var(--a2)}.dst b{display:block;line-height:1.3;margin:2px 0;color:var(--tx)}.dst p{font-size:15px;color:var(--sv)}.dst.novo>div{animation:novo 1.6s ease-out}@keyframes novo{from{box-shadow:0 0 0 7px var(--a2)}to{box-shadow:0 0 0 0 transparent}}
-.bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}.ouve{padding:14px 20px 0}
+.bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}.ouve{position:absolute;left:8px;top:8px;z-index:3}.ouve[hidden]{display:none}.ouve .bt2{position:relative;isolation:isolate;border:0;background:none;color:#20252B;min-height:44px;padding:0 13px 0 11px;gap:6px;font-size:13.5px;font-weight:500}.ouve .bt2:before{content:"";position:absolute;z-index:-1;inset:6px 0;border-radius:99px;background:rgba(255,255,255,.56);box-shadow:0 0 0 1px rgba(20,25,30,.08);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.ouve .ico{stroke:#20252B;width:17px;height:17px}
 .form .chips span,.form .chips button{display:inline-flex;align-items:center;min-height:44px}.chips button{border:1px solid var(--ln);border-radius:99px;padding:8px 13px;font:500 14px system-ui,sans-serif;background:var(--cb);color:var(--tx);cursor:pointer}.chips button.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips button:disabled{opacity:.45;text-decoration:line-through;cursor:default}
 input.campo,textarea.campo{width:100%;min-height:48px;color:var(--tx);resize:vertical}.campo::placeholder{color:var(--sv);opacity:1}input.campo:focus-visible,textarea.campo:focus-visible,label.campo:focus-within{outline:3px solid var(--a2);outline-offset:1px}
 label.campo,button.campo{position:relative;display:block;width:100%;min-height:48px;text-align:left;cursor:pointer}label.campo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:0;cursor:pointer}
-button.btn{border:0;width:100%;cursor:pointer}.chega button.btn{width:auto}.chega button.btn.o{border:1.5px solid currentColor;background:none}
+button.btn{border:0;width:100%;cursor:pointer}button.btn:disabled{opacity:.55;cursor:default}.chega button.btn{width:auto}.chega button.btn.o{border:1.5px solid currentColor;background:none}
 .feito{display:grid;gap:12px;padding:14px;border-radius:calc(var(--r) - 2px);background:var(--c2);font-size:15px;color:var(--tx)}.feito[hidden]{display:none}.feito .bt2{justify-self:start}
 .fases{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;font:13px/1.3 system-ui,sans-serif;color:var(--sv)}.fases li{border-top:4px solid var(--ln);padding-top:7px}.fases li.on{border-color:var(--a2);color:var(--tx);font-weight:600}
-.ev{display:grid;gap:8px;justify-items:end;flex:none}
+.dia{flex:none;display:grid;align-content:center;justify-items:center;width:54px;min-height:58px;border-radius:12px;background:var(--c2);border:1px solid var(--ln);color:var(--h);font:600 21px/1.1 system-ui,sans-serif}.dia small{font:600 11.5px/1.2 system-ui,sans-serif;color:var(--a2);text-transform:uppercase;letter-spacing:.04em}
+.evs{list-style:none;display:grid;gap:10px;max-width:680px}.evs li,.evc{display:flex;align-items:center;gap:14px;padding:12px;border:1px solid var(--ln);border-radius:var(--r);background:var(--cb)}.evs li>span:nth-child(2),.evc>span:nth-child(2){flex:1;min-width:0}.evs b,.evc b{display:block;line-height:1.3}.evs small,.evc small{font-size:14px;color:var(--sv)}.evs .dia small,.evc .dia small{font-size:11.5px;color:var(--a2)}.mais{flex:none;display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--a2);border-radius:50%;background:none;cursor:pointer}.mais .ico{margin:0}.evc{flex-wrap:wrap}.evc .bt2{width:100%}
+.form .chips[data-dias],.form .chips.hrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.chips[data-dias] button{flex-direction:column;justify-content:center;gap:1px;padding:8px 2px;border-radius:min(var(--r),14px);font-size:12.5px;line-height:1.25}.chips[data-dias] button b{font-size:20px;font-weight:600;line-height:1.15}.chips.hrs button{justify-content:center;padding:8px 2px;border-radius:min(var(--r),12px)}
+.cal{gap:16px}.vai{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ln);border-radius:min(var(--r),14px);background:var(--bg);overflow:hidden}.vai span{padding:10px 14px;font:600 16px/1.35 system-ui,sans-serif;color:var(--tx)}.vai span+span{border-left:1px solid var(--ln)}.vai .falta{color:var(--sv);font-weight:500}.vai small{display:block;font:600 12.5px/1.4 system-ui,sans-serif;color:var(--a2)}
+.mes{display:flex;align-items:center;justify-content:space-between;gap:8px}.mes b{font:var(--fw) 20px/1.2 var(--ft);color:var(--h)}.mes b:first-letter{text-transform:uppercase}.mes button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--ln);border-radius:50%;background:none;color:var(--h);cursor:pointer}.mes button:disabled{opacity:.3;cursor:default}.mes svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cal .sem{gap:0;margin-bottom:-8px}.cal .sem i{font-size:12.5px;font-weight:500}.cal .dias{gap:4px 0}.cal .dias button{position:relative;height:44px;border:0;background:none;color:var(--tx);font:500 16px system-ui,sans-serif;cursor:pointer;isolation:isolate}.cal .dias button:disabled{color:var(--sv);opacity:.5;text-decoration:line-through;cursor:default}.cal .dias button:before,.cal .dias button:after{content:"";position:absolute;z-index:-1;inset:0}.cal .dias .m:before,.cal .dias .i.f2:before,.cal .dias .f:before{background:var(--a);opacity:.16}.cal .dias .i.f2:before{left:50%}.cal .dias .f:before{right:50%}.cal .dias .i,.cal .dias .f{color:var(--bt);font-weight:700}.cal .dias .i:after,.cal .dias .f:after{left:50%;width:44px;margin-left:-22px;border-radius:50%;background:var(--a)}
+.cal .leg{display:flex;flex-wrap:wrap;gap:4px 18px}
 .duo{display:grid;gap:16px}.duo>*{margin-top:0!important}
 .barra .w{background:none;cursor:pointer}.barra .w .ico{stroke:currentColor;margin:0}.fala{position:absolute;left:16px;right:16px;bottom:calc(100% + 10px);display:none;padding:8px;border-radius:18px;background:var(--cb);color:var(--tx);border:1px solid var(--ln);box-shadow:0 12px 36px rgba(0,0,0,.24)}.barra.ab,.barra.on{transform:none}.barra:not(.on):not(.ab){visibility:hidden}.barra{transition:transform .25s,visibility .25s}.barra.ab .fala{display:block}
 .fala p{padding:8px 12px 6px;font:600 16px system-ui,sans-serif}.fala a,.fala button{display:flex;gap:12px;align-items:center;width:100%;min-height:52px;padding:8px 12px;border:0;border-radius:12px;background:none;color:inherit;font:15px system-ui,sans-serif;text-align:left;text-decoration:none;cursor:pointer}.fala a:hover,.fala button:hover{background:var(--c2)}.fala b{display:block;font-size:16px;line-height:1.25}.fala small{display:block;font-size:13px;color:var(--sv);overflow-wrap:anywhere}
 .inst{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}.inst img{width:72px;height:72px;border-radius:18px;border:1px solid var(--ln)}.inst h2{margin-top:0;font-size:25px}.inst .bt2{margin:14px 0 8px}
-@media(min-width:760px){body{max-width:none;padding-bottom:0;box-shadow:none}section,.dst,.ouve,.mexe .in{padding-left:max(20px,calc(50% - 500px));padding-right:max(20px,calc(50% - 500px))}header{max-width:none;padding-left:max(16px,calc(50% - 500px));padding-right:max(16px,calc(50% - 500px))}section{padding-top:64px;padding-bottom:64px}
+@media(min-width:760px){body{max-width:none;padding-bottom:0;box-shadow:none}section,.dst,.mexe .in{padding-left:max(20px,calc(50% - 500px));padding-right:max(20px,calc(50% - 500px))}header{max-width:none;padding-left:max(16px,calc(50% - 500px));padding-right:max(16px,calc(50% - 500px))}section{padding-top:64px;padding-bottom:64px}
 h2{font-size:36px}.lead{max-width:56ch}.ctas{grid-template-columns:repeat(2,max-content)!important}.ctas .btn{padding-left:26px;padding-right:26px}section>.grid:not([style]){grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.card{max-width:480px}.g2{grid-template-columns:repeat(4,1fr)!important}.g2:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)!important}.g2:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)!important}section>.foto{aspect-ratio:auto!important;height:400px}section>.lista,.dst>div{max-width:680px}.mapa{height:240px}
 .duo{grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:24px;align-items:start}
 .barra{left:auto;right:24px;bottom:24px;width:auto;max-width:none;margin:0;padding:0;display:block;background:none;border:0;backdrop-filter:none;transform:translateY(120px)}.barra>.p{display:none}.barra .w{width:auto;background:var(--h);color:var(--bg);border:2px solid var(--bg);border-radius:99px;padding:12px 22px;box-shadow:0 6px 20px rgba(0,0,0,.25)}.fala{left:auto;right:0;width:300px}}
@@ -85,7 +93,7 @@ def capa(m, url):
     mov = f'<div class="mov {tipo}" aria-hidden="true">{h}</div>' if h else ""
     pos = f';background-position:{e(m["hero_pos"])}' if m.get("hero_pos") else ""
     return (f'<div class="ft" style="background-image:url({url}){pos}"></div>{mov}<button class="par" type="button" aria-label="Parar a animação">'
-            '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M9 6v12M15 6v12"/><path class="p2" d="M9 6l9 6-9 6z"/></svg></button>')
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M9 6v12M15 6v12"/><path class="p2" d="M9 6l9 6-9 6z"/></svg></button>' + ouvir(m))
 
 def _pal(t): return {x for x in t.lower().replace(",", " ").replace("·", " ").replace("-", " ").split() if x not in ("de", "da", "do", "das", "dos", "e", "a", "o")}
 
@@ -107,7 +115,8 @@ def destaque(m):
     return f'<div class="dst" id="destaque"><div>{ico("alerta" if i == "junta" else "msg")}<div><small>Exemplo de aviso</small><b>{e(t)}</b><p>{e(x)}</p></div></div></div>'
 
 def ouvir(m):
-    return f'<div class="ouve" hidden><button class="bt2" type="button">{ico("som")}<span>Ouvir a página</span></button></div>' if m["id"] in USA["ouvir"] else ""
+    """Etiqueta discreta sobre a fotografia (Francisco, 27/12): branco translúcido e letra escura, que se lê sobre qualquer imagem."""
+    return f'<div class="ouve" hidden><button class="bt2" type="button">{ico("som")}<span>Ouvir a página</span></button></div>'
 
 def publicar(m):
     """Do lado do dono: muda o aviso em destaque. Só muda na página aberta."""
@@ -120,9 +129,42 @@ def instalar(m):
 
 def agenda(evs, nota="Eventos de exemplo."):
     """evs: [(nome, desc, dia da semana 1-7, "21:00")]. A data é sempre a próxima desse dia."""
-    D = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
-    li = "".join(f'<li><span><b>{e(n)}</b><small>{e(x)}</small></span><span class="ev"><span class="pr">{D[int(dia) - 1]}, {h.lstrip("0").replace(":", "h")}</span><button class="bt2" type="button" data-ev="{dia} {h}" data-nome="{e(n)}" aria-label="Juntar ao calendário: {e(n)}">{ico("cal")}Juntar</button></span></li>' for n, x, dia, h in evs)
-    return f'<ul class="lista">{li}</ul><p class="nota" style="margin-top:10px">{e(nota)} O botão junta a data ao calendário do telemóvel.</p>'
+    li = "".join(f'<li>{quadro(prox(int(dia)))}<span><b>{e(n)}</b><small>{h.lstrip("0").replace(":", "h")} · {e(x)}</small></span><button class="mais" type="button" data-ev="{dia} {h}" data-nome="{e(n)}" aria-label="Juntar ao calendário: {e(n)}" title="Juntar ao calendário">{ico("cal+")}</button></li>' for n, x, dia, h in evs)
+    return f'<ul class="evs">{li}</ul><p class="nota" style="margin-top:10px">{e(nota)} O botão junta a data ao calendário do telemóvel.</p>'
+
+SEM = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
+MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+
+def prox(w):
+    """Próximo dia da semana w (1 = segunda), a partir de amanhã."""
+    x = datetime.date.today() + datetime.timedelta(days=1)
+    while x.isoweekday() != w: x += datetime.timedelta(days=1)
+    return x
+
+def quadro(x): return f'<span class="dia"><small>{SEM[x.weekday()]}</small>{x.day}<small>{MES[x.month - 1]}</small></span>'
+
+def dias(n=4):
+    """Textos dos próximos dias, sem domingos ("qua 30 dez"). A página volta a acertá-los quando é aberta."""
+    x = datetime.date.today() + datetime.timedelta(days=1); out = []
+    while len(out) < n:
+        if x.weekday() < 6: out.append(f"{SEM[x.weekday()]} {x.day} {MES[x.month - 1]}")
+        x += datetime.timedelta(days=1)
+    return out
+
+def calendario(nome):
+    """Calendário de reservas que se experimenta: chegada, saída e noites. As noites ocupadas são inventadas (iguais aqui e na página)."""
+    L = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+    sm = sum(map(ord, nome)) % 13; m = (datetime.date.today().replace(day=1) + datetime.timedelta(days=32)).replace(day=1)
+    n = ((m + datetime.timedelta(days=32)).replace(day=1) - m).days; oc = lambda d: (d + sm + m.month * 5) % 13 < 3
+    i = next(d for d in range(8, 24) if not any(oc(d + k) for k in range(3)))
+    cel = "<i></i>" * m.weekday() + "".join(f'<button type="button" class="{"i f2" if d == i else "f" if d == i + 3 else "m" if i < d < i + 3 else ""}"{" disabled" if oc(d) and d != i + 3 else ""}>{d}</button>' for d in range(1, n + 1))
+    t = lambda d: f"{SEM[(m + datetime.timedelta(days=d - 1)).weekday()]}, {d} {MES[m.month - 1]}"
+    seta = lambda c, p, r: f'<button type="button" class="{c}" aria-label="{r}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{p}"/></svg></button>'
+    return (f'<div class="form cal" data-mes="{m.year}-{m.month}" data-ini="{i}" data-sm="{sm}"><div class="vai" role="status"><span><small>Chegada</small><span class="c1" style="padding:0">{t(i)}</span></span><span><small>Saída</small><span class="c2" style="padding:0">{t(i + 3)}</span></span></div>'
+            f'<div class="mes">{seta("an", "M15 5l-7 7 7 7", "Mês anterior")}<b>{L[m.month - 1]} {m.year}</b>{seta("se", "M9 5l7 7-7 7", "Mês seguinte")}</div>'
+            f'<div class="sem" aria-hidden="true"><i>seg</i><i>ter</i><i>qua</i><i>qui</i><i>sex</i><i>sáb</i><i>dom</i></div><div class="dias">{cel}</div>'
+            f'<div class="nota leg"><span>Toque na chegada e depois na saída</span><s>noite ocupada</s></div>'
+            f'<a class="btn p" href="#">Pedir reserva · 3 noites</a><div class="nota">Calendário ligado ao Booking e ao Airbnb. O pedido chega por email e WhatsApp, sem comissões. Datas ilustrativas.</div></div>'), ("3 noites", f"{i} a {i + 3} {MES[m.month - 1]}")
 
 def chega(titulo, linha1, linha2, dono="o pedido", grupos=()):
     """Teste 19/12: mostra como chega ao dono o pedido feito no formulário. {0}, {1}… são as escolhas do formulário, por ordem, e acompanham o que se escolhe."""
@@ -149,6 +191,11 @@ def contactos(m):
     return (f'<div class="barra"><a class="btn p" href="#{m["cta_id"]}">{e(m["cta_curto"])}</a><button class="btn w" type="button" aria-expanded="false" aria-controls="fala">{ico("msg")}Contactar</button>'
             f'<div class="fala" id="fala"><p>Como prefere falar?</p>{"".join(l)}<small role="status" style="padding:0 12px"></small></div></div>')
 
+def logo(m):
+    """Espaço do logótipo, ao lado do nome: "logo" no JSON (por exemplo img/logo.png) ou, sem ele, as iniciais na cor do cliente."""
+    if m.get("logo"): return f'<span class="logo im"><img src="{e(m["logo"])}" alt="" width="44" height="44"></span>'
+    return f'<span class="logo" aria-hidden="true">{e(iniciais(m["nome"]))}</span>'
+
 def cabeca(m):
     if m["id"] not in USA["instalar"]: return ""
     return '<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="img/app-180.png">'
@@ -168,6 +215,12 @@ def ficheiros(m, saida):
     if all(os.path.exists(os.path.join(saida, f"img/app-{n}.png")) for n in tam): return
     from PIL import Image, ImageDraw, ImageFont
     im = Image.new("RGB", (1024, 1024), cor); t = iniciais(m["nome"]); px = 480 if len(t) == 1 else 400
+    if m.get("logo"):  # logótipo inteiro sobre branco, dentro da zona que o Android não corta
+        im = Image.new("RGB", (1024, 1024), "#FFFFFF"); b = Image.open(os.path.join(saida, m["logo"])).convert("RGBA")
+        k = 660 / max(b.size); b = b.resize((round(b.width * k), round(b.height * k)), Image.LANCZOS)
+        im.paste(b, ((1024 - b.width) // 2, (1024 - b.height) // 2), b)
+        for n in tam: im.resize((n, n), Image.LANCZOS).save(os.path.join(saida, f"img/app-{n}.png"))
+        return
     try: f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", px)
     except OSError: f = ImageFont.load_default(px)
     ImageDraw.Draw(im).text((512, 500), t, font=f, fill="#FFFFFF", anchor="mm")
@@ -193,14 +246,28 @@ function noCal(b,nome,a,z,dia){var i=dia?dt(a):dt(a)+'T'+f2(a.getHours())+f2(a.g
 if(/Android/.test(navigator.userAgent)){b.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(s)+'&dates='+i+'/'+f+(dia?'':'&ctz=Europe/Lisbon');b.target='_blank';b.rel='noopener noreferrer';return}
 var v=dia?';VALUE=DATE:':':',t=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Postigo Digital//Esboco//PT','BEGIN:VEVENT','UID:'+i+'-esboco@postigodigital.pt','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART'+v+i,'DTEND'+v+f,'SUMMARY:'+s.replace(/([,;\\])/g,'\\$1'),'END:VEVENT','END:VCALENDAR',''].join('\r\n');
 b.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));b.download='esboco.ics'}
-qa('[data-ev]').forEach(function(b){var p=b.dataset.ev.split(' '),h=p[1].split(':'),a=prox(+p[0]%7);a.setHours(+h[0],+h[1]);b.previousElementSibling.textContent=W[a.getDay()]+' '+a.getDate()+' '+M[a.getMonth()]+', '+p[1].replace(/^0/,'').replace(':','h');
+function quadro(x){var c=el('span','dia');c.append(el('small','',W[x.getDay()]),String(x.getDate()),el('small','',M[x.getMonth()]));return c}
+qa('[data-ev]').forEach(function(b){var p=b.dataset.ev.split(' '),h=p[1].split(':'),a=prox(+p[0]%7);a.setHours(+h[0],+h[1]);q('.dia',b.parentNode).replaceWith(quadro(a));
 b.onclick=function(){var l=el('a');noCal(l,b.dataset.nome,a,new Date(+a+72e5));l.click()}});
 // dias do formulário: sempre os próximos
-qa('.chips[data-dias]').forEach(function(c){var n=1;qa('span',c).forEach(function(s){while(mais(n).getDay()===0)n++;s.textContent=W[mais(n).getDay()]+' '+mais(n).getDate();n++})});
+qa('.chips[data-dias]').forEach(function(c){var n=1;qa('span',c).forEach(function(s){while(mais(n).getDay()===0)n++;s.textContent=W[mais(n).getDay()]+' '+mais(n).getDate()+' '+M[mais(n).getMonth()];n++})});
+// calendário de reservas
+var ca=q('.cal'),cv=null;if(ca){(function(){var sm=+ca.dataset.sm,h0=mais(0),z=ca.dataset.mes.split('-'),i=+ca.dataset.ini,mes=new Date(+z[0],z[1]-1,1),mv=false,L=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+function oc(x){return (x.getDate()+sm+(x.getMonth()+1)*5)%13<3}function som(x,n){return new Date(x.getFullYear(),x.getMonth(),x.getDate()+n)}
+function livre(a,b){for(var x=a;x<b;x=som(x,1))if(oc(x))return false;return true}
+if(mes<=h0){mes=new Date(h0.getFullYear(),h0.getMonth()+1,1);for(i=8;!livre(new Date(mes.getFullYear(),mes.getMonth(),i),new Date(mes.getFullYear(),mes.getMonth(),i+3));)i++}
+var a=new Date(mes.getFullYear(),mes.getMonth(),i),b=som(a,3);function t(x){return W[x.getDay()]+', '+x.getDate()+' '+M[x.getMonth()]}
+function des(){var g=q('.dias',ca),y=mes.getFullYear(),m=mes.getMonth(),n=new Date(y,m+1,0).getDate(),foco=d.activeElement&&g.contains(d.activeElement)?d.activeElement.textContent:'';g.replaceChildren();for(var k=(mes.getDay()+6)%7;k--;)g.append(el('i'));
+for(k=1;k<=n;k++){(function(x){var c=+x===+a?(b?'i f2':'i'):b&&+x===+b?'f':b&&x>a&&x<b?'m':'',s=!b&&a&&x>a&&livre(a,x),u=el('button',c,x.getDate());u.type='button';u.disabled=x<h0||(oc(x)&&!s&&!(b&&+x===+b));u.setAttribute('aria-label',t(x)+(u.disabled?', ocupado':''));u.setAttribute('aria-pressed',String(!!c));
+u.onclick=function(){if(s)b=x;else if(!oc(x)){a=x;b=null}mv=true;des();if(cv.muda)cv.muda()};g.append(u);if(foco===String(x.getDate()))u.focus({preventScroll:true})})(new Date(y,m,k))}
+q('.mes b',ca).textContent=L[m]+' '+y;q('.an',ca).disabled=mes<=h0;q('.c1',ca).textContent=t(a);var c2=q('.c2',ca);c2.textContent=b?t(b):'escolha o dia';c2.className=b?'c2':'c2 falta';
+var o=q('.btn.p',ca),nn=b?Math.round((b-a)/864e5):0;o.textContent=b?'Pedir reserva · '+nn+(nn===1?' noite':' noites'):'Escolha a saída';if('disabled' in o)o.disabled=!b;cv={a:a,b:b,muda:cv&&cv.muda,v:b?[nn+(nn===1?' noite':' noites'),a.getDate()+(a.getMonth()===b.getMonth()?'':' '+M[a.getMonth()])+' a '+b.getDate()+' '+M[b.getMonth()]]:['','a escolher datas']}}
+q('.an',ca).onclick=function(){mes=new Date(mes.getFullYear(),mes.getMonth()-1,1);des()};q('.se',ca).onclick=function(){mes=new Date(mes.getFullYear(),mes.getMonth()+1,1);des()};des()})()}
 // formulário
 var ch=q('.chega'),fo=ch?ch.previousElementSibling:null;if(fo&&fo.classList.contains('form')&&F){
 var gr=qa('.chips',fo);gr.forEach(function(c){c.setAttribute('role','group');var l=c.previousElementSibling;if(l&&l.classList.contains('lbl'))c.setAttribute('aria-label',l.textContent);
-qa('span',c).forEach(function(s){var b=el('button',s.className,s.textContent);b.type='button';b.disabled=s.classList.contains('x');b.setAttribute('aria-pressed',String(s.classList.contains('on')));
+if(qa('span',c).every(function(s){return /^\d+h\d*$/.test(s.textContent)}))c.classList.add('hrs');
+qa('span',c).forEach(function(s){var b=el('button',s.className,s.textContent);if(c.dataset.dias!=null){var p=s.textContent.split(' ');b.replaceChildren(p[0]+' ',el('b','',p[1]),' '+p[2])}b.type='button';b.disabled=s.classList.contains('x');b.setAttribute('aria-pressed',String(s.classList.contains('on')));
 b.onclick=function(){qa('button',c).forEach(function(y){var o=y===b;y.classList.toggle('on',o);y.setAttribute('aria-pressed',String(o))});volta();pinta()};s.replaceWith(b)})});
 qa('.campo',fo).forEach(function(c){var t=c.textContent.trim(),i=q('svg',c);if(!i){var n=el(c.classList.contains('alto')?'textarea':'input',c.className);n.placeholder=t;n.setAttribute('aria-label',t);n.autocomplete='off';c.replaceWith(n);return}
 if(c.dataset.loc!=null){var b=el('button','campo');b.type='button';b.append(i,' '+t);c.replaceWith(b);b.onclick=function(){b.lastChild.nodeValue=' A obter a localização…';var x=function(){b.lastChild.nodeValue=' Sem localização. Pode escrevê-la na mensagem.'};
@@ -208,24 +275,25 @@ if(!navigator.geolocation)return x();navigator.geolocation.getCurrentPosition(fu
 if(c.dataset.foto==null)return;var l=el('label','campo'),f=el('input');f.type='file';f.accept='image/*';f.multiple=true;l.append(i,' '+t,f);c.replaceWith(l);
 f.onchange=function(){var n=f.files.length;l.childNodes[1].nodeValue=n?(n===1?' 1 fotografia junta':' '+n+' fotografias juntas'):' '+t}});
 var ok=q('.btn.p',fo),fe=el('div','feito'),ac=q('[data-aceita]',ch),no=q('[role=status]',ch),n0=no.textContent,fase=0,b2=el('button',ok.className,ok.textContent);b2.type='button';fe.hidden=true;fe.setAttribute('role','status');ok.replaceWith(b2);b2.after(fe);
-function v(k){var b=gr[k]&&q('.on',gr[k]);return b?b.textContent:''}
+function v(k){if(cv&&fo===ca)return cv.v[k];var b=gr[k]&&q('.on',gr[k]);return b?b.textContent:''}
 function pinta(){qa('[data-m]',ch).forEach(function(x){x.textContent=x.dataset.m.replace(/\{(\d)\}/g,function(_,k){return v(+k)})})}
 function volta(){fe.hidden=true;fase=0;ac.textContent='Aceitar';ac.disabled=false;no.textContent=n0}
-function cal(){var c=F.cal,a,z,b=el('a','bt2','Juntar ao calendário');if(c[0]==='estadia'){var m=fo.dataset.mes.split('-'),i=+fo.dataset.ini;a=new Date(+m[0],m[1]-1,i);z=new Date(+m[0],m[1]-1,i+3);noCal(b,c[2]+' em '+F.nome,a,z,true);return b}
-a=doTexto(v(c[0]));if(!a)return '';var h=/(\d+)h(\d*)/.exec(v(c[1]));if(!h){noCal(b,c[2]+', '+F.nome,a,new Date(a.getFullYear(),a.getMonth(),a.getDate()+1),true);return b}a.setHours(+h[1],+h[2]||0);noCal(b,c[2]+', '+F.nome,a,new Date(+a+36e5));return b}
+function cal(){var c=F.cal,a,z,h=null,b=el('a','bt2','Juntar ao calendário'),o=el('div','evc'),x=el('span');if(c[0]==='estadia'){a=cv.a;z=cv.b;noCal(b,c[2]+' em '+F.nome,a,z,true)}
+else{a=doTexto(v(c[0]));if(!a)return '';h=/(\d+)h(\d*)/.exec(v(c[1]));if(h){a.setHours(+h[1],+h[2]||0);noCal(b,c[2]+', '+F.nome,a,new Date(+a+36e5))}else noCal(b,c[2]+', '+F.nome,a,new Date(a.getFullYear(),a.getMonth(),a.getDate()+1),true)}
+x.append(el('b','',c[2]),el('small','',h?'às '+h[0]:cv&&fo===ca?cv.v[0]+', até '+cv.b.getDate()+' '+M[cv.b.getMonth()]:F.nome));o.append(quadro(a),x,b);return o}
 function mostra(){fe.replaceChildren();fe.append(el('b','',fase&&F.sim?F.sim:F.ok));
 if(F.fases){var o=el('ol','fases');F.fases.forEach(function(t,k){var l=el('li',k<=fase?'on':'',t);if(k===fase)l.setAttribute('aria-current','step');o.append(l)});fe.append(o)}
 if(F.cal)fe.append(cal());fe.append(el('span','nota','É assim que o cliente vê. Neste esboço, nada foi enviado.'));fe.hidden=false}
 b2.onclick=function(){volta();mostra()};
 ac.onclick=function(){var u=F.fases?F.fases.length-1:1;if(fase<u)fase++;mostra();no.textContent=F.fases?'O cliente vê agora: '+F.fases[fase]+'.':'O cliente recebe a confirmação.';ac.disabled=fase>=u;ac.textContent=ac.disabled?(F.fases?F.fases[u]:'Aceite'):'Passar a: '+F.fases[fase+1]};
-q('[data-responde]',ch).onclick=function(){no.textContent='No site, abre a conversa com o cliente.'};pinta()}
+q('[data-responde]',ch).onclick=function(){no.textContent='No site, abre a conversa com o cliente.'};pinta();if(cv&&fo===ca){b2.disabled=false;cv.muda=function(){volta();pinta()}}}
 // aviso em destaque, do lado do dono
 var pu=q('#publicar');if(pu){var pi=q('input',pu),pf=q('.feito',pu),ds=q('#destaque');function pub(){var t=pi.value.trim();if(!t){pi.focus();return}q('b',ds).textContent=t;q('p',ds).textContent='Publicado agora mesmo.';ds.classList.remove('novo');pf.replaceChildren(el('b','','O aviso já está no topo da página.'));
 var l=el('a','bt2','Ver o aviso');l.href='#destaque';l.onclick=function(){ds.classList.add('novo')};pf.append(l);pf.hidden=false}q('button',pu).onclick=pub;pi.onkeydown=function(x){if(x.key==='Enter')pub()}}
 // ouvir a página
 var ov=q('.ouve'),sy=window.speechSynthesis;if(ov&&sy&&window.SpeechSynthesisUtterance){ov.hidden=false;var ob=q('button',ov),ot=q('span',ob),vez=0;function cala(){vez++;sy.cancel();ot.textContent='Ouvir a página'}
 ob.onclick=function(){if(ot.textContent!=='Ouvir a página')return cala();sy.cancel();ot.textContent='Parar de ouvir';var eu=++vez,vo=sy.getVoices(),z=vo.filter(function(x){return /^pt[-_]PT/i.test(x.lang)})[0]||vo.filter(function(x){return /^pt/i.test(x.lang)})[0];
-var ts=qa('main h1,main .hero p,main .dst b,main .dst p,main h2,main .card .ct,main a.form,main .lista li>span:first-child,main .lead,main .info span').filter(function(x){return !x.closest('#publicar,#instalar,.chega')}).map(function(x){return [].map.call(x.children.length?x.children:[x],function(y){return y.textContent.trim()}).filter(Boolean).join('. ')});
+var ts=qa('main h1,main .hero p,main .dst b,main .dst p,main h2,main .card .ct,main a.form,main .lista li>span:first-child,main .evs li>span:nth-child(2),main .lead,main .info span').filter(function(x){return !x.closest('#publicar,#instalar,.chega')}).map(function(x){return [].map.call(x.children.length?x.children:[x],function(y){return y.textContent.trim()}).filter(Boolean).join('. ')});
 ts.forEach(function(t,k){var u=new SpeechSynthesisUtterance(t);u.lang='pt-PT';if(z)u.voice=z;u.onend=function(){if(eu===vez&&k===ts.length-1)cala()};sy.speak(u)})};addEventListener('pagehide',function(){sy.cancel()})}
 // instalar
 var it=q('#instalar');if(it){var ib=q('.bt2',it),ir=q('[role=status]',it),ip=null;function ja(){ib.hidden=true;ib.style.display='none';ir.textContent='Já está instalado neste aparelho.'}if(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)ja();
