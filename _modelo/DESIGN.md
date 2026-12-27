@@ -106,3 +106,10 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Datas: nos modelos só dias da semana e meses, para não envelhecerem. O calendário passa sozinho para o mês seguinte quando o mês mostrado já acabou.
 - O mapa é um desenho com a etiqueta "Mapa ilustrativo".
 - Medir antes de fechar uma mudança nos modelos: Lighthouse em telemóvel, desempenho e acessibilidade ≥ 95.
+
+## Segundo modelo de junta: "freguesia" (26/12)
+- `"modelo": "freguesia"` no JSON, com o mesmo comando `gerar_auto.py`. Só se usa forçado: o modelo "junta" continua a ser o das instituições pequenas. O código está em `_modelo/modelo_freguesia.py`, com a lista de campos no topo do ficheiro.
+- Escolher este modelo quando a junta tem atendimento em mais do que um sítio, requerimentos em PDF, muitas publicações ou património para mostrar.
+- O balcão online experimenta-se (ocorrência, documento, atendimento) e mostra ao lado como chega à junta. Nada é enviado nem guardado, e a página diz isso.
+- Topo (Francisco, 27/12: o nome numa moldura dava um ar antigo): fotografia de cantos redondos ao lado do título, letra sem serifa e quatro cartões de serviço. O nome da terra vai no título e no cabeçalho, nunca numa placa ou moldura. Lugares, festas, horários e documentos só entram se estiverem no site da própria junta; os avisos são sempre exemplos.
+- Se a junta já tem balcão virtual próprio (por exemplo, sites da GESAutarquia ou da GesGov), não é bom prospeto para este esboço.

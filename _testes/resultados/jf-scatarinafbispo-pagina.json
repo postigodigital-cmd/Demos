@@ -1,0 +1,46 @@
+{
+ "site": "https://jf-santacatarinafbispo.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jf-santacatarinafbispo.pt/",
+ "emails": [
+  "geral@jf-santacatarinafbispo.pt"
+ ],
+ "telefones": [
+  "+351 281 971 183",
+  "+351 281 971 660"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100070127642873"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en-gb",
+  "fr",
+  "pt-pt"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Santa Catarina da Fonte do Bispo",
+ "feito_com": null,
+ "imagens": [
+  "https://jf-santacatarinafbispo.pt/noticias/147/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/146/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/145/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/143/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/138/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/134/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/133/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/131/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/130/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/129/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/128/1.jpg",
+  "https://jf-santacatarinafbispo.pt/noticias/127/1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

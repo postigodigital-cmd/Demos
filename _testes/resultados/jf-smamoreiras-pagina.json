@@ -1,0 +1,38 @@
+{
+ "site": "https://www.jf-saomartinhodasamoreiras.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-saomartinhodasamoreiras.pt/",
+ "emails": [
+  "jfsamoreiras@mail.telepac.pt"
+ ],
+ "telefones": [
+  "283 925 123"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/jfsmamoreiras"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Freguesia de São Martinho das Amoreiras",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-saomartinhodasamoreiras.pt/thumbs/odemira-jfsaomartinhodasamoreiras/uploads/news/image/2/corte_2_1_1920_600.png",
+  "https://www.jf-saomartinhodasamoreiras.pt/thumbs/odemira-jfsaomartinhodasamoreiras/uploads/news/image/3/20180705_dd_pt_sma_calendar_011_1_1920_600.jpg",
+  "https://www.jf-saomartinhodasamoreiras.pt/thumbs/odemira-jfsaomartinhodasamoreiras/uploads/news/image/1/amoreiras_2_1_1920_600.png",
+  "https://www.jf-saomartinhodasamoreiras.pt/thumbs/odemira-jfsaomartinhodasamoreiras/uploads/news/image/8/aldeia_banner_1_1920_600.png",
+  "https://www.jf-saomartinhodasamoreiras.pt/thumbs/odemira-jfsaomartinhodasamoreiras/uploads/news/image/5/coqueiros__3__1_1920_600.jpg",
+  "https://www.jf-saomartinhodasamoreiras.pt/imgcrop/odemira-jfsaomartinhodasamoreiras/uploads/news/image/65/img_3170_1_600_365.jpeg",
+  "https://www.jf-saomartinhodasamoreiras.pt/imgcrop/odemira-jfsaomartinhodasamoreiras/uploads/news/image/58/viola_1_1_2500_2500_1_600_232.jpg",
+  "https://www.jf-saomartinhodasamoreiras.pt/imgcrop/odemira-jfsaomartinhodasamoreiras/uploads/writer_file/image/159/campoflorido_1_2500_350.jpeg",
+  "https://www.jf-saomartinhodasamoreiras.pt/thumbs/odemira-jfsaomartinhodasamoreiras/uploads/writer_file/image/153/barra_cofinanciado_p_50_web_1_980_2500.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
