@@ -14,6 +14,7 @@
 #   "horas":     [[dias, "09:00", "12:30"], ...]  dias = "1-5" ou "3" (1 = segunda). Só com horário verificado.
 #   "servicos":  [{nome, desc, ico, pedido}]  pedido = ocorrencia | documento | atendimento (abre logo esse formulário); para = secção de destino (se faltar: avisos)
 #   "documentos", "ocorrencias": listas de opções do formulário
+#   "vagas":     horas de atendimento de exemplo (se faltar: tiradas de "horas", a secretaria aberta nos dias úteis)
 #   "atende":    com quem se marca atendimento; "abre": formulário que aparece primeiro
 #   "avisos":    [{tipo: aviso|edital|agenda, titulo, desc}]  (se faltar: exemplos, sempre marcados como exemplos)
 #   "urgente":   [título, texto]  aviso urgente por baixo da fotografia, sempre com a etiqueta "Exemplo de aviso urgente"; sem lugares reais
@@ -80,7 +81,8 @@ form .btn{width:100%}
 .filt{display:flex;flex-wrap:wrap;gap:4px;margin:20px 0 8px;padding:4px;border-radius:14px;background:var(--c2);max-width:460px}.filt button{flex:1 1 auto;min-height:44px;padding:8px 6px;border:0;border-radius:10px;background:none;font-size:.9375rem;font-weight:600;cursor:pointer}.filt button[aria-pressed=true]{background:var(--h);color:#fff}
 .av{list-style:none}.av li{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid #DDE1E4}.av em{font-style:normal;font-size:.875rem;color:var(--a);font-weight:600;padding-top:1px}.av b{display:block}.av span{color:#525B63;font-size:.9375rem}
 .dia i{font-style:normal}.ex{display:block;width:54px;margin-top:3px;text-align:center;font-size:.75rem;color:#525B63}.dia{display:grid;align-content:center;justify-items:center;width:54px;min-height:60px;margin-top:8px;border:1px solid #DDE1E4;border-radius:12px;background:var(--c);color:var(--h);font-weight:600;font-size:1.3125rem;line-height:1.1}.dia small{font-size:.75rem;line-height:1.2;color:var(--a);text-transform:uppercase;letter-spacing:.03em}.av .dia{color:var(--h);font-size:1.3125rem}
-.ops.dts,.ops.hrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.ops.hrs{grid-template-columns:repeat(3,minmax(0,1fr))}.dts label,.hrs label{justify-content:center;border-radius:12px;padding:8px 2px;text-align:center}.dts label{flex-direction:column;gap:1px;min-height:74px;font-size:.8125rem;line-height:1.25}.dts b{font-size:1.3125rem;font-weight:600;line-height:1.15;color:var(--h)}.ops.dts label:has(:checked),.ops.hrs label:has(:checked){background:var(--h);color:#fff}.dts label:has(:checked) b{color:#fff}
+.nd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.nd b{text-align:center;font-size:.96875rem}.nd button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #AEB6BC;border-radius:50%;background:#fff;color:var(--h);cursor:pointer}.nd .se{display:flex;flex:none;white-space:nowrap;align-items:center;gap:4px;width:auto;padding:0 10px 0 15px;border-radius:99px;font-size:.875rem;font-weight:600}.nd .se svg{width:17px;height:17px}.nd button:disabled{opacity:.3;cursor:default}.nd svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ops label:has(:disabled){color:#525B63;background:#F1F3F4;border-color:#DDE1E4}.hrs label:has(:disabled),.dts label:has(:disabled) b{text-decoration:line-through;color:#525B63}.ops label:has(:disabled) input{cursor:default}
+.ops.dts,.ops.hrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.dts label,.hrs label{justify-content:center;border-radius:12px;padding:8px 2px;text-align:center}.dts label{flex-direction:column;gap:1px;min-height:74px;font-size:.8125rem;line-height:1.25}.dts b{font-size:1.3125rem;font-weight:600;line-height:1.15;color:var(--h)}.ops.dts label:has(:checked),.ops.hrs label:has(:checked){background:var(--h);color:#fff}.dts label:has(:checked) b{color:#fff}
 .marcado{display:flex;gap:14px;align-items:center;margin:14px 0 0;padding:12px;border:1px solid #DDE1E4;border-radius:14px}.marcado[hidden]{display:none}.marcado .dia{flex:none;margin:0}.marcado b{display:block}.marcado>span:last-child{min-width:0}
 .cal{display:flex;align-items:center;gap:8px;padding:0;font-size:.9375rem}.cal .ico{width:20px;height:20px}.av .novo{background:var(--c);margin:0 -12px;padding:15px 12px;border-radius:12px}.avd{display:grid;gap:30px}.avd>div{min-width:0}.acs{display:grid;gap:10px;margin-top:20px}.acs .aqui{margin:0}.acs + .nota{margin-top:10px}.aqui[aria-pressed=true]{background:var(--c2)}
 .ipma .nota{margin-bottom:-12px}.ipma ul{list-style:none;display:grid;gap:12px;margin-bottom:12px}.ipma li{display:flex;gap:12px;font-size:.9375rem}.ipma li b{display:block}.ipma i{flex:none;width:14px;height:14px;margin-top:5px;border-radius:50%;border:1px solid rgba(20,25,30,.35)}.am{background:#F6D32D}.ve{background:#3E9B57}.la{background:#E0701B}.ipma a{display:flex;width:max-content;align-items:center;min-height:44px}#publicar h3{font-size:1rem;color:var(--h)}.sim{display:flex;gap:10px;align-items:center;min-height:44px;font-size:.9375rem;cursor:pointer}.sim input{flex:none;width:22px;height:22px;accent-color:var(--h)}
@@ -149,7 +151,7 @@ navigator.geolocation.getCurrentPosition(function(z){pos=[z.coords.latitude.toFi
 diz('Retirar a localização','Localização junta ao pedido, com uma margem de cerca de '+Math.max(1,Math.round(z.coords.accuracy))+' m.')},falha,{enableHighAccuracy:true,timeout:12000,maximumAge:30000})};
 function v(n){var x=f.querySelector('[name='+n+']:checked');return x?x.value:''}
 function pinta(){var t=v('tipo');qa('[data-de]').forEach(function(x){x.hidden=x.dataset.de.split(' ').indexOf(t)<0});
-q('#r-pedido').textContent=T[t];q('#r-assunto').textContent=t==='ocorrencia'?v('oc'):t==='documento'?v('dc'):v('dia')+', '+v('hora');
+q('#r-pedido').textContent=T[t];q('#r-assunto').textContent=t==='ocorrencia'?v('oc'):t==='documento'?v('dc'):dv(dsel)+', '+v('hora');
 q('#r-extra-t').textContent=t==='ocorrencia'?'Local':t==='documento'?'Entrega':'Com';
 var ex=q('#r-extra');ex.textContent=t==='ocorrencia'?(f.local.value||(pos?'Localização atual':'Rua da Escola')):t==='documento'?v('en'):v('com');
 if(t==='ocorrencia'&&pos){var u=d.createElement('a');u.href='https://www.google.com/maps/search/?api=1&query='+pos.join(',');u.target='_blank';u.rel='noopener noreferrer';u.textContent='Ver no mapa';ex.append(d.createElement('br'),pos.map(function(z){return z.replace('.',',')}).join(' / '),d.createElement('br'),u)}
@@ -166,14 +168,20 @@ var ol=d.createElement('ol');ol.className='fases';['Recebido','Em análise','Res
 var bb=d.createElement('b');bb.textContent='Pedido n.º '+n+', '+(k.e>1?'em análise':'recebido')+'.';pp.append(bb,' '+k.t+'. '+k.n);o.append(ol,pp)};
 var SM=['dom','seg','ter','qua','qui','sex','sáb'],MS=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],hj=new Date(),dsd=[];
 function quadro(o,x){o.querySelectorAll('small')[0].textContent=SM[x.getDay()];o.querySelector('b,i').textContent=x.getDate();o.querySelectorAll('small')[1].textContent=MS[x.getMonth()]}
-for(var n=1;dsd.length<4;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n);if(x.getDay()%6&&__FER__.indexOf(x.getDate()+'/'+(x.getMonth()+1))<0)dsd.push(x)}
-qa('[name=dia]').forEach(function(x,k){var y=dsd[k];x.value=SM[y.getDay()]+', '+y.getDate()+' '+MS[y.getMonth()];quadro(x.parentNode,y)});
+for(var n=1;dsd.length<32;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n);if(x.getDay()%6&&__FER__.indexOf(x.getDate()+'/'+(x.getMonth()+1))<0)dsd.push(x)}
+// quatro dias de cada vez, com setas para mais; dias cheios e horas ocupadas são inventados
+var pg=0,dsel=null,rd=qa('[name=dia]'),rh=qa('[name=hora]'),na=q('.nd .an'),ns=q('.nd .se');
+function dm(x){return x.getDate()+' '+MS[x.getMonth()]}function dv(x){return SM[x.getDay()]+', '+dm(x)}function cheio(x){return x.getDate()%9===5}
+function dias(){var l=dsd.slice(pg*4,pg*4+4);if(!dsel)dsel=cheio(l[0])?l[1]:l[0];q('.nd b').textContent=(l[0].getMonth()===l[3].getMonth()?l[0].getDate():dm(l[0]))+' a '+dm(l[3]);na.disabled=!pg;ns.disabled=pg>6;
+rd.forEach(function(r,k){var x=l[k];r.value=dv(x);r.disabled=cheio(x);r.checked=+x===+dsel;quadro(r.parentNode,x);var s=r.parentNode.querySelectorAll('small')[1];s.textContent=r.disabled?'cheio':'livre';r.setAttribute('aria-label',dv(x)+', '+s.textContent)})}
+function horas(){rh.forEach(function(r,k){r.disabled=(dsel.getDate()*3+k*5)%7<2});if(!rh.some(function(r){return r.checked&&!r.disabled}))rh.filter(function(r){return !r.disabled})[0].checked=true}
+rd.forEach(function(r,k){r.addEventListener('input',function(){dsel=dsd[pg*4+k];horas()})});na.onclick=function(){pg--;dias()};ns.onclick=function(){pg++;dias()};dias();horas();
 qa('.av .dia').forEach(function(x){quadro(x,domingo())});
 function limpa(){q('#feito').hidden=true;q('#feito').textContent='';q('#fases').hidden=q('#marcado').hidden=true}
 f.addEventListener('input',function(){limpa();pinta()});
 f.addEventListener('submit',function(x){x.preventDefault();pinta();q('#fases').hidden=false;var o=q('#feito');o.hidden=false;
 o.textContent='É assim que a pessoa vê a confirmação: “Pedido n.º 128 recebido. Avisamos quando houver novidades.” Neste esboço, nada foi enviado.';
-if(v('tipo')==='atendimento'){var mc=q('#marcado');mc.hidden=false;quadro(mc,dsd[qa('[name=dia]').findIndex(function(z){return z.checked})]);mc.querySelector('.mt').textContent='Atendimento às '+v('hora')}
+if(v('tipo')==='atendimento'){var mc=q('#marcado');mc.hidden=false;quadro(mc,dsel);mc.querySelector('.mt').textContent='Atendimento às '+v('hora')}
 var hh=new Date();ped={e:1,t:q('#r-assunto').textContent+(v('tipo')==='ocorrencia'?', '+(f.local.value||'Rua da Escola'):''),n:'Registado às '+hh.getHours()+'h'+('0'+hh.getMinutes()).slice(-2)+', só neste aparelho.'};q('#num').value='128';q('#est-r').textContent=''});
 d.addEventListener('click',function(x){var a=x.target.closest('[data-abre]');if(!a)return;f.querySelector('[name=tipo][value='+a.dataset.abre+']').checked=true;limpa();pinta()});pinta();
 function domingo(){var x=new Date();x.setDate(x.getDate()+(7-x.getDay()||7));return x}
@@ -181,7 +189,7 @@ function cal(t,x,h){var dd=x.getFullYear()+('0'+(x.getMonth()+1)).slice(-2)+('0'
 if(/Android/.test(navigator.userAgent)){open('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(n)+'&dates='+a+'/'+z+'&ctz='+encodeURIComponent('Europe/Lisbon')+'&details='+encodeURIComponent(de),'_blank','noopener');return}
 var c=function(y){return y.replace(/([\\,;])/g,'\\$1')},l=d.createElement('a');l.href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Postigo Digital//Esboco//PT','BEGIN:VEVENT','UID:'+Date.now()+'@demo.postigodigital.pt','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+a,'DTEND:'+z,'SUMMARY:'+c(n),'DESCRIPTION:'+c(de),'END:VEVENT','END:VCALENDAR',''].join('\r\n')],{type:'text/calendar'}));l.download='exemplo.ics';d.body.append(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(l.href)},9e3)}
 q('.av').addEventListener('click',function(x){var b=x.target.closest('.cal');if(b)cal(b.closest('li').querySelector('b').textContent,domingo())});
-q('#marcado .cal').onclick=function(){cal('Atendimento na junta',dsd[qa('[name=dia]').findIndex(function(z){return z.checked})],v('hora'))};
+q('#marcado .cal').onclick=function(){cal('Atendimento na junta',dsel,v('hora'))};
 var ss=window.speechSynthesis,vz=0,lb=qa('[data-ler]');function cala(){vz++;if(ss)ss.cancel();lb.forEach(function(b){b.setAttribute('aria-pressed','false');b.querySelector('span').textContent=b.dataset.ler==='avisos'?'Ouvir os avisos':'Ouvir a página'})}
 function tx(e){return e?e.textContent.replace(/\s+/g,' ').trim():''}
 if(!ss||!window.SpeechSynthesisUtterance)lb.forEach(function(b){b.hidden=true});else{ss.getVoices();addEventListener('pagehide',cala)}
@@ -249,6 +257,16 @@ def instalavel(d, saida):
 
 def radios(nome, ops, on=0):
     return '<div class="ops">' + "".join(f'<label><input type="radio" name="{nome}" value="{e(o)}"{" checked" if k == on else ""}>{e(o)}</label>' for k, o in enumerate(ops)) + "</div>"
+
+def vagas(d):
+    """Horas de atendimento: de meia em meia hora se couberem em duas filas de quatro, senão de hora a hora."""
+    if d.get("vagas"): return d["vagas"]
+    m = lambda t: int(t[:2]) * 60 + int(t[3:])
+    ab = [(m(a), m(z)) for dd, a, z in d.get("horas", []) if dd == "1-5"] or [(570, 750)]
+    for p in (30, 60):
+        h = [t for a, z in ab for t in range(a, z - 29, p)]
+        if len(h) <= 8: break
+    return [f"{t // 60}h{t % 60:02d}" for t in h[:8]]
 
 def pagina(d, slug, A):
     """A = módulo gerar_auto (contraste, contagem, botão "Gostou do esboço?", próximos dias úteis)."""
@@ -327,8 +345,8 @@ def pagina(d, slug, A):
 <fieldset data-de="documento" hidden><legend>Que documento precisa?</legend>{radios("dc", d.get("documentos") or ["Atestado de residência", "Agregado familiar", "Prova de vida", "Outro"])}</fieldset>
 <fieldset data-de="documento" hidden><legend>Como o quer receber?</legend>{radios("en", ["Levantar na secretaria", "Por email"])}</fieldset>
 <fieldset data-de="atendimento" hidden><legend>Com quem?</legend>{radios("com", d.get("atende") or ["Secretaria", "Executivo"])}</fieldset>
-<fieldset data-de="atendimento" hidden><legend>Que dia prefere?</legend><div class="ops dts">{dn}</div></fieldset>
-<fieldset data-de="atendimento" hidden><legend>A que horas?</legend>{radios("hora", d.get("vagas") or ["9h30", "10h30", "11h30"]).replace("ops", "ops hrs", 1)}</fieldset>
+<fieldset data-de="atendimento" hidden><legend>Que dia prefere?</legend><div class="nd"><button class="an" type="button" aria-label="Dias anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><b role="status"></b><button class="se" type="button">Mais dias<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="ops dts">{dn}</div></fieldset>
+<fieldset data-de="atendimento" hidden><legend>A que horas?</legend>{radios("hora", vagas(d)).replace("ops", "ops hrs", 1)}<p class="nota" style="margin-top:8px">As horas riscadas já estão ocupadas.</p></fieldset>
 <div><label class="lb" for="nome">Nome</label><input class="cp" id="nome" name="nome" placeholder="Nome de quem pede"></div>
 <div><label class="lb" for="resp">Email ou telefone para a resposta</label><input class="cp" id="resp" name="resp" placeholder="Para saber do seu pedido"></div>
 <button class="btn p" type="submit">Enviar pedido</button><p class="nota">Formulário de demonstração: nada é enviado nem guardado. Dias, horas e documentos são exemplos.</p></form>
