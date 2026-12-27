@@ -196,6 +196,7 @@ def gerar(d, saida, forcado=None):
         import modelo_freguesia
         os.makedirs(saida, exist_ok=True)
         open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(d, slug, sys.modules[__name__]))
+        modelo_freguesia.instalavel(d, saida)
         reg = registo(); reg[slug] = "freguesia"
         json.dump(dict(sorted(reg.items())), open(REGISTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return "freguesia"

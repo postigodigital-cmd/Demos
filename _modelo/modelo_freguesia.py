@@ -14,7 +14,7 @@
 #   "avisos":    [{tipo: aviso|edital|agenda, titulo, desc}]  (se faltar: exemplos, sempre marcados como exemplos)
 #   "uteis":     [[número, para que serve], ...]  números úteis (se faltar: os do continente)
 #   "lugares":   {"titulo", "texto", "itens": [{nome, desc, img?}]}  só com factos verificados
-import html, json
+import html, json, os
 from urllib.parse import quote
 import gerar_modelos as G
 e = html.escape
@@ -65,6 +65,7 @@ form .btn{width:100%}
 .aqui{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:10px 0 8px;padding:10px 14px;border:1px solid var(--h);border-radius:12px;background:#fff;color:var(--h);font-weight:600;cursor:pointer}.aqui svg{flex:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round}.aqui.on{background:var(--c2)}label.aqui{position:relative;overflow:hidden;margin-top:0}.aqui input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:0;cursor:pointer}.aqui:has(:focus-visible){outline:3px solid var(--a);outline-offset:2px}.tira{min-height:44px;border:0;background:none;color:var(--h);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 #r-foto img{display:block;width:100%;max-width:180px;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
 .col{display:grid;gap:22px;align-content:start;min-width:0}.estado{gap:14px}.estado h3{font-size:1rem;color:var(--h);margin-bottom:4px}.estado p{font-size:.9375rem}.lin{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}form.estado .btn{width:auto}
+#instalar{background:var(--c)}.inst{display:grid;gap:18px}.inst img{border-radius:18px}.inst .aqui{max-width:340px;margin-top:18px}.inst p{max-width:56ch}
 .info a{display:inline-flex;align-items:center;min-height:44px;margin:-10px 0;text-underline-offset:3px}.uteis{margin-top:28px;padding-top:22px;border-top:1px solid #DDE1E4}.uteis h3{font-size:1rem;color:var(--h)}.aqui[aria-busy=true]{opacity:.7}.nota{font-size:.8125rem;color:#525B63}[hidden]{display:none!important}
 .recibo{align-self:start}.recibo h3{font-size:1rem;color:var(--h);margin-bottom:12px}
 .recibo dl{display:grid;gap:9px}.recibo dl div{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:.9375rem}.recibo dt{color:#525B63}.recibo dd{font-weight:600;overflow-wrap:anywhere}
@@ -77,7 +78,7 @@ form .btn{width:100%}
 footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E4;padding:10px 20px 16px;display:grid;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.barra.on{transform:none;visibility:visible}
 .marca i{display:none}@media(max-width:619px){.marca span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
-@media(min-width:620px){.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:620px){.inst{grid-template-columns:72px 1fr;gap:28px}.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:960px){body{padding-bottom:0}.barra{display:none}section{padding:76px 0}
 .hero{padding:32px 0 72px}.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.hero .fo{height:420px;order:2}.hero .tx p{font-size:1.1875rem}.serv{gap:16px;margin-top:36px}.serv a{min-height:156px;padding:20px}
 .duas{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}form{padding:28px}.lug.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -132,11 +133,36 @@ d.addEventListener('click',function(x){var a=x.target.closest('[data-abre]');if(
 qa('.filt button').forEach(function(b){b.onclick=function(){qa('.filt button').forEach(function(y){y.setAttribute('aria-pressed',String(y===b))});
 qa('.av li').forEach(function(l){l.hidden=b.value!=='todos'&&l.dataset.t!==b.value})}});
 q('#letra').onclick=function(){var m=d.documentElement.classList.toggle('maior');this.setAttribute('aria-pressed',String(m));this.textContent=m?'Voltar à letra normal':'Aumentar a letra'};
+var ip=null,ib=q('#inst'),ir=q('#inst-r'),so=function(){return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true};
+function feito(){ib.hidden=true;ir.textContent='Já está instalado neste aparelho.'}if(so())feito();
+addEventListener('beforeinstallprompt',function(x){x.preventDefault();ip=x});addEventListener('appinstalled',feito);
+ib.onclick=function(){if(ip){var y=ip;ip=null;y.prompt();return}var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1);
+ir.textContent=ios?'No iPhone ou iPad: toque em “Partilhar” e depois em “Adicionar ao ecrã principal”.':/Android/.test(ua)?'No Android: abra esta página no Chrome, toque no menu ⋮ e escolha “Adicionar ao ecrã principal” ou “Instalar”.':'Abra esta página no telemóvel e carregue neste botão.'};
 var H=HORAS,es=q('.est');if(H.length&&es){try{var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date(Date.now()+DESVIO*36e5)).forEach(function(z){p[z.type]=z.value});
 var w=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday)+1,h=p.hour+':'+p.minute,ab=H.filter(function(z){var g=z[0].split('-');return w>=+g[0]&&w<=+(g[1]||g[0])&&h>=z[1]&&h<z[2]})[0];
 es.classList.toggle('ab',!!ab);es.querySelector('b').textContent=ab?'Pelo horário, a secretaria está aberta até às '+ab[2].replace(/^0/,'').replace(':','h')+'.':'Fora do horário da secretaria.';
 es.querySelector('span span').textContent=ab?'':' Os pedidos online ficam registados.'}catch(z){}}
 var br=q('.barra');if('IntersectionObserver' in window)new IntersectionObserver(function(x){br.classList.toggle('on',!x[0].isIntersecting)}).observe(q('.hero'))})()"""
+
+def iniciais(nome):
+    """São Teotónio -> ST; Correlhã -> C (sem "de", "da", "do", "a")."""
+    return "".join(p[0] for p in nome.replace("-", " ").split() if p[0].isupper())[:2].upper()
+
+def instalavel(d, saida):
+    """Ficheiros que deixam instalar o esboço no telemóvel (27/12): manifesto e ícone com as iniciais, na cor da junta.
+    O ícone só se desenha se faltar (precisa de Pillow e do tipo Inter); para o refazer, apagar img/app-*.png."""
+    marca = d.get("marca") or d["nome"]; nome = d.get("placa_curta") or d.get("placa") or marca.split(" de ", 1)[-1]; cor = d["cor"]
+    json.dump({"id": f"/{os.path.basename(os.path.normpath(saida))}/",  # caminho próprio, senão os esboços contavam todos como a mesma app
+                "name": f"{marca} (esboço)", "short_name": nome, "lang": "pt-PT", "start_url": "./", "scope": "./", "display": "standalone",
+               "background_color": "#FFFFFF", "theme_color": "#FFFFFF",
+               "icons": [{"src": f"img/app-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": p} for n in (192, 512) for p in ("any", "maskable")]},
+              open(os.path.join(saida, "app.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.makedirs(os.path.join(saida, "img"), exist_ok=True)
+    if all(os.path.exists(os.path.join(saida, f"img/app-{n}.png")) for n in (180, 192, 512)): return
+    from PIL import Image, ImageDraw, ImageFont
+    im = Image.new("RGB", (1024, 1024), cor); de = ImageDraw.Draw(im); t = iniciais(nome)
+    de.text((512, 500), t, font=ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 480 if len(t) == 1 else 400), fill="#FFFFFF", anchor="mm")
+    for n in (180, 192, 512): im.resize((n, n), Image.LANCZOS).save(os.path.join(saida, f"img/app-{n}.png"))
 
 def radios(nome, ops, on=0):
     return '<div class="ops">' + "".join(f'<label><input type="radio" name="{nome}" value="{e(o)}"{" checked" if k == on else ""}>{e(o)}</label>' for k, o in enumerate(ops)) + "</div>"
@@ -179,7 +205,7 @@ def pagina(d, slug, A):
     menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
     js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0)))
     return f'''<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
-<title>{e(marca)} · Esboço · Postigo Digital</title><style>:root{{--h:{cor};--a:{ac};--c:{tom(.93)};--c2:{tom(.86)}}}{CSS}</style></head><body>
+<title>{e(marca)} · Esboço · Postigo Digital</title><link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="img/app-180.png"><meta name="apple-mobile-web-app-title" content="{e(d.get("placa_curta") or placa)}"><meta name="theme-color" content="#FFFFFF"><style>:root{{--h:{cor};--a:{ac};--c:{tom(.93)};--c2:{tom(.86)}}}{CSS}</style></head><body>
 <a class="salta" href="#balcao">Saltar para o balcão online</a>
 <div class="aviso"><b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/">Postigo Digital</a> para a {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b></div>
 <header><div class="w"><a class="marca" href="#topo">{topo}</a><a class="btn p" href="#balcao">Balcão online</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
@@ -206,6 +232,7 @@ def pagina(d, slug, A):
 <section id="avisos"><div class="w"><h2>Avisos, editais e agenda</h2><p class="lead">Cada publicação fica no seu sítio e continua fácil de encontrar meses depois.</p><div class="filt" role="group" aria-label="Filtrar publicações">{filt}</div><ul class="av">{av}</ul><p class="nota" style="margin-top:12px">{d.get("nota_avisos") or "Publicações de exemplo, só para o esboço."}</p></div></section>
 {lug}
 <section id="acesso"><div class="w"><h2>Para todos lerem e usarem</h2><p>Letra legível, bom contraste e navegação pelo teclado. No site final, a declaração de acessibilidade fica aqui, sempre à vista.</p><button class="btn" id="letra" type="button" aria-pressed="false">Aumentar a letra</button></div></section>
+<section id="instalar"><div class="w inst"><img src="img/app-192.png" width="72" height="72" alt="" loading="lazy"><div><h2>A junta no ecrã do telemóvel</h2><p>O site instala-se em segundos e abre como uma app, com o ícone da freguesia. Sem passar por uma loja.</p><button class="aqui" id="inst" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg><span>Instalar no telemóvel</span></button><p id="inst-r" role="status"></p></div></div></section>
 <section id="contactos"><div class="w"><h2>Contactos</h2><div class="info">{inf}</div><div class="uteis"><h3>Números úteis</h3><div class="info">{uteis}</div></div></div></section>
 {A.gostou(marca, slug, *([d["gostou"]] if d.get("gostou") else []))}</main>
 <footer>{e(d["nome"])} · {e(d["local"])}<br>Esboço preparado pela Postigo Digital · postigodigital.pt{cred}</footer>{A.BEACON}
