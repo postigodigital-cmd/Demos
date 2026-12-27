@@ -120,5 +120,15 @@
    "url": "https://creativecommons.org/licenses/by/2.0/"
   }
  ],
+ "brasao": {
+  "de": "Wikimedia Commons",
+  "fonte": "https://commons.wikimedia.org/wiki/File:ODM-steotonio.png",
+  "licenca": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "urgente": [
+  "Perigo de incêndio rural muito elevado",
+  "Não faça queimas nem queimadas nestes dias. Se vir fumo ou fogo, ligue 112."
+ ],
  "credito_imagem": "Foto: Otávio Nogueira · CC BY 2.0 · Wikimedia Commons"
 }

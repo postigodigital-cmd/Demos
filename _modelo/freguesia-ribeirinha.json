@@ -34,6 +34,16 @@
  "sub": "Editais, documentos e pedidos num só sítio, para quem vive cá e para quem está longe.",
  "morada": "Rua da Igreja, Edifício Polivalente, 9900 Horta",
  "telefone": "292 949 285",
+ "uteis": [
+  [
+   "112",
+   "Emergência"
+  ],
+  [
+   "808 24 60 24",
+   "Linha de Saúde Açores"
+  ]
+ ],
  "servicos": [
   {
    "nome": "Editais e avisos",
@@ -82,5 +92,13 @@
    "licenca": "Domínio público",
    "url": "https://commons.wikimedia.org/wiki/File:Farol_da_Ribeirinha%2C_destru%C3%ADdo_pelo_terramoto_de_1998%2C_vistas%2C_Ribeirinha%2C_concelho_da_Horta%2C_ilha_do_Faial%2C_A%C3%A7ores%2C_Portugal.JPG"
   }
+ ],
+ "brasao": {
+  "de": "site da junta",
+  "fonte": "https://jf-ribeirinha.com/"
+ },
+ "urgente": [
+  "Vento forte e mar agitado",
+  "Afaste-se da costa e prenda o que o vento possa levar. Em emergência, ligue 112."
  ]
 }

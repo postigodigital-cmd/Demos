@@ -13,6 +13,12 @@
  "sub": "Atendimento marcado, avisos sempre à mão e um roteiro dos sítios a conhecer.",
  "morada": "Caminho da Pedreira 14, Sítio do Lombo do Lourenço, 9230-059 Faial",
  "telefone": "291 572 444",
+ "uteis": [
+  [
+   "112",
+   "Emergência"
+  ]
+ ],
  "email": "geral@freguesia-faial.pt",
  "servicos": [
   {
@@ -100,6 +106,16 @@
    "licenca": "CC BY 2.0",
    "url": "https://creativecommons.org/licenses/by/2.0/"
   }
+ ],
+ "brasao": {
+  "de": "Wikimedia Commons",
+  "fonte": "https://commons.wikimedia.org/wiki/File:STN-faial.png",
+  "licenca": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "urgente": [
+  "Estrada cortada por queda de pedras",
+  "Não passe a sinalização e siga pelo desvio. Em emergência, ligue 112."
  ],
  "credito_imagem": "Foto: Mark · CC BY 2.0 · Wikimedia Commons"
 }
