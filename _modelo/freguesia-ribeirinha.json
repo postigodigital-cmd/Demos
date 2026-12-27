@@ -97,6 +97,12 @@
   "de": "site da junta",
   "fonte": "https://jf-ribeirinha.com/"
  },
+ "abertura": "cheia",
+ "anima": "aves",
+ "ipma": [
+  "Vento e agitação marítima",
+  null
+ ],
  "urgente": [
   "Vento forte e mar agitado",
   "Afaste-se da costa e prenda o que o vento possa levar. Em emergência, ligue 112."
