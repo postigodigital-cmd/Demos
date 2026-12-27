@@ -41,7 +41,8 @@ form{display:grid;gap:18px}fieldset{border:0;min-width:0}legend,.lb{display:bloc
 .ops label:has(:checked){border-color:var(--h);box-shadow:inset 0 0 0 1px var(--h);background:var(--c);font-weight:600}
 .abas label:has(:focus-visible),.ops label:has(:focus-visible){outline:3px solid var(--a);outline-offset:2px}
 .cp{width:100%;min-height:48px;padding:11px 13px;border:1px solid #7C868E;border-radius:8px;background:#fff}.cp::placeholder{color:#626B73}
-form .btn{width:100%}.nota{font-size:.8125rem;color:#525B63}[hidden]{display:none!important}
+form .btn{width:100%}
+.aqui{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:10px 0 8px;padding:10px 14px;border:1px solid var(--h);border-radius:12px;background:#fff;color:var(--h);font-weight:600;cursor:pointer}.aqui svg{flex:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round}.aqui.on{background:var(--c2)}.aqui[aria-busy=true]{opacity:.7}.nota{font-size:.8125rem;color:#525B63}[hidden]{display:none!important}
 .recibo{align-self:start}.recibo h3{font-size:1rem;color:var(--h);margin-bottom:12px}
 .recibo dl{display:grid;gap:9px}.recibo dl div{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:.9375rem}.recibo dt{color:#525B63}.recibo dd{font-weight:600;overflow-wrap:anywhere}
 .fases{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 12px;font-size:.8125rem;color:#525B63}.fases li{border-top:4px solid #CBD2D6;padding-top:7px}.fases li.on{border-color:#2B7D46;color:#20252B;font-weight:600}
@@ -68,7 +69,7 @@ footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63
 <section id="balcao"><div class="w"><h2>Balcão online</h2><p class="lead">Experimente: escolha um pedido e veja como chega à junta.</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que quer tratar?</legend><div class="abas"><label><input type="radio" name="tipo" value="ocorrencia">Ocorrência</label><label><input type="radio" name="tipo" value="documento">Documento</label><label><input type="radio" name="tipo" value="atendimento" checked>Atendimento</label></div></fieldset>
 <fieldset data-de="ocorrencia"><legend>O que aconteceu?</legend><div class="ops"><label><input type="radio" name="oc" value="Iluminação pública" checked>Iluminação pública</label><label><input type="radio" name="oc" value="Buraco na via">Buraco na via</label><label><input type="radio" name="oc" value="Lixo ou monos">Lixo ou monos</label><label><input type="radio" name="oc" value="Outra">Outra</label></div></fieldset>
-<div data-de="ocorrencia"><label class="lb" for="local">Onde?</label><input class="cp" id="local" name="local" placeholder="Rua, largo ou lugar"></div>
+<div data-de="ocorrencia"><label class="lb" for="local">Onde?</label><input class="cp" id="local" name="local" placeholder="Rua, largo ou lugar"><button class="aqui" id="aqui" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.6"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><span>Usar a minha localização</span></button><p class="nota" id="aqui-nota" role="status">Só é pedida se carregar no botão. Neste esboço não é enviada nem guardada.</p></div>
 <fieldset data-de="documento" hidden><legend>Que documento precisa?</legend><div class="ops"><label><input type="radio" name="dc" value="Atestado de residência" checked>Atestado de residência</label><label><input type="radio" name="dc" value="Agregado familiar">Agregado familiar</label><label><input type="radio" name="dc" value="Prova de vida">Prova de vida</label><label><input type="radio" name="dc" value="Outro">Outro</label></div></fieldset>
 <fieldset data-de="documento" hidden><legend>Como o quer receber?</legend><div class="ops"><label><input type="radio" name="en" value="Levantar na secretaria" checked>Levantar na secretaria</label><label><input type="radio" name="en" value="Por email">Por email</label></div></fieldset>
 <fieldset data-de="atendimento" hidden><legend>Com quem?</legend><div class="ops"><label><input type="radio" name="com" value="São Teotónio" checked>São Teotónio</label><label><input type="radio" name="com" value="Zambujeira do Mar">Zambujeira do Mar</label><label><input type="radio" name="com" value="Balcão Sénior">Balcão Sénior</label></div></fieldset>
@@ -91,11 +92,19 @@ var mn=q('.mn'),me=q('.menu');function fecha(){me.classList.remove('on');mn.setA
 mn.onclick=function(){mn.setAttribute('aria-expanded',String(me.classList.toggle('on')))};me.onclick=function(x){if(x.target.closest('a'))fecha()};
 d.addEventListener('keydown',function(x){if(x.key==='Escape'&&me.classList.contains('on')){fecha();mn.focus()}});
 var f=q('#pedido'),T={ocorrencia:'Ocorrência',documento:'Documento',atendimento:'Atendimento'};
+var pos=null,aq=q('#aqui'),an=q('#aqui-nota'),a0=an.textContent;
+function diz(b,n){aq.querySelector('span').textContent=b;an.textContent=n;aq.classList.toggle('on',!!pos);aq.setAttribute('aria-busy','false');limpa();pinta()}
+aq.onclick=function(){if(aq.getAttribute('aria-busy')==='true')return;if(pos){pos=null;return diz('Usar a minha localização',a0)}
+var falha=function(z){diz('Usar a minha localização',z&&z.code===1?'Sem autorização para usar a localização. Escreva a rua ou o lugar.':'Não foi possível obter a localização. Escreva a rua ou o lugar.')};
+if(!navigator.geolocation)return falha();aq.setAttribute('aria-busy','true');aq.querySelector('span').textContent='A obter a localização…';
+navigator.geolocation.getCurrentPosition(function(z){pos=[z.coords.latitude.toFixed(5),z.coords.longitude.toFixed(5)];
+diz('Retirar a localização','Localização junta ao pedido, com uma margem de cerca de '+Math.max(1,Math.round(z.coords.accuracy))+' m.')},falha,{enableHighAccuracy:true,timeout:12000,maximumAge:30000})};
 function v(n){var x=f.querySelector('[name='+n+']:checked');return x?x.value:''}
 function pinta(){var t=v('tipo');qa('[data-de]').forEach(function(x){x.hidden=x.dataset.de.split(' ').indexOf(t)<0});
 q('#r-pedido').textContent=T[t];q('#r-assunto').textContent=t==='ocorrencia'?v('oc'):t==='documento'?v('dc'):v('dia')+', '+v('hora');
 q('#r-extra-t').textContent=t==='ocorrencia'?'Local':t==='documento'?'Entrega':'Com';
-q('#r-extra').textContent=t==='ocorrencia'?(f.local.value||'Rua da Escola'):t==='documento'?v('en'):v('com');
+var ex=q('#r-extra');ex.textContent=t==='ocorrencia'?(f.local.value||(pos?'Localização atual':'Rua da Escola')):t==='documento'?v('en'):v('com');
+if(t==='ocorrencia'&&pos){var u=d.createElement('a');u.href='https://www.google.com/maps/search/?api=1&query='+pos.join(',');u.target='_blank';u.rel='noopener noreferrer';u.textContent='Ver no mapa';ex.append(d.createElement('br'),pos.map(function(z){return z.replace('.',',')}).join(' / '),d.createElement('br'),u)}
 q('#r-nome').textContent=f.nome.value||'Maria Santos'}
 var ds=[],hj=new Date();for(var n=1;ds.length<3;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n),w0=['','segunda','terça','quarta','','sexta',''][x.getDay()];if(w0)ds.push(w0+', '+x.getDate())}
 qa('[name=dia]').forEach(function(x,k){x.value=ds[k];x.nextSibling.nodeValue=ds[k]});
