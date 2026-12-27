@@ -6,6 +6,7 @@
 # Campos próprios no JSON (além de nome, marca, local, cor, acento, hero, titulo, sub, morada, horario, creditos):
 #   "placa":     nome da terra, sem "Freguesia de" (se faltar: tirado da marca). O título deve trazer este nome
 #   "prep":      "Freguesia da" ou "Freguesia do" quando o nome o pede; "placa_curta": nome para o topo no telemóvel
+#   "abertura":  "cheia" = fotografia a toda a largura com o título por cima; sem o campo = fotografia arredondada ao lado do título
 #   "hero_pos":  background-position da fotografia de topo
 #   "horas":     [[dias, "09:00", "12:30"], ...]  dias = "1-5" ou "3" (1 = segunda). Só com horário verificado.
 #   "servicos":  [{nome, desc, ico, pedido}]  pedido = ocorrencia | documento | atendimento (abre logo esse formulário); para = secção de destino (se faltar: avisos)
@@ -80,10 +81,12 @@ form .btn{width:100%}
 .info{display:grid;gap:12px;margin-top:14px}.info div{display:flex;gap:12px;align-items:flex-start}
 footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E4;padding:10px 20px 16px;display:grid;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.barra.on{transform:none;visibility:visible}
+.hero.ch{padding-top:0}.capa{display:flex;align-items:flex-end;min-height:clamp(430px,72vh,640px);min-height:clamp(430px,72svh,640px);background:#33404A center/cover;position:relative}.capa:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,22,0) 30%,rgba(10,16,22,.5) 58%,rgba(10,16,22,.84))}.capa .w{position:relative;width:100%;padding-top:120px;padding-bottom:62px}.capa h1{color:#fff}.capa p{color:#fff;font-size:1.0625rem;margin-top:10px;max-width:44ch}.ch .ln{position:relative;margin-top:-36px}.ch .urg{margin-bottom:0;box-shadow:0 8px 24px rgba(20,25,30,.12)}.ch .urg p{margin-top:4px;font-size:.9375rem;line-height:1.45;color:#3B4249}
 header .btn{gap:.28em}.marca img{flex:none;width:42px;height:44px;object-fit:contain}.nm{overflow:hidden;text-overflow:ellipsis}.marca i{display:none}@media(max-width:619px){.ol{display:none}.marca{white-space:normal;line-height:1.15}.marca span span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
 @media(min-width:620px){.inst{grid-template-columns:72px 1fr;gap:28px}.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:960px){body{padding-bottom:0}.barra{display:none}section{padding:76px 0}
-.hero{padding:32px 0 72px}.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.hero .fo{height:420px;order:2}.hero .tx p{font-size:1.1875rem}.serv{gap:16px;margin-top:36px}.serv a{min-height:156px;padding:20px}
+.capa{min-height:clamp(480px,74vh,760px)}.capa .w{padding-bottom:84px}.capa:before{background:linear-gradient(90deg,rgba(10,16,22,.5),rgba(10,16,22,0) 62%),linear-gradient(180deg,rgba(10,16,22,0) 34%,rgba(10,16,22,.68))}.capa h1{max-width:16ch}.capa p{font-size:1.25rem}.ch .ln{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:40px;align-items:end;margin-top:-44px}.ch .est{margin:0 0 4px}
+.hero{padding:32px 0 72px}.hero.ch{padding-top:0}.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.hero .fo{height:420px;order:2}.hero .tx p{font-size:1.1875rem}.serv{gap:16px;margin-top:36px}.serv a{min-height:156px;padding:20px}
 .duas{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}form{padding:28px}.lug.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 """
@@ -220,6 +223,12 @@ def pagina(d, slug, A):
     ilus = " · fotografias ilustrativas" if d.get("fotos_ilustrativas") else ""
     menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
     js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0)))
+    fundo = f'{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}'
+    tit = f'<h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>'
+    if d.get("abertura") == "cheia":
+        topo_p = f'<div class="hero ch"><div class="capa" style="{fundo}"><div class="w">{tit}</div></div><div class="w"><div class="ln">{urg}{est}</div><ul class="serv">{serv}</ul></div></div>'
+    else:
+        topo_p = f'<div class="hero"><div class="w"><div class="g"><div class="fo" style="{fundo}"></div><div class="tx">{urg}{tit}{est}</div></div><ul class="serv">{serv}</ul></div></div>'
     return f'''<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
 <title>{e(marca)} · Esboço · Postigo Digital</title><link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="img/app-180.png"><meta name="apple-mobile-web-app-title" content="{e(d.get("placa_curta") or placa)}"><meta name="theme-color" content="#FFFFFF"><style>:root{{--h:{cor};--a:{ac};--c:{tom(.93)};--c2:{tom(.86)}}}{CSS}</style></head><body>
 <a class="salta" href="#balcao">Saltar para o balcão online</a>
@@ -227,7 +236,7 @@ def pagina(d, slug, A):
 <header><div class="w"><a class="marca" href="#topo">{bra}<span class="nm">{topo}</span></a><a class="btn p" href="#balcao" aria-label="Balcão online">Balcão<span class="ol">online</span></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
-<div class="hero"><div class="w"><div class="g"><div class="fo" style="{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}"></div><div class="tx">{urg}<h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div></div><ul class="serv">{serv}</ul></div></div>
+{topo_p}
 <section id="balcao"><div class="w"><h2>Balcão online</h2><p class="lead">Experimente: escolha um pedido e veja como chega à junta.</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que quer tratar?</legend><div class="abas">{abas}</div></fieldset>
 <fieldset data-de="ocorrencia"><legend>O que aconteceu?</legend>{radios("oc", d.get("ocorrencias") or ["Iluminação pública", "Buraco na via", "Lixo ou monos", "Outra"])}</fieldset>
