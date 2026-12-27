@@ -82,7 +82,7 @@ def montar(d, m0):
         v = dict(m0["vars"])
         escuro = _lum(v["bg"]) < .1  # modelo Mesa: fundo preto, por isso títulos e nome ficam claros
         if d.get("cor") and not escuro: v["h"] = v["hc"] = d["cor"]
-        if d.get("acento"): v["a"] = v["a2"] = contraste(d["acento"]); v["bt"] = "#fff"
+        if d.get("acento"): v["a"] = contraste(d["acento"]); v["a2"] = contraste(d["acento"], 5.5); v["bt"] = "#fff"  # a2: etiquetas pequenas sobre creme
         if d.get("acento") and escuro: v["a2"] = aclarar(v["a"], v["bg"])
         elif d.get("acento"): v["ae"] = aclarar(v["a"], v["h"])
         m["vars"] = v

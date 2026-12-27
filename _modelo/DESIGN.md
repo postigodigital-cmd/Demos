@@ -21,7 +21,7 @@ Os esboços novos usam `gerar_auto.py` (10 modelos, 2 por tipo, com menu ☰). `
 | Imagem para a mensagem | `python3 _modelo/teaser2.py <slug> <pasta>` | gera `<slug>-email.png` e `<slug>-ig.jpg` (aprovado a 3/12, não mexer) |
 | Kit de parceiro | `_modelo/kit/gerar_kit.py` | — |
 
-Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotografias das demos" grava em `<slug>/img/`. Reduzir a 1600 px no máximo. A Action salta ficheiros que já existem: apagar o antigo no git antes.
+Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotografias das demos" grava em `<slug>/img/`. A Action reduz tudo a 1280 px no máximo com `_modelo/leves.py` (desde 26/12; havia esboços com 30 MB de fotografias). Se juntares fotografias à mão, corre `python3 _modelo/leves.py <slug>`. A Action salta ficheiros que já existem: apagar o antigo no git antes.
 
 ## 3. Identidade visual dos esboços
 
@@ -31,7 +31,7 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 - **Topo:** fotografia a toda a largura com gradiente escuro em baixo, etiqueta pequena em maiúsculas espaçadas, título curto (até ~8 palavras), subtítulo de uma ou duas linhas e dois botões (principal + WhatsApp).
 - **Cartões:** cantos de 16 px, borda `#ebe3d4`, fotografia 16:10 por cima.
 - **Barra fixa em baixo** (aparece depois do topo): ação principal + WhatsApp.
-- **Cabeçalho numa só linha** a 360 px: nome (corta com reticências) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
+- **Cabeçalho numa só linha** a 360 px: nome (com mais de 16 letras passa para letra menor em duas linhas, para se ler inteiro) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
 
 ## 4. Conteúdo: o que entra e o que não entra
 
@@ -99,6 +99,13 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - **Bloco "Gostou do esboço?" (26/12):** o único botão que funciona no esboço. Abre o WhatsApp 923 225 607 com o nome do negócio e a referência `E-<slug>`. O gerador junta-o antes do rodapé; `gostou` no JSON troca a frase. Para esboços já gerados: `python3 _modelo/juntar_botao.py <slug> ...`.
 - **Contagem sem as nossas visitas (26/12):** abrir uma vez qualquer esboço com `?nos=1` marca esse navegador e deixa de contar (`?nos=0` desmarca). Os esboços antigos sem o bloco continuam a contar tudo.
 - **Vídeo do esboço (26/12):** `node _modelo/reels/esboco.js <slug> ...` grava `<slug>/<slug>-tm.mp4`, 13 segundos, 720x1280, sem som, com os créditos das fotografias no rodapé.
+
+## Revisão dos 10 modelos (26/12)
+- Fotografias em tamanho bom (até 900 px) e 13 trocadas por outras que batem certo com o texto; as antigas ficam só para as páginas `exemplo-*`. Lista em `modelos/fotos.txt`, créditos em `modelos/creditos.txt`.
+- Todas as cores de texto com contraste ≥ 4,5:1, botões do cabeçalho com 44 px, menu ☰ que fecha com Esc, `<main>`, descrição da página e fotografia do topo carregada primeiro.
+- Datas: nos modelos só dias da semana e meses, para não envelhecerem. O calendário passa sozinho para o mês seguinte quando o mês mostrado já acabou.
+- O mapa é um desenho com a etiqueta "Mapa ilustrativo".
+- Medir antes de fechar uma mudança nos modelos: Lighthouse em telemóvel, desempenho e acessibilidade ≥ 95.
 
 ## Segundo modelo de junta: "freguesia" (26/12)
 - `"modelo": "freguesia"` no JSON, com o mesmo comando `gerar_auto.py`. Só se usa forçado: o modelo "junta" continua a ser o das instituições pequenas. O código está em `_modelo/modelo_freguesia.py`, com a lista de campos no topo do ficheiro.
