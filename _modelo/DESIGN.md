@@ -30,7 +30,7 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 - **Letra:** títulos em Georgia (serifa, peso normal, 38 px no topo, 29 px nas secções); interface em letra do sistema (-apple-system, Roboto). Nada de letras descarregadas nos esboços (mais rápidos).
 - **Topo:** fotografia a toda a largura com gradiente escuro em baixo, etiqueta pequena em maiúsculas espaçadas, título curto (até ~8 palavras), subtítulo de uma ou duas linhas e dois botões (principal + WhatsApp).
 - **Cartões:** cantos de 16 px, borda `#ebe3d4`, fotografia 16:10 por cima.
-- **Barra fixa em baixo** (aparece depois do topo): ação principal + WhatsApp.
+- **Barra fixa em baixo** (aparece depois do topo): ação principal + Contactar (abre WhatsApp, Ligar, Como chegar). No computador é um botão no canto. Ver §8.
 - **Cabeçalho numa só linha** a 360 px: nome (com mais de 16 letras passa para letra menor em duas linhas, para se ler inteiro) + PT · EN + botão. Qualquer coisa nova no cabeçalho (ex.: menu ☰, pendente 41) tem de caber a 360 px.
 
 ## 4. Conteúdo: o que entra e o que não entra
@@ -121,3 +121,23 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Aviso urgente (Francisco, 27/12): `urgente` no JSON, por baixo da fotografia. Leva sempre a etiqueta "Exemplo de aviso urgente" e nunca um lugar real, para ninguém o tomar por verdadeiro.
 - Topo (Francisco, 27/12: o nome numa moldura dava um ar antigo): fotografia de cantos redondos ao lado do título, letra sem serifa e quatro cartões de serviço. O nome da terra vai no título e no cabeçalho, nunca numa placa ou moldura. Lugares, festas, horários e documentos só entram se estiverem no site da própria junta; os avisos são sempre exemplos.
 - Se a junta já tem balcão virtual próprio (por exemplo, sites da GESAutarquia ou da GesGov), não é bom prospeto para este esboço.
+
+## 8. Melhorias da freguesia nos 10 modelos (27/12)
+Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as juntas. Código em `_modelo/extras.py`, usado por `gerar_modelos.py` e `gerar_auto.py`. Só para esboços novos: os que já existem não se regeneram.
+
+| Peça | Modelos | Porquê |
+| --- | --- | --- |
+| Fotografia de abertura a toda a largura, com movimento e botão para parar | todos | quatro formas diferentes, para não serem iguais: texto sobre a foto (Refúgio, Mesa, Obra, Associação), foto que se desfaz no fundo claro (Luminosa, Estúdio), foto que entra num bloco de cor (Balcão, Serviço técnico), cartão sobre a foto (Loja, Junta) |
+| Etiqueta por baixo do nome | todos | o local, ou `etiqueta`; não aparece se repetir o nome |
+| Contactos num botão | todos | na barra que já existia, para não haver dois botões por cima da página |
+| Aviso em destaque e publicar pelo telemóvel | Balcão, Mesa, Loja, Estúdio, Junta, Associação | quem muda horários, vagas ou novidades; alojamentos e empresas têm pouco para avisar |
+| Juntar ao calendário | Refúgio, Luminosa, Balcão, Mesa, Estúdio, Associação | só onde há data; o evento chama-se sempre "Exemplo: …" |
+| Acompanhar o pedido | Balcão, Loja, Obra, Serviço técnico, Junta | só onde o pedido passa por fases; "Aceitar" no cartão do dono faz avançar o que o cliente vê |
+| Instalar no telemóvel | Balcão, Loja, Estúdio, Junta, Associação | sítios a que se volta muitas vezes. Nunca "app" sem mais |
+| Ouvir a página | Junta, Associação | usa a voz do próprio telemóvel, sem serviços |
+| Notificações | nenhum | precisam de um serviço próprio e de o cliente instalar o site; nestes setores o lembrete por WhatsApp faz o mesmo |
+
+- Campos novos, todos opcionais: `anima` (aves, aves-claras, petalas, folhas; sem ele, só a aproximação lenta), `etiqueta`, `hero_pos`, `destaque` ([título, texto], ou `false`), `agenda` no modelo Associação ([[nome, descrição, dia 1-7, "21:00"], ...], ou `false`), `telefone`. Usar `anima` só quando a fotografia tem céu ou jardim, nunca em interiores.
+- Os avisos e eventos de exemplo dizem sempre "exemplo". Se não servirem ao negócio, trocar ou retirar com `false`. No modelo Associação com `inscricao` própria (visitas, passeios) já não aparecem.
+- Os formulários experimentam-se: escolhem-se opções, o cartão "Assim chega" acompanha, e nada é enviado nem guardado. Ligar e Como chegar só funcionam com o telefone e a morada verdadeiros do cliente.
+- No computador a página ocupa a largura toda, com o conteúdo numa coluna de 1000 px.
