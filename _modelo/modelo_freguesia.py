@@ -12,6 +12,7 @@
 #   "documentos", "ocorrencias": listas de opções do formulário
 #   "atende":    com quem se marca atendimento; "abre": formulário que aparece primeiro
 #   "avisos":    [{tipo: aviso|edital|agenda, titulo, desc}]  (se faltar: exemplos, sempre marcados como exemplos)
+#   "brasao":    {"de", "fonte", "licenca"?, "url"?}  usa img/brasao.png (400 px, fundo transparente) no ícone e img/brasao-p.png (132 px) no topo; a fonte vai no rodapé
 #   "uteis":     [[número, para que serve], ...]  números úteis (se faltar: os do continente)
 #   "lugares":   {"titulo", "texto", "itens": [{nome, desc, img?}]}  só com factos verificados
 import html, json, os
@@ -30,7 +31,7 @@ a{color:inherit}button,input,textarea{font:inherit;color:inherit}
 .w{max-width:1120px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #DDE1E4}
 header .w{display:flex;align-items:center;gap:10px;min-height:64px}
-.marca{flex:1;min-width:0;font-weight:700;font-size:1.0625rem;color:var(--h);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.marca{flex:1;min-width:0;display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.0625rem;color:var(--h);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
 .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:12px;border:2px solid transparent;font-weight:600;text-decoration:none;cursor:pointer;text-align:center}
 .p{background:var(--h);color:#fff}.o{border-color:var(--h);color:var(--h);background:#fff}
 header .btn{min-height:44px;padding:8px 14px;font-size:.9375rem;white-space:nowrap}
@@ -65,7 +66,7 @@ form .btn{width:100%}
 .aqui{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:10px 0 8px;padding:10px 14px;border:1px solid var(--h);border-radius:12px;background:#fff;color:var(--h);font-weight:600;cursor:pointer}.aqui svg{flex:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round}.aqui.on{background:var(--c2)}label.aqui{position:relative;overflow:hidden;margin-top:0}.aqui input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:0;cursor:pointer}.aqui:has(:focus-visible){outline:3px solid var(--a);outline-offset:2px}.tira{min-height:44px;border:0;background:none;color:var(--h);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 #r-foto img{display:block;width:100%;max-width:180px;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
 .col{display:grid;gap:22px;align-content:start;min-width:0}.estado{gap:14px}.estado h3{font-size:1rem;color:var(--h);margin-bottom:4px}.estado p{font-size:.9375rem}.lin{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}form.estado .btn{width:auto}
-#instalar{background:var(--c)}.inst{display:grid;gap:18px}.inst img{border-radius:18px}.inst .aqui{max-width:340px;margin-top:18px}.inst p{max-width:56ch}
+#instalar{background:var(--c)}.inst{display:grid;gap:18px}.inst img{border-radius:18px;border:1px solid #D3D9DD}.inst .aqui{max-width:340px;margin-top:18px}.inst p{max-width:56ch}
 .info a{display:inline-flex;align-items:center;min-height:44px;margin:-10px 0;text-underline-offset:3px}.uteis{margin-top:28px;padding-top:22px;border-top:1px solid #DDE1E4}.uteis h3{font-size:1rem;color:var(--h)}.aqui[aria-busy=true]{opacity:.7}.nota{font-size:.8125rem;color:#525B63}[hidden]{display:none!important}
 .recibo{align-self:start}.recibo h3{font-size:1rem;color:var(--h);margin-bottom:12px}
 .recibo dl{display:grid;gap:9px}.recibo dl div{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:.9375rem}.recibo dt{color:#525B63}.recibo dd{font-weight:600;overflow-wrap:anywhere}
@@ -77,7 +78,7 @@ form .btn{width:100%}
 .info{display:grid;gap:12px;margin-top:14px}.info div{display:flex;gap:12px;align-items:flex-start}
 footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E4;padding:10px 20px 16px;display:grid;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.barra.on{transform:none;visibility:visible}
-.marca i{display:none}@media(max-width:619px){.marca span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
+header .btn{gap:.28em}.marca img{flex:none;width:42px;height:44px;object-fit:contain}.nm{overflow:hidden;text-overflow:ellipsis}.marca i{display:none}@media(max-width:619px){.ol{display:none}.marca{white-space:normal;line-height:1.15}.marca span span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
 @media(min-width:620px){.inst{grid-template-columns:72px 1fr;gap:28px}.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:960px){body{padding-bottom:0}.barra{display:none}section{padding:76px 0}
 .hero{padding:32px 0 72px}.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.hero .fo{height:420px;order:2}.hero .tx p{font-size:1.1875rem}.serv{gap:16px;margin-top:36px}.serv a{min-height:156px;padding:20px}
@@ -149,7 +150,7 @@ def iniciais(nome):
     return "".join(p[0] for p in nome.replace("-", " ").split() if p[0].isupper())[:2].upper()
 
 def instalavel(d, saida):
-    """Ficheiros que deixam instalar o esboço no telemóvel (27/12): manifesto e ícone com as iniciais, na cor da junta.
+    """Ficheiros que deixam instalar o esboço no telemóvel (27/12): manifesto e ícone com o brasão ("brasao" no JSON) ou, sem ele, as iniciais na cor da junta.
     O ícone só se desenha se faltar (precisa de Pillow e do tipo Inter); para o refazer, apagar img/app-*.png."""
     marca = d.get("marca") or d["nome"]; nome = d.get("placa_curta") or d.get("placa") or marca.split(" de ", 1)[-1]; cor = d["cor"]
     json.dump({"id": f"/{os.path.basename(os.path.normpath(saida))}/",  # caminho próprio, senão os esboços contavam todos como a mesma app
@@ -160,6 +161,12 @@ def instalavel(d, saida):
     os.makedirs(os.path.join(saida, "img"), exist_ok=True)
     if all(os.path.exists(os.path.join(saida, f"img/app-{n}.png")) for n in (180, 192, 512)): return
     from PIL import Image, ImageDraw, ImageFont
+    if d.get("brasao"):  # brasão inteiro sobre branco, dentro da zona que o Android não corta
+        im = Image.new("RGB", (1024, 1024), "#FFFFFF"); b = Image.open(os.path.join(saida, "img/brasao.png")).convert("RGBA")
+        k = 660 / max(b.size); b = b.resize((round(b.width * k), round(b.height * k)), Image.LANCZOS)
+        im.paste(b, ((1024 - b.width) // 2, (1024 - b.height) // 2), b)
+        for n in (180, 192, 512): im.resize((n, n), Image.LANCZOS).save(os.path.join(saida, f"img/app-{n}.png"))
+        return
     im = Image.new("RGB", (1024, 1024), cor); de = ImageDraw.Draw(im); t = iniciais(nome)
     de.text((512, 500), t, font=ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 480 if len(t) == 1 else 400), fill="#FFFFFF", anchor="mm")
     for n in (180, 192, 512): im.resize((n, n), Image.LANCZOS).save(os.path.join(saida, f"img/app-{n}.png"))
@@ -201,6 +208,10 @@ def pagina(d, slug, A):
     cred = ""
     if d.get("creditos"):
         cred = '<br><span style="overflow-wrap:anywhere">Fotografias (recortadas ou reduzidas), Wikimedia Commons: ' + "; ".join(f'<a href="{e(c["foto"])}" rel="noopener">{e(c["autor"])}</a> (<a href="{e(c["url"])}" rel="noopener">{e(c["licenca"])}</a>)' for c in d["creditos"]) + "</span>"
+    bra = ""
+    if d.get("brasao"):
+        z = d["brasao"]; bra = '<img src="img/brasao-p.png" width="42" height="44" alt="">'
+        cred += f'<br><span>Brasão da freguesia: <a href="{e(z["fonte"])}" rel="noopener">{e(z["de"])}</a>' + (f' (<a href="{e(z["url"])}" rel="noopener">{e(z["licenca"])}</a>)' if z.get("licenca") else "") + "</span>"
     ilus = " · fotografias ilustrativas" if d.get("fotos_ilustrativas") else ""
     menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
     js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0)))
@@ -208,7 +219,7 @@ def pagina(d, slug, A):
 <title>{e(marca)} · Esboço · Postigo Digital</title><link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="img/app-180.png"><meta name="apple-mobile-web-app-title" content="{e(d.get("placa_curta") or placa)}"><meta name="theme-color" content="#FFFFFF"><style>:root{{--h:{cor};--a:{ac};--c:{tom(.93)};--c2:{tom(.86)}}}{CSS}</style></head><body>
 <a class="salta" href="#balcao">Saltar para o balcão online</a>
 <div class="aviso"><b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/">Postigo Digital</a> para a {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b></div>
-<header><div class="w"><a class="marca" href="#topo">{topo}</a><a class="btn p" href="#balcao">Balcão online</a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
+<header><div class="w"><a class="marca" href="#topo">{bra}<span class="nm">{topo}</span></a><a class="btn p" href="#balcao" aria-label="Balcão online">Balcão<span class="ol">online</span></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
 <div class="hero"><div class="w"><div class="g"><div class="fo" style="{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}"></div><div class="tx"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{est}</div></div><ul class="serv">{serv}</ul></div></div>
