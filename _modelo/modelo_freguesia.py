@@ -6,6 +6,8 @@
 # Campos próprios no JSON (além de nome, marca, local, cor, acento, hero, titulo, sub, morada, horario, creditos):
 #   "placa":     nome da terra, sem "Freguesia de" (se faltar: tirado da marca). O título deve trazer este nome
 #   "prep":      "Freguesia da" ou "Freguesia do" quando o nome o pede; "placa_curta": nome para o topo no telemóvel
+#   "anima":     movimento sobre a fotografia de abertura: aves, aves-claras, petalas ou folhas; sem o campo, só a aproximação lenta da fotografia
+#   "etiqueta":  linha pequena por baixo do nome; sem o campo, concelho · região (de "local")
 #   "abertura":  "cheia" = fotografia a toda a largura com o título por cima; sem o campo = fotografia arredondada ao lado do título
 #   "hero_pos":  background-position da fotografia de topo
 #   "horas":     [[dias, "09:00", "12:30"], ...]  dias = "1-5" ou "3" (1 = segunda). Só com horário verificado.
@@ -80,15 +82,22 @@ form .btn{width:100%}
 #acesso{background:var(--h);color:#fff;padding:38px 0}#acesso h2{color:#fff}#acesso p{max-width:58ch}#acesso .btn{margin-top:16px;background:#fff;color:var(--h)}
 .info{display:grid;gap:12px;margin-top:14px}.info div{display:flex;gap:12px;align-items:flex-start}
 footer{padding:28px 20px 34px;text-align:center;font-size:.8125rem;color:#525B63}
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E4;padding:10px 20px 16px;display:grid;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.barra.on{transform:none;visibility:visible}
-.hero.ch{padding-top:0}.capa{display:flex;align-items:flex-end;min-height:clamp(430px,72vh,640px);min-height:clamp(430px,72svh,640px);background:#33404A center/cover;position:relative}.capa:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,22,0) 30%,rgba(10,16,22,.5) 58%,rgba(10,16,22,.84))}.capa .w{position:relative;width:100%;padding-top:120px;padding-bottom:62px}.capa h1{color:#fff}.capa p{color:#fff;font-size:1.0625rem;margin-top:10px;max-width:44ch}.ch .ln{position:relative;margin-top:-36px}.ch .urg{margin-bottom:0;box-shadow:0 8px 24px rgba(20,25,30,.12)}.ch .urg p{margin-top:4px;font-size:.9375rem;line-height:1.45;color:#3B4249}
+
+.mexe{position:relative;overflow:hidden;isolation:isolate}.ft{position:absolute;inset:0;background:center/cover;animation:zoom 22s ease-in-out infinite alternate}.mov{position:absolute;inset:0;z-index:1;pointer-events:none}@keyframes zoom{to{transform:scale(1.09)}}
+.voo{position:absolute;left:0;animation:voa var(--t) linear var(--a0) infinite}.voo svg{display:block;width:calc(34px*var(--k));fill:#1C2A33;opacity:.8;animation:asa var(--b) ease-in-out infinite alternate}.aves-claras svg{fill:#fff;opacity:.95}@keyframes voa{0%{transform:translate(-50px,30px)}30%{transform:translate(30vw,-6px)}60%{transform:translate(62vw,14px)}100%{transform:translate(104vw,-34px)}}@keyframes asa{from{transform:scaleY(1.15)}to{transform:scaleY(.3)}}
+.mov i{position:absolute;top:-16px;width:calc(13px*var(--k));height:calc(11px*var(--k));border-radius:80% 0 80% 20%;background:#FBE3E8;animation:cai var(--t) linear var(--a0) infinite}.folhas i{background:#A9B65A;width:calc(14px*var(--k));height:calc(8px*var(--k))}@keyframes cai{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.95}50%{transform:translate(var(--x),38vh) rotate(170deg) rotateX(50deg)}90%{opacity:.9}100%{transform:translate(calc(var(--x)*.4),78vh) rotate(380deg);opacity:0}}
+.par{position:absolute;right:8px;top:8px;z-index:3;width:44px;height:44px;border:0;background:none;padding:8px;cursor:pointer}.par svg{display:block;width:28px;height:28px;border-radius:50%;background:rgba(10,16,22,.55);fill:none;stroke:#fff;stroke-width:2;padding:5px}.par .p2,.parado .p1{display:none}.parado .p2{display:block;fill:#fff}.parado .ft,.parado .mov *{animation-play-state:paused}
+.sb{display:block;font-size:.8125rem;font-weight:500;color:#525B63;letter-spacing:0;line-height:1.25;overflow:hidden;text-overflow:ellipsis}
+.fala{position:fixed;right:16px;bottom:16px;z-index:15}.fala>button{display:grid;place-items:center;width:58px;height:58px;margin-left:auto;border:2px solid #fff;border-radius:50%;background:var(--h);box-shadow:0 6px 20px rgba(20,25,30,.28);cursor:pointer}.fala>button .ico{stroke:#fff;width:26px;height:26px}@media(max-width:959px){.fala{transform:translateY(90px);visibility:hidden;transition:transform .2s,visibility .2s}.fala.ver,.fala.on{transform:none;visibility:visible}}.fala .x{display:none}.fala.on .x{display:block}.fala.on .c{display:none}
+.fala>div{display:none;width:min(300px,calc(100vw - 32px));margin-bottom:12px;padding:8px;border-radius:18px;background:#fff;border:1px solid #DDE1E4;box-shadow:0 12px 36px rgba(20,25,30,.22)}.fala.on>div{display:block}.fala p{padding:8px 12px 6px;font-weight:700;color:var(--h)}.fala a{display:flex;gap:12px;align-items:center;min-height:52px;padding:8px 12px;border-radius:12px;color:#14191E;text-decoration:none}.fala a:hover{background:var(--c)}.fala a .ico{stroke:var(--a)}.fala a b{display:block;font-size:1rem;line-height:1.25}.fala a small{display:block;font-size:.8125rem;color:#525B63;overflow-wrap:anywhere}@media print{.fala,.par{display:none}}
+.hero.ch{padding-top:0}.capa{display:flex;align-items:flex-end;min-height:clamp(430px,72vh,640px);min-height:clamp(430px,72svh,640px);background:#33404A center/cover;position:relative}.capa:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,22,0) 30%,rgba(10,16,22,.5) 58%,rgba(10,16,22,.84))}.capa:before{z-index:1}.capa .w{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:62px}.capa h1{color:#fff}.capa p{color:#fff;font-size:1.0625rem;margin-top:10px;max-width:44ch}.ch .ln{position:relative;margin-top:-36px}.ch .urg{margin-bottom:0;box-shadow:0 8px 24px rgba(20,25,30,.12)}.ch .urg p{margin-top:4px;font-size:.9375rem;line-height:1.45;color:#3B4249}
 header .btn{gap:.28em}.marca img{flex:none;width:42px;height:44px;object-fit:contain}.nm{overflow:hidden;text-overflow:ellipsis}.marca i{display:none}@media(max-width:619px){.ol{display:none}.marca{white-space:normal;line-height:1.15}.marca span span{display:none}.marca i{display:inline;font-style:normal}}@media(max-width:379px){header .btn{padding:8px 10px;font-size:.875rem}.marca{font-size:.9375rem}header .w{gap:8px}}
 @media(min-width:620px){.inst{grid-template-columns:72px 1fr;gap:28px}.menu .w{display:flex;flex-wrap:wrap;gap:0 32px}.menu a{border:0}.lug{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fo{height:300px}.serv{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(min-width:960px){body{padding-bottom:0}.barra{display:none}section{padding:76px 0}
+@media(min-width:960px){body{padding-bottom:0}section{padding:76px 0}
 .capa{min-height:clamp(480px,74vh,760px)}.capa .w{padding-bottom:84px}.capa:before{background:linear-gradient(90deg,rgba(10,16,22,.5),rgba(10,16,22,0) 62%),linear-gradient(180deg,rgba(10,16,22,0) 34%,rgba(10,16,22,.68))}.capa h1{max-width:16ch}.capa p{font-size:1.25rem}.ch .ln{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:40px;align-items:end;margin-top:-44px}.ch .est{margin:0 0 4px}
 .hero{padding:32px 0 72px}.hero.ch{padding-top:0}.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.hero .fo{height:420px;order:2}.hero .tx p{font-size:1.1875rem}.serv{gap:16px;margin-top:36px}.serv a{min-height:156px;padding:20px}
 .duas{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}form{padding:28px}.lug.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.par,.mov{display:none}}
 """
 
 SERV = [{"nome": "Comunicar uma ocorrência", "desc": "Com o local e uma fotografia", "ico": "alerta", "pedido": "ocorrencia"},
@@ -101,6 +110,17 @@ AVISOS = [{"tipo": "aviso", "titulo": "Corte de água para reparação", "desc":
           {"tipo": "aviso", "titulo": "Limpeza de terrenos", "desc": "Prazos e regras deste ano"}]
 UTEIS = [("112", "Emergência"), ("808 24 24 24", "SNS 24"), ("800 506 506", "E-REDES, avarias de eletricidade")]  # continente; nas ilhas usar "uteis" no JSON
 NOMES = {"aviso": "Aviso", "edital": "Edital", "agenda": "Agenda"}
+
+def anima(tipo):
+    """Camada em movimento sobre a fotografia de abertura, com botão para parar (WCAG 2.2.2). tipo: aves, aves-claras, petalas, folhas ou None (só a fotografia)."""
+    h = ""
+    if tipo in ("aves", "aves-claras"):
+        h = "".join(f'<span class="voo" style="top:{y}%;--t:{t}s;--a0:-{a}s;--k:{k}"><svg viewBox="0 0 32 14" style="--b:{b}s"><path d="M0 7Q8-2 16 7Q24-2 32 7Q24 3 16 11Q8 3 0 7z"/></svg></span>'
+                    for y, t, a, k, b in ((15, 34, 10, 1, .9), (20, 34, 8.6, .72, .75), (11, 34, 7.7, .6, .82), (28, 46, 30, .5, .7)))
+    elif tipo in ("petalas", "folhas"):
+        h = "".join(f'<i style="left:{x}%;--t:{t}s;--a0:-{a}s;--k:{k};--x:{dx}px"></i>' for x, t, a, k, dx in
+                    ((6, 13, 2, 1, 70), (17, 16, 9, .7, 40), (29, 12, 5, .85, 90), (41, 17, 13, 1.1, 50), (53, 14, 7, .65, 80), (64, 15, 1, .9, 30), (75, 13, 10, .75, 60), (86, 18, 4, 1.05, -40), (94, 14, 12, .8, -70)))
+    return f'<div class="mov {tipo or ""}" aria-hidden="true">{h}</div><button class="par" type="button" aria-pressed="false" aria-label="Parar a animação"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M9 6v12M15 6v12"/><path class="p2" d="M9 6l9 6-9 6z"/></svg></button>'
 
 JS = r"""(function(){var d=document,q=function(s){return d.querySelector(s)},qa=function(s){return [].slice.call(d.querySelectorAll(s))};
 var mn=q('.mn'),me=q('.menu');function fecha(){me.classList.remove('on');mn.setAttribute('aria-expanded','false')}
@@ -148,7 +168,11 @@ var H=HORAS,es=q('.est');if(H.length&&es){try{var p={};new Intl.DateTimeFormat('
 var w=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday)+1,h=p.hour+':'+p.minute,ab=H.filter(function(z){var g=z[0].split('-');return w>=+g[0]&&w<=+(g[1]||g[0])&&h>=z[1]&&h<z[2]})[0];
 es.classList.toggle('ab',!!ab);es.querySelector('b').textContent=ab?'Pelo horário, a secretaria está aberta até às '+ab[2].replace(/^0/,'').replace(':','h')+'.':'Fora do horário da secretaria.';
 es.querySelector('span span').textContent=ab?'':' Os pedidos online ficam registados.'}catch(z){}}
-var br=q('.barra');if('IntersectionObserver' in window)new IntersectionObserver(function(x){br.classList.toggle('on',!x[0].isIntersecting)}).observe(q('.hero'))})()"""
+var pa=q('.par');pa.onclick=function(){var z=pa.parentNode.classList.toggle('parado');pa.setAttribute('aria-pressed',String(z));pa.setAttribute('aria-label',z?'Retomar a animação':'Parar a animação')};
+var fa=q('.fala'),fb=fa.querySelector('button');function fal(v){fa.classList.toggle('on',v);fb.setAttribute('aria-expanded',String(v));fb.setAttribute('aria-label',v?'Fechar contactos':'Contactar a junta')}
+function ver(){fa.classList.toggle('ver',scrollY>120)}addEventListener('scroll',ver,{passive:true});ver();
+fb.onclick=function(){fal(!fa.classList.contains('on'))};d.addEventListener('click',function(x){if(!fa.contains(x.target)||x.target.closest('.fala a'))fal(false)});
+d.addEventListener('keydown',function(x){if(x.key==='Escape'&&fa.classList.contains('on')){fal(false);fb.focus()}})})()"""
 
 def iniciais(nome):
     """São Teotónio -> ST; Correlhã -> C (sem "de", "da", "do", "a")."""
@@ -210,6 +234,12 @@ def pagina(d, slug, A):
     liga = {"pin": lambda t: "https://www.google.com/maps/search/?api=1&query=" + quote(t), "tel": lambda t: "tel:+351" + t.replace(" ", ""), "msg": lambda t: "mailto:" + t}
     inf = "".join(f"<div>{G.ico(i)}<span>" + (f'<a href="{e(liga[i](t))}"' + (' target="_blank" rel="noopener noreferrer"' if i == "pin" else "") + f">{e(t)}</a>" if i in liga else e(t)) + "</span></div>" for i, t in info)
     uteis = "".join(f'<div>{G.ico("tel")}<span><a href="tel:{n if len(n) == 3 else "+351" + n.replace(" ", "")}">{e(n)}</a> · {e(t)}</span></div>' for n, t in d.get("uteis") or UTEIS)
+    op = []
+    if d.get("telefone"): op.append((liga["tel"](d["telefone"]), "tel", "Ligar para a junta", d["telefone"] + " · rede fixa nacional", ""))
+    if d.get("email"): op.append((liga["msg"](d["email"]), "msg", "Enviar email", d["email"], ""))
+    op += [("#balcao", "doc", "Fazer um pedido online", "A qualquer hora", ""), (liga["pin"](d.get("morada") or d["local"]), "pin", "Como chegar", "Abre o mapa", ' target="_blank" rel="noopener noreferrer"')]
+    fala = '<div class="fala"><div id="fala"><p>Falar com a junta</p>' + "".join(f'<a href="{e(u)}"{x}>{G.ico(i)}<span><b>{t}</b><small>{e(n)}</small></span></a>' for u, i, t, n, x in op) + f'</div><button type="button" aria-label="Contactar a junta" aria-expanded="false" aria-controls="fala">{G.ico("msg").replace("ico", "ico c", 1)}<svg class="ico x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>'
+    lo = d["local"].split(" · "); topo += f'<small class="sb">{e(d.get("etiqueta") or (lo[0] + " · " + lo[-1] if len(lo) > 1 else lo[0]))}</small>'
     cred = ""
     if d.get("creditos"):
         cred = '<br><span style="overflow-wrap:anywhere">Fotografias (recortadas ou reduzidas), Wikimedia Commons: ' + "; ".join(f'<a href="{e(c["foto"])}" rel="noopener">{e(c["autor"])}</a> (<a href="{e(c["url"])}" rel="noopener">{e(c["licenca"])}</a>)' for c in d["creditos"]) + "</span>"
@@ -223,12 +253,12 @@ def pagina(d, slug, A):
     ilus = " · fotografias ilustrativas" if d.get("fotos_ilustrativas") else ""
     menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
     js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0)))
-    fundo = f'{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}'
+    mov = anima(d.get("anima")); fundo = f'{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}'
     tit = f'<h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>'
     if d.get("abertura") == "cheia":
-        topo_p = f'<div class="hero ch"><div class="capa" style="{fundo}"><div class="w">{tit}</div></div><div class="w"><div class="ln">{urg}{est}</div><ul class="serv">{serv}</ul></div></div>'
+        topo_p = f'<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}"></div>{mov}<div class="w">{tit}</div></div><div class="w"><div class="ln">{urg}{est}</div><ul class="serv">{serv}</ul></div></div>'
     else:
-        topo_p = f'<div class="hero"><div class="w"><div class="g"><div class="fo" style="{fundo}"></div><div class="tx">{urg}{tit}{est}</div></div><ul class="serv">{serv}</ul></div></div>'
+        topo_p = f'<div class="hero"><div class="w"><div class="g"><div class="fo mexe"><div class="ft" style="{fundo}"></div>{mov}</div><div class="tx">{urg}{tit}{est}</div></div><ul class="serv">{serv}</ul></div></div>'
     return f'''<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
 <title>{e(marca)} · Esboço · Postigo Digital</title><link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="img/app-180.png"><meta name="apple-mobile-web-app-title" content="{e(d.get("placa_curta") or placa)}"><meta name="theme-color" content="#FFFFFF"><style>:root{{--h:{cor};--a:{ac};--c:{tom(.93)};--c2:{tom(.86)}}}{CSS}</style></head><body>
 <a class="salta" href="#balcao">Saltar para o balcão online</a>
@@ -261,5 +291,5 @@ def pagina(d, slug, A):
 <section id="contactos"><div class="w"><h2>Contactos</h2><div class="info">{inf}</div><div class="uteis"><h3>Números úteis</h3><div class="info">{uteis}</div></div></div></section>
 {A.gostou(marca, slug, *([d["gostou"]] if d.get("gostou") else []))}</main>
 <footer>{e(d["nome"])} · {e(d["local"])}<br>Esboço preparado pela Postigo Digital · postigodigital.pt{cred}</footer>{A.BEACON}
-<div class="barra"><a class="btn p" href="#balcao">Balcão online</a></div>
+{fala}
 <script>{js}</script></body></html>'''
