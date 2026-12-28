@@ -1,0 +1,41 @@
+{
+ "site": "https://www.laremodelacoesbraga.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.laremodelacoesbraga.com/",
+ "emails": [],
+ "telefones": [
+  "+351 961 394 786"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351961394786"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "x-default"
+ ],
+ "ano_rodape": 2025,
+ "titulo": "Remodelação de Interiores Braga | LA Remodelações",
+ "feito_com": "Hostinger AI Builder",
+ "imagens": [
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/dWxL66M9jehaKE56/b-m6L2zxOL08tPOGD8.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=584,fit=crop/dWxL66M9jehaKE56/apt-Y4LPnjMDJNurNaV0.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=302,fit=crop/dWxL66M9jehaKE56/apt-Y4LPnjMDJNurNaV0.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=584,fit=crop/dWxL66M9jehaKE56/casa-de-banho-modernoa-Aq2Gx55bqLHz9k88.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=302,fit=crop/dWxL66M9jehaKE56/casa-de-banho-modernoa-Aq2Gx55bqLHz9k88.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=584,fit=crop/dWxL66M9jehaKE56/pintura-AGBz0DKyazHWnxvO.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=293,fit=crop/dWxL66M9jehaKE56/pintura-AGBz0DKyazHWnxvO.png",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=crop/dWxL66M9jehaKE56/whatsapp-image-2025-04-18-at-16.07.00-5-YKb8VKoK6kH9prpO.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=crop/dWxL66M9jehaKE56/whatsapp-image-2025-04-18-at-16.07.01-6-YyvDeVkVQVULKayK.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=crop/dWxL66M9jehaKE56/whatsapp-image-2025-04-18-at-16.07.00-6-Awv80oLoMMslJ16P.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=crop/dWxL66M9jehaKE56/whatsapp-image-2025-04-18-at-16.06.59-3-mv0PMVxVKRClba3J.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=crop/dWxL66M9jehaKE56/whatsapp-image-2025-04-18-at-16.07.00-4-mv0PMVxVWqtZg9EW.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

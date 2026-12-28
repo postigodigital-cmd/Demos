@@ -1,0 +1,41 @@
+{
+ "site": "https://barrancodafonte.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://barrancodafonte.pt/",
+ "emails": [
+  "info@barrancodafonte.pt"
+ ],
+ "telefones": [],
+ "instagram": [
+  "https://www.instagram.com/barranco.da.fonte/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100063627096568"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Barranco da Fonte - Turismo Rural na Costa Vicentina",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/slide4-min.jpg",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/DJI_0425.jpg",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/BFonte-81.jpg",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/615-coffee-machine-outline8.png",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/240-glass-of-wine-outline.png",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/1740-window-shutters-outline1.png",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/18-location-pin-outline.png",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/663-swimming-outline1.png",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/667-biking-outline.png",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/10/barranco-da-fonte-festa-infantil.webp",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/BFonte-132.jpg",
+  "https://barrancodafonte.pt/wp-content/uploads/2026/09/IMG_9583.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

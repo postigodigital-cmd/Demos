@@ -1,0 +1,16 @@
+{
+ "site": "https://celticlodge.pt/",
+ "data": "2026-12-28T22:55:51.126Z",
+ "modo": "telemóvel",
+ "velocidade": 88,
+ "acessibilidade": 99,
+ "boas_praticas": 93,
+ "seo": 92,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "3.7 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

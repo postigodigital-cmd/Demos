@@ -1,0 +1,25 @@
+{
+ "site": "http://www.casadelpuio.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://casadelpuio.com/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa Rural Casa del Puio – Em Picote – Miranda do Douro",
+ "feito_com": "WordPress 6.2.14",
+ "imagens": [
+  "http://casadelpuio.com/wp-content/uploads/2022/03/IMG_7955-Copy-400x400.jpg",
+  "http://casadelpuio.com/wp-content/uploads/2022/03/Embalse_en_los_Arribes_del_Duero-400x400.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

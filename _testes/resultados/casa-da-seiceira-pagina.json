@@ -1,0 +1,49 @@
+{
+ "site": "http://www.casadaseiceira.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadaseiceira.com/",
+ "emails": [
+  "info@casadaseiceira.com"
+ ],
+ "telefones": [
+  "+351964193558",
+  "+351966604534",
+  "964 193 558",
+  "966 604 534"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casa_da_seiceira_oficial/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/people/Casa-da-Seiceira/100063526421494/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt-PT"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Casa da Seiceira · Turismo rural em Brejão, na Rota Vicentina",
+ "feito_com": null,
+ "imagens": [
+  "https://casadaseiceira.com/_astro/lagoa-e-casa.T2Jc6lqn_oI1sX.webp",
+  "https://casadaseiceira.com/_astro/alpendre-relvado.CLAgvDc4_2dVUku.webp",
+  "https://casadaseiceira.com/_astro/amalia-quarto.DlBpTzl7_yxUhc.webp",
+  "https://casadaseiceira.com/_astro/carvalhal-sala.BsRWYauc_Z1s9bsI.webp",
+  "https://casadaseiceira.com/_astro/azenha-cozinha.ZTn_bMX1_Z1tPFIu.webp",
+  "https://casadaseiceira.com/_astro/machado-quarto.BS-rdBfh_bqLsl.webp",
+  "https://casadaseiceira.com/_astro/zimbreira-quarto.gleNMg6o_Z11qS0K.webp",
+  "https://casadaseiceira.com/_astro/escaleira-quarto.C3glnhj4_ZexwFC.webp",
+  "https://casadaseiceira.com/_astro/figueirinhas-quarto.BcGq3HAb_2buJ8J.webp",
+  "https://casadaseiceira.com/_astro/mesa-pequeno-almoco.CuEBiYBR_15dxwS.webp",
+  "https://casadaseiceira.com/_astro/piscina-e-relvado.B8yM9II0_ccj0a.webp",
+  "https://casadaseiceira.com/_astro/sala-lareira.CEpBkfeJ_T07GX.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

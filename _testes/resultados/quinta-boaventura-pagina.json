@@ -1,0 +1,39 @@
+{
+ "site": "http://www.quintadaboaventura.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.quintadaboaventura.com/index/",
+ "emails": [],
+ "telefones": [
+  "273 327 734",
+  "273 328 159",
+  "961 639 111"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Quinta da Boa Ventura - Agro Turismo - Turismo Rural - Quinta da Boa Ventura",
+ "feito_com": "Joomla! - Open Source Content Management",
+ "imagens": [
+  "http://www.quintadaboaventura.com/index/images/turismodeportugal1.png",
+  "http://www.quintadaboaventura.com/index/images/slider/9_v.jpg",
+  "http://www.quintadaboaventura.com/index/images/slider/2_v.jpg",
+  "http://www.quintadaboaventura.com/index/images/slider/3_v.jpg",
+  "http://www.quintadaboaventura.com/index/images/slider/4.jpg",
+  "http://www.quintadaboaventura.com/index/images/slider/2.jpg",
+  "http://www.quintadaboaventura.com/index/images/slider/7_v.jpg",
+  "http://www.quintadaboaventura.com/index/images/slider/8_v.jpg",
+  "http://www.quintadaboaventura.com/index/images/promocoes/descanse 2.jpg",
+  "http://www.quintadaboaventura.com/index/images/promocoes/sabores2.jpg",
+  "http://www.quintadaboaventura.com/index/media/system/images/calendar.png",
+  "http://www.quintadaboaventura.com/index/images/apartment/quintadaboaventuraapartment.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

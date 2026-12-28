@@ -1,0 +1,16 @@
+{
+ "site": "https://www.montesoalheiro.com/",
+ "data": "2026-12-28T22:59:17.701Z",
+ "modo": "telemóvel",
+ "velocidade": 88,
+ "acessibilidade": 86,
+ "boas_praticas": 100,
+ "seo": 77,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "3.4 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

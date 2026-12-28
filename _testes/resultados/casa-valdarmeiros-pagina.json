@@ -1,0 +1,32 @@
+{
+ "site": "http://www.casadosvaldarmeiros.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.casadosvaldarmeiros.com/",
+ "emails": [
+  "geral@casadosvaldarmeiros.com"
+ ],
+ "telefones": [
+  "+351 273 772 589",
+  "+351 934 892 115"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa dos Valdarmeiros - Turismo Rural - Vinhais",
+ "feito_com": "Drupal 7 (http://drupal.org)",
+ "imagens": [
+  "http://www.casadosvaldarmeiros.com/sites/default/files/styles/940x400/public/163048_152367164812358_6096839_n%5B1%5D.jpg",
+  "http://www.casadosvaldarmeiros.com/sites/default/files/styles/940x400/public/167191_152367274812347_100001172278506_252262_1683030_n%5B1%5D.jpg",
+  "http://www.casadosvaldarmeiros.com/sites/default/files/styles/940x400/public/156908_152366358145772_100001172278506_252254_4520677_n%5B1%5D.jpg",
+  "http://www.casadosvaldarmeiros.com/sites/default/files/styles/940x400/public/165545_152367488145659_100001172278506_252272_8316566_n%5B1%5D.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

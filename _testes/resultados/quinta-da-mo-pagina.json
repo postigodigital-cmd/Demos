@@ -1,0 +1,47 @@
+{
+ "site": "http://www.quintadamo.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadamo.com/",
+ "emails": [
+  "reservas@quintadamo.com"
+ ],
+ "telefones": [
+  "917 800 281"
+ ],
+ "instagram": [
+  "https://www.instagram.com/qdamo/"
+ ],
+ "facebook": [
+  "https://pt-pt.facebook.com/quintadamo"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-US",
+  "fr-FR",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta da Mó, Casas de Luxo em Jardim Privado - Açores",
+ "feito_com": "WordPress 5.9.21",
+ "imagens": [
+  "http://acorespro.com/quintadamo/wp-content/uploads/2015/09/checkin.png",
+  "https://quintadamo.com/wp-content/uploads/2022/03/IMG_7456editada-3-scaled.jpg",
+  "https://quintadamo.com/wp-content/uploads/2022/03/IMG_2720edit-resized-scaled.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/MG_88401.jpg",
+  "https://quintadamo.com/wp-content/uploads/2022/03/039-2-scaled.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_0020.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_0054.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_2480.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_2518.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_2667.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_2671.jpg",
+  "https://quintadamo.com/wp-content/uploads/2015/10/IMG_2795.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

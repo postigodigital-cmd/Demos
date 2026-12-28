@@ -1,0 +1,40 @@
+{
+ "site": "https://quintadecartemil.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadecartemil.com/",
+ "emails": [
+  "geral@quintadecartemil.com"
+ ],
+ "telefones": [
+  "+351 918 301 010",
+  "+351 919 199 496",
+  "214.307692",
+  "230.461538",
+  "249643311",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/pages/Quinta-de-Cartemil/429610183822590"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Quinta de Cartemil | Turismo rural – Casa de campo",
+ "feito_com": "WordPress.com",
+ "imagens": [
+  "https://quintadecartemil.com/wp-content/uploads/2014/02/img_00791.jpg",
+  "https://quintadecartemil.com/wp-content/uploads/2014/02/img_0091.jpg",
+  "https://quintadecartemil.com/wp-content/uploads/2014/02/img_0082.jpg",
+  "https://quintadecartemil.com/wp-content/uploads/2014/02/img_0198.jpg",
+  "https://quintadecartemil.com/wp-content/uploads/2014/02/img_0104.jpg",
+  "https://quintadecartemil.com/wp-content/uploads/2014/02/img_00491.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

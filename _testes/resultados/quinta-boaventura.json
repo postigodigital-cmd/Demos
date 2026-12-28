@@ -1,0 +1,16 @@
+{
+ "site": "http://www.quintadaboaventura.com/",
+ "data": "2026-12-28T22:56:06.895Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 85,
+ "boas_praticas": 62,
+ "seo": 92,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "4.6 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.552",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}
