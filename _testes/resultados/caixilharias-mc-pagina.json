@@ -1,0 +1,50 @@
+{
+ "site": "http://www.caixilhariasmc.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.caixilhariasmc.pt/",
+ "emails": [
+  "geral@caixilhariasmc.pt",
+  "gerencia@caixilhariasmc.pt"
+ ],
+ "telefones": [
+  "232 921 415",
+  "962 665 327",
+  "966 693 418"
+ ],
+ "instagram": [
+  "https://www.instagram.com/mc_caixilharias/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CaixilhariasManuelCosta"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "fr",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "MC Caixilharias - Fabrico de caixilharias em alumínio.",
+ "feito_com": "WordPress 6.8.1",
+ "imagens": [
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/11/@UnSiB0aCvAVSX8E-1204x800.jpg",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/11/@UnSiyFV39g6AZ5o-1204x800.jpg",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/11/@UnSi78A265wPiO4-1204x800.jpg",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/classemais_png1.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/cortizo.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/dd.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/MicrosoftTeams-image-s10.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/imgs.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/19-1.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/20-1.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2022/10/21-1.png",
+  "https://www.caixilhariasmc.pt/wp-content/uploads/2024/02/23.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

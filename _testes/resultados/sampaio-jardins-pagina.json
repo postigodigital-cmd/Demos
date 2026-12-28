@@ -1,0 +1,47 @@
+{
+ "site": "https://sampaiojardins.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://sampaiojardins.com/",
+ "emails": [
+  "psosampaio@gmail.com",
+  "wght@9..40"
+ ],
+ "telefones": [
+  "+351 965 852 170"
+ ],
+ "instagram": [
+  "https://www.instagram.com/sampaiojardinsgarden/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/SampaioJG"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351965852170",
+  "https://wa.me/351965852170?text=Olá! vim pelo Site Gostaria de pedir um orçamento para jardinagem."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Sampaio Jardins | Espaços exteriores com excelência",
+ "feito_com": null,
+ "imagens": [
+  "https://i.imgur.com/2SIXcFv.jpeg",
+  "https://i.imgur.com/Krv4ZPX.jpeg",
+  "https://i.imgur.com/awbSeRx.jpeg",
+  "https://i.imgur.com/pAxr64C.jpeg",
+  "https://i.imgur.com/7K7OGFm.jpeg",
+  "https://i.imgur.com/iPKrAfy.jpeg",
+  "https://i.imgur.com/K3cfn7B.jpeg",
+  "https://i.imgur.com/2HO3mfk.jpeg",
+  "https://i.imgur.com/EjYO6Y0.jpeg",
+  "https://i.imgur.com/dkjoIJ4.jpeg",
+  "https://i.imgur.com/LN8egF0.jpeg",
+  "https://i.imgur.com/1qA52Ku.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

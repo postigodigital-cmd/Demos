@@ -1,0 +1,43 @@
+{
+ "site": "https://www.casascomestoria.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casascomestoria.pt/",
+ "emails": [
+  "ana@casascomestoria.pt"
+ ],
+ "telefones": [
+  "+351918795623"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casascomestoria/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Casascomestoria/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://casascomestoria.pt/wp-content/plugins/wp-whatsapp-chat/build/frontend/css/style.css?ver=8.7.6"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2018,
+ "titulo": "Casas com Estória - Alojamento em Santa Comba Dão, Dão",
+ "feito_com": "Site Kit by Google 1.194.0",
+ "imagens": [
+  "https://casascomestoria.pt/wp-content/uploads/2026/12/casascomestoria-share-image.jpg",
+  "https://casascomestoria.pt/wp-content/uploads/2019/12/20191120-MARCAS-COM-ESTORIA-BOUTIQUE-HOTEL-081.jpg",
+  "https://casascomestoria.pt/wp-content/uploads/2019/06/banner1.jpg",
+  "https://casascomestoria.pt/wp-content/uploads/2022/08/Pensao-luisinha-slider-image.jpg",
+  "https://casascomestoria.pt/wp-content/uploads/2022/08/Casa-balaia-slider.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

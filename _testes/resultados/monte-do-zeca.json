@@ -1,0 +1,16 @@
+{
+ "site": "http://montedozeca.com/",
+ "data": "2026-12-28T22:57:51.329Z",
+ "modo": "telemóvel",
+ "velocidade": 41,
+ "acessibilidade": 72,
+ "boas_praticas": 45,
+ "seo": 82,
+ "primeiro_conteudo": "6.6 s",
+ "maior_conteudo": "42.9 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.372",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}

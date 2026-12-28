@@ -1,0 +1,36 @@
+{
+ "site": "https://www.cercasvelhas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.cercasvelhas.pt/",
+ "emails": [
+  "cercasvelhas@gmail.com"
+ ],
+ "telefones": [
+  "+351 919750663",
+  "214748364"
+ ],
+ "instagram": [
+  "https://instagram.com/cercasvelhas"
+ ],
+ "facebook": [
+  "https://www.facebook.com/cercasvelhassagres"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Cercas Velhas",
+ "feito_com": "Gatsby 5.6.1",
+ "imagens": [
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/1a4a6a47-f4e3-4934-b11e-84bbe2718cdb_1920_1080.webp",
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/6af4c0b4-cdd2-4fde-ac51-fcb0d318c447_1920_1080.webp",
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/be1da973-3e0e-4fda-8078-494ef5ef6eed_1920_1080.webp",
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/2166c7bf-02e6-4bfa-80dd-741ca0c3ef01_1920_1080.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

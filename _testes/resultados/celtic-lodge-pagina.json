@@ -1,0 +1,54 @@
+{
+ "site": "https://celticlodge.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://celticlodge.pt/",
+ "emails": [
+  "booking@celticlodge.pt"
+ ],
+ "telefones": [
+  "+351 913 901 393",
+  "+351913901393"
+ ],
+ "instagram": [
+  "https://www.instagram.com/celticlodgeviseu"
+ ],
+ "facebook": [
+  "https://www.facebook.com/celticlodgeviseu"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/booking/?l=pt&amp;apikey=ubMpBBmNSV6nfbYEwWJyko4QqPJxM6VF"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351913901393"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Alojamento no Centro Histórico de Viseu | Celtic Lodge",
+ "feito_com": null,
+ "imagens": [
+  "https://celticlodge.pt/images/og/og-default.jpg",
+  "https://celticlodge.pt/images/lodge/05.webp",
+  "https://celticlodge.pt/images/lodge/patio-anoitecer.webp",
+  "https://celticlodge.pt/images/lodge/lavatorio-latao.webp",
+  "https://celticlodge.pt/images/lodge/fachada-porta.webp",
+  "https://celticlodge.pt/images/lodge/04.webp",
+  "https://celticlodge.pt/images/rooms/guinness/01.webp",
+  "https://celticlodge.pt/images/rooms/irish-lodge/01.webp",
+  "https://celticlodge.pt/images/rooms/whiskey/01.webp",
+  "https://celticlodge.pt/images/rooms/vodka/01.webp",
+  "https://celticlodge.pt/images/rooms/gin/01.webp",
+  "https://celticlodge.pt/images/rooms/leprechaun/01.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

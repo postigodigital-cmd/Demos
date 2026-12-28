@@ -1,0 +1,36 @@
+{
+ "site": "http://www.damasioeleal.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://damasioeleal.pt/",
+ "emails": [
+  "geral@damasioeleal.pt"
+ ],
+ "telefones": [
+  "244614707",
+  "252323389",
+  "290561604"
+ ],
+ "instagram": [
+  "https://www.instagram.com/damasioeleal/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/damasioeleal/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Damásio & Leal Lda - Qualidade em Caixilharias",
+ "feito_com": "WordPress 7.1.4",
+ "imagens": [
+  "https://damasioeleal.pt/wp-content/uploads/2024/03/331292726_1360478344493803_3197423318657521317_n.jpg",
+  "https://damasioeleal.pt/wp-content/uploads/2024/03/JEU79AA0001-e1714112647372-250x250.png",
+  "https://damasioeleal.pt/wp-content/uploads/2024/04/marcacao-ce-e1712036096727.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

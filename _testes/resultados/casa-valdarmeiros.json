@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadosvaldarmeiros.com/",
+ "data": "2026-12-28T22:56:59.955Z",
+ "modo": "telemóvel",
+ "velocidade": 78,
+ "acessibilidade": 100,
+ "boas_praticas": 72,
+ "seo": 83,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "4.2 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.007",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}

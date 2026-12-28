@@ -1,0 +1,37 @@
+{
+ "site": "http://www.evojardins.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://evojardins.pt/",
+ "emails": [
+  "geral@evojardins.pt"
+ ],
+ "telefones": [
+  "+351 266 702 925",
+  "+351 961 352 565",
+  "+351266702925",
+  "961352565"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Évojardins | Líder em Construção  e Manutenção  de Jardins no Alentejo",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_img-3.jpg",
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_img-4.jpg",
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_img-5.jpg",
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_feedback-2-300x300.png",
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_feedback-3-300x300.png",
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_feedback-4-300x300.png",
+  "https://evorajardins.pt/wp-content/uploads/2025/08/Home_feedback-1-300x300.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

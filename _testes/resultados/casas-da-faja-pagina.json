@@ -1,0 +1,47 @@
+{
+ "site": "http://casasdafaja.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://bemazoresnature.com/casas-da-faja/",
+ "emails": [
+  "info@bemazoresnature.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [
+  "//instagram.com/casasdafaja"
+ ],
+ "facebook": [
+  "//facebook.com/casasdafaja"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/booking/booking/?l=en&amp;apikey=xhg9WMrdWVJl7wzLguXNyAOdC9a1l6xx"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casas da Fajã – Bem Azores Nature",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://bemazoresnature.com/wp-content/uploads/2023/06/A777423-scaled.jpg",
+  "https://bemazoresnature.com/wp-content/uploads/2023/06/A777350-scaled.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777495-1-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777331-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777335-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777344-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777362-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777367-1024x811.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777375-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777379-1024x683.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777387-1024x625.jpg",
+  "https://bem-azores-nature.local/wp-content/uploads/2023/06/A777392-1024x683.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

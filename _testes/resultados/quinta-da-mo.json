@@ -1,0 +1,16 @@
+{
+ "site": "http://www.quintadamo.com/",
+ "data": "2026-12-28T22:57:23.788Z",
+ "modo": "telemóvel",
+ "velocidade": 44,
+ "acessibilidade": 84,
+ "boas_praticas": 55,
+ "seo": 77,
+ "primeiro_conteudo": "7.2 s",
+ "maior_conteudo": "33.6 s",
+ "tempo_total_bloqueio": "150 ms",
+ "estabilidade_cls": "0.205",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

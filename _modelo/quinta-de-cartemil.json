@@ -1,0 +1,53 @@
+{
+ "modelo": "refugio",
+ "nome": "Quinta de Cartemil",
+ "local": "Gemieira · Ponte de Lima",
+ "cor": "#4B1526",
+ "acento": "#7A1F35",
+ "etiqueta": "Turismo rural",
+ "kicker": "Casa de campo · Ponte de Lima",
+ "titulo": "A antiga Casa da Viscondessa.",
+ "sub": "Uma casa com história desde 1632: cinco quartos, piscina e vinha, na Gemieira, Ponte de Lima.",
+ "k_unid": "A quinta",
+ "t_unid": "História, vinha e sossego.",
+ "morada": "Rua da Portelinha, Gemieira, Ponte de Lima",
+ "telefone": "918 301 010",
+ "destaques": [
+  "🛏️ 5 quartos",
+  "🏊 Piscina",
+  "🍇 Vinha própria",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Cinco quartos",
+   "desc": "Cada um com entrada independente",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina e pomar",
+   "desc": "De água doce, com trilhos pela quinta",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Vinho Verde",
+   "desc": "Das vinhas da própria quinta",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Quinta de Cartemil",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Hugo Ferreira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponte_Velha_de_Ponte_de_Lima_%284%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Hugo Ferreira, CC BY-SA 4.0 · Wikimedia Commons"
+}

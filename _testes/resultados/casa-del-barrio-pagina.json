@@ -1,0 +1,33 @@
+{
+ "site": "http://casadelbarrio.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://casadelbarrio.com/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/casadelbarrio9/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2013,
+ "titulo": "Miranda do Douro, Picote - Turismo Rural - Casa de l Bárrio",
+ "feito_com": null,
+ "imagens": [
+  "http://casadelbarrio.com/imagens/Miranda.png",
+  "http://casadelbarrio.com/imagens/Portugal.png",
+  "http://casadelbarrio.com/imagens/Spain.png",
+  "http://casadelbarrio.com/imagens/UK.png",
+  "http://casadelbarrio.com/imagens/France.png",
+  "http://casadelbarrio.com/imagens/Italy.png",
+  "http://casadelbarrio.com/imagens/fotopanoramico.jpg",
+  "http://casadelbarrio.com/imagens/face.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

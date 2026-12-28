@@ -1,0 +1,16 @@
+{
+ "site": "http://casasdafaja.com/",
+ "data": "2026-12-28T22:59:29.882Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 95,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "12.8 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

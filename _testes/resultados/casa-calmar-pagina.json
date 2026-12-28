@@ -1,0 +1,54 @@
+{
+ "site": "https://calmar.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://calmar.pt/",
+ "emails": [
+  "reservas@calmar.pt"
+ ],
+ "telefones": [
+  "+351 912 431 748",
+  "214.307692",
+  "230.461538",
+  "912431748",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casacalmar/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?1=pt_BR&amp;phone=351912431748",
+  "https://calmar.pt/wp-content/uploads/2023/06/cropped-WhatsApp-Image-2023-05-15-at-13.13.52-180x180.jpeg",
+  "https://calmar.pt/wp-content/uploads/2023/06/cropped-WhatsApp-Image-2023-05-15-at-13.13.52-192x192.jpeg"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-US",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Calmar",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://calmar.pt/wp-content/uploads/2022/05/52-marisamartins-3V6A6441-HDR-370x485.jpg",
+  "https://calmar.pt/wp-content/uploads/2023/05/casa-calmar.png",
+  "https://calmar.pt/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://calmar.pt/wp-content/uploads/2022/05/107-marisamartins-068A9667-370x485.jpg",
+  "https://calmar.pt/wp-content/uploads/2022/05/9-marisamartins-2N6A4359-e1740437177340-370x485.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/15-marisamartins-2N6A4570-1-720x470.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/45-marisamartins-3V6A6384-1-720x470.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/47-marisamartins-3V6A6395-1-720x470.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/48-marisamartins-3V6A6426-1-720x470.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/61-marisamartins-2N6A5691-1-720x470.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/62-marisamartins-2N6A5806-1-720x470.jpg",
+  "https://calmar.pt/wp-content/uploads/2025/02/6-marisamartins-2N6A4283-1-720x470.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

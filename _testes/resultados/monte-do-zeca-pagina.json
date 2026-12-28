@@ -1,0 +1,44 @@
+{
+ "site": "http://montedozeca.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://montedozeca.com/",
+ "emails": [
+  "montedozeca@gmail.com"
+ ],
+ "telefones": [
+  "273180146",
+  "926 294 289"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/montedozeca"
+ ],
+ "booking": [
+  "http://www.booking.com/hotel/pt/monte-do-zeca.html?aid=330843;lang=pt"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2014,
+ "titulo": ":: Monte do Zeca - Alojamento Local - Cavaleiro - Zambujeira do Mar",
+ "feito_com": null,
+ "imagens": [
+  "https://montedozeca.com/images/social/facebook.png",
+  "https://montedozeca.com/images/social/twitter.png",
+  "https://montedozeca.com/images/social/foursquare.png",
+  "https://montedozeca.com/images/home-banner.jpg",
+  "https://montedozeca.com/images/promocoes/2329IMG_8710.jpg",
+  "https://montedozeca.com/images/promocoes/3540rdv.jpg",
+  "https://montedozeca.com/images/scroll-btn.png",
+  "https://montedozeca.com/images\\../images/hospedagem/08monte-zeca-1.jpg",
+  "https://montedozeca.com/images\\../images/hospedagem/213monte-zeca-2.jpg",
+  "https://montedozeca.com/images\\../images/hospedagem/238monte-zeca-3.jpg",
+  "https://montedozeca.com/images\\../images/hospedagem/425monte-zeca-4.jpg",
+  "https://montedozeca.com/images\\../images/hospedagem/66monte-zeca-5.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

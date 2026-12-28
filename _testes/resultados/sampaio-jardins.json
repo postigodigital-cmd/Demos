@@ -1,0 +1,16 @@
+{
+ "site": "https://sampaiojardins.com/",
+ "data": "2026-12-28T23:00:37.470Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 89,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "18.5 s",
+ "tempo_total_bloqueio": "380 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

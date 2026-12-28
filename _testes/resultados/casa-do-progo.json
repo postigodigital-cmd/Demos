@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casadoprogo.pt/",
+ "data": "2026-12-28T23:01:01.404Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 84,
+ "boas_praticas": 93,
+ "seo": 92,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "32.1 s",
+ "tempo_total_bloqueio": "270 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa das Quintas",
+ "local": "Quintas das Quebradas · Mogadouro",
+ "cor": "#1E2F55",
+ "acento": "#33589C",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Mogadouro",
+ "titulo": "O sossego de uma aldeia transmontana.",
+ "sub": "Casas de traça tradicional restauradas, com piscina, junto ao Douro Internacional.",
+ "k_unid": "As casas",
+ "t_unid": "Quatro quartos e dois apartamentos.",
+ "morada": "Rua da Escola 4, Quintas das Quebradas, Mogadouro",
+ "telefone": "279 599 435",
+ "destaques": [
+  "🏡 T1 e T3",
+  "🏊 Piscina",
+  "🌅 Lagos do Sabor",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 64
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos",
+   "desc": "Quatro, entre eles a Casa do Tombarinho",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Suite com Lareira",
+   "desc": "Para as noites frias de Trás-os-Montes",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina e jardim",
+   "desc": "Para os dias quentes do Douro",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa das Quintas",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitornaspics",
+   "foto": "https://commons.wikimedia.org/wiki/File:Douro_Internacional_Formoselle.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitornaspics, CC BY-SA 4.0 · Wikimedia Commons"
+}

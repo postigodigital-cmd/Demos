@@ -1,0 +1,48 @@
+{
+ "site": "https://pedraagudaspa.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://pedraagudaspa.com/",
+ "emails": [
+  "exemplo@exemplo.pt",
+  "info@pedraagudaspa.com"
+ ],
+ "telefones": [
+  "964 994 314",
+  "964 994 315"
+ ],
+ "instagram": [
+  "https://www.instagram.com/pedraagudaspa/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/pedraagudaspa"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/?l=pt&",
+  "https://web.ynnovbooking.com/?l=pt&amp;apikey=eohCQKAJzCVlwdQdry28Dgxgrmenywyh"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Home - Pedra Aguda SPA",
+ "feito_com": "WPML ver:4.8.5 stt:1,41;",
+ "imagens": [
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/roseira-brava-main-photo-300x200.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/roseira-brava-main-photo-800x533.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/exterior-lago01-1024x683.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/casas-exterior-300x200.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/casas-exterior-800x534.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/casa-roseira-brava03.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/casa-roseira-brava04.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/casas-interior03.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/casas-interior04.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/img-spa-piscina.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/img-spa-sauna.webp",
+  "https://pedraagudaspa.com/wp-content/uploads/2024/10/img-spa-banho-turco.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

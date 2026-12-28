@@ -1,0 +1,59 @@
+{
+ "site": "https://www.casadosgomes.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadosgomes.pt/en",
+ "emails": [
+  "geral@casadosgomes.pt",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "200000000",
+  "205493631",
+  "216071924",
+  "223241526",
+  "235202010",
+  "235294116"
+ ],
+ "instagram": [
+  "http://www.instagram.com/casadosgomes"
+ ],
+ "facebook": [
+  "http://www.facebook.com/casadosgomesturismorural"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351964365220"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "de-de",
+  "en-gb",
+  "es-es",
+  "fr-fr",
+  "it-it",
+  "pt-pt",
+  "x-default",
+  "zh-cn"
+ ],
+ "ano_rodape": null,
+ "titulo": "Turismo Rural | Casa dos Gomes | Viseu",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/b50150_79ca5e870a784d8daabc6d9e104da54d%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/b50150_79ca5e870a784d8daabc6d9e104da54d%7Emv2.jpg",
+  "https://static.wixstatic.com/media/a7368b_e4e35a7de7b04cdcb9f614d015e3577e~mv2.png/v1/fill/w_64,h_87,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/indice1-removebg-preview.png",
+  "https://static.wixstatic.com/media/152b36_c7163058fcc14bed86df9d3a6bd870dc~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/152b36_c7163058fcc14bed86df9d3a6bd870dc~mv2.jpg",
+  "https://static.wixstatic.com/media/152b36_bb59a4e7fb19460ebe41b24704c3d027~mv2.png/v1/fill/w_136,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/152b36_bb59a4e7fb19460ebe41b24704c3d027~mv2.png",
+  "https://static.wixstatic.com/media/152b36_5f0e9415118c454b8fd57ee12ac0d07b~mv2.jpg/v1/fill/w_220,h_166,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/152b36_5f0e9415118c454b8fd57ee12ac0d07b~mv2.jpg",
+  "https://static.wixstatic.com/media/152b36_1f6477679fc9442d81bfc48d14396ec7~mv2.jpg/v1/crop/x_103,y_85,w_1052,h_1056/fill/w_147,h_208,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/152b36_1f6477679fc9442d81bfc48d14396ec7~mv2.jpg",
+  "https://static.wixstatic.com/media/b50150_5074ca9607a44723a9d29544a16a01eb~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/b50150_5074ca9607a44723a9d29544a16a01eb~mv2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

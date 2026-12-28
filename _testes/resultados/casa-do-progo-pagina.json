@@ -1,0 +1,46 @@
+{
+ "site": "https://www.casadoprogo.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadoprogo.pt/",
+ "emails": [
+  "info@casadoprogo.pt"
+ ],
+ "telefones": [
+  "258 947 670",
+  "967 390 901"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadoprogo"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CasaDoProgo/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/967390901"
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": " Casa do Progo",
+ "feito_com": null,
+ "imagens": [
+  "https://www.casadoprogo.pt/images/website/homepage/1554980050_hp_sl.1.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1554980096_hp_sl.2.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1554980135_hp_sl.3.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1554980178_hp_sl.4.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1554980204_hp_sl.5.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1554980251_hp_sl.6.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1589121908_hp_sl.7.png",
+  "https://www.casadoprogo.pt/images/website/homepage/1589121992_hp_sl.8.png",
+  "https://www.casadoprogo.pt/images/website/homepage/1588109002_hp_img1.jpg",
+  "https://www.casadoprogo.pt/images/website/homepage/1588109002_hp_img1-image(400x390).jpg",
+  "https://www.casadoprogo.pt/images/website/instalacoes/1554914643_instalacoes1_1.png",
+  "https://www.casadoprogo.pt/images/website/instalacoes/1554914643_instalacoes1_1-image(70x70).png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

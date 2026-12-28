@@ -1,0 +1,49 @@
+{
+ "site": "http://www.venturipiscinas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.venturipiscinas.pt/",
+ "emails": [
+  "adm@ramiresventuri.pt",
+  "wght@100..900",
+  "wght@400..900"
+ ],
+ "telefones": [
+  "216580390",
+  "266 752 093",
+  "923293336"
+ ],
+ "instagram": [
+  "https://www.instagram.com/venturipiscinas.pt/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Venturi-Piscinas-100153982492993"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/+351266752093"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Home",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/VENTURI+PISCINAS+PT-243w.png",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/PONTE-432w.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/fc-640w.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/MONTAGEM6-493h.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/MONTAGEM1-493h.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/MONTAGEM2-493h.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/MONTAGEM3-493h.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/MONTAGEM4-493h.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/MONTAGEM5_A%C3%87O-493h.jpg",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/Azul+Foto+Praia+Instagram+Post+%282%29-640w.png",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/Azul+Foto+Praia+Instagram+Post+%284%29-640w.png",
+  "https://irp.cdn-website.com/a657de2f/dms3rep/multi/opt/Azul+Foto+Praia+Instagram+Post+%281%29-640w.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

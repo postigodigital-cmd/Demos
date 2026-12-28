@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadoadro.com.pt",
+ "data": "2026-12-28T22:56:46.353Z",
+ "modo": "telemóvel",
+ "velocidade": 62,
+ "acessibilidade": 77,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "8.0 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.026",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

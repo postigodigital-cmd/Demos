@@ -1,0 +1,66 @@
+{
+ "modelo": "luminosa",
+ "nome": "Quinta da Mó",
+ "local": "Furnas · São Miguel, Açores",
+ "cor": "#2F3F1C",
+ "acento": "#5B7826",
+ "etiqueta": "Bungalows nas Furnas",
+ "kicker": "Bungalows em jardim privado · Furnas",
+ "titulo": "Um jardim privado no centro das Furnas.",
+ "sub": "Bungalows T1 e uma casa T3, com jacuzzi, spa e pequeno-almoço incluído.",
+ "k_unid": "As casas",
+ "t_unid": "Bungalow ou casa inteira.",
+ "morada": "Rua das Águas Quentes 66, Furnas",
+ "telefone": "917 800 281",
+ "linguas": "PT · EN · FR",
+ "destaques": [
+  "🌿 Jardim privativo",
+  "🛁 Jacuzzi",
+  "☕ Pequeno-almoço incluído",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 108
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Bungalows T1",
+   "desc": "Isolados, com jardim privativo",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa da Mó T3",
+   "desc": "Para família ou amigos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Jacuzzi e spa",
+   "desc": "Massagens e spa aberto 24 horas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Quinta da Mó",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "P. Hughes",
+   "foto": "https://commons.wikimedia.org/wiki/File:Sao_Miguel_-_Furnas_Lake.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "RafaelaNogueira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Bangal%C3%B4_do_Lago_-_Vir%C3%A1_Charme_Resort.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: P. Hughes, CC BY-SA 4.0 · Wikimedia Commons"
+}

@@ -1,0 +1,56 @@
+{
+ "site": "https://www.quintadesaofranciscohouses.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadesaofranciscohouses.pt/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "quintadesaofranciscohouses@gmail.com",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 932 554 200",
+  "200000000",
+  "216071924",
+  "217391304",
+  "222222222",
+  "224400000"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadesaofranciscohouses/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61559878442439"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/?sid=HI5L21lNwrEIBbMkjX7qhFMJbxDA6Fr8PXbLLiPgm67yCOBMheKVOkGB3A3uVfaqI&amp;apikey=9uwJRmGPt5gKkzNr4Txai6qSaZzlcNMC",
+  "https://web.ynnovbooking.com/?sid=ef75OKsKgNRiARWbGpzEEN6baLMINwNdR2twmeV7iWAXv6ZO54HdJqAc6rrycbHfz&amp;apikey=9uwJRmGPt5gKkzNr4Txai6qSaZzlcNMC"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-us",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "HOME | Quinta De S O Franci",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/51d48e_bd36364e9b6743878b4b385e52d7ce3c~mv2.jpg/v1/fill/w_64,h_43,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/51d48e_bd36364e9b6743878b4b385e52d7ce3c~mv2.jpg",
+  "https://static.wixstatic.com/media/51d48e_0137d8d85e85440599f4ef39db7dcd5e~mv2.jpg/v1/fill/w_71,h_47,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/51d48e_0137d8d85e85440599f4ef39db7dcd5e~mv2.jpg",
+  "https://static.wixstatic.com/media/51d48e_032181b9636d42f3973a9f5f69c50382~mv2.jpg/v1/fill/w_301,h_240,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/9J6A7719.jpg",
+  "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+  "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+  "https://static.wixstatic.com/media/51d48e_3d1839da2727458583cb512be36e1504~mv2.jpg/v1/fill/w_60,h_78,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/unnamed.jpg",
+  "https://static.wixstatic.com/media/51d48e_88e82ef12ccb4ff0af0ddea59c742254~mv2.jpg/v1/fill/w_280,h_115,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/9J6A7838.jpg",
+  "https://static.wixstatic.com/media/51d48e_166e4ff91b3d4d74b3f47f36bc54cd70~mv2.png/v1/fill/w_260,h_204,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/51d48e_166e4ff91b3d4d74b3f47f36bc54cd70~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,55 @@
+{
+ "site": "https://www.casatarapoto.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casatarapoto.com",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 939 586 054",
+  "206896551",
+  "214285714",
+  "216216216",
+  "219061131",
+  "219178082"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casatarapoto/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [
+  "https://www.airbnb.nl/rooms/1333174074953366465"
+ ],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/31651566643?text=Hallo,%20ik%20heb%20een%20vraag!",
+  "https://wa.me/351939586054 ?text=Hola,%20I%20have%20a%20question!"
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Home | Casa Tarapoto. Relax. Enjoy. Aljezur.",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/f03f9b_b904efbe95ef4cf2aa214ea85a830d79%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/f03f9b_b904efbe95ef4cf2aa214ea85a830d79%7Emv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_3e6aa2da5c354bd88b54c1c96760289c~mv2.png/v1/fill/w_70,h_70,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f03f9b_3e6aa2da5c354bd88b54c1c96760289c~mv2.png",
+  "https://static.wixstatic.com/media/f03f9b_3e3031eb2987430189229a9f6c227ee8~mv2.jpg/v1/fill/w_34,h_54,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_3e3031eb2987430189229a9f6c227ee8~mv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_6ed5920c4aa14ee4b129270e076d1a4c~mv2.jpg/v1/fill/w_35,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_6ed5920c4aa14ee4b129270e076d1a4c~mv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_86fa579741bd43228607b5248ce016a1~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_86fa579741bd43228607b5248ce016a1~mv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_7e7dbbab68354c6aa870840b6b210f2b~mv2.png/v1/fill/w_34,h_45,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_7e7dbbab68354c6aa870840b6b210f2b~mv2.png",
+  "https://static.wixstatic.com/media/f03f9b_a33a09a2861041aba55607aa17763cf8~mv2.jpg/v1/fill/w_40,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_a33a09a2861041aba55607aa17763cf8~mv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_4ed43d0d2b4f4bc2a218f7dcdaf8b07e~mv2.jpg/v1/fill/w_80,h_60,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_4ed43d0d2b4f4bc2a218f7dcdaf8b07e~mv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_f54e13b981df41b09b4149a778f37395~mv2.jpg/v1/fill/w_64,h_85,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_f54e13b981df41b09b4149a778f37395~mv2.jpg",
+  "https://static.wixstatic.com/media/f03f9b_a1153aa41a364ad5ae8f4e2937a12263~mv2.jpg/v1/fill/w_80,h_48,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f03f9b_a1153aa41a364ad5ae8f4e2937a12263~mv2.jpg",
+  "https://static.wixstatic.com/media/11062b_f2ffb02bc607453abfd2d2389e6e1fa4~mv2.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f2ffb02bc607453abfd2d2389e6e1fa4~mv2.png",
+  "https://static.wixstatic.com/media/11062b_084cbbff6ae446c1b03dc3637193e77a~mv2.png/v1/fill/w_27,h_27,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_084cbbff6ae446c1b03dc3637193e77a~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

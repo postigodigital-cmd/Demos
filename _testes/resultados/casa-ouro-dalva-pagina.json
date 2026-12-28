@@ -1,0 +1,51 @@
+{
+ "site": "https://www.casaourodalva.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casaourodalva.pt/",
+ "emails": [
+  "geral@casaourodalva.pt"
+ ],
+ "telefones": [
+  "+351925600573",
+  "925 600 573",
+  "938105895"
+ ],
+ "instagram": [
+  "https://instagram.com/casaourodalva"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61561956342351"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/casa-ouro-d-alva-luxury-lodging.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Casa Ouro D'Alva - Luxury Lodging",
+ "feito_com": "WordPress 7.0.9",
+ "imagens": [
+  "https://casaourodalva.pt/wp-content/uploads/2024/07/banner.png",
+  "https://casaourodalva.pt/wp-content/uploads/2024/08/WhatsApp-Image-2024-06-25-at-10.43.30.png",
+  "https://casaourodalva.pt/wp-content/uploads/2024/08/WhatsApp-Image-2024-06-25-at-10.44.36.png",
+  "https://casaourodalva.pt/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-08-at-16.31.34-1.png",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.26-1.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.26.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.28-5.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.28-4.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.28-1.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.28-2.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.28.jpeg",
+  "https://casaourodalva.pt/wp-content/uploads/2025/03/WhatsApp-Image-2025-02-27-at-01.17.27.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

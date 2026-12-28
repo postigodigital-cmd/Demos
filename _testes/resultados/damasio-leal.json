@@ -1,0 +1,16 @@
+{
+ "site": "http://www.damasioeleal.pt/",
+ "data": "2026-12-28T23:00:17.597Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 83,
+ "boas_praticas": 59,
+ "seo": 85,
+ "primeiro_conteudo": "17.3 s",
+ "maior_conteudo": "18.0 s",
+ "tempo_total_bloqueio": "240 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

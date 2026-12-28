@@ -1,0 +1,16 @@
+{
+ "site": "http://www.moinhodasfeteiras.com/",
+ "data": "2026-12-28T22:57:30.094Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 88,
+ "boas_praticas": 76,
+ "seo": 92,
+ "primeiro_conteudo": "3.5 s",
+ "maior_conteudo": "5.9 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.002",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "http://www.facecamo.pt/",
+ "data": "2026-12-28T22:59:40.718Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 89,
+ "boas_praticas": 62,
+ "seo": 85,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "13.6 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

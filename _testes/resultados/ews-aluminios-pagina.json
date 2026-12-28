@@ -1,0 +1,29 @@
+{
+ "site": "http://www.ews-aluminiospvc.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ews-aluminiospvc.com/",
+ "emails": [
+  "geral@ews-aluminiospvc.com"
+ ],
+ "telefones": [
+  "+351 962 098 119",
+  "+351 963 778 115"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "EWS Alumínio e PVC, Lda",
+ "feito_com": null,
+ "imagens": [
+  "https://ews-aluminiospvc.com/wp-content/uploads/2025/08/EWS-Background.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

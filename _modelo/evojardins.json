@@ -1,0 +1,62 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Évojardins",
+ "marca": "Évojardins",
+ "local": "Évora · Alentejo",
+ "cor": "#1F3F22",
+ "acento": "#247A2E",
+ "etiqueta": "Jardins e piscinas",
+ "kicker": "Jardins, rega e piscinas · Évora",
+ "titulo": "Jardins que vivem bem no Alentejo.",
+ "sub": "Projeto, construção e manutenção de jardins, rega e piscinas, há mais de 25 anos.",
+ "k_serv": "Serviços",
+ "t_serv": "Do projeto à manutenção.",
+ "servicos": [
+  {
+   "nome": "Manutenção de jardins",
+   "desc": "Particulares, turismo e instituições",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Sistemas de rega",
+   "desc": "Instalação e recuperação",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscinas",
+   "desc": "Construção e espaço à volta",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 266 702 925"
+ ],
+ "telefone": "266 702 925",
+ "morada": "Rua Circular Nascente do Parque Industrial 2, Évora",
+ "cta1": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "destaques": [
+  "🌳 Mais de 25 anos",
+  "💧 Rega",
+  "🏊 Piscinas",
+  "📍 Évora"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Man_starting_a_lawn_mower_in_a_green_garden.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Anton",
+   "foto": "https://commons.wikimedia.org/wiki/File:Sprinkler_Irrigation_-_Sprinkler_head.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

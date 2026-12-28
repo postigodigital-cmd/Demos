@@ -1,0 +1,16 @@
+{
+ "site": "http://www.quintadovaleazores.pt/",
+ "data": "2026-12-28T22:57:20.150Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 43,
+ "boas_praticas": 76,
+ "seo": 82,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "11.9 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0.002",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

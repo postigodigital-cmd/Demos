@@ -1,0 +1,16 @@
+{
+ "site": "https://www.valemartinho.pt/",
+ "data": "2026-12-28T22:55:16.280Z",
+ "modo": "telemóvel",
+ "velocidade": 88,
+ "acessibilidade": 91,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "2.1 s",
+ "maior_conteudo": "3.6 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

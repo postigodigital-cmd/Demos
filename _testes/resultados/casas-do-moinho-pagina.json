@@ -1,0 +1,52 @@
+{
+ "site": "http://www.casasdomoinho.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casasdomoinho.com/",
+ "emails": [
+  "contato@exemplo.pt",
+  "jeeves@axionenterprise.cloud",
+  "reservas@casasdomoinho.com"
+ ],
+ "telefones": [
+  "200000063",
+  "200002462",
+  "200002510",
+  "282 949 266"
+ ],
+ "instagram": [
+  "https://www.instagram.com/explore/locations/583202662/casas-do-moinho-odeceixe?hl=pt"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casasdomoinho.odeceixe"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "By Casas do Moinho",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000298-18be418be6/700/IMG_2757.JPG?ph=7460e28a74",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000298-18be418be6/IMG_2757.JPG",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000012-cc0abcc0ad/101casasdomoinho20130729.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000368-4995749959/Mapa.jpeg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000238-c39fcc39fe/R.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000003-754fa754fc/86790892_202393591143800_3442411404366184448_o.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000009-81f9a81f9b/JM1_0008.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000010-51c1b51c1d/201cdm.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000017-1d7ee1d7f0/transferir.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000018-6229462296/IMG_8193.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000021-8d99c8d99f/3524813_640x640.jpg",
+  "https://7460e28a74.clvaw-cdnwnd.com/95b0d688974a1ce3cb6b2c541bb0211b/200000020-083190831d/Ode1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

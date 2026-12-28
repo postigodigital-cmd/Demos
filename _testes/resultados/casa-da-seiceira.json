@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadaseiceira.com",
+ "data": "2026-12-28T22:58:31.043Z",
+ "modo": "telemóvel",
+ "velocidade": 89,
+ "acessibilidade": 96,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "3.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

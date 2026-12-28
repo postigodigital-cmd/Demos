@@ -1,0 +1,48 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Caixilharias MC",
+ "marca": "Caixilharias MC",
+ "local": "Mundão · Viseu",
+ "cor": "#16283F",
+ "acento": "#33619E",
+ "etiqueta": "Caixilharia de alumínio",
+ "kicker": "Caixilharia de alumínio · Viseu",
+ "titulo": "Alumínio à medida da sua obra.",
+ "sub": "Janelas, portas, portões e fachadas, fabricados em Mundão, Viseu, desde 1998.",
+ "k_serv": "Produtos",
+ "t_serv": "Da janela à fachada.",
+ "servicos": [
+  {
+   "nome": "Janelas e portas",
+   "desc": "Em alumínio, por medida",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portões e guarda-corpos",
+   "desc": "Alumínio, ferro e inox",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Fachadas e pérgulas",
+   "desc": "Para casas e empresas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 232 921 415"
+ ],
+ "telefone": "232 921 415",
+ "morada": "Parque Industrial de Mundão, Viseu",
+ "cta1": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "linguas": "PT · FR",
+ "destaques": [
+  "🪟 Janelas e portas",
+  "🏢 Fachadas",
+  "🌤️ Proteção solar",
+  "📍 Viseu"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

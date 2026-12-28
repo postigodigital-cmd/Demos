@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa do Progo",
+ "local": "Calheiros · Ponte de Lima",
+ "cor": "#4A1720",
+ "acento": "#8C1F2B",
+ "etiqueta": "Casa de campo",
+ "kicker": "Casa de campo · Ponte de Lima",
+ "titulo": "A casa toda para si, em Ponte de Lima.",
+ "sub": "Três quartos, piscina e jardim em Calheiros. A receber hóspedes desde 1988.",
+ "k_unid": "A casa",
+ "t_unid": "Tudo só para o seu grupo.",
+ "morada": "Lugar do Progo 474, Calheiros, Ponte de Lima",
+ "telefone": "967 390 901",
+ "destaques": [
+  "🏡 Casa inteira",
+  "🏊 Piscina",
+  "🐾 Aceita animais",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 38
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "A casa inteira",
+   "desc": "Três quartos, para seis a sete pessoas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina e jardim",
+   "desc": "Num parque privativo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Churrasco",
+   "desc": "E cozinha totalmente equipada",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa do Progo",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Hugo Ferreira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponte_Velha_de_Ponte_de_Lima_%287%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Hugo Ferreira, CC BY-SA 4.0 · Wikimedia Commons"
+}

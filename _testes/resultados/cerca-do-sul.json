@@ -1,0 +1,16 @@
+{
+ "site": "http://www.cercadosul.com",
+ "data": "2026-12-28T23:00:25.487Z",
+ "modo": "telemóvel",
+ "velocidade": 92,
+ "acessibilidade": 63,
+ "boas_praticas": 66,
+ "seo": 83,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "3.2 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}

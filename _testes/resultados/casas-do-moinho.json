@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casasdomoinho.com",
+ "data": "2026-12-28T23:00:40.711Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 90,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "8.6 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

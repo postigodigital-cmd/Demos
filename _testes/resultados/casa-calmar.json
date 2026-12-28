@@ -1,0 +1,16 @@
+{
+ "site": "https://calmar.pt/",
+ "data": "2026-12-28T22:59:44.986Z",
+ "modo": "telemóvel",
+ "velocidade": 59,
+ "acessibilidade": 85,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "5.5 s",
+ "maior_conteudo": "5.8 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

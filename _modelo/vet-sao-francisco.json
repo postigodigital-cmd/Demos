@@ -1,0 +1,68 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Veterinária São Francisco de Assis",
+ "marca": "São Francisco de Assis",
+ "local": "Santarém",
+ "cor": "#2C3E2A",
+ "acento": "#B8501F",
+ "etiqueta": "Clínica veterinária",
+ "kicker": "Clínica veterinária · Santarém",
+ "titulo": "A cuidar dos animais de Santarém desde 1980.",
+ "sub": "Consultas, exames, cirurgia e visitas a casa, para cães, gatos e animais exóticos.",
+ "k_serv": "Serviços",
+ "t_serv": "Cães, gatos e não só.",
+ "servicos": [
+  {
+   "nome": "Consulta e vacinação",
+   "desc": "Da primeira vacina à idade sénior",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Exames",
+   "desc": "Análises, radiografia e ecografia"
+  },
+  {
+   "nome": "Cirurgia",
+   "desc": "E internamento"
+  },
+  {
+   "nome": "Domicílio",
+   "desc": "Veterinário em sua casa"
+  }
+ ],
+ "horario": [
+  "Dias úteis, 10h00–20h00",
+  "Sábado, 9h00–13h00",
+  "Telefone: 243 140 332"
+ ],
+ "telefone": "243 140 332",
+ "morada": "Praceta Capitão Varela Santos 14, Santarém",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🐶 Desde 1980",
+  "🦜 Animais exóticos",
+  "🏠 Domicílios",
+  "📍 Santarém"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 105
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Veterinarian Pet Alliance",
+   "foto": "https://commons.wikimedia.org/wiki/File:Small_dog_watching_a_hand-held_treat_at_a_veterinary_clinic_in_Newark%2C_New_Jersey.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Veterinarian Pet Alliance, CC BY 4.0 · Wikimedia Commons"
+}

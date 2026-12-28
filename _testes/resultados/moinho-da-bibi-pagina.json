@@ -1,0 +1,7 @@
+{
+ "site": "http://www.moinhodabibi.com/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "http://www.moinhodabibi.com/",
+ "erro": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+}

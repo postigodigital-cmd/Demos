@@ -1,0 +1,43 @@
+{
+ "site": "http://www.quintadaribeiradaurze.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadaribeiradaurze.com/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "quintadaribeiradaurze@gmail.com",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 966 578 379",
+  "240107265",
+  "254535241",
+  "264752614"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Quinta da Ribeira da Urze",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/1205af_2469b2d523fc4362901ca2c0fadca3bf~mv2.jpg/v1/fill/w_1280,h_853,al_c/1205af_2469b2d523fc4362901ca2c0fadca3bf~mv2.jpg",
+  "https://static.wixstatic.com/media/1205af_1b73839bf42b4ffe995f09d7a1aa90a8~mv2.png/v1/fill/w_52,h_60,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1205af_1b73839bf42b4ffe995f09d7a1aa90a8~mv2.png",
+  "https://static.wixstatic.com/media/1205af_1112738709cc43d986ecad6f39ad174e~mv2.jpg/v1/fill/w_122,h_42,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/image001.jpg",
+  "https://static.wixstatic.com/media/4a8efa_eeecf8e7ed804545824383c233d3f31f.png/v1/fill/w_45,h_49,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4a8efa_eeecf8e7ed804545824383c233d3f31f.png",
+  "https://static.wixstatic.com/media/4a8efa_5ecfb749023e4d56a66263c1dfe5da14.png/v1/fill/w_45,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4a8efa_5ecfb749023e4d56a66263c1dfe5da14.png",
+  "https://static.wixstatic.com/media/4a8efa_9e83c6bcb15b4ae88a15956448487ad5.png/v1/fill/w_50,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4a8efa_9e83c6bcb15b4ae88a15956448487ad5.png",
+  "https://static.wixstatic.com/media/4a8efa_a397c9c31d864d90a8f97490ec40032d.jpg/v1/fill/w_58,h_25,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4a8efa_a397c9c31d864d90a8f97490ec40032d.jpg",
+  "https://static.wixstatic.com/media/4a8efa_668d4c0cc7ae45488297e7bd5f681d47.png/v1/fill/w_44,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4a8efa_668d4c0cc7ae45488297e7bd5f681d47.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

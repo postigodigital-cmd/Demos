@@ -1,0 +1,48 @@
+{
+ "site": "https://www.vilarseco.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vilarseco.com/pt",
+ "emails": [
+  "info@vilarseco.com"
+ ],
+ "telefones": [
+  "+351 910 111 930",
+  "218199215"
+ ],
+ "instagram": [
+  "https://www.instagram.com/solardevilarseco/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/p/Solar-de-Vilar-Seco-61556023226268/"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/solar-de-vilar-seco.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351910111930?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Solar%20de%20Vilar%20Seco."
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Solar de Vilar Seco | Turismo Rural no Dão, Nelas",
+ "feito_com": null,
+ "imagens": [
+  "https://vilarseco.com/images/hero-1.webp",
+  "https://vilarseco.com/images/facade-v2.jpg",
+  "https://vilarseco.com/images/stairwell.webp",
+  "https://vilarseco.com/images/garden-v2.jpg",
+  "https://vilarseco.com/images/pool-new.jpg",
+  "https://vilarseco.com/images/murta-1.webp",
+  "https://vilarseco.com/images/castanheiro-1.webp",
+  "https://vilarseco.com/images/freixo-1.webp",
+  "https://vilarseco.com/images/buxo-1.webp",
+  "https://vilarseco.com/images/garden-camelias.png",
+  "https://vilarseco.com/images/courtyard-v2.jpg",
+  "https://vilarseco.com/images/hero-4.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -11,6 +11,9 @@ permissions:
 jobs:
   teste:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2, 3, 4, 5] }   # seis máquinas ao mesmo tempo, cada site medido sozinho na sua
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,9 +30,9 @@ jobs:
               --form-factor=mobile --chrome-flags="--headless=new --no-sandbox" --max-wait-for-load=45000 \
               || { echo "{\"site\":\"$url\",\"erro\":\"teste falhou\"}" > "_testes/resultados/$slug.json"; continue; }
             python3 _testes/resumo.py /tmp/lh.json "$slug" "$url"
-          done < _testes/sites.txt
+          done < <(awk 'NR%6==${{ matrix.parte }}' _testes/sites.txt)
       - name: Guardar
         run: |
           git config user.name "Postigo Digital"; git config user.email "postigodigital@gmail.com"
           git add -A _testes
-          git diff --cached --quiet || (git commit -m "Resultados dos testes de sites" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*7)); done; exit 1))
+          git diff --cached --quiet || (git commit -m "Resultados dos testes de sites" && (for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push && exit 0; sleep $((i*7)); done; exit 1))

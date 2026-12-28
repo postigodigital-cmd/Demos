@@ -1,0 +1,16 @@
+{
+ "site": "https://barrancodafonte.pt/",
+ "data": "2026-12-28T22:58:45.131Z",
+ "modo": "telemóvel",
+ "velocidade": 87,
+ "acessibilidade": 92,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "4.0 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

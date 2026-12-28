@@ -1,0 +1,42 @@
+{
+ "site": "https://www.montedabemposta.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.montedabemposta.pt/m/",
+ "emails": [
+  "res@montedabemposta.pt"
+ ],
+ "telefones": [
+  "+351 964513088"
+ ],
+ "instagram": [
+  "https://www.instagram.com/montedabemposta/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/montebemposta"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Homepage - Monte da Bemposta O campo à volta o Mar em frente",
+ "feito_com": "Guestcentric website builder",
+ "imagens": [
+  "https://www.montedabemposta.pt/media/monte-da-bemposta-bannerbemposta-final-21-1-1.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-mobile-bannerbemposta-final-21-1-1.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkbemposta-final-2.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkporto-covo1-292.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkpanoramic2.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkbemposta-final-39.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkbemposta-final-284-2.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkbemposta-final-1875.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkbemposta-final-161.jpg",
+  "https://static.guestcentric.net/bin/244e2f81bfdba4e4/monte-da-bemposta-imageLinkposts_bemposta.webp",
+  "https://www.montedabemposta.pt/media/imgs/monte-da-bemposta-footerbarraprr.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

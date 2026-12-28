@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadopoco.pt/",
+ "data": "2026-12-28T22:56:28.692Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 59,
+ "boas_praticas": 62,
+ "seo": 75,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "55.9 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.056",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

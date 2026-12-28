@@ -1,0 +1,57 @@
+{
+ "site": "http://www.montevivo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://en.montevivo.com/",
+ "emails": [
+  "info@montevivo.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "205493631",
+  "209999999",
+  "214748364",
+  "215519915",
+  "217593749",
+  "223241526"
+ ],
+ "instagram": [],
+ "facebook": [
+  "http://www.facebook.com/montedachoca",
+  "https://www.facebook.com/montedachoca/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de-de",
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2025,
+ "titulo": "Monte da Choça | The Farm | Costa Vicentina | Portugal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/0339b0_6c02e8ccc135460997de2564217d3ab7~mv2.png/v1/fill/w_2500,h_1589,al_c/0339b0_6c02e8ccc135460997de2564217d3ab7~mv2.png",
+  "https://static.wixstatic.com/media/0339b0_6131f28068f443278305cd1d2ffda573~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_6131f28068f443278305cd1d2ffda573~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_c2488279493147858c61a9e75a736a40~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_c2488279493147858c61a9e75a736a40~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_0181d5f7df5c426a835170c7387d868d~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_0181d5f7df5c426a835170c7387d868d~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_8292dff0d7fe4320ae0bc399c1450a5b~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_8292dff0d7fe4320ae0bc399c1450a5b~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_9df77b11b8674521bf81f3001fbf344b~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_9df77b11b8674521bf81f3001fbf344b~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_f9f65ec6ccb54dc09407300924586baa~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_f9f65ec6ccb54dc09407300924586baa~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_388fb311fe654c3db6b211e3fd374deb~mv2.jpg/v1/fill/w_135,h_135,fp_0.08_0.12,q_90,enc_avif,quality_auto/0339b0_388fb311fe654c3db6b211e3fd374deb~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_a139264cccb146d1a7d681c274cd9d12~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_a139264cccb146d1a7d681c274cd9d12~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_396abf28184c49efa529168a873cc433~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_396abf28184c49efa529168a873cc433~mv2.jpg",
+  "https://static.wixstatic.com/media/0339b0_7be84bcacc9c4434af38fbe2768f640d~mv2.jpg/v1/fill/w_135,h_135,q_90,enc_avif,quality_auto/0339b0_7be84bcacc9c4434af38fbe2768f640d~mv2.jpg",
+  "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

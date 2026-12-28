@@ -1,0 +1,46 @@
+{
+ "site": "http://www.serralhariaafl.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.serralhariaafl.com/",
+ "emails": [
+  "eral@serralhariaafl.com",
+  "geral@serralhariaafl.com",
+  "wght@100..900",
+  "wght@200..700"
+ ],
+ "telefones": [
+  "+351 232 469 913",
+  "+351 936 568 197",
+  "+351 968 526 650",
+  "209320450",
+  "216125187",
+  "233406054"
+ ],
+ "instagram": [
+  "http://instagram.com/",
+  "https://instagram.com/serralhariaafl/"
+ ],
+ "facebook": [
+  "https://facebook.com/",
+  "https://facebook.com/serralhariaAFL/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/+351 968 526 650",
+  "https://wa.me/00351968526650"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Serralharia AFL - Fabricante de Caixilharias  de qualidade",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/51fa796a/dms3rep/multi/opt/AFL-Branco-108w.png",
+  "https://irp.cdn-website.com/51fa796a/dms3rep/multi/opt/AFL1-164w.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

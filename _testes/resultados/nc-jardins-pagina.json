@@ -1,0 +1,28 @@
+{
+ "site": "http://www.ncjardins.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ncjardins.pt/",
+ "emails": [
+  "ncjardins@gmail.com"
+ ],
+ "telefones": [
+  "+351965250148"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Manutenção e Construção de Jardins — Évora, Beja e Portalegre | NC Jardins",
+ "feito_com": null,
+ "imagens": [
+  "https://ncjardins.pt/og-image.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

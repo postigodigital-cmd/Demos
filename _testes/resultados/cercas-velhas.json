@@ -1,0 +1,16 @@
+{
+ "site": "https://www.cercasvelhas.pt/",
+ "data": "2026-12-28T22:57:08.394Z",
+ "modo": "telemóvel",
+ "velocidade": 80,
+ "acessibilidade": 68,
+ "boas_praticas": 96,
+ "seo": 83,
+ "primeiro_conteudo": "2.0 s",
+ "maior_conteudo": "5.0 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

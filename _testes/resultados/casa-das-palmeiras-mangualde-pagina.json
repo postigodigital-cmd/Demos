@@ -1,0 +1,45 @@
+{
+ "site": "https://www.casadaspalmeiras.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadaspalmeiras.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [
+  "https://www.instagram.com/casadaspalmeiras_naturehouses/",
+  "https://www.instagram.com/stories/highlights/18053074270460710/",
+  "https://www.instagram.com/stories/highlights/18330307897030545/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/pg/CasaDasPalmeiras"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/?l=pt&apikey=NlAbX3IUPRtS9xCmPTkvCtY0gZnQ2Lhc"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/967841781"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa das Palmeiras - Nature Houses & Pedagogic Farm - Casas de Campo e Quinta Pedagógica",
+ "feito_com": null,
+ "imagens": [
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/published/untitled-1-05.png?1743154779",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/editor/joana-casadaspalmeiras-1.jpg?1664991439",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/edited/mariana-casadaspalmeiras.jpg?1664989354",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/piqueniques-na-quinta-pedag-gica-3_orig.jpg",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/passeio-de-ponei-na-quinta-pedag-gica_orig.jpg",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/whatsapp-image-2024-05-10-at-10-45-36_orig.jpeg",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/published/img20240330150309-1.jpg?1715332853",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/published/cp01.jpeg",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/published/untitled-1-05.png",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/editor/joana-casadaspalmeiras-1.jpg",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/edited/mariana-casadaspalmeiras.jpg",
+  "https://www.casadaspalmeiras.pt/uploads/1/7/1/3/17131402/published/img20240330150309-1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

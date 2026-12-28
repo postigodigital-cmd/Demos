@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casas do Moinho",
+ "local": "Odeceixe · Aljezur",
+ "cor": "#123A52",
+ "acento": "#1C6C96",
+ "etiqueta": "Turismo de aldeia",
+ "kicker": "Turismo de aldeia · Odeceixe",
+ "titulo": "Viver a aldeia, a 3 km da praia.",
+ "sub": "Antigas casas de Odeceixe, um b&b e uma piscina, a dois passos da Rota Vicentina.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Casa inteira ou quarto.",
+ "morada": "Rua 25 de Abril 113/115, Odeceixe",
+ "telefone": "282 949 266",
+ "destaques": [
+  "🏡 8 casas T1",
+  "🏊 Piscina",
+  "🏄 Surf",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 343
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Casas de aldeia",
+   "desc": "Oito casas T1, com cozinha e alpendre",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Altinho b&b",
+   "desc": "Seis quartos com entrada independente",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina",
+   "desc": "Com jacuzzi, para casas de aldeia e b&b",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casas do Moinho",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Beeston",
+   "foto": "https://commons.wikimedia.org/wiki/File:Praia_de_Odeceixe_Mar_11_November_2013_%282%29.JPG",
+   "licenca": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Beeston, CC BY 3.0 · Wikimedia Commons"
+}

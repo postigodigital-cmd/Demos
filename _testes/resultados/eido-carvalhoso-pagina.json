@@ -1,0 +1,45 @@
+{
+ "site": "http://www.eidodocarvalhoso.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.eidodocarvalhoso.com:443/pt/",
+ "emails": [
+  "eidodocarvalhoso.casadecampo@gmail.com"
+ ],
+ "telefones": [
+  "+351 916 752 071",
+  "+351916752071",
+  "220926539",
+  "262018064",
+  "965763248"
+ ],
+ "instagram": [
+  "//www.instagram.com/eidodocarvalhosocasadecampo/"
+ ],
+ "facebook": [
+  "//www.facebook.com/eidodocarvalhosocasadecampo"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2020,
+ "titulo": "Eido do Carvalhoso website- Arcos de Valdevez casa de campo",
+ "feito_com": "www.eidodocarvalhoso.com",
+ "imagens": [
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/normal_b3a1fbe4-22cf-4541-beb8-d241e0a75c39.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/normal_1246ab26-e842-4357-bb12-ce48e3ef5ce8.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/normal_75dd9f92-b434-4d11-b686-8bb71adf5320.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/normal_slide-03-1606217762.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/normal_slide-04.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/normal_slide-05.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/mlg/small_mob-eido.png",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/general/bn/mobile_b3a1fbe4-22cf-4541-beb8-d241e0a75c39.jpg",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/content/photo/transferir.png",
+  "https://s3-cdn.hotellinksolutions.com/hls/data/5008/website/content/photo/sem-t--tulo.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

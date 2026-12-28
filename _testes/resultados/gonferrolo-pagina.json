@@ -1,0 +1,7 @@
+{
+ "site": "http://www.gonferrolo.com/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "http://www.gonferrolo.com/",
+ "erro": "<urlopen error [Errno 101] Network is unreachable>"
+}

@@ -1,0 +1,63 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Damásio & Leal",
+ "marca": "Damásio & Leal",
+ "local": "Ortigosa · Leiria",
+ "cor": "#3A3734",
+ "acento": "#9A5F14",
+ "etiqueta": "Caixilharia de madeira",
+ "kicker": "Caixilharia e carpintaria · Leiria",
+ "titulo": "Janelas de madeira, feitas em Leiria.",
+ "sub": "Caixilharia em madeira e madeira com alumínio, e carpintaria de interiores, desde 1998.",
+ "k_serv": "Produtos",
+ "t_serv": "Da janela ao interior.",
+ "servicos": [
+  {
+   "nome": "Janelas de madeira",
+   "desc": "Com marca própria, Caixiliz®",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Carpintarias interiores",
+   "desc": "Madeira também dentro de casa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Madeira com alumínio",
+   "desc": "Madeira por dentro, alumínio por fora",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 244 614 707"
+ ],
+ "telefone": "244 614 707",
+ "morada": "Rua do Antigo Polidesportivo 100, Zona Industrial de Ortigosa",
+ "cta1": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "linguas": "PT · EN · FR",
+ "destaques": [
+  "🪵 Desde 1998",
+  "🏷️ Marcação CE",
+  "♻️ Classe+",
+  "📍 Leiria"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cozy_living_room_with_tropical_patterned_armchair_and_natural_light_from_large_windows.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Shixart1985, CC BY 2.0 · Wikimedia Commons"
+}

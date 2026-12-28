@@ -1,0 +1,49 @@
+{
+ "site": "http://www.moinhodasfeteiras.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.moinhodasfeteiras.com/",
+ "emails": [
+  "ie10-viewport-bug-workaround.js@1.0.0",
+  "jquery@3.3.1",
+  "lazysizes@4.0.1",
+  "leaflet@1.3.1",
+  "lodash3@3.10.1",
+  "mail@moinhodasfeteiras.com",
+  "moment@2.19.4",
+  "photoswipe@4.1.2",
+  "picturefill@3.0.2",
+  "proto-polyfill@1.5.0",
+  "smooth-scroll@12.1.5",
+  "swiper@4.0.7",
+  "vanilla-text-mask@3.2.2"
+ ],
+ "telefones": [
+  "917 001 030"
+ ],
+ "instagram": [
+  "https://www.instagram.com/moinho.das.feteiras/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/moinhodasfeteiras"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Home | Moinho das Feteiras",
+ "feito_com": null,
+ "imagens": [
+  "https://webbox.imgix.net/images/hpltwlegjdupozvc/03576027-a124-4191-9f9a-ea97a30bb034.png",
+  "https://webbox.imgix.net/images/hpltwlegjdupozvc/65733db9-d2b1-4646-a8c6-763723598d7b.jpg",
+  "https://webbox.imgix.net/images/hpltwlegjdupozvc/cba0dc65-b9cf-4b45-94f1-ec0a2372b444.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

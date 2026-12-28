@@ -1,0 +1,39 @@
+{
+ "site": "http://www.tudonovopinturas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://tudonovopinturas.pt/",
+ "emails": [
+  "pinturastudonovo@gmail.com"
+ ],
+ "telefones": [
+  "+351 960 108 336"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Tudo Novo Pinturas — Pintura Interior e Exterior em Braga",
+ "feito_com": null,
+ "imagens": [
+  "https://tudonovopinturas.pt/imagens/hero.jpg",
+  "https://tudonovopinturas.pt/imagens/sala-pintura.jpg",
+  "https://tudonovopinturas.pt/imagens/moradia-piscina.jpg",
+  "https://tudonovopinturas.pt/imagens/ETICS-aplicacao.jpg",
+  "https://tudonovopinturas.pt/imagens/papel-decorativo.jpg",
+  "https://tudonovopinturas.pt/imagens/fachada-moderna.jpg",
+  "https://tudonovopinturas.pt/imagens/muro-industrial.jpg",
+  "https://tudonovopinturas.pt/imagens/depois-1.jpg",
+  "https://tudonovopinturas.pt/imagens/antes-1.jpg",
+  "https://tudonovopinturas.pt/imagens/depois-2.jpg",
+  "https://tudonovopinturas.pt/imagens/antes-2.jpg",
+  "https://tudonovopinturas.pt/imagens/depois-3.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

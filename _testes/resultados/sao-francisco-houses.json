@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadesaofranciscohouses.pt/",
+ "data": "2026-12-28T22:55:30.797Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 95,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "1.7 s",
+ "maior_conteudo": "10.4 s",
+ "tempo_total_bloqueio": "160 ms",
+ "estabilidade_cls": "0.073",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,36 @@
+{
+ "site": "http://www.moinhopontevelha.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.moinhopontevelha.com/pt/",
+ "emails": [],
+ "telefones": [
+  "910 809 999"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/MoinhoDaPonteVelha"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Refúgio perfeito em Bragança",
+ "feito_com": null,
+ "imagens": [
+  "https://www.moinhopontevelha.com/img/upload/braganca/medium/rio-de-onor-casas-margem.jpg",
+  "https://www.moinhopontevelha.com/img/upload/exterior/medium/img-0249.jpg",
+  "https://www.moinhopontevelha.com/img/upload/quarto_das_oliveiras/medium/img-1686.JPG",
+  "https://www.moinhopontevelha.com/img/upload/quarto_da_terra_fria/medium/bf0b05eae92e7f8b494d95fcb21bff78bef756ec.JPG",
+  "https://www.moinhopontevelha.com/img/upload/quarto_terra_do_vinho/medium/img-1649.JPG",
+  "https://www.moinhopontevelha.com/img/upload/quarto_da_terra_quente/medium/img-1639.JPG",
+  "https://www.moinhopontevelha.com/img/upload/terra_das_amendoeiras/medium/img-1713.JPG",
+  "https://www.moinhopontevelha.com/img/upload/2026/medium/voucher-casa-moinho-da-ponte-velha.jpg",
+  "https://www.moinhopontevelha.com/img/upload/moinho_2025/medium/bragana-neve.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

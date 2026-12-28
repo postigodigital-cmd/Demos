@@ -1,0 +1,46 @@
+{
+ "site": "http://www.montedaxara.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://montedaxara.com/",
+ "emails": [
+  "montedaxara@gmail.com"
+ ],
+ "telefones": [
+  "+351 965337214",
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/montedaxara/"
+ ],
+ "facebook": [
+  "https://pt-pt.facebook.com/montedaxara/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Monte da Xara || Casa de campo em Aljezur || Costa Vicentina Algarve",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://montedaxara.com/library/themes/xara/assets/images/resources/uk.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/resources/inicio-1.jpg",
+  "https://montedaxara.com/library/themes/xara/assets/images/marcas/booking_xara.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/resources/sobre-1-1.jpg",
+  "https://montedaxara.com/library/themes/xara/assets/images/resources/sobre-2.jpg",
+  "https://montedaxara.com/library/themes/xara/assets/images/marcas/clean.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/marcas/rota.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/marcas/natur.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/marcas/turismo.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/marcas/tripadvisor.png",
+  "https://montedaxara.com/library/themes/xara/assets/images/resources/about-1-1.jpg",
+  "https://montedaxara.com/library/themes/xara/assets/images/resources/about-1-2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

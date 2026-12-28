@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Quinta de la Barandica",
+ "marca": "La Barandica",
+ "local": "Malhadas · Miranda do Douro",
+ "cor": "#3A4224",
+ "acento": "#66752C",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Miranda do Douro",
+ "titulo": "O planalto mirandês, em família.",
+ "sub": "Uma casa antiga da aldeia de Malhadas, a cinco quilómetros de Miranda do Douro.",
+ "k_unid": "A casa",
+ "t_unid": "Acordar com os pássaros.",
+ "morada": "Rua Caminho de Miranda, Malhadas",
+ "telefone": "273 417 226",
+ "destaques": [
+  "🛏️ 7 quartos",
+  "🏊 Piscina",
+  "🦅 Douro Internacional",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,5",
+   "fonte": "Google",
+   "total": 31
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Sete quartos",
+   "desc": "Até catorze hóspedes, numa casa renovada em 2008",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina",
+   "desc": "Com espreguiçadeiras, para o verão",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "À mesa",
+   "desc": "Refeições com produtos regionais DOP",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Xemenendura",
+   "foto": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Duero_en_Miranda_do_Douro.jpeg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Xemenendura, CC BY-SA 3.0 · Wikimedia Commons"
+}

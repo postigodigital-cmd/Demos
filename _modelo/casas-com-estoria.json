@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Casas com Estória",
+ "local": "Santa Comba Dão · Viseu",
+ "cor": "#26364A",
+ "acento": "#46698C",
+ "etiqueta": "Casas de granito",
+ "kicker": "Alojamento local · Santa Comba Dão",
+ "titulo": "Cada casa guarda uma estória.",
+ "sub": "Casas de granito, quartos e estúdios recuperados, no centro de Santa Comba Dão.",
+ "k_unid": "As casas",
+ "t_unid": "Escolha a sua estória.",
+ "morada": "Largo do Rossio 1, 3 e 5, Santa Comba Dão",
+ "telefone": "918 795 623",
+ "destaques": [
+  "🏠 Casas de granito",
+  "🚲 Ecopista do Dão",
+  "🌊 Barragem da Aguieira",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 75
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Casas do Rossio",
+   "desc": "Três casas de granito no Largo do Rossio",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Loja do Sr. Costa",
+   "desc": "A antiga mercearia, hoje com quartos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pensão Luisinha",
+   "desc": "No Largo Eng. Urbano, no centro",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casas com Estória",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Pedro",
+   "foto": "https://commons.wikimedia.org/wiki/File:Santa_Comba_D%C3%A3o_DSC_0085_%2852609746339%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Pedro, CC BY 2.0 · Wikimedia Commons"
+}
