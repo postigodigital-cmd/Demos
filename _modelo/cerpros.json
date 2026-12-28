@@ -1,0 +1,59 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Cerpros",
+ "marca": "Cerpros",
+ "local": "Portalegre",
+ "cor": "#0B3F52",
+ "acento": "#00799A",
+ "etiqueta": "Clínica médica",
+ "kicker": "Clínica de especialidades · Portalegre",
+ "titulo": "A consulta de que precisa, em Portalegre.",
+ "sub": "Mais de vinte especialidades, enfermagem, fisioterapia e análises na mesma morada.",
+ "k_serv": "Consultas e serviços",
+ "t_serv": "Encontre a sua consulta.",
+ "servicos": [
+  {
+   "nome": "Consultas",
+   "desc": "Da pediatria à ortopedia",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Fisioterapia",
+   "desc": "E tratamento da dor crónica"
+  },
+  {
+   "nome": "Análises e exames",
+   "desc": "Sem sair de Portalegre"
+  },
+  {
+   "nome": "Medicina do trabalho",
+   "desc": "Para empresas da região"
+  }
+ ],
+ "horario": [
+  "Telefone: 245 339 020"
+ ],
+ "telefone": "245 339 020",
+ "morada": "Rua de São Bernardo 6, Portalegre",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🩺 Mais de 20 especialidades",
+  "💪 Fisioterapia",
+  "💉 Enfermagem",
+  "📍 Portalegre"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "melvil",
+   "foto": "https://commons.wikimedia.org/wiki/File:Stethoscope-ja-2019.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: melvil, CC BY-SA 4.0 · Wikimedia Commons"
+}

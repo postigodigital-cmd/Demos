@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Rosa dos Ventos",
+ "local": "Zambujeira do Mar · Odemira",
+ "cor": "#143F48",
+ "acento": "#1B7C84",
+ "etiqueta": "Hospedagem junto à praia",
+ "kicker": "Hospedagem · Zambujeira do Mar",
+ "titulo": "A praia da Zambujeira a 500 metros.",
+ "sub": "Dez quartos duplos, pátio interior e pequeno-almoço incluído, ao lado da Rota Vicentina.",
+ "k_unid": "A hospedagem",
+ "t_unid": "Dormir perto do mar.",
+ "morada": "Rua Nossa Senhora do Mar, Zambujeira do Mar",
+ "telefone": "925 317 401",
+ "destaques": [
+  "🏖️ Praia a 500 m",
+  "🥾 Rota Vicentina",
+  "☕ Pequeno-almoço",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,5",
+   "fonte": "Google",
+   "total": 283
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Dez quartos duplos",
+   "desc": "Com casa de banho, TV e frigorífico",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "Incluído na estadia",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Trilho dos Pescadores",
+   "desc": "A Rota Vicentina passa a poucos metros",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Rosa dos Ventos",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "PauloMadeiraMarques",
+   "foto": "https://commons.wikimedia.org/wiki/File:IMG_20160912_001824_Joia_do_litoral.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Tulumnes",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rock_formations_at_Praia_da_Zambujeira_do_Mar%2C_Alentejo%2C_Portugal.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: PauloMadeiraMarques, CC BY-SA 4.0 · Wikimedia Commons"
+}

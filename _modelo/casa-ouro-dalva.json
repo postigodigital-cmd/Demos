@@ -1,0 +1,59 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa Ouro D'Alva",
+ "local": "Penalva do Castelo · Viseu",
+ "cor": "#2B2C2E",
+ "acento": "#94700F",
+ "etiqueta": "Apartamentos com spa",
+ "kicker": "Alojamento e spa · Penalva do Castelo",
+ "titulo": "Acordar com vista para a montanha.",
+ "sub": "Apartamentos T0, T1 e T2 com cozinha, no centro de Penalva do Castelo, e um spa panorâmico.",
+ "k_unid": "Os apartamentos",
+ "t_unid": "Do T0 ao T2.",
+ "morada": "Rua da Misericórdia 1, Penalva do Castelo",
+ "telefone": "925 600 573",
+ "destaques": [
+  "🧖 Spa panorâmico",
+  "🍳 Cozinha equipada",
+  "🅿️ Estacionamento",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "5,0",
+   "fonte": "Google",
+   "total": 30
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Montanha T2",
+   "desc": "Até 8 pessoas, com terraço privativo",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Villa T0",
+   "desc": "Para dois, com cozinha equipada",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "SPA & Wellness",
+   "desc": "Sauna, banho de vapor e jacuzzi panorâmicos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa Ouro D'Alva",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "AleWi",
+   "foto": "https://commons.wikimedia.org/wiki/File:Sauna%2C_Clarion_Hotel_Karlatornet%2C_Elements_Spa_-_20250330_-_15.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

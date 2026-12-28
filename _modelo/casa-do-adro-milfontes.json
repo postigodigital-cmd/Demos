@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa do Adro da Igreja",
+ "marca": "Casa do Adro",
+ "local": "Vila Nova de Milfontes · Odemira",
+ "cor": "#23435A",
+ "acento": "#2E6F98",
+ "etiqueta": "Turismo de habitação",
+ "kicker": "Turismo de habitação · Vila Nova de Milfontes",
+ "titulo": "Milfontes, da varanda até à praia.",
+ "sub": "Sete quartos no centro histórico, a 100 metros da praia.",
+ "k_unid": "A casa",
+ "t_unid": "Sete quartos, uma casa.",
+ "morada": "Rua Diário de Notícias 10, Vila Nova de Milfontes",
+ "telefone": "917 171 811",
+ "destaques": [
+  "🏖️ Praia a 100 m",
+  "🥾 Rota Vicentina",
+  "☕ Pequeno-almoço",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 223
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Sete quartos",
+   "desc": "Todos com casa de banho privativa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "E bebidas e fruta à disposição",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "No centro histórico",
+   "desc": "Junto à igreja, com a praia a 100 metros",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vila_Nova_de_Milfontes_-_Portugal_%2848009793097%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Rockysantos",
+   "foto": "https://commons.wikimedia.org/wiki/File:Church_in_Vila_nova_de_Milfontes.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

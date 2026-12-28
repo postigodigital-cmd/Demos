@@ -1,0 +1,73 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Centro Veterinário de Alcanede",
+ "marca": "Vet Alcanede",
+ "local": "Alcanede · Santarém",
+ "cor": "#0E4A43",
+ "acento": "#0B7D6E",
+ "etiqueta": "Centro veterinário",
+ "kicker": "Alcanede e Rio Maior",
+ "titulo": "O seu melhor amigo em boas mãos.",
+ "sub": "Consultas, cirurgia, banhos e domicílios, em Alcanede e Rio Maior, desde 2014.",
+ "k_serv": "Serviços",
+ "t_serv": "Do check-up à cirurgia.",
+ "servicos": [
+  {
+   "nome": "Consulta e vacinas",
+   "desc": "Medicina geral e nutrição",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Banhos e tosquias",
+   "desc": "Com hora marcada"
+  },
+  {
+   "nome": "Cirurgia e imagiologia",
+   "desc": "Ecografia, radiologia e análises"
+  },
+  {
+   "nome": "Domicílio",
+   "desc": "Consultas em casa e transporte urgente"
+  }
+ ],
+ "horario": [
+  "Urgências 24 horas: 913 462 616",
+  "Telefone: 243 409 058"
+ ],
+ "telefone": "243 409 058",
+ "morada": "Rua da Cidade de Santarém 55, Alcanede",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🚑 Urgências 24 h",
+  "🏠 Domicílios",
+  "✂️ Tosquias",
+  "📍 Duas clínicas"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 93
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Veterinarian Pet Alliance",
+   "foto": "https://commons.wikimedia.org/wiki/File:Syringe-based_care_of_a_small_brown_dog_in_Newark%2C_New_Jersey.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Tikita-Lille",
+   "foto": "https://commons.wikimedia.org/wiki/File:TIKITA-TOILETTAGE-2.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Veterinarian Pet Alliance, CC BY 4.0 · Wikimedia Commons"
+}

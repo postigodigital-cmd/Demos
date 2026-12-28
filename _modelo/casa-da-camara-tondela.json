@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa da Câmara",
+ "local": "Tondela · Viseu",
+ "cor": "#24382C",
+ "acento": "#3E6E56",
+ "etiqueta": "Turismo de habitação",
+ "kicker": "Turismo de habitação · Tondela",
+ "titulo": "Uma casa da Beira Alta, com tempo.",
+ "sub": "Quatro suites, piscina e jardim, entre o Caramulo e a Serra da Estrela.",
+ "k_unid": "A casa",
+ "t_unid": "Quatro suites, até oito pessoas.",
+ "morada": "Av. 24 de Junho 60, Tondela",
+ "telefone": "967 337 955",
+ "destaques": [
+  "🛏️ 4 suites",
+  "🏊 Piscina",
+  "🚲 Ecopista do Dão",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,5",
+   "fonte": "Google",
+   "total": 55
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quatro suites",
+   "desc": "No 1.º andar, com acesso independente",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina e jardim",
+   "desc": "Com churrasqueira e mesa para dez",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "Produtos regionais, no salão ou ao ar livre",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa da Câmara",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Serra_do_Caramulo_-_Portugal_%283347548064%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

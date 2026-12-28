@@ -1,0 +1,3 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/IMG_20160912_001824_Joia_do_litoral.jpg/1920px-IMG_20160912_001824_Joia_do_litoral.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Breakfast_table_with_pancakes_%28Unsplash%29.jpg/1920px-Breakfast_table_with_pancakes_%28Unsplash%29.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Rock_formations_at_Praia_da_Zambujeira_do_Mar%2C_Alentejo%2C_Portugal.jpg/1920px-Rock_formations_at_Praia_da_Zambujeira_do_Mar%2C_Alentejo%2C_Portugal.jpg

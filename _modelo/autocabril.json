@@ -1,0 +1,79 @@
+{
+ "icos": [
+  "ok",
+  "rel",
+  "doc",
+  "pessoas"
+ ],
+ "tipo": "empresas",
+ "modelo": "tecnico",
+ "nome": "Escola de Condução AutoCabril",
+ "marca": "AutoCabril",
+ "local": "Vila Real",
+ "cor": "#262B5E",
+ "acento": "#C01F63",
+ "etiqueta": "Escola de condução",
+ "cta_curto": "Inscrever",
+ "kicker": "Escola de condução · Vila Real",
+ "titulo": "Da mota ao pesado, a tua carta começa aqui.",
+ "sub": "Todas as categorias e formação de motoristas profissionais, em Vila Real.",
+ "k_serv": "Cartas e formação",
+ "t_serv": "Qual é a tua?",
+ "servicos": [
+  {
+   "nome": "Ligeiros",
+   "desc": "Categoria B"
+  },
+  {
+   "nome": "Motociclos",
+   "desc": "Todas as categorias"
+  },
+  {
+   "nome": "Pesados e reboques",
+   "desc": "Mercadorias e passageiros"
+  },
+  {
+   "nome": "Capacidade profissional",
+   "desc": "Para motoristas de pesados"
+  }
+ ],
+ "passos": [
+  [
+   "Escolhe a carta",
+   "Ligeiros, mota ou pesados"
+  ],
+  [
+   "Junta os documentos",
+   "Dizemos-te o que é preciso"
+  ],
+  [
+   "Começa as aulas",
+   "Combinamos os horários contigo"
+  ]
+ ],
+ "pedido": {
+  "lbl": "Fazer a pré-inscrição",
+  "campo": "Nome e telemóvel",
+  "ico": "doc",
+  "anexo": "Atestado médico (pode ser depois)",
+  "b": "Enviar pré-inscrição",
+  "chega": "Nova pré-inscrição",
+  "linha2": "Prefere aulas ao fim da tarde",
+  "dono": "a pré-inscrição"
+ },
+ "horario": [
+  "Telefone: 259 374 421"
+ ],
+ "telefone": "259 374 421",
+ "morada": "Av. da Europa, Lote E, Vila Real",
+ "cta1": "Pré-inscrição",
+ "destaques": [
+  "🚗 Ligeiros",
+  "🏍️ Motociclos",
+  "🚛 Pesados",
+  "📍 Vila Real"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

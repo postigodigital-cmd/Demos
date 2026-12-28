@@ -1,0 +1,59 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa dos Gomes",
+ "local": "São João de Lourosa · Viseu",
+ "cor": "#1F3D2B",
+ "acento": "#2F6B47",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Viseu",
+ "titulo": "O campo, a dez minutos de Viseu.",
+ "sub": "Quartos, piscina e jardins em São João de Lourosa, recebidos pela Cristina e pelo Luís.",
+ "k_unid": "A casa",
+ "t_unid": "Espaço para todos.",
+ "morada": "Rua Central, São João de Lourosa, Viseu",
+ "telefone": "964 365 220",
+ "destaques": [
+  "🏊 Piscina",
+  "🎾 Campo de ténis",
+  "🎉 Eventos",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,5",
+   "fonte": "Google",
+   "total": 146
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos e suites",
+   "desc": "Com ar condicionado e Wi-Fi",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Jardins e jogos",
+   "desc": "Ténis, basquetebol e sala de jogos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Viseu a 10 minutos",
+   "desc": "A cidade antiga, à noite ou de dia",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa dos Gomes",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Michael Gaylard",
+   "foto": "https://commons.wikimedia.org/wiki/File:S%C3%A9_Catedral_de_Viseu_%2832461422517%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ]
+}
