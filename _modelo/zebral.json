@@ -1,0 +1,43 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "refugio",
+ "nome": "Zebral",
+ "marca": "Zebral",
+ "local": "Zebral · Vieira do Minho",
+ "cor": "#2C3A2E",
+ "acento": "#A45F2C",
+ "kicker": "Alojamento local · perto do Gerês",
+ "titulo": "Duas villas com vista para o Gerês.",
+ "sub": "Villa Cabreira e Villa Gerês, cada uma com jacuzzi privado, e uma piscina infinita sobre a aldeia.",
+ "k_unid": "As villas",
+ "t_unid": "Escolha a sua villa.",
+ "unidades": [
+  {
+   "nome": "Villa Cabreira",
+   "desc": "72 m² · até 4 hóspedes · jacuzzi privado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Villa Gerês",
+   "desc": "72 m² · até 4 hóspedes · jacuzzi privado",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina infinita",
+   "desc": "Com vista para a aldeia e a serra",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Rua do Carvalhal 1372, Zebral, Vieira do Minho",
+ "telefone": "919 402 922",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏡 2 villas de 72 m²",
+  "🛁 Jacuzzi privado",
+  "🏊 Piscina infinita",
+  "💬 Reserva direta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

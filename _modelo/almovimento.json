@@ -1,0 +1,64 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "Almovimento – Associação Desportiva, Recreativa e Cultural de Almodôvar",
+ "marca": "Almovimento",
+ "local": "Almodôvar · Baixo Alentejo",
+ "cor": "#3A2A1E",
+ "acento": "#B4532A",
+ "kicker": "Associação desportiva, recreativa e cultural",
+ "titulo": "Marchar, dançar e conviver em Almodôvar.",
+ "sub": "Grupo de marchas com inscrições abertas até 15 de janeiro de 2027.",
+ "k_serv": "Atividades",
+ "t_serv": "Para quem gosta de movimento.",
+ "servicos": [
+  {
+   "nome": "Grupo de marchas",
+   "desc": "Inscrições até 15 de janeiro",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Desporto",
+   "desc": "Atividades desportivas da associação",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cultura e recreio",
+   "desc": "Convívio e atividades culturais",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Inscrições nas marchas até 15/1/2027"
+ ],
+ "telefone": "915 802 505",
+ "morada": "Almodôvar",
+ "cta1": "Inscrever-me",
+ "inscricao": {
+  "t": "Inscreva-se nas marchas.",
+  "lbl": "Atividade"
+ },
+ "destaques": [
+  "💃 Grupo de marchas",
+  "🏃 Desporto",
+  "🎭 Cultura",
+  "📍 Almodôvar"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "agenda": [
+  [
+   "Exemplo: ensaio das marchas",
+   "Na sede · dia e hora de exemplo",
+   5,
+   "21:00"
+  ],
+  [
+   "Exemplo: convívio dos sócios",
+   "Aberto às famílias · data de exemplo",
+   7,
+   "15:30"
+  ]
+ ]
+}

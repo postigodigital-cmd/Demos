@@ -1,0 +1,51 @@
+{
+ "tipo": "comercio",
+ "modelo": "loja",
+ "msg_chega": "Olá! Gostava de encomendar esta peça. Ainda está disponível?",
+ "nome": "Barrolaria – Rute Dias",
+ "marca": "Barrolaria",
+ "local": "Porto de Mós",
+ "cor": "#3B2B22",
+ "acento": "#A8552E",
+ "kicker": "Cerâmica artística · Porto de Mós",
+ "titulo": "Cerâmica feita à mão.",
+ "sub": "Peças de Rute Dias, ceramista formada em Escultura, agora na Real Factory do Juncal.",
+ "k_serv": "Peças",
+ "t_serv": "Cada peça é única.",
+ "servicos": [
+  {
+   "nome": "Peças únicas",
+   "desc": "Feitas à mão, uma a uma",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Terracota",
+   "desc": "Vasos e peças em barro",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cerâmica decorativa",
+   "desc": "Para a casa e para oferecer",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Escultura",
+   "desc": "Peças de autor",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Email: barrolarias@gmail.com"
+ ],
+ "morada": "Real Factory do Juncal, Porto de Mós",
+ "t_dest": "Escolha a peça e encomende por WhatsApp.",
+ "destaques": [
+  "🏺 Cerâmica artística",
+  "✋ Feita à mão",
+  "🎁 Para oferecer",
+  "📍 Porto de Mós"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

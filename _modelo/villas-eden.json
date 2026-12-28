@@ -1,0 +1,43 @@
+{
+ "tipo": "alojamentos",
+ "modelo": "luminosa",
+ "nome": "Villas Eden",
+ "marca": "Villas Eden",
+ "local": "Vieira do Minho · Gerês",
+ "cor": "#2D3B33",
+ "acento": "#8F6A2E",
+ "kicker": "Villas entre os penedos · Gerês",
+ "titulo": "Cinco villas entre os penedos.",
+ "sub": "Cinco villas e um apartamento em Vieira do Minho, construídos à volta das pedras do terreno.",
+ "k_unid": "As villas",
+ "t_unid": "T1 ou T2, à sua medida.",
+ "unidades": [
+  {
+   "nome": "Villas T1",
+   "desc": "Até 4 hóspedes · sala com sofá-cama",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Villas T2",
+   "desc": "Até 6 hóspedes · cozinha equipada",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Entre os penedos",
+   "desc": "Natureza à porta, perto do Gerês",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Vieira do Minho",
+ "telefone": "934 388 298",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏡 5 villas e 1 apartamento",
+  "👥 Até 6 hóspedes",
+  "🪨 Entre os penedos",
+  "💬 Reserva direta"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

@@ -1,0 +1,50 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Organize&Go",
+ "marca": "Organize&Go",
+ "local": "Leiria",
+ "cor": "#2B3440",
+ "acento": "#B0573A",
+ "kicker": "Organização de casas · Leiria",
+ "titulo": "Uma casa organizada, ao seu ritmo.",
+ "sub": "Personal organizer em Leiria: a Hanuska Sousa organiza a casa consigo, espaço a espaço.",
+ "k_serv": "Serviços",
+ "t_serv": "Cada espaço no seu lugar.",
+ "servicos": [
+  {
+   "nome": "Organização de casas",
+   "desc": "Espaço a espaço",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Roupa e tecidos",
+   "desc": "Dobrar, arrumar, encontrar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Armários e arrumos",
+   "desc": "Tudo à vista e à mão",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Antes e depois",
+   "desc": "Fotografias de cada trabalho",
+   "img": "img/u4.jpg"
+  }
+ ],
+ "horario": [
+  "Orçamento por mensagem"
+ ],
+ "morada": "Leiria",
+ "cta1": "Pedir orçamento",
+ "destaques": [
+  "🧺 Organização de casas",
+  "📦 Arrumos",
+  "📸 Antes e depois",
+  "📍 Leiria"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

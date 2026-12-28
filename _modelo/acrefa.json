@@ -1,0 +1,45 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "associacao",
+ "nome": "ACREFA – Associação Cultural e Recreativa de Fonte de Aldeia",
+ "marca": "ACREFA",
+ "local": "Fonte de Aldeia · Miranda do Douro",
+ "cor": "#2F2A24",
+ "acento": "#9A5B2E",
+ "kicker": "Associação cultural e recreativa · 40 anos",
+ "titulo": "40 anos de música e tradição.",
+ "sub": "Música tradicional e pauliteiros em Fonte de Aldeia, Terras de Miranda.",
+ "k_serv": "Atividades",
+ "t_serv": "A tradição de Fonte de Aldeia.",
+ "servicos": [
+  {
+   "nome": "Pauliteiros",
+   "desc": "A dança das Terras de Miranda",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Música tradicional",
+   "desc": "Tocar e cantar a tradição",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Festas e convívio",
+   "desc": "Na aldeia, com sócios e famílias",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Email: acrefa@live.com.pt"
+ ],
+ "morada": "Fonte de Aldeia, Miranda do Douro",
+ "cta1": "Inscrever-me",
+ "destaques": [
+  "🎶 Música tradicional",
+  "🥢 Pauliteiros",
+  "🎉 40 anos",
+  "📍 Miranda do Douro"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

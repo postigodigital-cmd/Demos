@@ -1,9 +1,12 @@
 {
  "19pras2": "loja",
  "acrassa": "associacao",
+ "acrefa": "associacao",
  "aj-ramos": "obra",
+ "almovimento": "associacao",
  "apartamentos-dos-avos": "luminosa",
  "av-tattoo": "obra",
+ "barrolaria": "loja",
  "beaba-dos-bolos": "balcao",
  "beatriz-chaves-cake-design": "loja",
  "box-6000": "associacao",
@@ -58,6 +61,7 @@
  "mestre-andre": "obra",
  "monte-da-marouca": "refugio",
  "monte-do-raposo": "refugio",
+ "organize-and-go": "obra",
  "origin-all": "obra",
  "pastelaria-santa-maria": "balcao",
  "patas-com-amor": "estudio",
@@ -83,5 +87,7 @@
  "sociedade-luzense": "associacao",
  "solyflor": "loja",
  "vet-da-vigia": "estudio",
- "x-smile": "estudio"
+ "villas-eden": "luminosa",
+ "x-smile": "estudio",
+ "zebral": "refugio"
 }
