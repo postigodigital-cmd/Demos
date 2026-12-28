@@ -1,0 +1,45 @@
+{
+ "site": "https://motaebraga.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://motaebraga.pt/",
+ "emails": [
+  "geral@motaebraga.pt",
+  "wolf.gang.mob.dev@gmail.com"
+ ],
+ "telefones": [
+  "+351 916 052 507",
+  "+351 919 509 706"
+ ],
+ "instagram": [
+  "https://www.instagram.com/motaebraga?utm_source=ig_web_button_share_sheet&"
+ ],
+ "facebook": [
+  "https://www.facebook.com/MotaeBraga"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Mota & Braga | Arquitetura, Design e Construção em Braga",
+ "feito_com": "Elementor 4.3.4; features: e_font_icon_svg, additional_custo",
+ "imagens": [
+  "https://motaebraga.pt/wp-content/uploads/2025/06/motaebraga_servicos5.webp",
+  "https://motaebraga.pt/wp-content/uploads/2025/06/motaebraga_servicos4.webp",
+  "https://motaebraga.pt/wp-content/uploads/2025/06/motaebraga_servicos3.webp",
+  "https://motaebraga.pt/wp-content/uploads/2026/05/motaebraga_servicos1-1.webp",
+  "https://motaebraga.pt/wp-content/uploads/2026/05/motaebraga_servicos-1.webp",
+  "https://motaebraga.pt/wp-content/themes/lumoria/ocdi/uploads/2025/06/Home-3-Process-img-3.jpg",
+  "https://motaebraga.pt/wp-content/themes/lumoria/ocdi/uploads/2025/06/Home-3-Process-img-2.jpg",
+  "https://motaebraga.pt/wp-content/themes/lumoria/ocdi/uploads/2025/06/Home-3-Process-img-1.jpg",
+  "https://motaebraga.pt/wp-content/themes/lumoria/ocdi/uploads/2025/06/Home-3-Process-img-4.jpg",
+  "https://motaebraga.pt/wp-content/uploads/2026/09/mota-e-braga_galeria.webp",
+  "https://motaebraga.pt/wp-content/uploads/2026/09/motaebraga_galeria.webp",
+  "https://motaebraga.pt/wp-content/uploads/2026/09/mota_e_braga_galeria.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

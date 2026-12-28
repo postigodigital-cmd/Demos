@@ -1,0 +1,16 @@
+{
+ "site": "http://www.cabanasdaviscondessa.com/",
+ "data": "2026-12-28T22:59:47.755Z",
+ "modo": "telemóvel",
+ "velocidade": 76,
+ "acessibilidade": 87,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "1.4 s",
+ "maior_conteudo": "7.0 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

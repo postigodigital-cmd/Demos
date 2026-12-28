@@ -1,0 +1,16 @@
+{
+ "site": "http://www.ncjardins.pt/",
+ "data": "2026-12-28T23:01:53.556Z",
+ "modo": "telemóvel",
+ "velocidade": 77,
+ "acessibilidade": 100,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "4.2 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

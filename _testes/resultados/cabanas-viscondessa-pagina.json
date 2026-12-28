@@ -1,0 +1,36 @@
+{
+ "site": "http://www.cabanasdaviscondessa.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.cabanasdaviscondessa.com/pt",
+ "emails": [
+  "info@cabanasdaviscondessa.com",
+  "nibeditadey2501@gmail.com"
+ ],
+ "telefones": [
+  "200.104712",
+  "223 334 223",
+  "231534339",
+  "259358825",
+  "295249862",
+  "938709794"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cabanasdaviscondessa/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/cabanasdaviscondessa"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Cabanas da Viscondessa | Retiro de Luxo Ecológico nos Açores",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

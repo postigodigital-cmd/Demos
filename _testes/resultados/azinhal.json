@@ -1,0 +1,16 @@
+{
+ "site": "http://www.azinhalturismorural.com",
+ "data": "2026-12-28T23:00:57.725Z",
+ "modo": "telemóvel",
+ "velocidade": 84,
+ "acessibilidade": 95,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "3.9 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

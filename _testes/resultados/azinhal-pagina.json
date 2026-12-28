@@ -1,0 +1,52 @@
+{
+ "site": "http://www.azinhalturismorural.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.azinhalturismorural.com/",
+ "emails": [
+  "azinhal.turismorural@gmail.com"
+ ],
+ "telefones": [
+  "+351 919 312 313",
+  "+351919312313",
+  "214.307692",
+  "215702263",
+  "230.461538",
+  "299053458"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/224304294253421?ref=embed_page"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351919312313"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Início - Herdade do Azinhal",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "http://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-amaro-vinha.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-amaro-vinha.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-piscina2.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-barragem-santa-clara.jpg",
+  "https://www.azinhalturismorural.com/wp-content/uploads/2013/08/turismo-rural-ponte-romana.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-caminho.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-poco.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-barragem2.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-cortica.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-alpendre.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/turismo-rural-pequeno-almoco.jpg",
+  "https://tvunidemi.pontedigital.pt/wp-content/uploads/2023/12/mapa_esquema_azinhal_rural.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

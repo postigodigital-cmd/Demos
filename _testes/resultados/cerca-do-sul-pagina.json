@@ -1,0 +1,30 @@
+{
+ "site": "http://www.cercadosul.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.cercadosul.com/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Cerca do Sul - Sudoeste Alentejano - Portugal",
+ "feito_com": null,
+ "imagens": [
+  "https://www.cercadosul.com/index2/01.jpg",
+  "https://www.cercadosul.com/index/images/i01_06.jpg",
+  "https://www.cercadosul.com/index/images/i01_07.jpg",
+  "https://www.cercadosul.com/index/images/i01_08.jpg",
+  "https://www.cercadosul.com/index/images/i01_09.jpg",
+  "https://www.cercadosul.com/index/images/i01_11.jpg",
+  "https://www.cercadosul.com/index2/casasbrancas.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

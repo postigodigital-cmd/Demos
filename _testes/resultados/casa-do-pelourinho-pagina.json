@@ -1,0 +1,38 @@
+{
+ "site": "http://www.casadopelourinho.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.casadopelourinho.com/",
+ "emails": [
+  "info@casadopelourinho.com"
+ ],
+ "telefones": [
+  "917 334 390"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2017,
+ "titulo": ".::Casa do Pelourinho::.",
+ "feito_com": null,
+ "imagens": [
+  "http://www.casadopelourinho.com/images/gototop0.png",
+  "http://lh6.ggpht.com/_pt7i0nbIOCY/SWwjycGEnLI/AAAAAAAAA1o/7p6S3-tipsA/English_thumb%5B3%5D.png",
+  "http://lh3.ggpht.com/_pt7i0nbIOCY/SWwj1AdOWZI/AAAAAAAAA1w/lWUkGNrOFYo/French_thumb%5B5%5D.png",
+  "http://lh5.ggpht.com/_pt7i0nbIOCY/SWwj4Ab0NaI/AAAAAAAAA14/3H56LPKtijA/German_thumb%5B1%5D.png",
+  "http://lh3.ggpht.com/_pt7i0nbIOCY/SWwj8KhadjI/AAAAAAAAA2A/GNyl8VBie3o/Spain_thumb%5B1%5D.png",
+  "http://lh3.ggpht.com/_pt7i0nbIOCY/SWwj-14HeyI/AAAAAAAAA2I/TN52dIqkO9Q/Italian_thumb%5B1%5D.png",
+  "http://www.casadopelourinho.com/images/enche.jpg",
+  "http://www.casadopelourinho.com/images/129.JPG",
+  "http://www.casadopelourinho.com/images/caretos.jpg",
+  "http://www.casadopelourinho.com/images/cami.jpg",
+  "http://www.casadopelourinho.com/images/castel.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

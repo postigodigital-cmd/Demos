@@ -1,0 +1,48 @@
+{
+ "site": "http://www.quintadoespiritosanto.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadoespiritosanto.com/",
+ "emails": [
+  "geral@verdes-fragmentos.pt"
+ ],
+ "telefones": [
+  "295 332 373",
+  "962 922 938"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadoespiritosanto/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintadoespiritosanto/"
+ ],
+ "booking": [
+  "http://www.booking.com/hotel/pt/quinta-do-espirito-santo.en-gb.html",
+  "http://www.booking.com/hotel/pt/quinta-do-espirito-santo.fr.html",
+  "http://www.booking.com/hotel/pt/quinta-do-espirito-santo.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2014,
+ "titulo": "Quinta do Espírito Santo - Turismo de Habitação",
+ "feito_com": null,
+ "imagens": [
+  "https://www.quintadoespiritosanto.com/banner_images/welcome/1.jpg",
+  "https://www.quintadoespiritosanto.com/ui/pt.png",
+  "https://www.quintadoespiritosanto.com/ui/gb.png",
+  "https://www.quintadoespiritosanto.com/ui/fr.png",
+  "https://www.quintadoespiritosanto.com/banner_images/welcome/2.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/welcome/3.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/welcome/4.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/welcome/5.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/owners.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/genuine/1.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/genuine/2.jpg",
+  "https://www.quintadoespiritosanto.com/banner_images/genuine/3.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
