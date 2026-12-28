@@ -1,0 +1,16 @@
+{
+ "site": "https://pedraagudaspa.com/",
+ "data": "2026-12-28T22:55:20.867Z",
+ "modo": "telemóvel",
+ "velocidade": 33,
+ "acessibilidade": 90,
+ "boas_praticas": 75,
+ "seo": 100,
+ "primeiro_conteudo": "9.2 s",
+ "maior_conteudo": "19.3 s",
+ "tempo_total_bloqueio": "1,080 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

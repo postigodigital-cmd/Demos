@@ -1,0 +1,16 @@
+{
+ "site": "http://www.labarandica.com/",
+ "data": "2026-12-28T22:56:43.952Z",
+ "modo": "telemóvel",
+ "velocidade": 73,
+ "acessibilidade": 54,
+ "boas_praticas": 66,
+ "seo": 67,
+ "primeiro_conteudo": "1.9 s",
+ "maior_conteudo": "29.5 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casatarapoto.com",
+ "data": "2026-12-28T22:58:20.366Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "3.2 s",
+ "maior_conteudo": "11.0 s",
+ "tempo_total_bloqueio": "190 ms",
+ "estabilidade_cls": "0.003",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

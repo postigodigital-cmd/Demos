@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casadoeidodadevesa.com/",
+ "data": "2026-12-28T23:00:00.041Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 93,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "4.2 s",
+ "maior_conteudo": "15.1 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0.012",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

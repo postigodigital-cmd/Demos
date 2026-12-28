@@ -1,0 +1,55 @@
+{
+ "site": "http://www.sitiodaassumada.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://sitiodaassumada.com/",
+ "emails": [
+  "sitiodaassumada@hotmail.com"
+ ],
+ "telefones": [
+  "+351 924 195 407",
+  "234034540",
+  "269295070",
+  "283897992"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/assumadaturismo/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "de-DE",
+  "en",
+  "en-GB",
+  "es",
+  "es-ES",
+  "fr",
+  "fr-FR",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Sítio da Assumada , Azores",
+ "feito_com": "WordPress 6.5.15",
+ "imagens": [
+  "https://sitiodaassumada.com/wp-content/uploads/banner-slider-sitioassumada-01.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/clean_safe_acores.png",
+  "https://sitiodaassumada.com/wp-content/uploads/banner-slider-sitioassumada-04.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/36193524.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/banner-slider-sitioassumada-01-720x430.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/others-sitioassumada-01-720x430.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/others-sitioassumada-01.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/25778962.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/t2-sitioassumada-06.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/t2-sitioassumada-01.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/t1-sitioassumada-05.jpg",
+  "https://sitiodaassumada.com/wp-content/uploads/t1-sitioassumada-06.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

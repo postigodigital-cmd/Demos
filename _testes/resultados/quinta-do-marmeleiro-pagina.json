@@ -1,0 +1,61 @@
+{
+ "site": "https://www.quintamarmeleiro.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://housity.net/hotel/quinta-do-marmeleiro-casa-marmeleiro/?tag=exp-quintamarmeleiro",
+ "emails": [
+  "contact@housity.net",
+  "leaflet@1.9.4",
+  "name@email.com"
+ ],
+ "telefones": [
+  "204349517",
+  "210533783",
+  "216171800",
+  "217000780",
+  "229214494",
+  "237165027"
+ ],
+ "instagram": [
+  "https://www.instagram.com/housity_/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/people/Housity/100090119934114/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "nl",
+  "pt",
+  "ru",
+  "zh"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Quinta do Marmeleiro - Casa Marmeleiro | Villa in Santiago do Cacém, Portugal",
+ "feito_com": null,
+ "imagens": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538044696.jpg?k=8bd8fa437ffb8e45fe8ba05e75fc3be04c2178618eb713de59cf8b7268adcf57&o=",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538044696.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max512x384/538044696.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1200/538044573.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1200/538044562.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1200/515877631.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538044612.jpg",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Ilha%20do%20pessegueiro%20porto%20covo.jpg",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Praia%20de%20Vale%20Figueiros%20Pedra%20Casca%20Vieirinha%20-%20Portugal%20%282488975204%29.jpg",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Forte%20de%20Milfontes%201.jpg",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Fortaleza%20do%20Pessegueiro.jpg",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Forte%20da%20Praia%20da%20Ilha%20do%20Pessegueiro%20-%20Portugal%20%283338526025%29.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

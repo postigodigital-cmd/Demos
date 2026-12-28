@@ -1,0 +1,42 @@
+{
+ "site": "http://www.labarandica.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.labarandica.com/site/",
+ "emails": [
+  "info@labarandica.com"
+ ],
+ "telefones": [
+  "273 417 226",
+  "936 948 690"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/QuintaDeLaBarandica"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "",
+ "feito_com": null,
+ "imagens": [
+  "https://www.labarandica.com/site/images/2background.jpg",
+  "https://www.labarandica.com/site/images/1background.jpg",
+  "https://www.labarandica.com/site/images/3background.jpg",
+  "https://www.labarandica.com/site/images2/30_7_labarandica.png",
+  "https://www.masterzoom.com/img/social/facebook25.png",
+  "https://www.masterzoom.com/img/social/google25.png",
+  "https://www.labarandica.com/site/images2/s1_default.jpg",
+  "https://www.labarandica.com/site/images2/2_default.jpg",
+  "https://www.labarandica.com/site/images2/3_default.jpg",
+  "https://www.labarandica.com/site/images2/4_default.jpg",
+  "https://www.masterzoom.com/img/social/contatos1.png",
+  "https://www.masterzoom.com/img/social/contatos2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

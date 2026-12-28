@@ -1,0 +1,38 @@
+{
+ "site": "https://www.m-loureiro.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.m-loureiro.pt/",
+ "emails": [
+  "m.loureiro.nuno@gmail.com"
+ ],
+ "telefones": [
+  "+351 244606325",
+  "214.307692",
+  "230.461538",
+  "923076923",
+  "962984462",
+  "964106384"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Mloureiro-248868065151723/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2019,
+ "titulo": "M. Loureiro | Carpintaria e Móveis | Cozinhas",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.m-loureiro.pt/novo/wp-content/uploads/2019/03/mloureiro_marca_800px.png",
+  "https://www.m-loureiro.pt/novo/wp-content/uploads/2023/12/BARRA_2024_v2.png",
+  "https://www.m-loureiro.pt/novo/wp-content/uploads/2024/08/Barra_PRR_2024-1024x148.png",
+  "https://www.m-loureiro.pt/novo/wp-content/uploads/2019/03/mloureiro_marca_800px-179x300.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

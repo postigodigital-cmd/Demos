@@ -1,0 +1,45 @@
+{
+ "site": "https://www.casadoeidodadevesa.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadoeidodadevesa.com/",
+ "emails": [
+  "account-name_reservas@casadoeidodadevesa.com",
+  "lucia5do9@gmail.com"
+ ],
+ "telefones": [
+  "+351 939 531 372",
+  "214.307692",
+  "230.461538",
+  "285714286",
+  "923076923",
+  "939 531 372"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Casa do Eido da Devesa - Turismo Rural em Ponte de Lima",
+ "feito_com": "Elementor 3.16.5; features: e_dom_optimization, e_optimized_",
+ "imagens": [
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/05/cropped-DSC08793.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/04/cropped-cropped-Ativo-2-147x56.png",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/04/Ativo-2-140x54.png",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/05/DSC08793-1024x683.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/05/DSC04313-1024x683.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/04/Atividades.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/04/DSC08774-1024x683.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/03/break-g835b1cf3b_1280-262x261.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/08/jam-4521020_640-262x261.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/03/herbal-tea-g28a04d9a4_1920-262x261.jpg",
+  "https://www.casadoeidodadevesa.com/wp-content/uploads/2023/03/mushrooms-g172624098_1920-262x261.jpg",
+  "https://casadoeidodadevesa.com/wp-content/uploads/2023/04/Ativo-1.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

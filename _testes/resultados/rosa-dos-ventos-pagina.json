@@ -1,0 +1,45 @@
+{
+ "site": "http://www.rosadosventoszambujeira.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.rosadosventoszambujeira.com/",
+ "emails": [
+  "geral@rosadosventoszambujeira.com"
+ ],
+ "telefones": [
+  "273180146",
+  "925 317 401"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/pages/Hospedagem-rosa-dos-ventos/183366775045525",
+  "https://www.facebook.com/rosa.ventos"
+ ],
+ "booking": [
+  "http://www.booking.com/hotel/pt/rosa-dos-ventos.html?aid=330843;lang=pt"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2014,
+ "titulo": ":: Rosa dos Ventos - Hospedagem - Zambujeira do Mar",
+ "feito_com": null,
+ "imagens": [
+  "https://www.rosadosventoszambujeira.com/images/social/facebook.png",
+  "https://www.rosadosventoszambujeira.com/images/social/twitter.png",
+  "https://www.rosadosventoszambujeira.com/images/home-banner.jpg",
+  "https://www.rosadosventoszambujeira.com/images/promocoes/357FACECO.jpg",
+  "https://www.rosadosventoszambujeira.com/images/promocoes/rota-vicentina.jpg",
+  "https://www.rosadosventoszambujeira.com/images/promocoes/391199930381.jpg",
+  "https://www.rosadosventoszambujeira.com/images/scroll-btn.png",
+  "https://www.rosadosventoszambujeira.com/images\\../images/hospedagem/227hospedagem.jpg",
+  "https://www.rosadosventoszambujeira.com/images\\../images/hospedagem/2315hospedagem-1.jpg",
+  "https://www.rosadosventoszambujeira.com/images\\../images/hospedagem/2423hospedagem-2.jpg",
+  "https://www.rosadosventoszambujeira.com/images\\../images/hospedagem/2512hospedagem-3.jpg",
+  "https://www.rosadosventoszambujeira.com/images\\../images/hospedagem/2535hospedagem-4.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
