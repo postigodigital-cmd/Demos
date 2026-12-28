@@ -1,0 +1,140 @@
+{
+ "de": "2026-12-21",
+ "ate": "2026-12-27",
+ "sites": {
+  "horteladaribeira.pt": {
+   "visitas": 202,
+   "paginas": 300,
+   "por_pagina": {
+    "/galeria.html": 14,
+    "/rota-das-pontes.html": 1,
+    "/": 226,
+    "/en/": 8,
+    "/en/index.html": 2,
+    "/fr/": 13,
+    "/index.html": 8,
+    "/es/index.html": 1,
+    "/es/": 17,
+    "/es": 1,
+    "/beneficios.html": 2,
+    "/cortes-do-meio.html": 1,
+    "/o-nome.html": 2,
+    "/varanda-dos-pastores.html": 1,
+    "/piscinas-naturais.html": 1,
+    "/historia.html": 1,
+    "/operadores.html": 1
+   },
+   "origens": {
+    "horteladaribeira.pt": 0,
+    "direto": 140,
+    "l.instagram.com": 1,
+    "aldeiasdemontanha.pt": 1,
+    "www.google.com": 56,
+    "www.serpcraft.online": 1,
+    "www.google.pt": 1,
+    "www.bing.com": 1,
+    "www.aldeiasdemontanha.pt": 1
+   },
+   "por_dia": {
+    "2026-12-22": 39,
+    "2026-12-21": 43,
+    "2026-12-25": 17,
+    "2026-12-23": 29,
+    "2026-12-27": 30,
+    "2026-12-26": 28,
+    "2026-12-24": 16
+   }
+  },
+  "demo.postigodigital.pt": {
+   "visitas": 82,
+   "paginas": 92,
+   "por_pagina": {
+    "/casa-da-luz/": 4,
+    "/patas-com-amor/": 2,
+    "/ecojardim/": 1,
+    "/laundry-lounge-sagres/": 2,
+    "/horebe-servicos/": 1,
+    "/jasmim-design-floral/": 3,
+    "/cantinho-da-grace/": 2,
+    "/pedrella-reparacoes/": 3,
+    "/carpintaria-braidoti/": 4,
+    "/cm-serralharia/": 1,
+    "/monte-do-raposo/": 2,
+    "/atelier-oca/": 2,
+    "/casa-da-rosarinho/": 2,
+    "/selma-cosmeticos/": 2,
+    "/sao-teotonio/": 6,
+    "/casa-dona-chama/": 2,
+    "/insensato/": 1,
+    "/belin-paris/": 2,
+    "/the-fox-house/": 1,
+    "/beaba-dos-bolos/": 1,
+    "/georgina-beauty-clinic/": 3,
+    "/o-pikas/": 3,
+    "/geracoes-da-talha/": 2,
+    "/quinta-de-villasete/": 1,
+    "/ah-padaria-brasileira/": 2,
+    "/tradicoes-sem-horas/": 2,
+    "/retiro-da-vila/": 1,
+    "/solyflor/": 2,
+    "/beatriz-chaves-cake-design/": 2,
+    "/junta-sortelha/": 1,
+    "/acrassa/": 5,
+    "/gjcp-construcao/": 2,
+    "/origin-all/": 2,
+    "/casa-gineta/": 3,
+    "/mila-bonjardim/": 2,
+    "/estudio-m/": 2,
+    "/gelati-roma/": 2,
+    "/terrassi-villa/": 2,
+    "/aj-ramos/": 2,
+    "/pastelaria-santa-maria/": 2,
+    "/nau-coffee/": 2,
+    "/amavita/": 2,
+    "/cortinados-a-sua-medida/": 1
+   },
+   "origens": {
+    "www.facebook.com": 38,
+    "instagram.com": 2,
+    "demo.postigodigital.pt": 0,
+    "m.facebook.com": 27,
+    "lm.facebook.com": 5,
+    "direto": 8,
+    "l.facebook.com": 1,
+    "com.google.android.googlequicksearchbox": 1
+   },
+   "por_dia": {
+    "2026-12-21": 38,
+    "2026-12-26": 1,
+    "2026-12-22": 22,
+    "2026-12-27": 2,
+    "2026-12-23": 16,
+    "2026-12-24": 2,
+    "2026-12-25": 1
+   }
+  },
+  "postigodigital.pt": {
+   "visitas": 36,
+   "paginas": 42,
+   "por_pagina": {
+    "/": 33,
+    "/alojamentos/": 5,
+    "/negocios/": 4
+   },
+   "origens": {
+    "direto": 29,
+    "www.facebook.com": 4,
+    "m.facebook.com": 3,
+    "postigodigital.pt": 0
+   },
+   "por_dia": {
+    "2026-12-24": 2,
+    "2026-12-22": 15,
+    "2026-12-26": 8,
+    "2026-12-21": 2,
+    "2026-12-23": 6,
+    "2026-12-27": 3
+   }
+  }
+ }
+}
