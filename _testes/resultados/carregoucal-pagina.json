@@ -1,0 +1,49 @@
+{
+ "site": "https://www.herdadedocarregoucal.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.herdadedocarregoucal.pt/index.php/pt/",
+ "emails": [
+  "leaflet@1.9.2"
+ ],
+ "telefones": [
+  "+351 283 322 130"
+ ],
+ "instagram": [
+  "https://www.instagram.com/herdadedocarregoucal?igsh=MXE4ZXpoOGZhMDY4bA=="
+ ],
+ "facebook": [
+  "https://www.facebook.com/herdadedocarregoucal"
+ ],
+ "booking": [
+  "https://www.secure-hotel-booking.com/d-edge/Herdade-do-Carregoucal/JLUD/pt-PT/DateSelection"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-GB",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Herdade do Carregoucal - Agroturismo Autêntico no Coração do Alentejo",
+ "feito_com": "Joomla! - Open Source Content Management",
+ "imagens": [
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/0c/marca-horizontal-black-0c2d3ba3.png",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/ed/DSC01502-ed049928.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/86/DSC01563-86348c27.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/97/DSC01630-97cac3e1.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/3d/DSC01706-3d4d70b3.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/74/DSC01869-741c22ee.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/39/DSC02194-398fa645.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/e4/DSC02196-e49790c7.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/c4/DSC02137-c41b14fb.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/98/DSC01891-9851a6ba.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/09/DSC01806-093c9218.jpeg",
+  "https://www.herdadedocarregoucal.pt/templates/yootheme/cache/a5/DSC01389-a5a39acf.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

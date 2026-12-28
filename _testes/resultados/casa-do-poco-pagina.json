@@ -1,0 +1,46 @@
+{
+ "site": "http://www.casadopoco.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadopoco.pt/",
+ "emails": [
+  "geral@casadopoco.pt"
+ ],
+ "telefones": [
+  "+351 927 909 150",
+  "270954838"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadopoco.pt?igsh=bzhremhiajhpZ3Zv"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casadopoco.pt"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/message/4W2F3KRRZNKWL1"
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa do Poço",
+ "feito_com": null,
+ "imagens": [
+  "https://casadopoco.pt/casapoco.jpg",
+  "https://www.casadopoco.pt/topomenu.png",
+  "https://www.casadopoco.pt/topomenu2.png",
+  "https://www.casadopoco.pt/Quartos_1.jpg",
+  "https://www.casadopoco.pt/Quartos_3.jpg",
+  "https://www.casadopoco.pt/Quartos_2.jpg",
+  "https://www.casadopoco.pt/Quartos_4.jpg",
+  "https://www.casadopoco.pt/Quartos_5.jpg",
+  "https://www.casadopoco.pt/Quartos_6.jpg",
+  "https://www.casadopoco.pt/Estudios_1.jpg",
+  "https://www.casadopoco.pt/Estudios_2.jpg",
+  "https://www.casadopoco.pt/Estudios_3.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

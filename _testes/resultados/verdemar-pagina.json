@@ -1,0 +1,58 @@
+{
+ "site": "http://www.verdemar.net/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://verdemar.net/",
+ "emails": [
+  "verdemar.portugal@hotmail.com"
+ ],
+ "telefones": [
+  "+351269904544",
+  "+351914583067",
+  "269 904 544",
+  "914 583 067"
+ ],
+ "instagram": [
+  "https://www.instagram.com/verdemar_turismo/"
+ ],
+ "facebook": [
+  "https://facebook.com/VerdemarTurismoRural"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "de-DE",
+  "en",
+  "en-US",
+  "es",
+  "es-ES",
+  "nl",
+  "nl-NL",
+  "pt",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Bed & Breakfast Alentejo, Portugal | 4.7★ Rated B&B",
+ "feito_com": "Site Kit by Google 1.194.0",
+ "imagens": [
+  "https://verdemar.net/wp-content/uploads/2026/06/verdemar-homepage-hero.jpg",
+  "https://verdemar.net/wp-content/uploads/2023/09/PTdark-36x34.png",
+  "https://verdemar.net/wp-content/uploads/2023/09/PTlight-36x34.png",
+  "https://verdemar.net/wp-content/uploads/2023/09/NLdark-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2023/09/NLlight-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2023/09/Endark-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2023/09/Enlight-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2026/04/Asset-5-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2026/04/Asset-6-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2026/04/Asset-2-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2026/04/Asset-3-36x36.png",
+  "https://verdemar.net/wp-content/uploads/2023/09/Asset-4-1.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

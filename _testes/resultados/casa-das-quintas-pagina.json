@@ -1,0 +1,43 @@
+{
+ "site": "http://www.casadasquintas.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadasquintas.com/",
+ "emails": [
+  "info@casadasquintas.com",
+  "john@doe.com"
+ ],
+ "telefones": [
+  "+351 279 599 435",
+  "+351 279599435",
+  "+351 966 776 015",
+  "+351 966776015",
+  "202805726"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadasquintas/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Casa-das-Quintas-202805726282"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Casa das Quintas",
+ "feito_com": null,
+ "imagens": [
+  "https://casadasquintas.com/wp-content/uploads/2021/06/casadasquintas-turismo-rural-5.webp",
+  "https://casadasquintas.com/wp-content/uploads/2022/02/lagos-sabor-casa-quintas-mogadouro.webp",
+  "https://lh3.googleusercontent.com/-XdUIqdMkCWA/AAAAAAAAAAI/AAAAAAAAAAA/4252rscbv5M/photo.jpg",
+  "https://xx.bstatic.com/xdata/images/xphoto/square64/100640144.jpg",
+  "https://lh5.googleusercontent.com/-oQCN3-7zIis/AAAAAAAAAAI/AAAAAAAAAAA/ACHi3rfIYdZG280uJmpNLfH70psrZDE5uw/s96-c/photo.jpg",
+  "https://casadasquintas.com/wp-content/uploads/2022/02/clean-safe-casa-quintas-turismo-portugal.webp",
+  "https://casadasquintas.com/wp-content/uploads/2023/02/cniacc.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

@@ -1,0 +1,16 @@
+{
+ "site": "http://www.moinhopontevelha.com/",
+ "data": "2026-12-28T22:56:08.614Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 80,
+ "boas_praticas": 59,
+ "seo": 83,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "11.0 s",
+ "tempo_total_bloqueio": "150 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

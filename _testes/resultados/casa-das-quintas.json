@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadasquintas.com/",
+ "data": "2026-12-28T22:56:59.756Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 95,
+ "boas_praticas": 66,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "11.5 s",
+ "tempo_total_bloqueio": "340 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

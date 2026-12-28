@@ -1,0 +1,16 @@
+{
+ "site": "https://www.herdadedocarregoucal.pt",
+ "data": "2026-12-28T22:58:20.566Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 82,
+ "boas_praticas": 96,
+ "seo": 82,
+ "primeiro_conteudo": "5.6 s",
+ "maior_conteudo": "5.7 s",
+ "tempo_total_bloqueio": "180 ms",
+ "estabilidade_cls": "0.004",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

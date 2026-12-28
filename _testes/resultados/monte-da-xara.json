@@ -1,0 +1,16 @@
+{
+ "site": "http://www.montedaxara.com",
+ "data": "2026-12-28T22:59:14.324Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 88,
+ "boas_praticas": 59,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "9.0 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

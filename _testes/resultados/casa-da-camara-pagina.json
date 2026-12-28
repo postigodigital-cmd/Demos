@@ -1,0 +1,44 @@
+{
+ "site": "https://www.casadacamara.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadacamara.pt/",
+ "emails": [
+  "geral@casadacamara.pt"
+ ],
+ "telefones": [
+  "+351 967 337 955",
+  "229885057",
+  "291187739",
+  "921568627"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351967337955"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa da Câmara | Turismo de Habitação",
+ "feito_com": null,
+ "imagens": [
+  "https://casadacamarapt.swipepages.media/2025/7/621f886f96edea001153d2aa/a_ofbp105_meu_7016-2500.webp",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/02_ofbp105_meu_7016-ag8zj5.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/06_piscina_ofbp105_meu_6890.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/07_alecrim_ofbp105_meu_6958.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/08_bambu_ofbp105_meu_6997-f2rrr8.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/09_figueira_ofbp105_meu_6984-6bafm6.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/10_pergola_ofbp105_meu_6909-sf08ox.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/11_bambu_ofbp105_meu_6903-nnpwub.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/captura-de-ecra--2025-08-20--a-s-15-49-11.png",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/14b_ofbp105_meu_6968-baz6nf.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/14c_ofbp105_meu_6972-nchpgw.jpg",
+  "https://casadacamarapt.swipepages.media/2025/8/621f886f96edea001153d2aa/15_ofbp105_meu_7134-rp4l9r.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

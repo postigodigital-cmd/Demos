@@ -1,0 +1,16 @@
+{
+ "site": "http://www.verdemar.net/",
+ "data": "2026-12-28T22:58:42.598Z",
+ "modo": "telemóvel",
+ "velocidade": 37,
+ "acessibilidade": 89,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "5.8 s",
+ "maior_conteudo": "11.8 s",
+ "tempo_total_bloqueio": "760 ms",
+ "estabilidade_cls": "0.097",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

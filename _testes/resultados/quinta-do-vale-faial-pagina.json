@@ -1,0 +1,41 @@
+{
+ "site": "http://www.quintadovaleazores.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.quintadovaleazores.pt/",
+ "emails": [
+  "geral@quintadovaleazores.pt",
+  "quintadovale@sapo.pt"
+ ],
+ "telefones": [
+  "+351 292 200 780",
+  "+351 292 200 785"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Quinta Do Vale",
+ "feito_com": null,
+ "imagens": [
+  "http://www.quintadovaleazores.pt/images/ie8-panel/warning_bar_0000_us.jpg",
+  "http://www.quintadovaleazores.pt/images/job-portal-1-570x368.jpg",
+  "http://www.quintadovaleazores.pt/images/job-portal-2-370x264.jpg",
+  "http://www.quintadovaleazores.pt/images/job-portal-3-370x264.jpg",
+  "http://www.quintadovaleazores.pt/images/job-portal-4-370x264.jpg",
+  "http://www.quintadovaleazores.pt/images/gallery-masonry-condensed-1-390x576.jpg",
+  "http://www.quintadovaleazores.pt/images/gallery-masonry-condensed-2-390x288.jpg",
+  "http://www.quintadovaleazores.pt/images/gallery-masonry-condensed-3-390x576.jpg",
+  "http://www.quintadovaleazores.pt/images/gallery-masonry-condensed-5-390x576.jpg",
+  "http://www.quintadovaleazores.pt/images/gallery-masonry-condensed-4-390x288.jpg",
+  "http://www.quintadovaleazores.pt/images/gallery-masonry-condensed-6-390x288.jpg",
+  "http://www.quintadovaleazores.pt/images/misiotis.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

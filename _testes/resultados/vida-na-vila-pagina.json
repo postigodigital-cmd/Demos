@@ -1,0 +1,58 @@
+{
+ "site": "https://www.vidanavilaalentejo.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.vidanavilaalentejo.pt",
+ "emails": [
+  "oficinanaescolaribeiradaazenha@gmail.com",
+  "vidanavila.alentejo@gmail.com"
+ ],
+ "telefones": [
+  "+351931105167",
+  "201862295",
+  "208448668",
+  "222376930",
+  "223343754",
+  "252074841"
+ ],
+ "instagram": [
+  "https://www.instagram.com/daterraaopapel/",
+  "https://www.instagram.com/oficinanaescola/",
+  "https://www.instagram.com/rita.sevilha/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100031402315370"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/booking/?l=pt&apikey=pnkIYKkwibBJDInQAb5XXVBdkwCl2tgy&r=4121",
+  "https://web.ynnovbooking.com/booking/?l=pt&apikey=pnkIYKkwibBJDInQAb5XXVBdkwCl2tgy&r=4507",
+  "https://web.ynnovbooking.com/booking/booking/?l=pt&apikey=pnkIYKkwibBJDInQAb5XXVBdkwCl2tgy"
+ ],
+ "airbnb": [
+  "https://www.airbnb.pt/rooms/26688917?source_impression_id=p3_1736191362_P3njRfVARpCls1t3",
+  "https://www.airbnb.pt/rooms/4185317?source_impression_id=p3_1736191158_P3Q7mAMfLNtxajUV"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Vida na Vila Alentejo",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_6065-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/8583CAF5-D928-4F56-A598-6669F41B1A68-59049-00000930D64C7A22-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/5F5CF194-8D40-4313-B2F9-5EB87822DECC-8891-00000148267E1D16-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/379BB005-C21A-4978-8E04-9200BD433D8E-640w.JPG",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_2290-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_6849-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_2519-82fcde14-640w.JPG",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_6429-0826e1db-640w.JPG",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_4914-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_6078-640w.jpg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_6012-640w.jpeg",
+  "https://irp.cdn-website.com/18d46e91/dms3rep/multi/opt/IMG_2150-3b159f11-640w.JPG"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
