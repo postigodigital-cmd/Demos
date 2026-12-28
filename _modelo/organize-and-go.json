@@ -4,8 +4,8 @@
  "nome": "Organize&Go",
  "marca": "Organize&Go",
  "local": "Leiria",
- "cor": "#2B3440",
- "acento": "#B0573A",
+ "cor": "#26383A",
+ "acento": "#4E7D6E",
  "kicker": "Organização de casas · Leiria",
  "titulo": "Uma casa organizada, ao seu ritmo.",
  "sub": "Personal organizer em Leiria: a Hanuska Sousa organiza a casa consigo, espaço a espaço.",
@@ -46,5 +46,6 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "etiqueta": "Organização de casas"
 }

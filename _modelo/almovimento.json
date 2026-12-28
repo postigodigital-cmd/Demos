@@ -4,8 +4,8 @@
  "nome": "Almovimento – Associação Desportiva, Recreativa e Cultural de Almodôvar",
  "marca": "Almovimento",
  "local": "Almodôvar · Baixo Alentejo",
- "cor": "#3A2A1E",
- "acento": "#B4532A",
+ "cor": "#1E2A44",
+ "acento": "#2F5FA8",
  "kicker": "Associação desportiva, recreativa e cultural",
  "titulo": "Marchar, dançar e conviver em Almodôvar.",
  "sub": "Grupo de marchas com inscrições abertas até 15 de janeiro de 2027.",
@@ -60,5 +60,6 @@
    7,
    "15:30"
   ]
- ]
+ ],
+ "etiqueta": "Marchas, desporto e cultura"
 }

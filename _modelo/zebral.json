@@ -4,8 +4,8 @@
  "nome": "Zebral",
  "marca": "Zebral",
  "local": "Zebral · Vieira do Minho",
- "cor": "#2C3A2E",
- "acento": "#A45F2C",
+ "cor": "#1F3A2E",
+ "acento": "#2F7A55",
  "kicker": "Alojamento local · perto do Gerês",
  "titulo": "Duas villas com vista para o Gerês.",
  "sub": "Villa Cabreira e Villa Gerês, cada uma com jacuzzi privado, e uma piscina infinita sobre a aldeia.",
@@ -39,5 +39,6 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "etiqueta": "Villas com piscina no Gerês"
 }

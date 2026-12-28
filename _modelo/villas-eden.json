@@ -4,9 +4,9 @@
  "nome": "Villas Eden",
  "marca": "Villas Eden",
  "local": "Vieira do Minho · Gerês",
- "cor": "#2D3B33",
- "acento": "#8F6A2E",
- "kicker": "Villas entre os penedos · Gerês",
+ "cor": "#243240",
+ "acento": "#3F6E8C",
+ "kicker": "Vieira do Minho · Gerês",
  "titulo": "Cinco villas entre os penedos.",
  "sub": "Cinco villas e um apartamento em Vieira do Minho, construídos à volta das pedras do terreno.",
  "k_unid": "As villas",
@@ -39,5 +39,6 @@
  ],
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true,
- "linguas": "PT · EN"
+ "linguas": "PT · EN",
+ "etiqueta": "Villas entre os penedos"
 }
