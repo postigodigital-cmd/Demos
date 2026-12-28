@@ -1,0 +1,16 @@
+{
+ "site": "https://www.montedabemposta.pt/",
+ "data": "2026-12-28T22:57:04.533Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 62,
+ "boas_praticas": 93,
+ "seo": 69,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "5.8 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,61 @@
+{
+ "site": "http://www.cerro.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://housity.net/hotel/cerro-da-campanica/?tag=exp-cerro",
+ "emails": [
+  "contact@housity.net",
+  "leaflet@1.9.4",
+  "name@email.com"
+ ],
+ "telefones": [
+  "223227855",
+  "225952148",
+  "230268915",
+  "245772618",
+  "261812201",
+  "264038085"
+ ],
+ "instagram": [
+  "https://www.instagram.com/housity_/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/people/Housity/100090119934114/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "nl",
+  "pt",
+  "ru",
+  "zh"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Cerro da Campaniça | Farm Stay in Santiago do Cacém, Portugal",
+ "feito_com": null,
+ "imagens": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293796495.jpg?k=ef02750abe28b2b0924eb427af03a2681d87bb311001bd440291d22e6417bb8d&o=&hp=1",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293796495.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max512x384/293796495.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max512x384/293796537.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max512x384/293796512.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max512x384/293796544.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293796527.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/294993020.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293796511.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849724690.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849724839.jpg",
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849725352.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

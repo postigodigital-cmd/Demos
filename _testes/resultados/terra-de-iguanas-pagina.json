@@ -1,0 +1,54 @@
+{
+ "site": "https://www.terra-de-iguanas.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.terra-de-iguanas.com/",
+ "emails": [
+  "info@campercontact.com",
+  "jan@live.nl",
+  "post@wildrust.nl",
+  "support@jouwweb.nl"
+ ],
+ "telefones": [
+  "215529052",
+  "285072439",
+  "285942529",
+  "285942687",
+  "285943077",
+  "285943129"
+ ],
+ "instagram": [
+  "https://www.instagram.com/campercontact/"
+ ],
+ "facebook": [
+  "https://facebook.com/Terradeiguanas/",
+  "https://www.facebook.com/CampercontactOfficial"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "nl"
+ ],
+ "ano_rodape": 2021,
+ "titulo": "Terra-de-iguanas",
+ "feito_com": null,
+ "imagens": [
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/gndtki/engelsevlag-4.png",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/xnvs0u/fransevlag-2.png",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/ncurmv/duitsevlag-1.png",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/9rz2ei/portugese.jpg",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/ky5ve9/DSC_4834JPG.jpg?enable-io=true&enable=upscale&fit=bounds&width=1200",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/k2vhg5/Portugal.jpg?enable-io=true&enable=upscale&fit=bounds&width=1200",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/e9q8dh/topplaats-com.jpg",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/550x705-high.jpg",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/engelsevlag-4.png",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/fransevlag-2.png",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/duitsevlag-1.png",
+  "https://primary.jwwb.nl/public/w/l/a/temp-cnvbarkjcuosdsvrwzpn/portugese.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

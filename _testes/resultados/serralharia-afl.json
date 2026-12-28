@@ -1,0 +1,16 @@
+{
+ "site": "http://www.serralhariaafl.com/",
+ "data": "2026-12-28T22:58:38.494Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 87,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "2.1 s",
+ "maior_conteudo": "9.3 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.185",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "http://www.eidodocarvalhoso.com/",
+ "data": "2026-12-28T22:59:12.999Z",
+ "modo": "telemóvel",
+ "velocidade": 59,
+ "acessibilidade": 92,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "15.1 s",
+ "tempo_total_bloqueio": "90 ms",
+ "estabilidade_cls": "0.05",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
