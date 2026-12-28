@@ -40,7 +40,7 @@ Fotos: `<slug>/fotos.txt` (`nome URL` por linha) e a Action "Descarregar fotogra
 
 - Nome, serviços, horário, morada e contactos: só os verdadeiros (site, ficha Google, Instagram).
 - Fotografias: as do cliente quando dão; senão, fotos livres ilustrativas com `"fotos_ilustrativas": true` (a faixa acrescenta "imagens ilustrativas") e, na mensagem, a nota "fotografias ilustrativas, trocamos pelas vossas". Nunca apresentar fotos de banco como sendo do cliente.
-- **Selos de avaliações** (`"avaliacoes": [{"fonte":"Google","nota":"4,9","total":"38"}]`): só com a nota e o número de avaliações vistos na ficha no dia do esboço. Sem número verificado, não se põe. Nunca inventar testemunhos nem notas.
+- **Selos de avaliações** (`"avaliacoes": [{"fonte":"Google","nota":"4,9","total":"38"}]`): só com a nota e o número de avaliações vistos na ficha no dia do esboço. Sem número verificado, não se põe. Nunca inventar testemunhos nem notas. Desde 28/12 (Francisco, "muda tarefa"): a corrida das 9h10 regista a avaliação na coluna AE da Prospeção ("Google 4,8 (52) · 29/12"; nos alojamentos também Booking ou Airbnb), só com nota de 4,5 ou mais e 10 ou mais avaliações; a 11h20 copia esses valores para `avaliacoes`, sem arredondar. Sem AE, não há selo.
 - Preços: só "desde … /noite" nos alojamentos, marcado como ilustrativo. Nunca preços da Postigo nem dos módulos (painel de reservas incluído).
 - Serviços online por setor: alojamentos = calendário e pedido de reserva direta; negócios = marcações ou encomendas; empresas = pedido de orçamento com fotografias; instituições = ocorrências, marcações, inscrições.
 - Nada do número pessoal do Francisco. Contacto da Postigo só no rodapé ("Esboço preparado pela Postigo Digital · postigodigital.pt").
