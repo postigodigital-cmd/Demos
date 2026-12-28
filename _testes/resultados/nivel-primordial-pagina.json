@@ -1,0 +1,32 @@
+{
+ "site": "https://nivelprimordial.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://nivelprimordial.com/",
+ "emails": [
+  "nivelprimordial@gmail.com"
+ ],
+ "telefones": [
+  "+351 925 819 914"
+ ],
+ "instagram": [
+  "https://www.instagram.com/nivelprimordial_remodelacoes/"
+ ],
+ "facebook": [
+  "https://m.facebook.com/people/Nivel-Primordial-Remodela%C3%A7%C3%B5es-e-Pinturas/100086909967031/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351925819914"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Nivel Primordial",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

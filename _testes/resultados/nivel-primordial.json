@@ -1,0 +1,16 @@
+{
+ "site": "https://nivelprimordial.com/",
+ "data": "2026-12-28T22:58:38.867Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 89,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "1.4 s",
+ "maior_conteudo": "10.5 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

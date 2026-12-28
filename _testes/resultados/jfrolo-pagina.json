@@ -1,0 +1,40 @@
+{
+ "site": "http://jfrolo.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jfrolo.pt/pt/",
+ "emails": [
+  "geral@jfrolo.pt",
+  "leaflet@1.6.0"
+ ],
+ "telefones": [
+  "+351 232 451 494",
+  "+351 937 515 017",
+  "239240000"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2020,
+ "titulo": "JFRolo",
+ "feito_com": "WordPress 5.3.28",
+ "imagens": [
+  "https://jfrolo.pt/wp-content/themes/jfrolo/Images/rimonglass-kommerling.png",
+  "https://jfrolo.pt/wp-content/themes/jfrolo/Images/livro.png",
+  "https://jfrolo.pt/wp-content/themes/jfrolo/Images/artboard-3-2-x.png",
+  "https://jfrolo.pt/wp-content/themes/jfrolo/Images/download.png",
+  "https://jfrolo.pt/wp-content/themes/jfrolo/Images/unnamed.png",
+  "https://jfrolo.pt/wp-content/uploads/2023/11/BARRA_2024-scaled.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

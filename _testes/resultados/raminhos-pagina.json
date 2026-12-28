@@ -1,0 +1,48 @@
+{
+ "site": "https://www.raminhosguesthouse.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://raminhosguesthouse.pt/",
+ "emails": [
+  "geral@raminhosguesthouse.pt"
+ ],
+ "telefones": [
+  "+351 962 762 532",
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://raminhosguesthouse.pt/wp-content/plugins/wp-whatsapp-chat/build/frontend/css/style.css?ver=7.6.5"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2023,
+ "titulo": "Raminhos Guest House – Um espaço descontraído e acolhedor",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/subheader-e-slide1-1.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/slide2.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/dunas-header.jpg",
+  "https://raminhosguesthouse.dev-dominios.com/wp-content/uploads/2023/07/Dunas-4-scaled.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/galeria1.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/galeria2.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/galeria3.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/galeria4-1.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/07/galeria5.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/06/3-1.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/06/6.jpg",
+  "https://raminhosguesthouse.pt/wp-content/uploads/2023/06/1-1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

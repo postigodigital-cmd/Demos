@@ -1,0 +1,7 @@
+{
+ "site": "http://www.tijoseborges.com/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "http://www.tijoseborges.com/",
+ "erro": "<urlopen error [Errno -2] Name or service not known>"
+}

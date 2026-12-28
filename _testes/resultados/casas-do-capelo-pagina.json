@@ -1,0 +1,57 @@
+{
+ "site": "https://www.casasdocapelo.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casasdocapelo.pt/",
+ "emails": [
+  "casasdocapelo@gmail.com"
+ ],
+ "telefones": [
+  "208560463",
+  "208561020",
+  "208562680",
+  "208659715",
+  "208675221",
+  "226139773"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casasdocapelo/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casasdocapelo/"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/casas-do-capelo.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "fr",
+  "fr-FR",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2022,
+ "titulo": "Casas do Capelo – Casas de Férias na ilha do Faial – As Casas do Capelo localizam-se na ilha do Faial (Açores) e pretend",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/img-2.jpg",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/img-1.jpg",
+  "https://casasdocapelo.pt/wp-content/uploads/2018/10/TiaGarcia.png",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/Eduardina-1.png",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/Chafariz-1.png",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/NunoT1-1.png",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/NunoT2-1.png",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/02/Casa-do-Andre-1-scaled.jpg",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/02/Casa-Garden-Oasis-1-scaled.jpg",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/img-3.jpg",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/img-4.jpg",
+  "https://casasdocapelo.pt/wp-content/uploads/2022/01/img-5.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

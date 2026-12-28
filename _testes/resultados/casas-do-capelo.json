@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casasdocapelo.pt/",
+ "data": "2026-12-28T22:56:02.840Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 88,
+ "boas_praticas": 54,
+ "seo": 85,
+ "primeiro_conteudo": "13.6 s",
+ "maior_conteudo": "33.8 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

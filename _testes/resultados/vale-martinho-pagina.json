@@ -1,0 +1,48 @@
+{
+ "site": "https://www.valemartinho.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://valemartinho.pt/",
+ "emails": [
+  "geral@valemartinho.pt",
+  "geral@valemartinho.pt."
+ ],
+ "telefones": [
+  "+351 232 882 622",
+  "+351 962 381 968",
+  "+351962381968"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/ValeMartinho"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Casas Vale Martinho · Natureza · Refúgio · Único",
+ "feito_com": null,
+ "imagens": [
+  "https://valemartinho.pt/assets/img/casa-granito-2000.jpg",
+  "https://valemartinho.pt/assets/img/casa-granito-960.jpg",
+  "https://valemartinho.pt/assets/img/sala-960.jpg",
+  "https://valemartinho.pt/assets/img/bica-840.jpg",
+  "https://valemartinho.pt/assets/img/acucena-1-960.jpg",
+  "https://valemartinho.pt/assets/img/zen-1-960.jpg",
+  "https://valemartinho.pt/assets/img/sherazad-1-960.jpg",
+  "https://valemartinho.pt/assets/img/oriental-1-960.jpg",
+  "https://valemartinho.pt/assets/img/rosa-1-720.jpg",
+  "https://valemartinho.pt/assets/img/casa-lateral-960.jpg",
+  "https://valemartinho.pt/assets/img/escadas-960.jpg",
+  "https://valemartinho.pt/assets/img/percurso-1-960.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

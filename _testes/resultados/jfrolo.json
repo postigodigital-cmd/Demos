@@ -1,0 +1,16 @@
+{
+ "site": "http://jfrolo.pt/",
+ "data": "2026-12-28T22:57:54.215Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 72,
+ "boas_praticas": 79,
+ "seo": 82,
+ "primeiro_conteudo": "3.9 s",
+ "maior_conteudo": "5.0 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

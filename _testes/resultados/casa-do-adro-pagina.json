@@ -1,0 +1,41 @@
+{
+ "site": "http://www.casadoadro.com.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadoadro.com.pt/",
+ "emails": [
+  "info@casadoadro.com.pt",
+  "nfo@casadoadro.com.pt"
+ ],
+ "telefones": [
+  "283997102",
+  "917 171 811"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/casadoadromilfontes"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa do Adro da Igreja - Casa do Adro da Igreja",
+ "feito_com": "Incomedia WebSite X5 Pro 2024.4.4 - www.websitex5.com",
+ "imagens": [
+  "https://www.casadoadro.com.pt/favImage.png",
+  "https://www.casadoadro.com.pt/images/email-branco.png",
+  "https://www.casadoadro.com.pt/images/04edit_casadoadro.png",
+  "https://www.casadoadro.com.pt/images/alentejo_a_pe_1_1023_2500.png",
+  "https://www.casadoadro.com.pt/images/odemira_1_720_2500_hlv0kbtb.png",
+  "https://www.casadoadro.com.pt/images/rota_vicentina_1_1023_2500.png",
+  "https://www.casadoadro.com.pt/images/jornal-times.jpg",
+  "https://www.casadoadro.com.pt/images/centro-a.png",
+  "https://www.casadoadro.com.pt/images/5433574.png",
+  "https://www.casadoadro.com.pt/images/124010.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

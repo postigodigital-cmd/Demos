@@ -1,0 +1,16 @@
+{
+ "site": "https://www.raminhosguesthouse.pt",
+ "data": "2026-12-28T22:57:27.388Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 69,
+ "boas_praticas": 75,
+ "seo": 77,
+ "primeiro_conteudo": "7.7 s",
+ "maior_conteudo": "28.2 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0.07",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
