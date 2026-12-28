@@ -15,7 +15,7 @@
  "servicos": [
   {
    "nome": "Remodelação de interiores",
-   "desc": "Cozinhas, casas de banho e salas",
+   "desc": "Do projeto ao acabamento",
    "img": "img/u1.jpg"
   },
   {
@@ -25,7 +25,7 @@
   },
   {
    "nome": "Telhados",
-   "desc": "Reparação e substituição",
+   "desc": "Coberturas de habitações",
    "img": "img/u3.jpg"
   }
  ],
