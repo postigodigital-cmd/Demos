@@ -1,0 +1,35 @@
+{
+ "site": "https://aburguesa.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://aburguesa.pt/",
+ "emails": [
+  "reservas@aburguesa.pt"
+ ],
+ "telefones": [
+  "+351 967 505 466",
+  "200000000",
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/aburguesa.guesthouse/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "A Burguesa Guesthouse - Alojamento em Castelo de Vide, Alto Alentejo",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://aburguesa.pt/wp-content/uploads/2022/01/01-19-Thumbnail-ABURGPrancheta-1.png",
+  "https://aburguesa.pt/wp-content/uploads/brizy/imgs/barra_cofin_FEEI_preto-448x73x0x0x448x73x1638181836.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

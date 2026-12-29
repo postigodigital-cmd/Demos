@@ -1,0 +1,16 @@
+{
+ "site": "https://www.aniguesthouseazores.com",
+ "data": "2026-12-29T18:15:06.017Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 93,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.1 s",
+ "maior_conteudo": "24.7 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

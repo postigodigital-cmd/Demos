@@ -1,0 +1,54 @@
+{
+ "site": "https://www.clinicavetloule.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.clinicavetloule.pt",
+ "emails": [
+  "geral@clinicavetloule.pt"
+ ],
+ "telefones": [
+  "+351 965 263 004",
+  "201794634",
+  "253858808",
+  "264000480",
+  "271720889",
+  "278587043"
+ ],
+ "instagram": [
+  "http://instagram.com/cv_loule",
+  "https://instagram.com/cv_loule",
+  "https://www.instagram.com/clinicaveterinarialoule/"
+ ],
+ "facebook": [
+  "https://facebook.com/vet.sara.farrajota",
+  "https://www.facebook.com/SOS-ALGARVE-ANIMALS-369510734224",
+  "https://www.facebook.com/orelhassemfronteiras/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/965263004"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2018,
+ "titulo": "Clínica Veterinária de Loulé",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/1-b6af26c2-1920w.jpg",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/Domicilios-2-640w.jpg",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/Dogginhos-7-640w.jpg",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/1-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/2-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/1-b7d7509f-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/2-3d8ae09a-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/1-44ddd74c-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/2-7aa49c9b-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/1-80893947-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/2-ac13cc14-610h.png",
+  "https://irp.cdn-website.com/9d42a398/dms3rep/multi/opt/1-610h.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

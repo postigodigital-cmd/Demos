@@ -1,0 +1,16 @@
+{
+ "site": "https://www.paraisoazul.pt",
+ "data": "2026-12-29T18:14:30.297Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 92,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "8.2 s",
+ "tempo_total_bloqueio": "240 ms",
+ "estabilidade_cls": "0.008",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

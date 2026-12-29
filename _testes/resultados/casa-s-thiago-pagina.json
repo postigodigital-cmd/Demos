@@ -1,0 +1,55 @@
+{
+ "site": "https://www.casasthiagodocastelo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casasthiagodocastelo.com",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "reservas@casas-sthiago.com",
+  "reservas@casasthiagodocastelo.com",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 262 959 587",
+  "200000000",
+  "221833151",
+  "230769230",
+  "235294116",
+  "235294117"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casasthiagodocastelo/?hl=pt"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CasadeSThiagodoCastelo/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casa S. Thiago do Castelo - Alojamento em Óbidos -Turismo de Habitação",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/1413b2_a6b56b287ae341d087b422761ec31cd3~mv2.jpg/v1/fill/w_147,h_78,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1413b2_a6b56b287ae341d087b422761ec31cd3~mv2.jpg",
+  "https://static.wixstatic.com/media/1413b2_066f951315304282b5658b0c1341d3e4~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1413b2_066f951315304282b5658b0c1341d3e4~mv2.jpg",
+  "https://static.wixstatic.com/media/1413b2_1a1295b7fa7b47b99d2b22f4480ff917~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1413b2_1a1295b7fa7b47b99d2b22f4480ff917~mv2.jpg",
+  "https://static.wixstatic.com/media/e0678ef25486466ba65ef6ad47b559e1.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e0678ef25486466ba65ef6ad47b559e1.png",
+  "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/81af6121f84c41a5b4391d7d37fce12a.png",
+  "https://static.wixstatic.com/media/a8d7a47b82bc4083afc6fbc2275498c7.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a8d7a47b82bc4083afc6fbc2275498c7.png",
+  "https://static.wixstatic.com/media/1413b2_e887ccfd81a74375a1a4c1c460b1d543~mv2.png/v1/fill/w_54,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1413b2_e887ccfd81a74375a1a4c1c460b1d543~mv2.png",
+  "https://static.wixstatic.com/media/1413b2_846618d0af304f9093297f3dcaf79dc2~mv2.png/v1/fill/w_20,h_18,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/kisspng-tamil-nadu-copyright-symbol-600-.png",
+  "https://static.wixstatic.com/media/1413b2_486fe5ce39ec432d83d083fcffbf7ad2~mv2.png/v1/fill/w_280,h_178,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1413b2_486fe5ce39ec432d83d083fcffbf7ad2~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

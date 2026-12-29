@@ -1,0 +1,43 @@
+{
+ "site": "https://www.aniguesthouseazores.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://aniguesthouseazores.com/",
+ "emails": [
+  "paulo@aniguesthouseazores.com"
+ ],
+ "telefones": [
+  "280724808",
+  "962 353 306",
+  "966 777 506"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.airbnb.pt%2Frooms%2F994728072480886799%3Ffbclid%3DIwAR28pn_Ks6jzruG-W-85Q0_B2E0TyOLYtw_orX8CTYB-S5-SSe3jH_jy5I8&",
+  "https://www.facebook.com/hashtag/visitarosaçoresfazbemaocoração?__eep__=6&amp;__cft__[0]=AZVEUFBxEI4aI6W0Xn6trYp3Ao1Khms3JzbEoanjKE_xm43Zx6ZYYycudOG0cNDI4EK1eBsxfm-fI4K7dqOLGUSIXvsaks_JMM_-90m03ma5iTRr7pBH5VtwRLF6wx46mTCtoCqwmgyzFa8qUQJg18",
+  "https://www.facebook.com/profile.php?id=100088951367388"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/ani-guest-house.pt-pt.html"
+ ],
+ "airbnb": [
+  "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.airbnb.pt%2Frooms%2F994728072480886799%3Ffbclid%3DIwAR28pn_Ks6jzruG-W-85Q0_B2E0TyOLYtw_orX8CTYB-S5-SSe3jH_jy5I8&"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Homepage - Ani Guest House Azores",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://aniguesthouseazores.com/wp-content/uploads/2023/12/home-entrada-1024x683.jpg",
+  "https://aniguesthouseazores.com/wp-content/uploads/2023/12/1-e1702736939642.jpg",
+  "https://aniguesthouseazores.com/wp-content/uploads/2023/12/home-entrada.jpg",
+  "https://aniguesthouseazores.com/wp-content/uploads/2023/12/02-RES-DO-CHAO-1024x1024.jpg",
+  "https://aniguesthouseazores.com/wp-content/uploads/2019/02/2-e1702741360853-1024x899.png",
+  "https://aniguesthouseazores.com/wp-content/uploads/2019/02/livro-recla.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
