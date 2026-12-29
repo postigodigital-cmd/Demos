@@ -1,0 +1,111 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Aquaconfort",
+ "marca": "Aquaconfort",
+ "sigla": "AQ",
+ "local": "Vila Real",
+ "etiqueta": "Vila Real",
+ "cor": "#5A1F16",
+ "acento": "#A33A12",
+ "titulo": "Em Vila Real, o conforto começa no chão.",
+ "sub": "Piso radiante, bombas de calor, energia solar e ar condicionado, com assistência técnica.",
+ "t_serv": "Quente no inverno, sem pensar nisso",
+ "servicos": [
+  {
+   "nome": "Piso radiante",
+   "desc": "Em obra nova ou remodelação",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Energia solar",
+   "desc": "Água quente a partir do sol",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Bombas de calor e ar condicionado",
+   "desc": "Aquecer e arrefecer",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Canalizações",
+   "desc": "Instalação e assistência",
+   "ico": "gota"
+  }
+ ],
+ "factos": [
+  [
+   "Três décadas",
+   "de experiência"
+  ],
+  [
+   "Assistência técnica",
+   "Depois da instalação"
+  ],
+  [
+   "Energias renováveis",
+   "Sol, água e bombas de calor"
+  ]
+ ],
+ "detalhe": [
+  "Em que ponto está?",
+  [
+   "Casa em construção",
+   "Vou remodelar",
+   "A casa está pronta",
+   "Ainda não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não aquece",
+   "Faz barulho",
+   "Perde água",
+   "Dá erro"
+  ]
+ ],
+ "dica": "Por exemplo: moradia de 160 m², ainda em obra",
+ "textos": {
+  "local": [
+   "Onde é a casa?",
+   "Localidade ou código postal",
+   "Local",
+   "Vila Real"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não aquece",
+   "Sabrosa · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Piso radiante",
+   "Vila Real",
+   2
+  ]
+ ],
+ "morada": "Quinta da Levada, Lote 3, Loja 4, 5000-061 Vila Real",
+ "telefone": "259 356 307",
+ "email": "geral@aquaconfort.pt",
+ "creditos": [
+  {
+   "autor": "Viii23dawari",
+   "foto": "https://commons.wikimedia.org/wiki/File:Underfloor_heating_pipes_1.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Matti Blume",
+   "foto": "https://commons.wikimedia.org/wiki/File:Air_conditioner%2C_Sofia_%28P1070790%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Viii23dawari, CC BY-SA 4.0; Matti Blume, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

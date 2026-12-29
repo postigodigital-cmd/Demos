@@ -1,0 +1,137 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Unir Distâncias",
+ "marca": "Unir Distâncias",
+ "sigla": "UD",
+ "local": "Quinta do Conde, Sesimbra",
+ "etiqueta": "Mudanças",
+ "cor": "#1B2F55",
+ "acento": "#A34A12",
+ "titulo": "Mostre as divisões e receba a conta da mudança.",
+ "sub": "Mudanças de casa e de escritório, transporte de móveis e armazenamento, a partir da Quinta do Conde.",
+ "t_serv": "O que vai mudar de sítio?",
+ "servicos": [
+  {
+   "nome": "Mudança de casa",
+   "desc": "De uma divisão à casa inteira",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Mudança de escritório",
+   "desc": "No dia combinado com a empresa",
+   "ico": "pessoas"
+  },
+  {
+   "nome": "Transporte de móveis",
+   "desc": "Uma peça ou várias",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Armazenamento",
+   "desc": "Quando a casa nova ainda não está pronta",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Alvará nº 665081",
+   "Empresa de mudanças certificada"
+  ],
+  [
+   "Todo o país",
+   "Lisboa, Porto, Algarve e Centro"
+  ],
+  [
+   "Orçamento gratuito",
+   "Resposta em cerca de uma hora"
+  ]
+ ],
+ "zonas": [
+  "Sesimbra",
+  "Setúbal",
+  "Lisboa",
+  "Sintra",
+  "Oeiras",
+  "Santarém",
+  "Leiria",
+  "Coimbra",
+  "Viseu",
+  "Aveiro",
+  "Porto",
+  "Castelo Branco"
+ ],
+ "detalhe": [
+  "Que casa é?",
+  [
+   "T0 ou T1",
+   "T2 ou T3",
+   "T4 ou maior",
+   "Escritório ou loja"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: 2.º andar sem elevador, com um piano",
+ "textos": {
+  "local": [
+   "De onde para onde?",
+   "Por exemplo: Setúbal para Oeiras",
+   "Percurso",
+   "Setúbal para Oeiras"
+  ],
+  "l_pedir": "Experimente: fotografe as divisões, diga de onde para onde, e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver o volume? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Confirmamos a hora na véspera da mudança."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Mudança de casa",
+   "Setúbal para Oeiras · 4 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Transporte de móveis",
+   "Lisboa",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": "2,3 mil"
+  }
+ ],
+ "morada": "Avenida Principal, Lote 1193, Loja Esq., 2975-246 Quinta do Conde",
+ "telefone": "918 123 831",
+ "email": "geral@unirdistancias.pt",
+ "creditos": [
+  {
+   "autor": "MoveON moving",
+   "foto": "https://commons.wikimedia.org/wiki/File:Moving-boxes.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Paulo O",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cats_and_moving_boxes_%2845798708575%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cozy_living_room_setting_with_a_yellow_sofa_and_a_coffee_table_adorned_with_cups_and_a_flower_pot.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: MoveON moving, CC BY-SA 4.0; Paulo O, CC BY 2.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

@@ -1,0 +1,130 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Semax",
+ "marca": "Semax",
+ "sigla": "SX",
+ "local": "Funchal, Madeira",
+ "etiqueta": "Funchal, Madeira",
+ "cor": "#0F3D4F",
+ "acento": "#A14A14",
+ "titulo": "Fresco no verão, água quente do sol, em toda a casa.",
+ "sub": "Ar condicionado, energia solar, portas automáticas e segurança eletrónica, na Madeira.",
+ "t_serv": "Conforto na ilha, o ano inteiro",
+ "servicos": [
+  {
+   "nome": "Ar condicionado",
+   "desc": "Instalação, manutenção e reparação",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Energia solar",
+   "desc": "Água quente, piscina e autoconsumo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Portas automáticas",
+   "desc": "Motorizadas ou automáticas",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Segurança eletrónica",
+   "desc": "E aspiração central",
+   "ico": "alerta"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2005",
+   "na Madeira"
+  ],
+  [
+   "Projeto e obra",
+   "Também fiscalização e projeto técnico"
+  ],
+  [
+   "Assistência",
+   "Instalação, manutenção e reparação"
+  ]
+ ],
+ "detalhe": [
+  "Para que espaço?",
+  [
+   "Moradia",
+   "Apartamento",
+   "Loja ou escritório",
+   "Alojamento ou hotel"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não arrefece",
+   "Perde água",
+   "Não há água quente",
+   "A porta não abre"
+  ]
+ ],
+ "dica": "Por exemplo: três quartos e uma sala virada a sul",
+ "textos": {
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Funchal"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não arrefece",
+   "Câmara de Lobos · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Energia solar",
+   "Caniço",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,5",
+   "total": 10
+  }
+ ],
+ "morada": "Rua Pombal, 29, 9050-075 Funchal",
+ "telefone": "291 744 470",
+ "email": "geral@semax.pt",
+ "creditos": [
+  {
+   "autor": "PESP",
+   "foto": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Roque%2C_Funchal_-_26_Jan_2012_-_SDC15472.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Matti Blume",
+   "foto": "https://commons.wikimedia.org/wiki/File:Air_conditioner%2C_Sofia_%28P1070790%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Martinvl",
+   "foto": "https://commons.wikimedia.org/wiki/File:DomesticSolarHeater_SouthAfrica.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Solomon203",
+   "foto": "https://commons.wikimedia.org/wiki/File:First_Study_Room_entrance%2C_SCU_CKS_Memorial_Library_20180519.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: PESP, CC BY-SA 3.0; Matti Blume, CC BY-SA 4.0; Martinvl, CC BY-SA 4.0; Solomon203, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

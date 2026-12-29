@@ -1,0 +1,134 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Estores do Sado",
+ "marca": "Estores do Sado",
+ "sigla": "ES",
+ "local": "Setúbal",
+ "etiqueta": "Estores · Setúbal",
+ "cor": "#14385A",
+ "acento": "#A5521A",
+ "titulo": "O estore encravou? Mostre a janela.",
+ "sub": "Venda, montagem e reparação de estores, toldos, janelas e redes mosquiteiras, em Setúbal.",
+ "t_serv": "Sombra, luz e sossego",
+ "servicos": [
+  {
+   "nome": "Estores",
+   "desc": "Novos e reparação",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Toldos e pérgolas",
+   "desc": "Para varandas, terraços e esplanadas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Janelas e portas",
+   "desc": "Venda e montagem",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Redes mosquiteiras",
+   "desc": "À medida da janela",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 20 anos",
+   "de serviço"
+  ],
+  [
+   "Venda e reparação",
+   "O mesmo contacto para as duas coisas"
+  ],
+  [
+   "Orçamento grátis",
+   "A partir das medidas que indicar"
+  ]
+ ],
+ "detalhe": [
+  "Quantas janelas são?",
+  [
+   "Uma",
+   "Duas a quatro",
+   "Cinco ou mais"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não sobe",
+   "Não desce",
+   "A fita partiu",
+   "O motor não responde"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: a fita partiu na janela da sala",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Setúbal"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "A fita partiu",
+   "Setúbal · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Toldos e pérgolas",
+   "Palmela",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,7",
+   "total": 62
+  }
+ ],
+ "morada": "Avenida 5 de Outubro, 84, Setúbal",
+ "telefone": "967 070 762",
+ "email": "geral@estoresdosado.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Im Fokus",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wuppertal%2C_Kaiserstr._125%2C_Fensterpaar_im_1._OG.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Michael Gaylard",
+   "foto": "https://commons.wikimedia.org/wiki/File:Madeira_-_Funchal_-_Avenida_do_Infante_DSC_2519_%2853371670140%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Globetrotter19",
+   "foto": "https://commons.wikimedia.org/wiki/File:Shutters%2C_11_Kossuth_Square%2C_2017_Feh%C3%A9rgyarmat.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Im Fokus, CC BY-SA 4.0; Michael Gaylard, CC BY 2.0; Globetrotter19, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

@@ -1,0 +1,118 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Norberto Pools",
+ "marca": "Norberto Pools",
+ "sigla": "NP",
+ "local": "Almancil, Algarve",
+ "etiqueta": "Almancil, Algarve",
+ "cor": "#0B3C56",
+ "acento": "#0A6A96",
+ "titulo": "A casa no Algarve, com a piscina pronta quando chega.",
+ "sub": "Construção, renovação e manutenção de piscinas e moradias, a partir de Almancil.",
+ "t_serv": "A piscina e a casa à volta dela",
+ "servicos": [
+  {
+   "nome": "Construção de piscinas",
+   "desc": "De raiz, no espaço que tem",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Renovação",
+   "desc": "Piscina e área envolvente",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Gestão e manutenção",
+   "desc": "Para usar a piscina sem trabalho",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Moradias",
+   "desc": "Construção, remodelação e restauro",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Desde os anos 80",
+   "a construir no Algarve"
+  ],
+  [
+   "Todo o Algarve",
+   "A partir de Almancil"
+  ],
+  [
+   "Piscina e moradia",
+   "A mesma empresa nas duas obras"
+  ]
+ ],
+ "detalhe": [
+  "Em que ponto está?",
+  [
+   "Só a ideia",
+   "Tenho projeto",
+   "A piscina já existe"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa com a piscina?",
+  [
+   "Água verde",
+   "Perde água",
+   "A bomba não liga",
+   "Azulejos soltos"
+  ]
+ ],
+ "dica": "Por exemplo: a piscina tem 20 anos e perde água",
+ "textos": {
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é a casa?",
+   "Localidade ou código postal",
+   "Local",
+   "Loulé"
+  ],
+  "l_pedir": "Experimente: junte fotografias da piscina ou do terreno e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Perde água",
+   "Vilamoura · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Renovação",
+   "Tavira",
+   2
+  ]
+ ],
+ "morada": "Sítio do Troto, EN 125, CP 363A, 8135-030 Almancil",
+ "telefone": "919 974 966",
+ "email": "info@norberto-marum.com",
+ "creditos": [
+  {
+   "autor": "PJMarriott",
+   "foto": "https://commons.wikimedia.org/wiki/File:Swimming_pool_at_Chateau%2C_Barbentane_-_panoramio.jpg",
+   "licenca": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "autor": "Geezer Butler",
+   "foto": "https://commons.wikimedia.org/wiki/File:Garden_with_swimming_pool.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Bruno Acampora",
+   "foto": "https://commons.wikimedia.org/wiki/File:Villa_Miragalli_infinity_swimminh_pool.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: PJMarriott, CC BY 3.0; Geezer Butler, CC BY-SA 3.0; Bruno Acampora, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

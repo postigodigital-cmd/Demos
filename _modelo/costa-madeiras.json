@@ -1,0 +1,114 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Costa Madeiras",
+ "marca": "Costa Madeiras",
+ "sigla": "CM",
+ "local": "Neiva, Viana do Castelo",
+ "etiqueta": "Viana do Castelo",
+ "cor": "#3B2A1C",
+ "acento": "#8C4A14",
+ "titulo": "Que madeira para este chão? Mostre-nos a sala.",
+ "sub": "Soalhos, portas, lambrins, vigas e painéis, em Neiva, Viana do Castelo, desde 1991.",
+ "t_serv": "Madeira para a obra e para a casa",
+ "servicos": [
+  {
+   "nome": "Soalhos",
+   "desc": "Flutuante, madeira e régua maciça",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portas",
+   "desc": "Para interiores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Lambrins e tetos",
+   "desc": "Casquinha e madeiras exóticas",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Painéis e vigas",
+   "desc": "MDF, contraplacado, aglomerado e lamelados",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1991",
+   "no comércio de madeiras"
+  ],
+  [
+   "Um armazém completo",
+   "Do soalho às vigas"
+  ],
+  [
+   "Muita escolha",
+   "Portas, lambrins, MDF e contraplacado"
+  ]
+ ],
+ "detalhe": [
+  "Para que é?",
+  [
+   "Uma divisão",
+   "Casa inteira",
+   "Obra de um cliente",
+   "Outro uso"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: sala de 24 m², com rodapé",
+ "textos": {
+  "para_que": "Que material procura?",
+  "local": [
+   "Onde é a obra?",
+   "Localidade ou código postal",
+   "Local",
+   "Viana do Castelo"
+  ],
+  "l_pedir": "Experimente: escolha o material, diga os metros, junte uma fotografia e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Quer passar no armazém para ver as amostras? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos quando o material estiver pronto."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Soalhos",
+   "Esposende · 24 m²",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Portas",
+   "Viana do Castelo",
+   2
+  ]
+ ],
+ "horario": [
+  "Segunda a sexta, 10h00 às 18h00"
+ ],
+ "morada": "Zona Industrial de Neiva, 2.ª fase, Lote 29, 4935-232 Neiva, Viana do Castelo",
+ "telefone": "258 331 139",
+ "email": "geral@costamadeiras.com",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Stylish_living_room_features_a_comfortable_gray_sofa_and_wooden_paneling_under_a_high_ceiling.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Sukkoria",
+   "foto": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_la_BnF_-_Richelieu_-_d%C3%A9tail_du_sol.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Sukkoria, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

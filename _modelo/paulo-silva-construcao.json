@@ -1,0 +1,103 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Paulo Silva Construção Civil",
+ "marca": "Paulo Silva",
+ "sigla": "PS",
+ "local": "Manhente, Barcelos",
+ "etiqueta": "Barcelos",
+ "cor": "#2C3A2B",
+ "acento": "#9A4A12",
+ "titulo": "Mostre a casa como está. Falamos do que pode vir a ser.",
+ "sub": "Construção, restauros, remodelações e pichelaria, em Manhente, Barcelos.",
+ "t_serv": "Da pequena reparação à casa inteira",
+ "servicos": [
+  {
+   "nome": "Remodelações",
+   "desc": "Divisão a divisão ou a casa toda",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casas de banho",
+   "desc": "Obra e pichelaria juntas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pichelaria",
+   "desc": "Canalizações novas e reparações",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Construção e restauro",
+   "desc": "De raiz ou a partir do que existe",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2010",
+   "em Barcelos"
+  ],
+  [
+   "Obra e pichelaria",
+   "Também eletricidade e trolha"
+  ],
+  [
+   "Telhados e terrenos",
+   "Lavagem de telhados e limpezas florestais"
+  ]
+ ],
+ "detalhe": [
+  "Que obra é?",
+  [
+   "Uma divisão",
+   "Várias divisões",
+   "Casa inteira",
+   "Só uma reparação"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: casa de 1980, trocar a casa de banho",
+ "textos": {
+  "local": [
+   "Onde é a obra?",
+   "Localidade ou código postal",
+   "Local",
+   "Barcelos"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Pichelaria",
+   "Barcelos · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Remodelações",
+   "Esposende",
+   2
+  ]
+ ],
+ "morada": "Rua da Alegria, 130, 4750-553 Manhente, Barcelos",
+ "telefone": "936 040 931",
+ "email": "geral@paulosilvaconstrucoes.com",
+ "creditos": [
+  {
+   "autor": "Gatien TITCHO SEUMO",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cameroon_male_plumbier_at_work_05.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Bart Everson",
+   "foto": "https://commons.wikimedia.org/wiki/File:Under_Renovation_house_in_Mid-City_New_Orleans_-_02.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Gatien TITCHO SEUMO, CC BY-SA 4.0; Bart Everson, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

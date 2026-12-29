@@ -1,0 +1,115 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Canalizador Viseu",
+ "marca": "Canalizador",
+ "sigla": "CV",
+ "local": "Viseu",
+ "etiqueta": "Viseu",
+ "cor": "#123A5C",
+ "acento": "#A3431A",
+ "titulo": "Um cano a pingar? Fotografe e conte o que se passa.",
+ "sub": "Fugas, desentupimentos, torneiras, casas de banho e radiadores, em Viseu.",
+ "t_serv": "O que se passa com a água?",
+ "servicos": [
+  {
+   "nome": "Fugas e canos rotos",
+   "desc": "Deteção e reparação",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Desentupimentos",
+   "desc": "Lavatórios, sanitas e ralos",
+   "ico": "gota"
+  },
+  {
+   "nome": "Torneiras e loiças",
+   "desc": "Lavatórios, sanitas, banheiras e duches",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Aquecimento",
+   "desc": "Radiadores e termoacumuladores",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Orçamento gratuito",
+   "Pedido no telemóvel"
+  ],
+  [
+   "Da fuga à obra",
+   "Reparações e instalações novas"
+  ],
+  [
+   "Máquinas e móveis",
+   "Também ligam máquinas e montam móveis"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Casa",
+   "Apartamento",
+   "Loja ou escritório",
+   "Alojamento"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Pinga ou perde água",
+   "Está entupido",
+   "Não há água quente",
+   "Outra avaria"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: pinga debaixo do lava-loiça",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Viseu"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Pinga ou perde água",
+   "Repeses · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Torneiras e loiças",
+   "Viseu",
+   2
+  ]
+ ],
+ "telefone": "934 291 519",
+ "email": "info@canalizadorviseu.pt",
+ "creditos": [
+  {
+   "autor": "Rick",
+   "foto": "https://commons.wikimedia.org/wiki/File:Plumber_at_work_%28retouched%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "FrankenBeer",
+   "foto": "https://commons.wikimedia.org/wiki/File:Radiator_with_thermostat_and_heat_cost_allocator.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Rick, CC BY 2.0; FrankenBeer, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

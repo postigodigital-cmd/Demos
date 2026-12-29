@@ -1,0 +1,130 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Tecnorei Grupo",
+ "marca": "Tecnorei",
+ "sigla": "TR",
+ "local": "Leiria",
+ "etiqueta": "Obras · Leiria",
+ "cor": "#1C3557",
+ "acento": "#A8471A",
+ "titulo": "Há uma mancha no teto. De onde vem a água?",
+ "sub": "Telhados, impermeabilização, casas de banho e canalizações, em Leiria.",
+ "t_serv": "Descobrir, reparar, renovar",
+ "servicos": [
+  {
+   "nome": "Telhados e terraços",
+   "desc": "Impermeabilização e caleiras",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Deteção de fugas",
+   "desc": "Câmara térmica e medição de humidade",
+   "ico": "gota"
+  },
+  {
+   "nome": "Casas de banho e cozinhas",
+   "desc": "Remodelação completa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Canalização e eletricidade",
+   "desc": "Instalação e reparação",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Avaliação técnica",
+   "Câmara térmica, endoscopia e humidade"
+  ],
+  [
+   "Uma só equipa",
+   "Do telhado à canalização"
+  ],
+  [
+   "Da ideia à obra",
+   "Também projetos e direção de obra"
+  ]
+ ],
+ "detalhe": [
+  "Que casa é?",
+  [
+   "Moradia",
+   "Apartamento",
+   "Loja ou escritório",
+   "Condomínio"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Mancha no teto ou na parede",
+   "Entra água pelo telhado",
+   "Conta da água muito alta",
+   "Outro problema"
+  ]
+ ],
+ "dica": "Por exemplo: a mancha cresce quando chove",
+ "textos": {
+  "local": [
+   "Onde é a casa?",
+   "Localidade ou código postal",
+   "Local",
+   "Leiria"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Mancha no teto ou na parede",
+   "Marinha Grande · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Casas de banho e cozinhas",
+   "Leiria",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,6",
+   "total": 19
+  }
+ ],
+ "morada": "Rua da Capela, 97-B, r/c frente esquerdo, 2415-302 Leiria",
+ "telefone": "244 855 088",
+ "email": "geral@tecnorei.pt",
+ "creditos": [
+  {
+   "autor": "Silverije",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vikendica_%28Me%C4%91imurje%2C_Croatia%29_-_krov.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Downtowngal",
+   "foto": "https://commons.wikimedia.org/wiki/File:Red_tile_roof_repair.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_bathroom_design_with_wooden_accents_and_glass_shower_enclosure.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "matchfitskills",
+   "foto": "https://commons.wikimedia.org/wiki/File:Matchfit_Plumbing_Competition.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Silverije, CC BY-SA 3.0; Downtowngal, CC BY-SA 3.0; Shixart1985, CC BY 2.0; matchfitskills, CC BY-SA 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

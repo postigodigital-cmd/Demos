@@ -1,0 +1,110 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "MSV Pinturas e Andaimes",
+ "marca": "MSV",
+ "sigla": "MSV",
+ "local": "Golpilheira, Batalha",
+ "etiqueta": "Batalha",
+ "cor": "#1D3A4A",
+ "acento": "#9C4A12",
+ "titulo": "A fachada precisa de tinta? Comece por uma fotografia.",
+ "sub": "Pinturas, aluguer de andaimes e trabalhos por cordas, a partir da Golpilheira, na Batalha.",
+ "t_serv": "Chegar onde é preciso pintar",
+ "servicos": [
+  {
+   "nome": "Pintura exterior",
+   "desc": "Fachadas de casas e prédios",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pintura interior",
+   "desc": "Casas, escritórios e lojas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Aluguer de andaimes",
+   "desc": "Para a sua obra",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Trabalhos por cordas",
+   "desc": "Onde o andaime não chega",
+   "ico": "alerta"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2000",
+   "em pinturas e andaimes"
+  ],
+  [
+   "Pintura e andaime",
+   "O mesmo contacto para as duas coisas"
+  ],
+  [
+   "Trabalhos por cordas",
+   "Para zonas de difícil acesso"
+  ]
+ ],
+ "detalhe": [
+  "Que altura tem?",
+  [
+   "Um piso",
+   "Dois pisos",
+   "Três ou mais",
+   "Não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: moradia de dois pisos, com fissuras",
+ "textos": {
+  "local": [
+   "Onde é a obra?",
+   "Localidade ou código postal",
+   "Local",
+   "Batalha"
+  ],
+  "l_pedir": "Experimente: fotografe a fachada, diga a altura e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Aluguer de andaimes",
+   "Porto de Mós · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Pintura exterior",
+   "Leiria",
+   2
+  ]
+ ],
+ "morada": "Rua da Gafaria, 453, 2440-236 Golpilheira, Batalha",
+ "telefone": "244 765 389",
+ "email": "geral@msvideira.pt",
+ "creditos": [
+  {
+   "autor": "Jonathan Hutchins",
+   "foto": "https://commons.wikimedia.org/wiki/File:Moreton_House_with_scaffolding_-_geograph.org.uk_-_7391567.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Mafo",
+   "foto": "https://commons.wikimedia.org/wiki/File:75_Gda%C5%84ska_St.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "M J Roscoe",
+   "foto": "https://commons.wikimedia.org/wiki/File:Scaffolding_on_Tredegar_House_-_geograph.org.uk_-_5481183.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Jonathan Hutchins, CC BY-SA 2.0; Mafo, CC BY 4.0; M J Roscoe, CC BY-SA 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
