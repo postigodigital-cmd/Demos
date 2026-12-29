@@ -1,0 +1,53 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa da Calçada",
+ "local": "Oliveira do Douro · Cinfães",
+ "cor": "#33402A",
+ "acento": "#5E7539",
+ "etiqueta": "Turismo de habitação",
+ "kicker": "Turismo de habitação · Cinfães",
+ "titulo": "Uma casa virada para o Douro.",
+ "sub": "Quartos na casa principal e numa casa de pedra, com piscina, ténis e terraços sobre o rio.",
+ "k_unid": "A casa",
+ "t_unid": "Espaço para famílias e grupos.",
+ "morada": "Oliveira do Douro, Cinfães",
+ "telefone": "936 345 815",
+ "destaques": [
+  "🌄 Vista para o Douro",
+  "🏊 Piscina",
+  "🎾 Ténis",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Casa principal",
+   "desc": "Oito quartos, salas com lareira e bar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa de pedra",
+   "desc": "Dois quartos duplos, junto à piscina",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Jardins e piscina",
+   "desc": "Com campo de ténis e capela",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa da Calçada",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rio_Douro_-_Portugal_%2848744398318%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

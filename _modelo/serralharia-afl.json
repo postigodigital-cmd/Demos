@@ -1,0 +1,56 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Serralharia AFL",
+ "marca": "Serralharia AFL",
+ "local": "Vila Chã de Sá · Viseu",
+ "cor": "#2A2420",
+ "acento": "#B34700",
+ "etiqueta": "Caixilharia e serralharia",
+ "kicker": "Caixilharia e serralharia · Viseu",
+ "titulo": "Caixilharia feita em Viseu, à sua medida.",
+ "sub": "Janelas em PVC e alumínio, portões, gradeamentos e estores, num projeto que começou em 2009.",
+ "k_serv": "Produtos",
+ "t_serv": "Da janela ao portão.",
+ "servicos": [
+  {
+   "nome": "Janelas em PVC e alumínio",
+   "desc": "Com vidros e estores",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portões e automatismos",
+   "desc": "E portas seccionadas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Gradeamentos e resguardos",
+   "desc": "E cabines de duche",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 232 469 913",
+  "Telemóvel: 968 526 650"
+ ],
+ "telefone": "968 526 650",
+ "morada": "Vila Chã de Sá, Viseu",
+ "cta1": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "destaques": [
+  "🪟 PVC e alumínio",
+  "🚪 Portões",
+  "🌤️ Estores",
+  "📍 Viseu"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 13
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

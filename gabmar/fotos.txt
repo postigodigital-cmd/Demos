@@ -1,0 +1,4 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/DZ6_0462_A_clean_marble-tiled_hotel_bathroom_with_a_granite_sink_countertop_large_mirror_and_a_shower_tucked_behind_a_curved_curtain_rod.jpg/1920px-DZ6_0462_A_clean_marble-tiled_hotel_bathroom_with_a_granite_sink_countertop_large_mirror_and_a_shower_tucked_behind_a_curved_curtain_rod.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marble_Slab_%282542222119%29.jpg/1920px-Marble_Slab_%282542222119%29.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Granite_for_Countertops_07.jpg/1920px-Granite_for_Countertops_07.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Blocks_of_marble_in_Carrara_marble_quarry_6386.jpg/1920px-Blocks_of_marble_in_Carrara_marble_quarry_6386.jpg

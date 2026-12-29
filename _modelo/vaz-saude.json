@@ -1,0 +1,60 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Vaz Saúde",
+ "marca": "Vaz Saúde",
+ "local": "Bragança",
+ "cor": "#26306F",
+ "acento": "#0F7A63",
+ "etiqueta": "Clínica médica e dentária",
+ "kicker": "Clínica médica e dentária · Bragança",
+ "titulo": "A consulta certa, em Bragança.",
+ "sub": "Medicina dentária e mais especialidades, da pediatria à nutrição, na Rua da República.",
+ "k_serv": "Consultas",
+ "t_serv": "Encontre a sua consulta.",
+ "servicos": [
+  {
+   "nome": "Medicina dentária",
+   "desc": "Ortodontia, implantes e odontopediatria",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Medicina geral e familiar",
+   "desc": "E pediatria, ginecologia e ortopedia"
+  },
+  {
+   "nome": "Psicologia e psiquiatria",
+   "desc": "E terapia da fala"
+  },
+  {
+   "nome": "Nutrição e endocrinologia",
+   "desc": "E acupuntura"
+  }
+ ],
+ "horario": [
+  "Telefone: 273 404 493",
+  "Telemóvel: 931 353 981"
+ ],
+ "telefone": "273 404 493",
+ "morada": "Rua da República 40, Bragança",
+ "linguas": "PT · ES",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🦷 Medicina dentária",
+  "👶 Pediatria",
+  "🩺 Várias especialidades",
+  "📍 Bragança"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Dentist_using_dental_equipment_on_patient_in_clinic_during_routine_check-up.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Shixart1985, CC BY 2.0 · Wikimedia Commons"
+}
