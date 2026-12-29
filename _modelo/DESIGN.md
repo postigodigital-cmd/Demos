@@ -133,6 +133,7 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Experimenta-se de verdade: três pedidos (orçamento, assistência, visita), até 4 fotografias, "Assim chega o pedido", fases do pedido e a secção "Do vosso lado", onde o pedido enviado aparece na lista e a empresa o faz avançar. O que muda de um lado muda do outro. Nada é enviado nem guardado.
 - Cada ofício pede ajustes: `detalhe` (pergunta própria), `assistencia` (problemas típicos ou `false`), `abre` (separador que aparece primeiro) e `textos` (por exemplo, numa oficina a visita passa a marcação e o local passa a ser o carro). Ver `am3-quality-car-services.json` e `helder-margarido.json`.
 - `zonas` e `factos` só com o que está na página ou no Google da empresa. Sem eles, as peças não aparecem. Fora da lista de zonas, a página nunca responde que não: diz para enviar o pedido.
+- Botões da capa até às duas margens no telemóvel e os `factos` dentro de uma caixa que entra na fotografia, ou por baixo da caixa da zona (Francisco, 29/12). `_modelo/caixa_destaques.py` faz o mesmo a páginas já geradas.
 - "Do vosso lado" é uma lista opcional, com custo próprio: não prometer que vem com o site Essencial.
 - O rodapé leva o Livro de Reclamações e o lugar da política de privacidade.
 
