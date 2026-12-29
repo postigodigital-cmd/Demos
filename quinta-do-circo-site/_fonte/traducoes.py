@@ -12,7 +12,6 @@ TABELA = [
     ('>Opiniões<', '>Reviews<', '>Avis<', '>Opiniones<'),
     ('>Como chegar<', '>Getting here<', '>Accès<', '>Cómo llegar<'),
     ('>Reservar<', '>Book<', '>Réserver<', '>Reservar<'),
-    ('aria-label="Falar por WhatsApp"', 'aria-label="Chat on WhatsApp"', 'aria-label="Écrire sur WhatsApp"', 'aria-label="Escribir por WhatsApp"'),
     # capa
     ('Turismo rural · Bouça · Cortes do Meio', 'Rural tourism · Bouça · Cortes do Meio', 'Tourisme rural · Bouça · Cortes do Meio', 'Turismo rural · Bouça · Cortes do Meio'),
     ('Uma casa de pedra no sopé da Serra.', 'A stone house at the foot of the mountains.', 'Une maison en pierre au pied de la Serra.', 'Una casa de piedra al pie de la sierra.'),
@@ -24,6 +23,7 @@ TABELA = [
     ('<b>Excecional</b> · 20 comentários no Booking.com', '<b>Exceptional</b> · 20 reviews on Booking.com',
      '<b>Exceptionnel</b> · 20 commentaires sur Booking.com', '<b>Excepcional</b> · 20 comentarios en Booking.com'),
     ('>9,6<', '>9.6<', '>9,6<', '>9,6<'),
+    ('>4,7<', '>4.7<', '>4,7<', '>4,7<'),
     # a quinta
     ('Rodeada de caminhos de pastores.', 'Surrounded by shepherds’ paths.', 'Entourée de chemins de bergers.', 'Rodeada de caminos de pastores.'),
     ('O nome vem de "Quinta do Cerco": uma propriedade cercada pelos caminhos por onde os pastores levavam os rebanhos. Com o tempo, a língua do povo fez dela Quinta do Circo, e assim ficou.',
@@ -170,6 +170,14 @@ TABELA = [
      '<b>Exceptionnel</b><span>20 commentaires sur Booking.com · Propreté 9,6 · Personnel 9,6',
      '<b>Excepcional</b><span>20 comentarios en Booking.com · Limpieza 9,6 · Personal 9,6'),
     ('· Booking.com</cite>', '· Booking.com (in Portuguese)</cite>', '· Booking.com (en portugais)</cite>', '· Booking.com (en portugués)</cite>'),
+    ('· Google</cite>', '· Google (in Portuguese)</cite>', '· Google (en portugais)</cite>', '· Google (en portugués)</cite>'),
+    ('<b>No Google</b><span>42 avaliações · 32 de 5 estrelas', '<b>On Google</b><span>42 reviews · 32 five-star', '<b>Sur Google</b><span>42 avis · 32 à 5 étoiles', '<b>En Google</b><span>42 opiniones · 32 de 5 estrellas'),
+    ('aria-label="Opiniões dos hóspedes"', 'aria-label="Guest reviews"', 'aria-label="Avis des hôtes"', 'aria-label="Opiniones de los huéspedes"'),
+    ('aria-roledescription="carrossel"', 'aria-roledescription="carousel"', 'aria-roledescription="carrousel"', 'aria-roledescription="carrusel"'),
+    ('title="Ouvir a página"', 'title="Listen to this page"', 'title="Écouter la page"', 'title="Escuchar la página"'),
+    ('title="Parar o movimento"', 'title="Pause the motion"', 'title="Arrêter le mouvement"', 'title="Parar el movimiento"'),
+    ('aria-label="Opinião anterior"', 'aria-label="Previous review"', 'aria-label="Avis précédent"', 'aria-label="Opinión anterior"'),
+    ('aria-label="Opinião seguinte"', 'aria-label="Next review"', 'aria-label="Avis suivant"', 'aria-label="Opinión siguiente"'),
     # reservar
     ('Reserve diretamente connosco.', 'Book directly with us.', 'Réservez directement chez nous.', 'Reserve directamente con nosotros.'),
     ('Diga-nos as datas e quantas pessoas são. Respondemos pessoalmente, sem intermediários.', 'Tell us your dates and how many you are. We reply personally, with no middlemen.',
@@ -210,6 +218,23 @@ TABELA = [
      'Turismo rural (Turismo no Espaço Rural) · Registro n.º 4322 (Turismo de Portugal) · Licencia de uso turístico n.º 183/13 (Ayuntamiento de Covilhã)'),
     ('Explorado por José Armando Serra dos Reis', 'Run by José Armando Serra dos Reis', 'Exploité par José Armando Serra dos Reis', 'Explotado por José Armando Serra dos Reis'),
     ('>Livro de Reclamações<', '>Complaints book (Livro de Reclamações)<', '>Livre de réclamations (Livro de Reclamações)<', '>Libro de reclamaciones (Livro de Reclamações)<'),
+    # melhorias de 29/12: ouvir, parar, contacto, estimativa
+    ('Ouvir a página', 'Listen to this page', 'Écouter la page', 'Escuchar la página'),
+    ('Parar a leitura', 'Stop reading', 'Arrêter la lecture', 'Detener la lectura'),
+    ('Parar o movimento', 'Pause the motion', 'Arrêter le mouvement', 'Parar el movimiento'),
+    ('Retomar o movimento', 'Resume the motion', 'Reprendre le mouvement', 'Reanudar el movimiento'),
+    ('aria-label="Contactar"', 'aria-label="Contact us"', 'aria-label="Nous contacter"', 'aria-label="Contactar"'),
+    ('Ligar · 919 990 379', 'Call · +351 919 990 379', 'Appeler · +351 919 990 379', 'Llamar · +351 919 990 379'),
+    ('data-noite="noite" data-noites="noites" data-limpeza="limpeza" data-animal="animal"',
+     'data-noite="night" data-noites="nights" data-limpeza="cleaning" data-animal="pet"',
+     'data-noite="nuit" data-noites="nuits" data-limpeza="ménage" data-animal="animal"',
+     'data-noite="noche" data-noites="noches" data-limpeza="limpieza" data-animal="mascota"'),
+    ('Menos de 2 noites: a estadia mínima é de 2 noites.', 'Less than 2 nights: the minimum stay is 2 nights.', 'Moins de 2 nuits : le séjour minimum est de 2 nuits.', 'Menos de 2 noches: la estancia mínima es de 2 noches.'),
+    ('Estimativa sem compromisso. Crianças até aos 6 anos não pagam. Estadia mínima: 2 noites (3 em épocas festivas, 7 no verão, de sábado a sábado). Confirmamos a disponibilidade e o preço final.',
+     'Estimate only, with no commitment. Children up to 6 stay free. Minimum stay: 2 nights (3 at holidays, 7 in summer, Saturday to Saturday). We will confirm availability and the final price.',
+     'Estimation sans engagement. Les enfants jusqu’à 6 ans ne paient pas. Séjour minimum : 2 nuits (3 pendant les fêtes, 7 en été, du samedi au samedi). Nous confirmons la disponibilité et le prix final.',
+     'Estimación sin compromiso. Los niños hasta 6 años no pagan. Estancia mínima: 2 noches (3 en fiestas, 7 en verano, de sábado a sábado). Confirmamos la disponibilidad y el precio final.'),
+    ('data-rotulo="Estimativa"', 'data-rotulo="Estimate"', 'data-rotulo="Estimation"', 'data-rotulo="Estimación"'),
 ]
 
 COMUM = {

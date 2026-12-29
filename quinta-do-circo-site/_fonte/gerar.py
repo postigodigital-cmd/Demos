@@ -79,7 +79,7 @@ def js_pedido(t):
             "+" + json.dumps(j['nome'] + ': ') + "+d.get('nome')+'\\n'+" + json.dumps(j['email'] + ': ') + "+d.get('email')"
             "+'\\n'+" + json.dumps(j['chegada'] + ': ') + "+d.get('chegada')+'\\n'+" + json.dumps(j['saida'] + ': ') + "+d.get('saida')"
             "+'\\n'+" + json.dumps(j['pessoas'] + ': ') + "+d.get('pessoas')+'\\n'+" + json.dumps(j['animais'] + ': ') + "+d.get('animais')"
-            "+(d.get('mensagem')?'\\n\\n'+d.get('mensagem'):'')}\n"
+            "+(d.get('mensagem')?'\\n\\n'+d.get('mensagem'):'')+(document.getElementById('est')&&!document.getElementById('est').hidden?'\\n\\n'+document.getElementById('est-txt').textContent:'')}\n"
             "f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var t=msg();\n"
             f"document.getElementById('pedido-wa').href='{WA}?text='+encodeURIComponent(t);f.querySelector('.alt').classList.add('on');\n"
             "location.href='mailto:casadocirco@gmail.com?subject='+encodeURIComponent(" + json.dumps(j['titulo']) +
@@ -115,7 +115,7 @@ def pagina_inicial(base, lang, t):
     s = troca(s, '<style>', cabeca(lang, t, '', titulo, t['_descricao']) + dados_google(lang, t) + '<style>', 1)
     # 4) caminhos nas subpastas
     if pre:
-        s = s.replace('src="img/', 'src="../img/').replace('url(img/', 'url(../img/')
+        s = s.replace('src="img/', 'src="../img/').replace('url(img/', 'url(../img/').replace('<link rel="preload" as="image" href="img/', '<link rel="preload" as="image" href="../img/')
     # estilo do seletor de línguas
     s = troca(s, '.menu-m .lg{', '.lang a,.lg a{text-decoration:none;color:inherit}.menu-m .lg a{display:inline-block;padding:4px 6px;border:0;font:600 15px var(--sans);letter-spacing:.08em;color:var(--suave)}.lang a.on,.lg a.on{color:var(--verde);text-decoration:underline;text-underline-offset:3px}\n.menu-m .lg{', 1)
     sobra = [w for w in ('Esboço', 'esboço') if w in s]
@@ -150,12 +150,22 @@ def main():
     # imagens, ícones, sitemap e robots
     img = os.path.join(SITE, 'img')
     os.makedirs(img, exist_ok=True)
-    usadas = set(re.findall(r'img/([a-z0-9-]+\.(?:jpg|png))', base))
+    usadas = set(re.findall(r'img/([a-z0-9-]+\.(?:jpg|png))', base)) - {'logo-168.png', 'piscina-m.jpg'} | {'logo.png'}
     for f in usadas:
         shutil.copy2(os.path.join(SITE, '..', 'quinta-do-circo', 'img', f), os.path.join(img, f))
     from PIL import Image
+    # fotografias mais leves (só na cópia do site): JPEG progressivo, qualidade 76
+    for f in usadas:
+        if f.endswith('.jpg'):
+            im = Image.open(os.path.join(SITE, '..', 'quinta-do-circo', 'img', f))
+            im.convert('RGB').save(os.path.join(img, f), 'JPEG', quality=76, optimize=True, progressive=True)
     logo = Image.open(os.path.join(img, 'logo.png')).convert('RGBA')
     logo.resize((48, 48), Image.LANCZOS).save(os.path.join(img, 'favicon.png'))
+    # fotografia do topo para telemóvel: recorte vertical da mesma foto, sem perder resolução
+    fp = Image.open(os.path.join(SITE, '..', 'quinta-do-circo', 'img', 'piscina.jpg')).convert('RGB')
+    w, h = fp.size; cw = int(h * 0.75); x0 = int((w - cw) * 0.38)
+    fp.crop((x0, 0, x0 + cw, h)).save(os.path.join(img, 'piscina-m.jpg'), 'JPEG', quality=74, optimize=True, progressive=True)
+    logo.resize((168, 168), Image.LANCZOS).save(os.path.join(img, 'logo-168.png'), optimize=True)
     fundo = Image.new('RGBA', (180, 180), (250, 246, 238, 255))
     fundo.alpha_composite(logo.resize((180, 180), Image.LANCZOS))
     fundo.convert('RGB').save(os.path.join(img, 'apple-touch-icon.png'))
