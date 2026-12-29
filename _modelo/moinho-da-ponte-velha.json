@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Moinho da Ponte Velha",
+ "local": "Bragança · Rio Sabor",
+ "cor": "#33291C",
+ "acento": "#8A6114",
+ "etiqueta": "Moinho recuperado",
+ "kicker": "Turismo rural · Rio Sabor",
+ "titulo": "Dormir num moinho, a dois quilómetros do castelo.",
+ "sub": "Um moinho ligado a uma família de moleiros desde 1937, recuperado junto ao rio Sabor.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Casa inteira ou apartamento?",
+ "morada": "Lugar da Ponte Velha, Caminho de São Lázaro, 5300-350 Bragança",
+ "telefone": "910 809 999",
+ "linguas": "PT · EN · ES",
+ "destaques": [
+  "🏞️ Rio Sabor",
+  "🔥 Lareira",
+  "🏰 Castelo a 2 km",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,6",
+   "fonte": "Google",
+   "total": 111
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "O moinho",
+   "desc": "Junto ao rio Sabor",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casa principal",
+   "desc": "Com sala, lareira e vista para o rio",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Terra das Amendoeiras",
+   "desc": "Apartamento para uma a três pessoas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Moinho da Ponte Velha",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Jorge Guerreiro",
+   "foto": "https://commons.wikimedia.org/wiki/File:O_castelo_de_bragan%C3%A7a.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Tatiana Pinto",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rio_Ma%C3%A7%C3%A3s.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Jorge Guerreiro, CC BY-SA 4.0 · Wikimedia Commons"
+}

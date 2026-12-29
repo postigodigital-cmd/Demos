@@ -1,0 +1,60 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Veterinária de Almeirim",
+ "marca": "Veterinária de Almeirim",
+ "local": "Almeirim · Ribatejo",
+ "cor": "#2B2C30",
+ "acento": "#B03A3F",
+ "etiqueta": "Clínica veterinária",
+ "kicker": "Clínica veterinária · Almeirim",
+ "titulo": "Na clínica, em casa ou de urgência.",
+ "sub": "Consultas, vacinas, exames, cirurgia e internamento, com urgências 24 horas e visitas ao domicílio.",
+ "k_serv": "Serviços",
+ "t_serv": "O que precisa o seu animal?",
+ "servicos": [
+  {
+   "nome": "Consultas e vacinas",
+   "desc": "Com hora marcada, em Almeirim",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Banhos e tosquias",
+   "desc": "Para cães e gatos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Exames e cirurgia",
+   "desc": "Análises, raio-X, ecografia e internamento"
+  },
+  {
+   "nome": "Domicílio",
+   "desc": "Vamos até si"
+  }
+ ],
+ "horario": [
+  "Seg. a sex.: 10h–12h e 16h–20h",
+  "Sábado: 10h–13h e 15h–18h",
+  "Urgências: 966 515 480"
+ ],
+ "telefone": "243 593 756",
+ "morada": "Rua Conde Taipa 4-A, Almeirim",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🚨 Urgências 24 horas",
+  "🏠 Domicílios",
+  "🛁 Banhos e tosquias",
+  "📍 Almeirim"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,4",
+   "fonte": "Google",
+   "total": 162
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

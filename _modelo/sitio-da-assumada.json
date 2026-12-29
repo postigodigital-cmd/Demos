@@ -1,0 +1,66 @@
+{
+ "modelo": "luminosa",
+ "nome": "Sítio da Assumada",
+ "local": "Fajã Grande · Flores, Açores",
+ "cor": "#2E4A17",
+ "acento": "#557A1F",
+ "etiqueta": "Casas de campo nas Flores",
+ "kicker": "Casas de campo · Ilha das Flores",
+ "titulo": "Ficar na Fajã Grande, perto do mar.",
+ "sub": "Cinco casas com jardim ou terraço, Wi-Fi e ar condicionado, a cerca de 800 metros da praia.",
+ "k_unid": "As casas",
+ "t_unid": "T1 ou T2?",
+ "morada": "Estrada Regional da Fajã Grande, 9960-010 Lajes das Flores",
+ "telefone": "924 195 407",
+ "linguas": "PT · EN · DE · FR · ES",
+ "destaques": [
+  "🏡 5 casas",
+  "🌊 Praia a 800 m",
+  "❄️ Ar condicionado",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 155
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Casas T2",
+   "desc": "Três casas, para famílias e amigos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casas T1",
+   "desc": "Duas casas, para casais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Fajã Grande",
+   "desc": "A praia a cerca de 800 metros",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Sítio da Assumada",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Porto_e_zona_balnear_da_Faj%C3%A3_Grande_3%2C_ilha_das_Flores%2C_A%C3%A7ores%2C_Arquivo_de_Villa_Maria%2C_ilha_Terceira%2C_A%C3%A7ores.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:A_caminho_da_Faj%C3%A3_Grande%2C_fal%C3%A9sias%2C_ilha_das_Flores%2C_A%C3%A7ores%2C_Arquivo_de_Villa_Maria%2C_ilha_Terceira%2C_A%C3%A7ores.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: José Luís Ávila Silveira/Pedro Noronha e Costa, CC BY-SA 3.0 · Wikimedia Commons"
+}

@@ -1,0 +1,56 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "Restaurante da Associação Agrícola de São Miguel",
+ "marca": "Associação Agrícola",
+ "local": "Ribeira Grande · São Miguel, Açores",
+ "cor": "#12301F",
+ "acento": "#0B7A43",
+ "etiqueta": "Carne dos Açores",
+ "kicker": "Restaurante · Campo de Santana",
+ "titulo": "O bife da Associação, à hora que quiser.",
+ "sub": "Aberto todos os dias, das 12h às 22h, com carne, peixe, opções vegetarianas e menu infantil.",
+ "k_serv": "Menu",
+ "t_serv": "Hoje é dia de bife?",
+ "servicos": [
+  {
+   "nome": "Bife da Associação",
+   "desc": "O prato da casa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Queijo da Associação",
+   "desc": "E cerveja artesanal açoriana"
+  },
+  {
+   "nome": "Peixe e vegetarianos",
+   "desc": "E menu infantil"
+  },
+  {
+   "nome": "Take away e eventos",
+   "desc": "E serviço de catering"
+  }
+ ],
+ "horario": [
+  "Todos os dias, 12h00–22h00"
+ ],
+ "telefone": "296 490 001",
+ "morada": "Recinto da Feira, Campo de Santana, 9600-096 Ribeira Grande",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🥩 Bife da Associação",
+  "👶 Menu infantil",
+  "🥡 Take away",
+  "📍 Ribeira Grande"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,6",
+   "fonte": "Google",
+   "total": "14 mil"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

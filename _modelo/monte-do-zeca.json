@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Monte do Zeca",
+ "local": "Cavaleiro · Zambujeira do Mar",
+ "cor": "#17385A",
+ "acento": "#A8322C",
+ "etiqueta": "Alojamento no Cavaleiro",
+ "kicker": "Costa Alentejana",
+ "titulo": "Piscinas, animais e o Cabo Sardão ao lado.",
+ "sub": "Sete quartos e apartamentos T1 a T2, com piscina e piscina biológica com caiaques e gaivotas.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Quarto ou apartamento?",
+ "morada": "Casa Nova dos Pinheiros, Cavaleiro, Odemira",
+ "telefone": "926 294 289",
+ "destaques": [
+  "🏊 Piscina biológica",
+  "🐑 Animais da quinta",
+  "☕ Pequeno-almoço",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,6",
+   "fonte": "Google",
+   "total": 292
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos com varanda",
+   "desc": "Sete, com rede e vista para as piscinas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Apartamentos",
+   "desc": "T1, T1+1 e T2, para famílias",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Animais da quinta",
+   "desc": "E parque infantil para os mais novos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Monte do Zeca",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Aleksandr Zykov",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cabo_Sard%C3%A3o%2C_Odemira_%2833616959736%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Aleksandr Zykov, CC BY-SA 2.0 · Wikimedia Commons"
+}
