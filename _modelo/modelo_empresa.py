@@ -11,6 +11,7 @@
 #   "assistencia": [pergunta, [opções]]  problemas do segundo separador; false retira o separador
 #   "horas_visita": horas de exemplo para a visita
 #   "exemplos":  [[nome, trabalho, localidade, fase 0-3], ...]  pedidos inventados da lista (se faltar: tirados dos serviços)
+#   "avaliacoes": [{fonte, nota, total}]  só as verificadas, como nos outros modelos; "nota_exemplo" só vale no modelo fictício ("demo")
 #   "abre":      separador que aparece primeiro: orcamento (sem o campo), assistencia ou visita
 #   "textos":    troca palavras para outros ofícios (ver TX), por exemplo numa oficina "Visita" passa a "Marcação" e o local passa a ser o carro
 #   "t_serv", "l_serv": título e texto da secção de serviços
@@ -29,6 +30,7 @@ TX = {"visita": "Visita", "fases": FASES, "botoes": ["Marcar visita", "Enviar or
       "cta": ["Pedir orçamento", "Orçamento"], "t_pedir": "Peça sem telefonar", "l_pedir": "Experimente: escolha, junte fotografias e veja como o pedido chega à empresa."}
 
 CSS = """
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.selo{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:6px 12px;font-size:.875rem;background:rgba(10,16,22,.45);border:1px solid rgba(255,255,255,.4);color:#fff}.selo em{font-style:normal;color:#F2C14E}
 @media(max-width:959px){.capa:before{background:linear-gradient(180deg,rgba(10,16,22,0) 18%,rgba(10,16,22,.55) 46%,rgba(10,16,22,.88))}}.capa .cts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.capa .btn{background:#fff;color:var(--h)}.capa .btn.t{background:rgba(10,16,22,.35);color:#fff;border-color:rgba(255,255,255,.75)}
 header .btn i{display:none;font-style:normal}@media(max-width:619px){header .btn i{display:inline}}.hero.ch{padding-bottom:0}.zona{position:relative;z-index:3;margin-top:-34px;padding:18px;border-radius:18px;background:#fff;border:1px solid #D3D9DD;box-shadow:0 10px 30px rgba(20,25,30,.12)}.zona form{border:0;padding:0;gap:0}.zona .btn{width:auto}.zona .res{margin-top:12px;font-size:.9375rem}.zona .res b{color:#14191E}.zona .res a,#feito a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--h);text-underline-offset:3px}
 .fct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;list-style:none;padding:34px 0 6px}.fct b{display:block;font-size:1.25rem;line-height:1.2;color:var(--h);letter-spacing:-.015em}.fct span{display:block;margin-top:3px;font-size:.9375rem;line-height:1.4;color:#525B63}
@@ -103,6 +105,12 @@ function ver(){fa.classList.toggle('ver',scrollY>120)}addEventListener('scroll',
 fo.onclick=function(){fal(!fa.classList.contains('on'))};d.addEventListener('click',function(x){if(!fa.contains(x.target)||x.target.closest('.fala a'))fal(false)});
 d.addEventListener('keydown',function(x){if(x.key==='Escape'&&fa.classList.contains('on')){fal(false);fo.focus()}})})()"""
 
+def selos(d):
+    """Avaliações verificadas do prospeto ("avaliacoes") ou, só no modelo fictício ("demo"), a etiqueta de exemplo ("nota_exemplo")."""
+    l = [(a["nota"], a["fonte"] + (f' · {a["total"]} avaliações' if a.get("total") else "")) for a in d.get("avaliacoes", [])]
+    if d.get("demo") and d.get("nota_exemplo"): l = [(d["nota_exemplo"], "avaliação de exemplo")]
+    return '<div class="selos">' + "".join(f'<span class="selo"><em aria-hidden="true">★</em><b>{e(str(n))}</b><span>{e(t)}</span></span>' for n, t in l) + "</div>" if l else ""
+
 def pagina(d, slug, A):
     """A = módulo gerar_auto (contraste, contagem, botão "Gostou do esboço?", próximos dias úteis)."""
     cor, ac = A.contraste(d.get("cor", "#1F3F5B"), 7), A.contraste(d.get("acento", "#2F6B8F"), 5.5)
@@ -151,7 +159,7 @@ def pagina(d, slug, A):
 <header><div class="w"><a class="marca" href="#topo">{logo}<span class="nm">{topo}</span></a><a class="btn p" href="#pedir" aria-label="{e(t["cta"][0])}"><span class="ol">{e(t["cta"][0])}</span><i>{e(t["cta"][1])}</i></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
-<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}"></div>{F.anima(d.get("anima"))}<div class="w"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p><div class="cts"><a class="btn" href="#pedir">{e(t["cta"][0])}</a><a class="btn t" href="#servicos">Ver serviços</a></div></div></div><div class="w">{zon}{fct}</div></div>
+<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}"></div>{F.anima(d.get("anima"))}<div class="w"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{selos(d)}<div class="cts"><a class="btn" href="#pedir">{e(t["cta"][0])}</a><a class="btn t" href="#servicos">Ver serviços</a></div></div></div><div class="w">{zon}{fct}</div></div>
 <section id="servicos"><div class="w"><h2>{e(d.get("t_serv") or "O que fazemos")}</h2>{f'<p class="lead">{e(d["l_serv"])}</p>' if d.get("l_serv") else ""}<ul class="sv">{serv}</ul></div></section>
 <section id="pedir" style="background:var(--c)"><div class="w"><h2>{e(t["t_pedir"])}</h2><p class="lead">{e(t["l_pedir"])}</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que precisa?</legend><div class="abas{"" if ass else " n2"}">{abas}</div></fieldset>

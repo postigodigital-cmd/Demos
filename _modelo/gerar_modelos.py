@@ -288,6 +288,11 @@ def corpo(m):
 <section id="inscricao" class="rv"><div class="k">Inscrições</div><h2>Inscreva-se online.</h2><div class="duo"><div class="form"><div class="lbl">Atividade</div><div class="chips"><span class="on">Escola de música</span><span>Rancho</span><span>Teatro</span></div><div class="campo">Nome e idade</div><div class="campo">Telemóvel ou email</div><a class="btn p" href="#">Enviar inscrição</a><div class="nota">A direção confirma por email. A lista exporta-se para Excel.</div></div>{X.chega("Nova inscrição", "Marta Reis · {0}", "Contacto por telemóvel", "a inscrição", ("Escola de música",))}</div></section>
 <section id="socios" class="rv" style="background:var(--h);color:#fff"><div class="k" style="color:#E7C690">Ser sócio</div><h2 style="color:#fff">Ajude a manter a sede viva.</h2><p style="opacity:.85">Quota anual paga por transferência ou MB Way. Recebe o cartão de sócio por email.</p></section>'''
 
+# Etiqueta de avaliação dos modelos (Francisco, 29/12): inventada, diz sempre "exemplo" e nunca o nome Google, Booking ou Airbnb.
+# Só entra aqui, nos negócios fictícios. Os esboços de prospetos continuam a usar apenas "avaliacoes" verificadas (gerar_auto.py).
+NOTAS = {"refugio": "4,9", "luminosa": "4,8", "balcao": "4,8", "mesa": "4,7", "loja": "4,9", "estudio": "4,9", "obra": "4,8", "tecnico": "4,7"}
+def selo_exemplo(nota): return f'<div class="selos"><span class="selo"><em aria-hidden="true">★</em><b>{nota}</b><span>avaliação de exemplo</span></span></div>'
+
 def gerar_demos():
     # ---------- gerar ----------
     os.makedirs(RAIZ, exist_ok=True)
@@ -297,7 +302,8 @@ def gerar_demos():
             import gerar_auto, modelo_freguesia
             j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelo-junta.json"), encoding="utf-8"))
             open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(j, "junta", gerar_auto)); modelo_freguesia.instalavel(j, d); continue
-        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(m, m["hero"](m) + corpo(m), m["hcss"])); X.ficheiros(m, d)
+        n = {**m, "selos": selo_exemplo(NOTAS[m["id"]])} if m["id"] in NOTAS else m
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(n, n["hero"](n) + corpo(n), n["hcss"])); X.ficheiros(m, d)
 
     import gerar_auto  # modelo Empresa (29/12): página própria, em modelo_empresa.py
     gerar_auto.gerar(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelo-empresa.json"), encoding="utf-8")), os.path.join(RAIZ, "empresa"), "empresa")
