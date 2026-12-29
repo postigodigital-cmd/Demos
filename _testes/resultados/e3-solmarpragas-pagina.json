@@ -1,0 +1,22 @@
+{
+ "site": "https://solmarpragas.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://solmarpragas.pt",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": null,
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

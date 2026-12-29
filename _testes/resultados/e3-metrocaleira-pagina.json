@@ -1,0 +1,33 @@
+{
+ "site": "https://metrocaleira.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.metrocaleira.pt/",
+ "emails": [
+  "email@exemplo.com",
+  "metrocaleira.empresa@gmail.com"
+ ],
+ "telefones": [
+  "+351 935 403 686",
+  "+351 966 395 915",
+  "+351935403686",
+  "+351966395915"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Empresa de Caleiras e Rufos em Viseu | Metrocaleira",
+ "feito_com": null,
+ "imagens": [
+  "https://www.metrocaleira.pt/media/hero-poster.jpg",
+  "https://www.metrocaleira.pt/media/IMG_8827.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

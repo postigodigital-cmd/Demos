@@ -1,0 +1,44 @@
+{
+ "site": "https://lcdiascaleiras.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://lcdiascaleiras.pt",
+ "emails": [
+  "lcdiascaleiras@hotmail.com"
+ ],
+ "telefones": [
+  "+351914091661",
+  "214.307692",
+  "230.461538",
+  "239203202",
+  "276103896",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/00351914091661"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Luís Dias – Fabrico e montagem de Caleiras – Caleiras e Aljerozes de qualidade na zona de Oliveira do Hospital e arredor",
+ "feito_com": "Redux 4.4.16",
+ "imagens": [
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-08.58.57-2.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-14.20.04-1-300x225-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-14.20.06-3-225x300-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-14.20.06-2-225x300-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-14.20.04-225x300-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-14.20.06-1-225x300-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-14.20.05-1-225x300-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/WhatsApp-Image-2024-02-05-at-08.58.58-2-300x300-1.jpeg",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/pexels-juan-pablo-serrano-arenas-1139743-1.png",
+  "https://lcdiascaleiras.pt/wp-content/uploads/2024/05/1516243377429.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
