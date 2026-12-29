@@ -1,0 +1,31 @@
+{
+ "site": "https://www.limpavis.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.limpavis.pt/",
+ "emails": [
+  "geral@limpavis.pt"
+ ],
+ "telefones": [
+  "924 140 346"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Limpavis",
+ "feito_com": null,
+ "imagens": [
+  "https://www.limpavis.pt/assets/img/limpa1.png",
+  "https://www.limpavis.pt/assets/img/limpa2.png",
+  "https://www.limpavis.pt/assets/img/limpa3.png",
+  "https://www.limpavis.pt/assets/img/limpa4.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.norbertopools.com.pt/",
+ "data": "2026-12-29T18:10:17.128Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 90,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "3.9 s",
+ "maior_conteudo": "8.0 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

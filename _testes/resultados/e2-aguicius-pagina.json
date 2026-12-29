@@ -1,0 +1,32 @@
+{
+ "site": "https://www.aguicius.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.aguicius.pt/",
+ "emails": [
+  "geral@aguicius.pt"
+ ],
+ "telefones": [
+  "+351 961 787 196",
+  "+351961787196",
+  "918451505"
+ ],
+ "instagram": [
+  "https://www.instagram.com/aguicius/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/aguiciussmartdelivery/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "AGUICIUS — Mudamos e transformamos o seu espaço",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

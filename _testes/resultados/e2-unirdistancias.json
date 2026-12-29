@@ -1,0 +1,16 @@
+{
+ "site": "https://www.unirdistancias.pt/",
+ "data": "2026-12-29T18:08:47.019Z",
+ "modo": "telemóvel",
+ "velocidade": 45,
+ "acessibilidade": 84,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "6.1 s",
+ "tempo_total_bloqueio": "1,150 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

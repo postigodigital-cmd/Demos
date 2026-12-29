@@ -1,0 +1,46 @@
+{
+ "site": "https://www.ecolimpezas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ecolimpezas.pt/",
+ "emails": [
+  "",
+  "info@ecolimpezas.pt",
+  "info@ecolimpezasjc.com"
+ ],
+ "telefones": [
+  "+351968458825"
+ ],
+ "instagram": [
+  "https://www.instagram.com/ecolimpezas.pt",
+  "https://www.instagram.com/ecolimpezasjc"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Ecolimpezas-Jc-100136352838082/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Ecolimpezas – Soluções de limpeza econômicas",
+ "feito_com": "WordPress 7.0",
+ "imagens": [
+  "https://ecolimpezas.pt/wp-content/uploads/2022/02/about-img-2.jpg",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/02/about-img-3.png",
+  "https://themepure.net/wp/klenar/wp-content/uploads/2022/02/sign.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/09/servicio-especial.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/09/servicio-moho.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/09/servicio-baldosas.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/09/servicio-especial-cardenillo.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/02/author-2.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/09/senior.png",
+  "https://ecolimpezas.pt/wp-content/uploads/2022/02/author-4.png",
+  "https://ecolimpezas.pt/wp-content/uploads/bioric.png",
+  "https://ecolimpezas.pt/wp-content/uploads/faq-img-1.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

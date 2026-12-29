@@ -1,0 +1,48 @@
+{
+ "site": "https://www.electrorep.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://electrorep.pt/",
+ "emails": [
+  "geral@electrorep.pt"
+ ],
+ "telefones": [
+  "+351 234 314 256",
+  "234 314 256",
+  "966 674 339"
+ ],
+ "instagram": [
+  "https://www.instagram.com/electrorep.pt/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/electrorep.pt",
+  "https://www.facebook.com/electrorep.pt/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://electrorep.pt/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.4.6"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "ElectroREP | Eletricidade e Instalações Técnicas em Aveiro",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://electrorep.pt/wp-content/uploads/2025/11/qualidade-garantida-electrorep-instalacoes-eletricas-aveiro.webp",
+  "https://electrorep.pt/wp-content/uploads/2025/11/energia-certa-electrorep-instalacoes-eletricas-aveiro.webp",
+  "https://electrorep.pt/wp-content/uploads/2025/11/solucoe-poupanca-empresarial-electrorep-instalacoes-eletricas-aveiro.webp",
+  "https://electrorep.pt/wp-content/uploads/2025/11/sustentabilidade-electrorep-instalacoes-eletricas-aveiro.webp",
+  "https://electrorep.pt/wp-content/uploads/2021/09/h3-rev-img-001.png",
+  "https://electrorep.pt/wp-content/uploads/2021/09/h3-rev-img-00.png",
+  "https://electrorep.pt/wp-content/uploads/2025/11/servicos-electrorep-aveiro.webp",
+  "https://electrorep.pt/wp-content/uploads/2025/11/porque-devo-instalar-carregador-eletrico-minha-empresa-electrorep-aveiro.webp",
+  "https://electrorep.pt/wp-content/uploads/2025/11/6-edicao-electronews-thumbnail.webp",
+  "https://electrorep.pt/wp-content/uploads/2025/12/ElectroNews-12_Blog_Thumb-1.png",
+  "https://electrorep.pt/wp-content/uploads/2026/04/ElectroNews-13_Blog_Thumb-scaled.webp",
+  "https://electrorep.pt/wp-content/uploads/2026/08/electrorep-electronews-14a-edicao-capa.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

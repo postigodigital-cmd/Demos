@@ -1,0 +1,41 @@
+{
+ "site": "https://www.suavelimp.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://suavelimp.pt/",
+ "emails": [
+  "geral@suavelimp.pt",
+  "info@suavelimp.pt"
+ ],
+ "telefones": [
+  "+351 244 238 448",
+  "+351 911 737 679",
+  "214.307692",
+  "230.461538",
+  "911737679",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/suavelimp_/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/suavelimp/",
+  "https://www.facebook.com/suavelimp/reviews/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Limpeza industrial em Leiria - Suavelimp - Limpezas & Serviços",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://suavelimp.pt/wp-content/uploads/2019/11/suavelimp.png",
+  "https://suavelimp.pt/wp-content/uploads/2019/11/suavelimp_serviços_de_limpeza_leiria.png",
+  "https://suavelimp.pt/wp-content/uploads/2021/10/SATISFACAO-GARANTIDA.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
