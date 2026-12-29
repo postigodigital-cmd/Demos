@@ -1,0 +1,7 @@
+{
+ "site": "https://construcoesenes.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://construcoesenes.pt/",
+ "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+}
