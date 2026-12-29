@@ -1,0 +1,27 @@
+{
+ "site": "https://www.transjet.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://transjet.pt/",
+ "emails": [
+  "geral@transjet.pt",
+  "geral@transjet.pt."
+ ],
+ "telefones": [
+  "912 310 012"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Transjet | Construção Civil e Obras Públicas nos Açores",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

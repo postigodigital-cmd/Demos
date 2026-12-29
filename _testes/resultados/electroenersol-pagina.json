@@ -1,0 +1,31 @@
+{
+ "site": "https://electroenersol.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.electroenersol.com/",
+ "emails": [
+  "louro@electroenersol.com"
+ ],
+ "telefones": [
+  "266759320"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "ELECTRO ENERSOL – Ar Condicionado, Ventilação, Aquecimento Central, Energia Solar e Geotermia",
+ "feito_com": "WordPress 4.9.36",
+ "imagens": [
+  "https://www.electroenersol.com/wp-content/uploads/2011/08/ar_condicionado.jpg",
+  "https://www.electroenersol.com/wp-content/uploads/2011/08/aquecimento_central.jpg",
+  "https://www.electroenersol.com/wp-content/uploads/2011/08/energia_geotermica.jpg",
+  "https://www.electroenersol.com/wp-content/uploads/2011/09/energia_solar.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.transjet.pt/",
+ "data": "2026-12-29T00:09:05.285Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.3 s",
+ "maior_conteudo": "5.8 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

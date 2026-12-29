@@ -1,0 +1,16 @@
+{
+ "site": "https://electroenersol.com/",
+ "data": "2026-12-29T00:08:46.721Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 84,
+ "boas_praticas": 75,
+ "seo": 91,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "10.2 s",
+ "tempo_total_bloqueio": "180 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
