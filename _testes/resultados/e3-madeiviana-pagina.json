@@ -1,0 +1,36 @@
+{
+ "site": "https://madeiviana.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://madeiviana.com",
+ "emails": [
+  "geral@madeiviana.com"
+ ],
+ "telefones": [
+  "258 351 039"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Madeiviana-1188955344571364/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Madeiviana - Sociedade Comercial de Madeiras de Viana, Lda. -",
+ "feito_com": null,
+ "imagens": [
+  "https:///img/pt.jpg",
+  "https:///img/uk.jpg",
+  "https:///img/es.jpg",
+  "https:///img/fr.jpg",
+  "https:///publicidade/banners/banner1.jpg",
+  "https:///publicidade/banners/banner2.jpg",
+  "https:///publicidade/banners/banner3.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

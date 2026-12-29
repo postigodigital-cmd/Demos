@@ -1,0 +1,7 @@
+{
+ "site": "https://sondagenscasal.pt",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://sondagenscasal.pt",
+ "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+}

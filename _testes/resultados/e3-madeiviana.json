@@ -1,0 +1,16 @@
+{
+ "site": "https://madeiviana.com",
+ "data": "2026-12-29T23:00:23.807Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 46,
+ "boas_praticas": 93,
+ "seo": 91,
+ "primeiro_conteudo": "3.5 s",
+ "maior_conteudo": "6.3 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.016",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
