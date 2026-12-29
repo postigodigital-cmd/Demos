@@ -1,0 +1,41 @@
+{
+ "site": "https://www.vivalimpezas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.vivalimpezas.pt/",
+ "emails": [
+  "contato@exemplo.pt",
+  "geral@vivalimpezas.pt"
+ ],
+ "telefones": [
+  "200000022",
+  "200000220",
+  "217803502",
+  "217884379",
+  "220336644",
+  "220341472"
+ ],
+ "instagram": [
+  "https://www.instagram.com/vivalimpezas2025"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Vivalimpezas"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351911061463",
+  "https://wa.me/351911061463?text=Olá,%20pretendo%20receber%20uma%20proposta%20da%20Viva%20Limpezas."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Empresa de Limpezas em Leiria | VivaLimpezas",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://a94d295a72.clvaw-cdnwnd.com/48956bd972a2cae3b3a61764f7a8d6d3/200000156-a8476a8478/Imagem%20ChatGPT%208_10_2026%2C%2003_50_57.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

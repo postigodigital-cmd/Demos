@@ -1,0 +1,16 @@
+{
+ "site": "https://www.mleaoriscado.com/",
+ "data": "2026-12-29T18:10:14.958Z",
+ "modo": "telemóvel",
+ "velocidade": 79,
+ "acessibilidade": 84,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "1.0 s",
+ "maior_conteudo": "5.7 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0.022",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
