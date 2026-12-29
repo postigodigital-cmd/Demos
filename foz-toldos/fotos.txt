@@ -1,3 +1,0 @@
-hero.jpg https://commons.wikimedia.org/wiki/Special:FilePath/El%20Saladillo%20de%20Maracaibo.JPG?width=1920
-u1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/El%20Paseo%20Building%20with%20striped%20awning.jpg?width=1920
-u2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Modern%20kitchen%20with%20red%20cabinets%20and%20natural%20light%20in%20a%20bright%20living%20space.jpg?width=1920

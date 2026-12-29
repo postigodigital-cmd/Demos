@@ -104,6 +104,10 @@
    "a entrada do carro ficou marcada{v}. Se precisar de mudar, basta responder a esta mensagem.",
    "enviámos o orçamento de {t}. Só avançamos com o seu acordo. Ficou com alguma dúvida?",
    "obrigado pela confiança. Avisamos assim que o carro estiver pronto."
+  ],
+  "cta": [
+   "Marcar entrada",
+   "Marcar"
   ]
  },
  "exemplos": [
@@ -152,7 +156,7 @@
    "url": "https://creativecommons.org/licenses/by/2.0/"
   }
  ],
- "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0 · Wikimedia Commons",
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0",
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true
 }

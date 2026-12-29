@@ -299,16 +299,19 @@ def gerar_demos():
             open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(j, "junta", gerar_auto)); modelo_freguesia.instalavel(j, d); continue
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(m, m["hero"](m) + corpo(m), m["hcss"])); X.ficheiros(m, d)
 
+    import gerar_auto  # modelo Empresa (29/12): página própria, em modelo_empresa.py
+    gerar_auto.gerar(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelo-empresa.json"), encoding="utf-8")), os.path.join(RAIZ, "empresa"), "empresa")
+    todos = MODELOS + [{"id": "empresa", "modelo": "Empresa", "nome": "Serra & Vidal", "tipo": "Empresas"}]
     linhas = ""
     for t in ["Alojamentos", "Restauração", "Comércio e serviços", "Empresas", "Instituições"]:
-        cel = "".join(f'<a class="m" href="{m["id"]}/"><img src="img/topo-{m["id"]}.jpg" width="390" height="640" alt="" loading="lazy"><b>{e(m["modelo"])}</b><span>{e(m["nome"])}, negócio fictício</span></a>' for m in MODELOS if m["tipo"] == t)
+        cel = "".join(f'<a class="m" href="{m["id"]}/"><img src="img/topo-{m["id"]}.jpg" width="390" height="640" alt="" loading="lazy"><b>{e(m["modelo"])}</b><span>{e(m["nome"])}, negócio fictício</span></a>' for m in todos if m["tipo"] == t)
         linhas += f'<h2>{e(t)}</h2><div class="row">{cel}</div>'
     # As miniaturas img/topo-*.jpg fazem-se com: node _modelo/topos.js (depois de mudar as aberturas)
-    idx = f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>10 modelos de esboço · Postigo Digital</title><style>
+    idx = f'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>11 modelos de esboço · Postigo Digital</title><style>
     body{{font:16px/1.5 system-ui,sans-serif;background:#F3EEE3;color:#1E3227;margin:0;padding:24px 16px 60px}}main{{max-width:760px;margin:0 auto}}h1{{font:600 28px/1.2 Georgia,serif;margin:0 0 6px}}p{{margin:0 0 18px;color:#4E5D53;max-width:60ch}}
     h2{{font:600 20px Georgia,serif;margin:30px 0 10px}}.row{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.m{{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:#1E3227;border:1px solid #e2d9c6}}
     .m img{{display:block;width:100%;height:auto;background:#ddd5c4}}.m b{{display:block;padding:12px 14px 0;font-size:17px}}.m span{{display:block;padding:0 14px 14px;font-size:14px;color:#5B695F}}</style></head><body><main>
-    <h1>10 modelos de esboço</h1><p>Dois modelos por setor. Cada esboço novo usa um deles, à vez, para não saírem todos iguais. Nas instituições, as juntas usam o modelo Junta e as restantes o modelo Associação. Carregue num modelo para o abrir.</p>{linhas}</main></body></html>'''
+    <h1>11 modelos de esboço</h1><p>Dois modelos por setor, e três nas empresas. Cada esboço novo usa um deles, à vez, para não saírem todos iguais. Nas instituições, as juntas usam o modelo Junta e as restantes o modelo Associação. Carregue num modelo para o abrir.</p>{linhas}</main></body></html>'''
     open(os.path.join(RAIZ, "index.html"), "w", encoding="utf-8").write(idx)
     print("ok", len(MODELOS), "modelos")
 

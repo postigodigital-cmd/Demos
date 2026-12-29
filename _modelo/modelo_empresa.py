@@ -26,10 +26,10 @@ TX = {"visita": "Visita", "fases": FASES, "botoes": ["Marcar visita", "Enviar or
                     "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
                     "obrigado pela confiança. Avisamos na véspera do início do trabalho."],
       "para_que": "Para que trabalho?", "local": ["Onde é o trabalho?", "Localidade ou código postal", "Local"], "feito": "Visita pedida para",
-      "t_pedir": "Peça sem telefonar", "l_pedir": "Experimente: escolha, junte fotografias e veja como o pedido chega à empresa."}
+      "cta": ["Pedir orçamento", "Orçamento"], "t_pedir": "Peça sem telefonar", "l_pedir": "Experimente: escolha, junte fotografias e veja como o pedido chega à empresa."}
 
 CSS = """
-.capa .cts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.capa .btn{background:#fff;color:var(--h)}.capa .btn.t{background:rgba(10,16,22,.35);color:#fff;border-color:rgba(255,255,255,.75)}
+@media(max-width:959px){.capa:before{background:linear-gradient(180deg,rgba(10,16,22,0) 18%,rgba(10,16,22,.55) 46%,rgba(10,16,22,.88))}}.capa .cts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.capa .btn{background:#fff;color:var(--h)}.capa .btn.t{background:rgba(10,16,22,.35);color:#fff;border-color:rgba(255,255,255,.75)}
 header .btn i{display:none;font-style:normal}@media(max-width:619px){header .btn i{display:inline}}.hero.ch{padding-bottom:0}.zona{position:relative;z-index:3;margin-top:-34px;padding:18px;border-radius:18px;background:#fff;border:1px solid #D3D9DD;box-shadow:0 10px 30px rgba(20,25,30,.12)}.zona form{border:0;padding:0;gap:0}.zona .btn{width:auto}.zona .res{margin-top:12px;font-size:.9375rem}.zona .res b{color:#14191E}.zona .res a,#feito a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--h);text-underline-offset:3px}
 .fct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;list-style:none;padding:34px 0 6px}.fct b{display:block;font-size:1.25rem;line-height:1.2;color:var(--h);letter-spacing:-.015em}.fct span{display:block;margin-top:3px;font-size:.9375rem;line-height:1.4;color:#525B63}
 .sv{list-style:none;display:grid;gap:14px;margin-top:24px}.sv a{display:grid;grid-template-columns:112px 1fr;min-height:112px;border-radius:16px;overflow:hidden;background:var(--c);text-decoration:none}.sv a:hover{background:var(--c2)}.sv .fo{background:#C9CFD3 center/cover}.sv .si{display:grid;place-items:center;background:var(--c2)}.sv .si .ico{width:34px;height:34px}.sv a>span{align-self:center;padding:14px 16px}.sv b{display:block;font-size:1.0625rem;line-height:1.25;color:#14191E}.sv small{display:block;margin-top:4px;font-size:.9375rem;line-height:1.4;color:#525B63}.sv em{display:block;margin-top:8px;font-style:normal;font-size:.875rem;font-weight:600;color:var(--a)}
@@ -129,7 +129,7 @@ def pagina(d, slug, A):
     op = []
     if d.get("telefone"): op.append((liga["tel"](d["telefone"]), "tel", "Ligar", d["telefone"] + (" · rede fixa nacional" if d["telefone"][0] == "2" else " · rede móvel nacional"), ""))
     if d.get("email"): op.append((liga["msg"](d["email"]), "msg", "Enviar email", d["email"], ""))
-    op += [("#pedir", "doc", "Pedir orçamento", "Com fotografias", "")] + ([(liga["pin"](d["morada"]), "pin", "Como chegar", "Abre o mapa", ' target="_blank" rel="noopener noreferrer"')] if d.get("morada") else [])
+    op += [("#pedir", "doc", t["cta"][0], "Com fotografias", "")] + ([(liga["pin"](d["morada"]), "pin", "Como chegar", "Abre o mapa", ' target="_blank" rel="noopener noreferrer"')] if d.get("morada") else [])
     fala = '<div class="fala"><div id="fala"><p>Falar connosco</p>' + "".join(f'<a href="{e(u)}"{x}>{G.ico(i)}<span><b>{t}</b><small>{e(n)}</small></span></a>' for u, i, t, n, x in op) + f'</div><button type="button" aria-label="Contactar a empresa" aria-expanded="false" aria-controls="fala">{G.ico("msg").replace("ico", "ico c", 1)}<svg class="ico x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>'
     sig = d.get("sigla") or F.iniciais(marca) or marca[:1].upper()
     logo = f'<img src="{e(d["logo"])}" width="42" height="44" alt="">' if d.get("logo") else f'<span class="logo" aria-hidden="true">{e(sig)}</span>'
@@ -141,17 +141,17 @@ def pagina(d, slug, A):
         cred = '<br><span style="overflow-wrap:anywhere">Fotografias (recortadas ou reduzidas), Wikimedia Commons: ' + "; ".join(f'<a href="{e(c["foto"])}" rel="noopener">{e(c["autor"])}</a> (<a href="{e(c["url"])}" rel="noopener">{e(c["licenca"])}</a>)' for c in d["creditos"]) + "</span>"
     js = JS; J = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
     for k, x in (("__FASES__", J(t["fases"])), ("__RS__", J(t["respostas"])), ("__BT__", J(t["botoes"])), ("__VIS__", J(t["visita"])), ("__FEITO__", J(t["feito"])), ("__PEDIDOS__", json.dumps(ped, ensure_ascii=False).replace("</", "<\\/")), ("__ZONAS__", json.dumps(zonas, ensure_ascii=False)), ("__FER__", json.dumps(F.FERIADOS)), ("__LOCAL__", J(sitio))): js = js.replace(k, x)
-    menu = [("servicos", "Serviços"), ("pedir", "Pedir orçamento"), ("lado", "Do vosso lado"), ("contactos", "Contactos")]
+    menu = [("servicos", "Serviços"), ("pedir", t["cta"][0]), ("lado", "Do vosso lado"), ("contactos", "Contactos")]
     seta = lambda p: f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{p}"/></svg>'
     fundo = f'{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}'
     return f'''<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="only light">
 <title>{e(marca)} · {"Modelo Empresa" if d.get("demo") else "Esboço"} · Postigo Digital</title><meta name="description" content="{e(d["sub"])}"><link rel="preload" as="image" href="{e(d["hero"])}" fetchpriority="high"><link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="img/app-180.png"><meta name="theme-color" content="#FFFFFF"><style>:root{{--h:{cor};--a:{ac};--c:{tom(.93)};--c2:{tom(.86)}}}{F.CSS}{CSS}</style></head><body>
 <a class="salta" href="#pedir">Saltar para o pedido de orçamento</a>
 <div class="aviso">{faixa}</div>
-<header><div class="w"><a class="marca" href="#topo">{logo}<span class="nm">{topo}</span></a><a class="btn p" href="#pedir" aria-label="Pedir orçamento"><span class="ol">Pedir orçamento</span><i>Orçamento</i></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
+<header><div class="w"><a class="marca" href="#topo">{logo}<span class="nm">{topo}</span></a><a class="btn p" href="#pedir" aria-label="{e(t["cta"][0])}"><span class="ol">{e(t["cta"][0])}</span><i>{e(t["cta"][1])}</i></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
-<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}"></div>{F.anima(d.get("anima"))}<div class="w"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p><div class="cts"><a class="btn" href="#pedir">Pedir orçamento</a><a class="btn t" href="#servicos">Ver serviços</a></div></div></div><div class="w">{zon}{fct}</div></div>
+<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}"></div>{F.anima(d.get("anima"))}<div class="w"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p><div class="cts"><a class="btn" href="#pedir">{e(t["cta"][0])}</a><a class="btn t" href="#servicos">Ver serviços</a></div></div></div><div class="w">{zon}{fct}</div></div>
 <section id="servicos"><div class="w"><h2>{e(d.get("t_serv") or "O que fazemos")}</h2>{f'<p class="lead">{e(d["l_serv"])}</p>' if d.get("l_serv") else ""}<ul class="sv">{serv}</ul></div></section>
 <section id="pedir" style="background:var(--c)"><div class="w"><h2>{e(t["t_pedir"])}</h2><p class="lead">{e(t["l_pedir"])}</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que precisa?</legend><div class="abas{"" if ass else " n2"}">{abas}</div></fieldset>

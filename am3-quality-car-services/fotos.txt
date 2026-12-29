@@ -1,4 +1,0 @@
-hero.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Young%20mechanic%20with%20modern%20laptop%20doing%20car%20diagnostic%20at%20automobile%20repair.jpg?width=1920
-u1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Auto%20mechanic%20checking%20old%20car%20battery%20voltage.jpg?width=1920
-u2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Car%20mechanic%20worker%20repairing%20suspension%20with%20drill%20in%20garage.jpg?width=1920
-u3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Car%20engine%20part%20shows%20details%20of%20throttle%20body%20and%20surrounding%20components%20during%20a%20repair%20in%20a%20garage.jpg?width=1920

@@ -1,4 +1,0 @@
-hero.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Carpenters%20workbench%20in%20a%20shop.jpg?width=1920
-u1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/This%20space%20features%20a%20stylish%20kitchen%20with%20a%20wooden%20countertop%20and%20shelves.jpg?width=1920
-u2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Carpenter%20cutting%20wood%20in%20his%20workshop.jpg?width=1920
-u3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Carpenter%20measuring%20a%20piece%20of%20wood%20in%20his%20workshop.jpg?width=1920

@@ -78,12 +78,6 @@
  "creditos": [
   {
    "autor": "Shixart1985",
-   "foto": "https://commons.wikimedia.org/wiki/File:Carpenters_workbench_in_a_shop.jpg",
-   "licenca": "CC BY 2.0",
-   "url": "https://creativecommons.org/licenses/by/2.0/"
-  },
-  {
-   "autor": "Shixart1985",
    "foto": "https://commons.wikimedia.org/wiki/File:This_space_features_a_stylish_kitchen_with_a_wooden_countertop_and_shelves.jpg",
    "licenca": "CC BY 2.0",
    "url": "https://creativecommons.org/licenses/by/2.0/"
@@ -99,9 +93,15 @@
    "foto": "https://commons.wikimedia.org/wiki/File:Carpenter_measuring_a_piece_of_wood_in_his_workshop.jpg",
    "licenca": "CC BY 2.0",
    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
   }
  ],
- "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0 · Wikimedia Commons",
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0",
  "hero": "img/hero.jpg",
  "fotos_ilustrativas": true
 }
