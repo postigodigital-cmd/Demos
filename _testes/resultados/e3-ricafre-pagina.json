@@ -1,0 +1,47 @@
+{
+ "site": "https://ricafre.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ricafre.pt",
+ "emails": [
+  "ricafre2@gmail.com"
+ ],
+ "telefones": [
+  "+351 289 863 663",
+  "+351 919 927 763"
+ ],
+ "instagram": [
+  "https://instagram.com/ricafre.pt"
+ ],
+ "facebook": [
+  "https://www.facebook.com/ricafre.pt/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2021,
+ "titulo": "Ricafre",
+ "feito_com": "WordPress 6.8.13",
+ "imagens": [
+  "https://ricafre.pt/wp-content/uploads/2018/12/gettyimages-130408321-1.jpg",
+  "https://ricafre.pt/wp-content/uploads/2018/12/caravana-1-e1553620869867.jpg",
+  "https://ricafre.pt/wp-content/uploads/2019/01/electrodomesticos.jpg",
+  "https://ricafre.pt/wp-content/uploads/2018/12/assistencia-1.png",
+  "https://ricafre.pt/wp-content/uploads/2018/12/roldana-1.png",
+  "https://ricafre.pt/wp-content/uploads/2018/12/robot-1.png",
+  "https://ricafre.pt/wp-content/uploads/2018/12/caravana-1.png",
+  "https://ricafre.pt/wp-content/uploads/2018/11/aeg.jpg",
+  "https://ricafre.pt/wp-content/uploads/2018/11/ariete.png",
+  "https://ricafre.pt/wp-content/uploads/2018/11/balay.jpg",
+  "https://ricafre.pt/wp-content/uploads/2018/11/bosch.jpg",
+  "https://ricafre.pt/wp-content/uploads/2018/11/braun.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

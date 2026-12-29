@@ -1,0 +1,32 @@
+{
+ "site": "https://sondalis.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.sondalis.pt/",
+ "emails": [],
+ "telefones": [
+  "244 860 940"
+ ],
+ "instagram": [
+  "https://www.instagram.com/sondalis_pt/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/people/Sondalis/100057437448431/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=962641556&text=Bem-vindo(a)%20à%20Sondalis!"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Sondalis",
+ "feito_com": null,
+ "imagens": [
+  "https://www.sondalis.pt/storage/uploads/base/imagens/_ogimage/68c152170c1ec073910593.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
