@@ -1,0 +1,16 @@
+{
+ "site": "https://primesul.com.pt",
+ "data": "2026-12-29T22:58:33.892Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 92,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "3.3 s",
+ "tempo_total_bloqueio": "530 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,37 @@
+{
+ "site": "https://chapasecaleiros.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.chapasecaleiros.com/",
+ "emails": [
+  "geral@chapasecaleiros.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "232 386 280",
+  "923076923",
+  "966 367 195",
+  "968 580 987"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/chapasecaleiros/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Chapas e Caleiros – Fabrico e Montagem de Caleiros | Rufos | Perfis| Quinagens | Castro Daire, Viseu",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.chapasecaleiros.com/wp-content/uploads/2022/09/entrega-chapas-e-caleiros.jpg",
+  "https://www.chapasecaleiros.com/wp-content/uploads/2022/09/equipamentos-chapas-e-caleiros.jpg",
+  "https://www.chapasecaleiros.com/wp-content/uploads/2022/09/mapa-chapas-e-caleiros-branco.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
