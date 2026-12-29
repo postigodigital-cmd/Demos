@@ -1,3 +1,10 @@
+cli1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Three%20men%20installing%20solar%20panels%20on%20a%20house.jpg?width=1600
+cli2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20adjusting%20air%20conditioning%20remote%20in%20modern%20living%20room%20undefined.jpg?width=1600
+cli3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Solar%20panels%20on%20house%20roof.jpg?width=1600
+cli4.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Radiator%20with%20thermostat%20and%20heat%20cost%20allocator.jpg?width=1600
+cli5.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Living%20room%20with%20radiator%20%28%20central%20heating%20throughout%20ground%20floor%20rooms%29%20-%20Flickr%20-%20gailhampshire.jpg?width=1600
+cli6.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20AIR%20CONDITIONER%20INDOOR%20UNIT%20CS-C10KJ2%20%282%29.jpg?width=1600
+cli7.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Air%20conditioner%2C%20Sofia%20%28P1070790%29.jpg?width=1600
 limp1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Person%20cleaning%20living%20room%20floor%20with%20vacuum%20cleaner%20in%20modern%20home.jpg?width=1600
 limp2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Middle-aged%20woman%20cleaning%20a%20window%20with%20a%20cloth%20and%20spray%20cleaner.jpg?width=1600
 limp3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Person%20cleaning%20a%20wooden%20countertop%20in%20a%20bright%20room%20using%20orange%20cleaning%20spray%20and%20wearing%20rubber%20gloves.jpg?width=1600
@@ -41,9 +48,9 @@ por2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Garage%20Door%20-%2
 por3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/China%20Television%20Building%20glass%20doors%2020100426.jpg?width=1600
 por4.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Half-open%20sliding%20garage%20door.jpg?width=1600
 por5.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Stetson%20Mansion%20Driveway%20Gate.jpg?width=1600
-cli1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Three%20men%20installing%20solar%20panels%20on%20a%20house.jpg?width=1600
-cli2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20adjusting%20air%20conditioning%20remote%20in%20modern%20living%20room%20undefined.jpg?width=1600
-cli3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Solar%20panels%20on%20house%20roof.jpg?width=1600
-cli4.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Radiator%20with%20thermostat%20and%20heat%20cost%20allocator.jpg?width=1600
-cli5.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Living%20room%20with%20radiator%20%28%20central%20heating%20throughout%20ground%20floor%20rooms%29%20-%20Flickr%20-%20gailhampshire.jpg?width=1600
-cli6.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20AIR%20CONDITIONER%20INDOOR%20UNIT%20CS-C10KJ2%20%282%29.jpg?width=1600
+wp-pool-3.jpg https://pd.w.org/2026/12/9726b22452e50e034.50555474-rotated.jpeg
+wp-pool-1.jpg https://pd.w.org/2026/12/9276b24a6307f90b2.75419070-rotated.jpeg
+wp-pool2-0.jpg https://pd.w.org/2026/10/8066adc5e40a1a495.91797813.jpg
+wp-garage-8.jpg https://pd.w.org/2023/04/84464392c28760180.94472121.jpeg
+reb6.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Tow%20truck%20in%20Moscow%2003.jpg?width=1600
+por6.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Garage%20Doors%20-%20220%20-%20Mid-City%20New%20Orleans%2C%20April%202020.jpg?width=1600
