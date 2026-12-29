@@ -1,0 +1,110 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Antichama",
+ "marca": "Antichama",
+ "sigla": "A",
+ "local": "Viseu",
+ "etiqueta": "Segurança · Viseu",
+ "cor": "#2B2B30",
+ "acento": "#B3231C",
+ "titulo": "Os extintores estão em dia? Mostre a etiqueta.",
+ "sub": "Extinção e deteção de incêndio, intrusão e videovigilância, em Viseu desde 1990.",
+ "t_serv": "Para a loja, o condomínio e a fábrica",
+ "servicos": [
+  {
+   "nome": "Extintores",
+   "desc": "Venda e manutenção",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Deteção de incêndio",
+   "desc": "Detetores e centrais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Videovigilância e intrusão",
+   "desc": "Câmaras e alarmes",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Equipamento de proteção",
+   "desc": "Proteção individual para a equipa",
+   "ico": "pessoas"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1990",
+   "em Viseu"
+  ],
+  [
+   "Material e serviço",
+   "Fornecimento e assistência"
+  ],
+  [
+   "Cinco áreas",
+   "Da extinção à videovigilância"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Loja ou restaurante",
+   "Escritório",
+   "Condomínio",
+   "Indústria ou armazém"
+  ]
+ ],
+ "assistencia": [
+  "De que precisa?",
+  [
+   "Os extintores estão a caducar",
+   "O alarme dá erro",
+   "Uma câmara não grava",
+   "Outro assunto"
+  ]
+ ],
+ "dica": "Por exemplo: 6 extintores, a validade acaba em março",
+ "textos": {
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Viseu"
+  ],
+  "l_pedir": "Experimente: escolha o serviço, junte uma fotografia da etiqueta e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Os extintores estão a caducar",
+   "Tondela · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Deteção de incêndio",
+   "Viseu",
+   2
+  ]
+ ],
+ "horario": [
+  "Segunda a sexta, 9h00 às 12h30 e 14h00 às 18h30"
+ ],
+ "morada": "Rua Vermum, 2, 3516-909 Viseu",
+ "telefone": "232 422 528",
+ "email": "geral@antichama.pt",
+ "creditos": [
+  {
+   "autor": "Ivan Radic",
+   "foto": "https://commons.wikimedia.org/wiki/File:Surveillance_camera_on_a_building_wall_recording_the_activity_in_a_pedestrian_area_%2851166574352%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Ivan Radic, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

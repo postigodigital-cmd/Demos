@@ -1,0 +1,130 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Elevis Elevadores",
+ "marca": "Elevis",
+ "sigla": "EE",
+ "local": "Vale da Venda, Faro",
+ "etiqueta": "Elevadores · Faro",
+ "cor": "#262C38",
+ "acento": "#A03A1A",
+ "titulo": "Elevador parado? O pedido segue com tudo o que o técnico precisa.",
+ "sub": "Venda, montagem e assistência de elevadores e soluções de mobilidade reduzida, no Algarve.",
+ "t_serv": "Subir e descer sem preocupações",
+ "servicos": [
+  {
+   "nome": "Assistência técnica",
+   "desc": "Avarias e manutenção",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Mobilidade reduzida",
+   "desc": "Cadeiras de escada e plataformas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Elevadores novos",
+   "desc": "Venda e montagem",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Soluções especiais",
+   "desc": "Para espaços fora do comum",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Venda e montagem",
+   "Do projeto ao elevador a funcionar"
+  ],
+  [
+   "Mobilidade reduzida",
+   "Para casa e para espaços públicos"
+  ],
+  [
+   "No Algarve",
+   "A partir de Vale da Venda, em Faro"
+  ]
+ ],
+ "detalhe": [
+  "Que edifício é?",
+  [
+   "Condomínio",
+   "Hotel ou alojamento",
+   "Moradia",
+   "Loja ou serviço público"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Está parado",
+   "A porta não fecha",
+   "Para fora do piso",
+   "Faz barulho"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: parou no 3.º piso, sem ninguém dentro",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é o edifício?",
+   "Localidade ou código postal",
+   "Local",
+   "Faro"
+  ],
+  "l_pedir": "Experimente: diga o que se passa e onde, e veja como o pedido chega. Com alguém preso no elevador, o telefone é sempre o caminho certo."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "A porta não fecha",
+   "Quarteira · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Mobilidade reduzida",
+   "Olhão",
+   2
+  ]
+ ],
+ "morada": "Zona Industrial de Vale da Venda, Lote 1E, 8005-412 Faro",
+ "telefone": "289 873 766",
+ "email": "info@elevis.pt",
+ "creditos": [
+  {
+   "autor": "Baron Maddock",
+   "foto": "https://commons.wikimedia.org/wiki/File:Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Baron Maddock",
+   "foto": "https://commons.wikimedia.org/wiki/File:Interior_of_a_vintage_Montgomery_elevator_with_a_modified_controller.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "EMS Lifts",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_stairlift.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Rics2",
+   "foto": "https://commons.wikimedia.org/wiki/File:Skyscrapers_glass.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Baron Maddock, CC BY 4.0; EMS Lifts, CC BY-SA 4.0; Rics2, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

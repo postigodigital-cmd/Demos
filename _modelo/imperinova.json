@@ -1,0 +1,122 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Imperinova",
+ "marca": "Imperinova",
+ "sigla": "IN",
+ "local": "Pocariça, Cantanhede",
+ "etiqueta": "Cantanhede",
+ "cor": "#22303C",
+ "acento": "#A2470F",
+ "titulo": "A água entra. Vamos descobrir por onde.",
+ "sub": "Impermeabilização, isolamento térmico e diagnóstico de infiltrações, em Cantanhede.",
+ "t_serv": "Da infiltração à casa seca",
+ "servicos": [
+  {
+   "nome": "Impermeabilização",
+   "desc": "Tela asfáltica e EPDM",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Procura de infiltrações",
+   "desc": "Diagnóstico antes da obra",
+   "ico": "gota"
+  },
+  {
+   "nome": "Isolamento térmico",
+   "desc": "Edifícios e instalações industriais",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Terraços e coberturas",
+   "desc": "Preparação e acabamento",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Primeiro o diagnóstico",
+   "Procura e origem das infiltrações"
+  ],
+  [
+   "Casa e indústria",
+   "Coberturas, terraços e edifícios"
+  ],
+  [
+   "Também pinturas",
+   "Exteriores, interiores e guarda-corpos"
+  ]
+ ],
+ "detalhe": [
+  "Onde é o problema?",
+  [
+   "Terraço",
+   "Cobertura plana",
+   "Parede",
+   "Não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que está a ver?",
+  [
+   "Mancha no teto",
+   "Tinta a descascar",
+   "Água depois da chuva",
+   "Outro sinal"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: pinga na garagem quando chove de sul",
+ "textos": {
+  "cta": [
+   "Pedir diagnóstico",
+   "Diagnóstico"
+  ],
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Cantanhede"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Mancha no teto",
+   "Mira · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Isolamento térmico",
+   "Figueira da Foz",
+   2
+  ]
+ ],
+ "morada": "Rua da Ladeira, 14, Montinho, 3060-502 Pocariça, Cantanhede",
+ "telefone": "231 407 081",
+ "email": "geral@imperinova.pt",
+ "creditos": [
+  {
+   "autor": "böhringer friedrich",
+   "foto": "https://commons.wikimedia.org/wiki/File:DachpappeVerschwei%C3%9Fen.JPG",
+   "licenca": "CC BY-SA 2.5",
+   "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  {
+   "autor": "Mitsoglou-marios",
+   "foto": "https://commons.wikimedia.org/wiki/File:Mineral-surfaced_SBS_bitumen_waterproofing_membrane_installed_on_pitched_concrete_roof.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Mitsoglou-marios",
+   "foto": "https://commons.wikimedia.org/wiki/File:Bituminous_primer_coat_applied_on_pitched_concrete_roof_screed_prior_to_membrane_torching.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: böhringer friedrich, CC BY-SA 2.5; Mitsoglou-marios, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
