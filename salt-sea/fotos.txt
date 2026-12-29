@@ -1,2 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sailing_catamaran_anchored_off_the_Seichelles_Beach%2C_Ikaria%2C_Greece_julesvernex2.jpg/1920px-Sailing_catamaran_anchored_off_the_Seichelles_Beach%2C_Ikaria%2C_Greece_julesvernex2.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Antiga_Esta%C3%A7%C3%A3o_Salva-Vidas_da_Fuseta_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2853883879217%29.jpg/1920px-Antiga_Esta%C3%A7%C3%A3o_Salva-Vidas_da_Fuseta_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2853883879217%29.jpg

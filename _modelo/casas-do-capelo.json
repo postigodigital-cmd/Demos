@@ -50,17 +50,17 @@
  "fotos_ilustrativas": true,
  "creditos": [
   {
-   "autor": "Josep M. Gracia",
-   "foto": "https://commons.wikimedia.org/wiki/File:Capelinhos_Lighthouse_and_volcanic_coast%2C_Faial_Island%2C_2014.jpg",
-   "licenca": "CC BY-SA 4.0",
-   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
-  {
    "autor": "Vitor Oliveira",
    "foto": "https://commons.wikimedia.org/wiki/File:Piscinas_Naturais_do_Varadouro_-_Ilha_do_Faial_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2853815050720%29.jpg",
    "licenca": "CC BY-SA 2.0",
    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Josep M. Gracia",
+   "foto": "https://commons.wikimedia.org/wiki/File:Capelinhos_Lighthouse_and_volcanic_coast%2C_Faial_Island%2C_2014.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
  ],
- "credito_imagem": "Fotografia: Josep M. Gracia, CC BY-SA 4.0 · Wikimedia Commons"
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
 }
