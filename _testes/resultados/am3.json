@@ -1,0 +1,16 @@
+{
+ "site": "https://am3.pt/",
+ "data": "2026-12-29T00:13:50.490Z",
+ "modo": "telemóvel",
+ "velocidade": 43,
+ "acessibilidade": 93,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "9.4 s",
+ "tempo_total_bloqueio": "920 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

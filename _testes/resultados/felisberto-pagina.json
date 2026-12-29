@@ -1,0 +1,50 @@
+{
+ "site": "https://www.felisbertoreboques.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.felisbertoreboques.pt/",
+ "emails": [
+  "geral@felisbertoreboques.pt"
+ ],
+ "telefones": [
+  "+351 919 402 677",
+  "+351 965 011 970"
+ ],
+ "instagram": [
+  "https://www.instagram.com/felisbertoreboques/"
+ ],
+ "facebook": [
+  "https://facebook.com/felisbertoreboques",
+  "https://www.facebook.com/felisbertoreboques"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351919402677?text=Olá,%20necessito%20dos%20vossos%20serviços,%20podem%20ajudar?"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en-gb",
+  "pt-pt"
+ ],
+ "ano_rodape": 2021,
+ "titulo": "Felisberto Reboques",
+ "feito_com": null,
+ "imagens": [
+  "http://felisbertoreboques.pt/images/banner1-PT.png",
+  "https://www.felisbertoreboques.pt/images/pt.png",
+  "https://www.felisbertoreboques.pt/images/en.png",
+  "https://www.felisbertoreboques.pt/images/banner1-PT.png",
+  "https://www.felisbertoreboques.pt/images/banner3-PT.png",
+  "https://www.felisbertoreboques.pt/images/nova1.png",
+  "https://www.felisbertoreboques.pt/images/nova3.png",
+  "https://www.felisbertoreboques.pt/images/nova4.png",
+  "https://www.felisbertoreboques.pt/images/gps.png",
+  "https://www.felisbertoreboques.pt/images/dezembro2024-000.jpg",
+  "https://www.felisbertoreboques.pt/images/dezembro2024-001.jpg",
+  "https://www.felisbertoreboques.pt/images/dezembro2024-002.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

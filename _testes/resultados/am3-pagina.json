@@ -1,0 +1,56 @@
+{
+ "site": "https://am3.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.am3.pt/",
+ "emails": [
+  "am3@am3.pt",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 960 099 296",
+  "+351960099296",
+  "200000000",
+  "214748364",
+  "216071924",
+  "225216573"
+ ],
+ "instagram": [
+  "https://www.instagram.com/am3gexperts?igsh=aHlqeWcxZDN2dTg1"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Am3GermanCExperts"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351960099296",
+  "https://wa.me/message/Z6GUPSR2R7THN1"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "AM3 Quality Car Services | manutencao automovel | Tornada, Caldas da Rainha, Portugal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/809b08_406cade2e1a64146bc171fd7ae27262a~mv2.jpg/v1/fill/w_240,h_164,al_c,q_80,usm_0.66_1.00_0.01/809b08_406cade2e1a64146bc171fd7ae27262a~mv2.jpg",
+  "https://static.wixstatic.com/media/6452c5_c25cf49fa79d4f00aed4485d80247ab4~mv2.png/v1/fill/w_175,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AM3_square.png",
+  "https://static.wixstatic.com/media/809b08_6778bdd1a3134b5ba044ccfe39cd1c02~mv2.jpg/v1/fill/w_31,h_31,q_90,enc_avif,quality_auto/809b08_6778bdd1a3134b5ba044ccfe39cd1c02~mv2.jpg",
+  "https://static.wixstatic.com/media/809b08_d6dd03bdb68f4f20967df3fe39074f6b~mv2.jpg/v1/fill/w_31,h_31,q_90,enc_avif,quality_auto/809b08_d6dd03bdb68f4f20967df3fe39074f6b~mv2.jpg",
+  "https://static.wixstatic.com/media/809b08_5ffbf136530d42be997605a54d306dca~mv2.jpg/v1/fill/w_31,h_31,q_90,enc_avif,quality_auto/809b08_5ffbf136530d42be997605a54d306dca~mv2.jpg",
+  "https://static.wixstatic.com/media/809b08_e7fcd81ceadb401e94f377e6612e1a04~mv2.jpg/v1/fill/w_31,h_31,q_90,enc_avif,quality_auto/809b08_e7fcd81ceadb401e94f377e6612e1a04~mv2.jpg",
+  "https://static.wixstatic.com/media/809b08_6b24e442e2384954b6d8f3cb8deeceb0~mv2.jpg/v1/fill/w_31,h_31,q_90,enc_avif,quality_auto/809b08_6b24e442e2384954b6d8f3cb8deeceb0~mv2.jpg",
+  "https://static.wixstatic.com/media/11062b_79414e9eecd9403fb06c2bdaa305159c~mv2.jpeg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_79414e9eecd9403fb06c2bdaa305159c~mv2.jpeg",
+  "https://static.wixstatic.com/media/809b08_8678d7113afb4beaabfdc53c69741ab3~mv2.png/v1/crop/x_488,y_417,w_1402,h_736/fill/w_344,h_228,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/AM3%20black.png",
+  "https://static.wixstatic.com/media/809b08_e12f1be8795644e790793694757959d8~mv2.jpg/v1/fill/w_115,h_115,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/mechanic-hand-checking-fixing-broken-car-car-service-garage.jpg",
+  "https://static.wixstatic.com/media/809b08_312aad3e5ad84b67a7aaf9316c9eda66~mv2.jpg/v1/fill/w_115,h_116,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/female-mechanic-preparing-check-list.jpg",
+  "https://static.wixstatic.com/media/809b08_eff8cccb959b43c7aaec166c87e5fede~mv2.jpg/v1/fill/w_114,h_114,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/AM3%2001-55_edited.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

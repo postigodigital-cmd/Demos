@@ -1,0 +1,16 @@
+{
+ "site": "https://www.granimanos.com/",
+ "data": "2026-12-29T00:13:03.853Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 81,
+ "boas_praticas": 93,
+ "seo": 77,
+ "primeiro_conteudo": "14.3 s",
+ "maior_conteudo": "33.5 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
