@@ -1,0 +1,29 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Monte Verde Farmhouse",
+ "marca": "Monte Verde",
+ "local": "Reguengos de Monsaraz · Alentejo",
+ "cor": "#3D4A2A",
+ "acento": "#A8792A",
+ "kicker": "Turismo rural · Monsaraz",
+ "titulo": "Um monte com vista para Monsaraz.",
+ "sub": "Casa recuperada ao longo de 14 anos, com cinco quartos, piscina e vista para o castelo e o Alqueva.",
+ "k_unid": "O monte",
+ "t_unid": "Uma casa inteira para o grupo.",
+ "unidades": [
+  {"nome": "Piscina com vista", "desc": "Para o castelo de Monsaraz e o Alqueva", "img": "img/u1.jpg"},
+  {"nome": "Cinco quartos", "desc": "Até 10 hóspedes · 4 casas de banho", "img": "img/u2.jpg"},
+  {"nome": "Campo alentejano", "desc": "Olival e silêncio à volta da casa", "img": "img/u3.jpg"}
+ ],
+ "morada": "Courela da Coutada, Reguengos de Monsaraz",
+ "telefone": "917 564 083",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": ["🏡 Casa inteira, 5 quartos", "👥 Até 10 hóspedes", "🏊 Piscina com vista", "💬 Reserva direta"],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "etiqueta": "Turismo rural no Alentejo",
+ "creditos": [
+  {"autor": "Steve Daniels", "foto": "https://commons.wikimedia.org/wiki/File:The_swimming_pool_at_Upton_House_-_geograph.org.uk_-_4590216.jpg", "licenca": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0/"}
+ ]
+}
