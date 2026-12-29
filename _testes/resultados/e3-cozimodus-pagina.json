@@ -1,0 +1,45 @@
+{
+ "site": "https://cozimodus.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.cozimodus.com/",
+ "emails": [
+  "geral@cozimodus.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "202312138",
+  "208092485",
+  "213872832",
+  "214285714",
+  "219512195",
+  "225433526"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351 913 850 200"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Fabricante De Cozinhas Por Medida - Lisboa | CoziModus",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/72255b_02a486e765d34aedb1b25278b85ca314~mv2.png/v1/fill/w_1875,h_984,al_c/72255b_02a486e765d34aedb1b25278b85ca314~mv2.png",
+  "https://static.wixstatic.com/media/72255b_d6dcb6357aa44b989e58b45bd08317fe~mv2.png/v1/fill/w_210,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CoziModus%20-%20Fabricante%20de%20Cozinhas%20e%20Roupeiros%20por%20Medida%20em%20Lisboa%2C%20Torres%20Vedras%2C%20Mafra%2C.png",
+  "https://static.wixstatic.com/media/72255b_f34fc4f73cab427da659f483369754a9~mv2.jpg/v1/fill/w_80,h_32,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/72255b_f34fc4f73cab427da659f483369754a9~mv2.jpg",
+  "https://static.wixstatic.com/media/72255b_979d909648a74de987216dcfd01b87c0~mv2.jpeg/v1/fill/w_142,h_213,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/F%C3%A1brica%20de%20M%C3%B3veis%20de%20Cozinha%20por%20Medida%20em%20Lisboa%20-%20CoziModus%20-%20Fabricante%20de%20Cozinhas%20e%20R.jpeg",
+  "https://static.wixstatic.com/media/72255b_b23412fe0cd749ea8f1a4f31be7e18dd~mv2.jpg/v1/crop/x_26,y_0,w_700,h_1105/fill/w_135,h_214,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Carpintaria%20Movitec%20-%20Lisboa%20-%20Closet%20Por%20Medida%20-%201.jpg",
+  "https://static.wixstatic.com/media/72255b_a34c62b3dea741d4931cf8c7ebc5d176~mv2.png/v1/fill/w_88,h_88,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Imagem4.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://sanicorga.com",
+ "data": "2026-12-29T22:51:22.240Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 89,
+ "boas_praticas": 82,
+ "seo": 92,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "4.5 s",
+ "tempo_total_bloqueio": "390 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

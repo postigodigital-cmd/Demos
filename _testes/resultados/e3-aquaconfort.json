@@ -1,0 +1,16 @@
+{
+ "site": "https://aquaconfort.pt",
+ "data": "2026-12-29T22:53:43.236Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 79,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "18.6 s",
+ "maior_conteudo": "43.1 s",
+ "tempo_total_bloqueio": "220 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

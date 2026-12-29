@@ -1,0 +1,35 @@
+{
+ "site": "https://paulosilvaconstrucoes.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://paulosilvaconstrucoes.com",
+ "emails": [
+  "geral@paulosilvaconstrucoes.com"
+ ],
+ "telefones": [
+  "936 040 931"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Paulo-Silva-Constru��es-104767777695223/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Paulo Silva Constru��o Civil -",
+ "feito_com": null,
+ "imagens": [
+  "https:///publicidade/banners/limpezas_florestais.jpg",
+  "https:///publicidade/banners/barcelos_remodelacoes.jpg",
+  "https:///publicidade/banners/banner_natal.jpg",
+  "https:///img/destaque1.png",
+  "https:///img/destaque2.png",
+  "https:///img/destaque3.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

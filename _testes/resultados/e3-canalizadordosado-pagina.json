@@ -1,0 +1,31 @@
+{
+ "site": "https://canalizadordosado.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://canalizadordosado.pt",
+ "emails": [
+  "canalizadordosado@gmail.com"
+ ],
+ "telefones": [
+  "+351 967 699 036",
+  "967 699 036"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351967699036?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Home - Canalizador do sado",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://canalizadordosado.pt/wp-content/uploads/2026/10/canalizador-do-sado-mascote.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
