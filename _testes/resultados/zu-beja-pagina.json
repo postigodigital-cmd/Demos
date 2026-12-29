@@ -1,0 +1,54 @@
+{
+ "site": "https://www.zu.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://zu.pt/",
+ "emails": [
+  "you@email.com"
+ ],
+ "telefones": [
+  "202939302",
+  "203456217",
+  "203523719",
+  "203528110",
+  "203601969",
+  "204766970"
+ ],
+ "instagram": [
+  "https://www.instagram.com/zu.pet.shop"
+ ],
+ "facebook": [
+  "https://www.facebook.com/ZU.pet.shop/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "ZU | Loja de Animais Online",
+ "feito_com": null,
+ "imagens": [
+  "https://zu.pt/cdn/shop/collections/Promos-cao-alimentacao.webp",
+  "https://zu.pt/cdn/shop/collections/Promos-cao-snacks.webp",
+  "https://zu.pt/cdn/shop/collections/Promos-cao-acessorios.webp",
+  "https://zu.pt/cdn/shop/collections/promos_cao_1x_70ce242e-b8ea-4c93-a4b3-f4af81e4a4f6.webp",
+  "https://zu.pt/cdn/shop/collections/puppy_tipologia_1x_ba53eaca-9f4d-40e8-9b43-4294fa7e6e56.webp",
+  "https://zu.pt/cdn/shop/collections/alimentacao_cao.webp",
+  "https://zu.pt/cdn/shop/collections/alimentacao_cao_fases_vida_3ef60de4-60ad-4415-aed5-b9477d30ac32.webp",
+  "https://zu.pt/cdn/shop/collections/snacks_tipologia_cao.webp",
+  "https://zu.pt/cdn/shop/collections/alimentacao_cao_fases_vida.webp",
+  "https://zu.pt/cdn/shop/collections/saude_tipologia_cao.webp",
+  "https://zu.pt/cdn/shop/collections/saude_cao_patologia.webp",
+  "https://zu.pt/cdn/shop/collections/acessorios_cao_e71b94b3-6b64-4619-b8ec-5f3d4d2503f1.webp"
+ ],
+ "acessibilidade": [
+  "/pages/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

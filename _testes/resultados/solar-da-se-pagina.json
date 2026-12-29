@@ -1,0 +1,30 @@
+{
+ "site": "https://solardase.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://solardase.pt/",
+ "emails": [
+  "geral@solardase.pt"
+ ],
+ "telefones": [
+  "254 612 060",
+  "254 612 928",
+  "254 615 345",
+  "913089126",
+  "913147797"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Residencial Solar da Sé - O seu alojamento em Lamego",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

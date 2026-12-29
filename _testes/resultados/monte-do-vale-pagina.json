@@ -1,0 +1,36 @@
+{
+ "site": "https://montedovale.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://montedovale.com/",
+ "emails": [
+  "jpcmontevale@hotmail.com"
+ ],
+ "telefones": [
+  "+351 964 243 749"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/groups/449013991796615/user/1583691249/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Monte do Vale - Turismo Rural num Monte Alentejano",
+ "feito_com": "WordPress 6.5.4",
+ "imagens": [
+  "https://montedovale.com/wp-content/uploads/2024/03/monte-do-vale-jantar.webp",
+  "https://montedovale.com/wp-content/uploads/monte-do-vale-alentejo.webp",
+  "https://montedovale.com/wp-content/uploads/cozinha-monte-do-vale.webp",
+  "https://montedovale.com/wp-content/uploads/2024/03/man-checking-in-to-hotel-e1656224866888.jpg",
+  "https://montedovale.com/wp-content/uploads/2024/03/castelo-marvao.webp",
+  "https://montedovale.com/wp-content/uploads/2024/03/Team_6.jpg",
+  "https://montedovale.com/wp-content/uploads/2024/04/team-building-monte-do-vale-300x203.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

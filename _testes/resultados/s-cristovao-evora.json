@@ -1,0 +1,16 @@
+{
+ "site": "https://www.ascristovao.pt",
+ "data": "2026-12-29T18:16:10.654Z",
+ "modo": "telemóvel",
+ "velocidade": 37,
+ "acessibilidade": 70,
+ "boas_praticas": 54,
+ "seo": 77,
+ "primeiro_conteudo": "5.6 s",
+ "maior_conteudo": "13.7 s",
+ "tempo_total_bloqueio": "510 ms",
+ "estabilidade_cls": "0.15",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

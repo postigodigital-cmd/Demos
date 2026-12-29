@@ -1,0 +1,43 @@
+{
+ "site": "https://www.quintadatorre-obidos.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadatorre-obidos.com/",
+ "emails": [
+  "geral@quintadatorre-obidos.com",
+  "info@quintadatorre-obidos.com",
+  "reservas@quintadatorre-obidos.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "917 649 596",
+  "923076923",
+  "961 590 757",
+  "969 516 027"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadatorre.obidos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100069098090004"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "fr",
+  "fr-FR",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta da Torre | Óbidos – Country House",
+ "feito_com": "Powered by WPBakery Page Builder - drag and drop page builde",
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

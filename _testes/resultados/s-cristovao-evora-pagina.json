@@ -1,0 +1,38 @@
+{
+ "site": "https://www.ascristovao.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ascristovao.pt/",
+ "emails": [],
+ "telefones": [
+  "209990749",
+  "266 757 140"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Auto S. Cristóvão Lda – Concessionário Automóvel – Mitsubishi, Mazda e Honda – Évora",
+ "feito_com": "Redux 4.5.16",
+ "imagens": [
+  "https://ascristovao.pt/wp-content/uploads/2021/12/3176d-road-bg.jpg",
+  "https://ascristovao.pt/wp-content/uploads/2023/01/marcascolor-1.png",
+  "https://ascristovao.pt/wp-content/uploads/2026/09/banner3.jpg",
+  "https://ascristovao.pt/wp-content/uploads/2026/09/banner_2.jpg",
+  "https://ascristovao.pt/wp-content/uploads/2026/09/banner1.jpg",
+  "https://ascristovao.pt/wp-content/uploads/2022/10/vendedor_ajuda.png",
+  "https://ascristovao.pt/wp-content/uploads/2026/10/244CD666-6FB0-4BC1-AEB8-41E45FB32AD1_1_105_c-430x321.jpeg",
+  "https://ascristovao.pt/wp-content/uploads/2026/10/55451C54-A781-4524-93E4-BBD4E349B92B_1_105_c-430x321.jpeg",
+  "https://ascristovao.pt/wp-content/uploads/2026/10/D4E0AEAA-6DE0-4314-AFCD-8C3FAF96912F_1_105_c-430x321.jpeg",
+  "https://ascristovao.pt/wp-content/uploads/2026/10/4FB4C160-4F33-437E-A6EA-256D007EE1FE_1_105_c-430x321.jpeg",
+  "https://ascristovao.pt/wp-content/uploads/2026/10/003131DB-D397-4B4A-9EE3-F7FE36D015FC_1_105_c-430x321.jpeg",
+  "https://ascristovao.pt/wp-content/uploads/2024/04/IMG_0674-scaled.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
