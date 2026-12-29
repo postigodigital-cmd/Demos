@@ -1,0 +1,39 @@
+{
+ "site": "https://marquesemarques.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://marquesemarques.com",
+ "emails": [
+  "geral@marquesemarques.com"
+ ],
+ "telefones": [
+  "258 350 240"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Marques e Marques -",
+ "feito_com": null,
+ "imagens": [
+  "https://marquesemarques.com/site/design/img/ppr.jpg",
+  "https://marquesemarques.com/site/design/img/intro.jpg",
+  "https://marquesemarques.com/site/design/img/durabilidade.jpg",
+  "https://marquesemarques.com/site/design/img/beleza.jpg",
+  "https://marquesemarques.com/site/design/img/sustentabilidade.jpg",
+  "https://marquesemarques.com/site/design/img/acustico.jpg",
+  "https://marquesemarques.com/site/design/img/conforto.jpg",
+  "https://marquesemarques.com/site/design/img/termico.jpg",
+  "https:///conteudos/galerias/4/domotex-2019-1.jpg",
+  "https:///conteudos/galerias/2/showroom-suica-1.jpg",
+  "https:///conteudos/galerias/1/alemanha1.jpg",
+  "https://marquesemarques.com/site/design/img/barra.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

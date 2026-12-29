@@ -1,0 +1,29 @@
+{
+ "site": "https://pinturasleiria.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://pinturasleiria.pt",
+ "emails": [
+  "geral@pinturasleiria.pt"
+ ],
+ "telefones": [
+  "915 557 777"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2019,
+ "titulo": "Ziyomax | Pinturas e construção civil, Lda.",
+ "feito_com": null,
+ "imagens": [
+  "https:///layout/img/call.png",
+  "https:///img/services/370x240.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

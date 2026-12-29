@@ -1,0 +1,48 @@
+{
+ "site": "https://msvideira.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://msvideira.pt",
+ "emails": [
+  "geral@msvideira.pt"
+ ],
+ "telefones": [
+  "+351 244 765 389",
+  "+351244765389",
+  "214.307692",
+  "216670887",
+  "216700369",
+  "216716517"
+ ],
+ "instagram": [
+  "https://www.instagram.com/msv_pinturas_andaimes/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/MSVPinturaseAndaimes/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Homepage - MSV | Mário Sousa Videira - Golpilheira Batalha",
+ "feito_com": "All in One SEO (AIOSEO) 5.0.7",
+ "imagens": [
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-01.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-slider-andaimes-e1701270241583.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-slider-pinturas-e1701270287912.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-slider-cordas-e1701270269271.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-01-768x768.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-02-768x768.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-03-768x768.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-05-768x768.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-06-768x768.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-obras-04-2-768x768.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-aluguer-de-andaimes-1024x1024.jpg",
+  "https://msvideira.pt/wp-content/uploads/2023/11/msv-pinturas-1024x1024.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
