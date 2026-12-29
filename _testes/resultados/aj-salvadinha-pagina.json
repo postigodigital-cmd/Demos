@@ -1,0 +1,31 @@
+{
+ "site": "https://www.ajsalvadinha.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.ajsalvadinha.com",
+ "emails": [],
+ "telefones": [
+  "266 967 016"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "AJSalvadinha",
+ "feito_com": "Web Acappella 4.3.18 Premium professional (WIN) #0",
+ "imagens": [
+  "https:///mercedes_20antigo.png",
+  "https:///baixo.png",
+  "https:///bmw.png",
+  "https:///baixo0.png",
+  "https:///relogio_20Mercedes.png",
+  "https:///asII.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

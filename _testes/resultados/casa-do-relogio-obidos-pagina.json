@@ -1,0 +1,7 @@
+{
+ "site": "https://www.casadorelogio.com",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.casadorelogio.com",
+ "erro": "<urlopen error [Errno 101] Network is unreachable>"
+}
