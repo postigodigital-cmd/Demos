@@ -1,7 +1,0 @@
-{
- "site": "https://serralhariabragancana.com",
- "abre": false,
- "estado_http": null,
- "url_final": "https://serralhariabragancana.com",
- "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'serralhariabragancana.com'. (_ssl.c:1081)>"
-}

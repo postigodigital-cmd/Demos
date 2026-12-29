@@ -1,0 +1,123 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "CrystalClean",
+ "marca": "CrystalClean",
+ "sigla": "CC",
+ "local": "Oliveira do Bairro",
+ "etiqueta": "Oliveira do Bairro",
+ "cor": "#12405C",
+ "acento": "#0B6C86",
+ "titulo": "Casa, clínica ou fábrica: o que quer ver limpo?",
+ "sub": "Limpeza, higienização de sofás e colchões e manutenção de espaços verdes, em Oliveira do Bairro.",
+ "t_serv": "Por dentro, por fora e em altura",
+ "servicos": [
+  {
+   "nome": "Casas e alojamento local",
+   "desc": "Limpeza regular ou entre hóspedes",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escritórios, escolas e clínicas",
+   "desc": "Limpeza e desinfeção",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Sofás, tapetes e colchões",
+   "desc": "Higienização de estofos",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Vidros em altura",
+   "desc": "E limpeza depois das obras",
+   "ico": "sol"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 15 anos",
+   "de experiência no setor"
+  ],
+  [
+   "Interior e jardim",
+   "Também espaços verdes"
+  ],
+  [
+   "Casa e indústria",
+   "Fábricas, armazéns e lojas"
+  ]
+ ],
+ "detalhe": [
+  "Com que frequência?",
+  [
+   "Uma vez",
+   "Todas as semanas",
+   "De 15 em 15 dias",
+   "Ainda não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: sofá de três lugares e dois colchões",
+ "textos": {
+  "para_que": "O que quer limpar?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Oliveira do Bairro"
+  ],
+  "l_pedir": "Experimente: escolha o serviço e a frequência, junte fotografias e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver o espaço? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Confirmamos o dia da limpeza por aqui."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Sofás, tapetes e colchões",
+   "Anadia · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Escritórios, escolas e clínicas",
+   "Aveiro",
+   2
+  ]
+ ],
+ "morada": "Viela da Arialva, 3, Vale das Éguas, Troviscal, 3770-410 Oliveira do Bairro",
+ "telefone": "927 327 953",
+ "email": "geral@crystalclean.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Person_cleaning_a_wooden_countertop_in_a_bright_room_using_orange_cleaning_spray_and_wearing_rubber_gloves.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vacuum_cleaner_placed_on_the_floor_in_a_living_room_during_routine_cleaning_activity.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Artaxerxes",
+   "foto": "https://commons.wikimedia.org/wiki/File:Grace_Shrock-Hurst_mops_floor_Our_Community_Place_in_Harrisonburg_VA_May_2008.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cozy_living_room_with_a_gray_sofa.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Artaxerxes, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

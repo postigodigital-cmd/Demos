@@ -1,0 +1,134 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Ecolimpezas",
+ "marca": "Ecolimpezas",
+ "sigla": "EL",
+ "local": "Aveiro",
+ "etiqueta": "Limpezas · Aveiro",
+ "cor": "#1D4A33",
+ "acento": "#2B6E3C",
+ "titulo": "Escadas limpas, colchões frescos, obra pronta a habitar.",
+ "sub": "Limpeza de condomínios, escritórios, sofás e fim de obra, em Aveiro, Estarreja e Ovar.",
+ "t_serv": "O que precisa de limpar?",
+ "servicos": [
+  {
+   "nome": "Condomínios",
+   "desc": "Escadas, entradas e garagens",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escritórios",
+   "desc": "Limpeza regular",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Colchões e sofás",
+   "desc": "Limpeza e desinfeção",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Fim de obra",
+   "desc": "E remoção de bolores e verdete",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Três concelhos",
+   "Aveiro, Estarreja e Ovar"
+  ],
+  [
+   "Dia e hora à escolha",
+   "A marcação fica feita no pedido"
+  ],
+  [
+   "Trabalhos especiais",
+   "Bolores, tijoleira e até navios"
+  ]
+ ],
+ "zonas": [
+  "Aveiro",
+  "Estarreja",
+  "Ovar"
+ ],
+ "detalhe": [
+  "Com que frequência?",
+  [
+   "Uma vez",
+   "Todas as semanas",
+   "De 15 em 15 dias",
+   "Ainda não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: prédio de 3 andares, 8 frações",
+ "textos": {
+  "para_que": "O que quer limpar?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Aveiro"
+  ],
+  "l_pedir": "Experimente: escolha o serviço e a frequência, junte fotografias e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver o espaço? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Confirmamos o dia da primeira limpeza por aqui."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Condomínios",
+   "Estarreja · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Colchões e sofás",
+   "Aveiro",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": 67
+  }
+ ],
+ "telefone": "968 458 825",
+ "email": "info@ecolimpezas.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Middle-aged_woman_cleaning_a_living_room.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Hijerovit",
+   "foto": "https://commons.wikimedia.org/wiki/File:Building_in_Dankove%C4%8Dka_Street%2C_Dubrava%2C_2025.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Arayabee",
+   "foto": "https://commons.wikimedia.org/wiki/File:%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94_%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cozy_living_room_setting_with_a_yellow_sofa_and_a_coffee_table_adorned_with_cups_and_a_flower_pot.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Hijerovit, CC BY-SA 4.0; Arayabee, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

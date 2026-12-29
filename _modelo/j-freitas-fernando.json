@@ -1,0 +1,125 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "J. Freitas & Fernando",
+ "marca": "J. Freitas",
+ "sigla": "JF",
+ "local": "Assafora, Sintra",
+ "etiqueta": "Furos · Sintra",
+ "cor": "#1E3B33",
+ "acento": "#8A5410",
+ "titulo": "Água no seu terreno. Comece por mostrar onde.",
+ "sub": "Furos de água, bombas, limpeza de furos e tratamento de água, desde 1978.",
+ "t_serv": "Do furo à torneira",
+ "servicos": [
+  {
+   "nome": "Furos de água",
+   "desc": "Captação para casa e para rega",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Bombas de água",
+   "desc": "Instalação e assistência",
+   "ico": "chave"
+  },
+  {
+   "nome": "Limpeza de furos",
+   "desc": "Recuperar um furo antigo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Tratamento de água",
+   "desc": "Conforme o uso que lhe vai dar",
+   "ico": "gota"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1978",
+   "a abrir furos de água"
+  ],
+  [
+   "Chave na mão",
+   "Do furo à bomba instalada"
+  ],
+  [
+   "Assistência técnica",
+   "A furos e bombas"
+  ]
+ ],
+ "zonas": [
+  "Sintra",
+  "Cascais",
+  "Mafra",
+  "Lisboa",
+  "Almada",
+  "Seixal",
+  "Setúbal",
+  "Santarém",
+  "Évora",
+  "Leiria"
+ ],
+ "detalhe": [
+  "Para que é a água?",
+  [
+   "Casa",
+   "Rega ou jardim",
+   "Agricultura",
+   "Piscina"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa com o furo?",
+  [
+   "A bomba não liga",
+   "Sai pouca água",
+   "A água vem suja",
+   "Outra avaria"
+  ]
+ ],
+ "dica": "Por exemplo: terreno de 2000 m², com acesso para camião",
+ "textos": {
+  "para_que": "De que precisa?",
+  "local": [
+   "Onde é o terreno?",
+   "Localidade ou código postal",
+   "Local",
+   "Sintra"
+  ],
+  "l_pedir": "Experimente: fotografe o terreno e o acesso, diga para que é a água e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "A bomba não liga",
+   "Ericeira · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Furos de água",
+   "Aroeira",
+   2
+  ]
+ ],
+ "morada": "Largo da Lagoa, 12, Assafora, 2705-487 São João das Lampas, Sintra",
+ "telefone": "219 605 160",
+ "email": "geral@jfreitasefernando.com",
+ "creditos": [
+  {
+   "autor": "Szemes Elek",
+   "foto": "https://commons.wikimedia.org/wiki/File:Baktal%C3%B3r%C3%A1nth%C3%A1za%2C_Hungary_-_panoramio_%2841%29.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "TCExplorer",
+   "foto": "https://commons.wikimedia.org/wiki/File:Borehole_drilling%2C_Croft_Quarry_-_geograph.org.uk_-_7558628.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Szemes Elek, CC BY-SA 3.0; TCExplorer, CC BY-SA 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

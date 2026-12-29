@@ -1,7 +1,0 @@
-{
- "site": "https://vidreirainfante.com",
- "abre": false,
- "estado_http": null,
- "url_final": "https://vidreirainfante.com",
- "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
-}

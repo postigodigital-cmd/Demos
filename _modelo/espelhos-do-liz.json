@@ -1,0 +1,129 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Espelhos do Liz",
+ "marca": "Espelhos do Liz",
+ "sigla": "EL",
+ "local": "Barosa, Leiria",
+ "etiqueta": "Vidro · Leiria",
+ "cor": "#17434A",
+ "acento": "#0B6A73",
+ "titulo": "Do resguardo do duche à montra, o vidro feito à medida.",
+ "sub": "Vidro, espelhos e corte a jato de água, com fábrica na Barosa e loja em Leiria.",
+ "t_serv": "Vidro para cada espaço",
+ "servicos": [
+  {
+   "nome": "Casas de banho",
+   "desc": "Resguardos e espelhos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Fachadas e montras",
+   "desc": "Vidro com montagem em obra",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Varandas e guardas",
+   "desc": "Vidro à medida do espaço",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Corte a jato de água",
+   "desc": "Formas e recortes por medida",
+   "ico": "gota"
+  }
+ ],
+ "factos": [
+  [
+   "40 anos",
+   "de experiência, segundo a empresa"
+  ],
+  [
+   "Fábrica e loja",
+   "na Barosa e em Leiria"
+  ],
+  [
+   "Montagem em obra",
+   "E acompanhamento depois da venda"
+  ]
+ ],
+ "detalhe": [
+  "Já tem medidas?",
+  [
+   "Sim, exatas",
+   "Só aproximadas",
+   "Ainda não"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: duche de 1,20 m, com uma parede torta",
+ "textos": {
+  "para_que": "Para que espaço?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Leiria"
+  ],
+  "l_pedir": "Experimente: fotografe o espaço, junte as medidas que souber e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para tirar as medidas certas? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos na véspera da montagem."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Casas de banho",
+   "Marinha Grande · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Fachadas e montras",
+   "Leiria",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,5",
+   "total": 85
+  }
+ ],
+ "morada": "Rua das Flores, Carreira d'Água, Barosa, 2400 Leiria",
+ "telefone": "244 829 900",
+ "email": "comercial@espelhos-liz.pt",
+ "creditos": [
+  {
+   "autor": "Riaz Technical",
+   "foto": "https://commons.wikimedia.org/wiki/File:Shower_glass_partition_Palm_Jumeirah.png",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_bathroom_design_with_wooden_accents_and_glass_shower_enclosure.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Rics2",
+   "foto": "https://commons.wikimedia.org/wiki/File:Skyscrapers_glass.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "H3kt0r",
+   "foto": "https://commons.wikimedia.org/wiki/File:Interiores_%28Villa_Lasso%29_008.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Riaz Technical, CC BY 4.0; Shixart1985, CC BY 2.0; Rics2, CC BY-SA 4.0; H3kt0r, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
