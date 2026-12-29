@@ -1,0 +1,41 @@
+{
+ "site": "https://www.mmclean.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.mmclean.pt/",
+ "emails": [
+  "martamendesclean@gmail.com"
+ ],
+ "telefones": [
+  "913320924"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/MM-CLEAN-1844138292526572/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2018,
+ "titulo": "Inicio | M&MClean",
+ "feito_com": null,
+ "imagens": [
+  "https://www.mmclean.pt/img/brand/popup.jpg",
+  "https://www.mmclean.pt/img/slider/limpeza_residencial.jpg",
+  "https://www.mmclean.pt/img/slider/limpeza_empresarial.jpg",
+  "https://www.mmclean.pt/img/slider/limpeza_exterior.jpg",
+  "https://www.mmclean.pt/img/slider/limpeza_jardins.jpg",
+  "https://www.mmclean.pt/img/slider/limpeza_fim_obra.jpg",
+  "https://www.mmclean.pt/img/slider/consumiveis3.jpg",
+  "https://www.mmclean.pt/img/about/acerca.jpg",
+  "https://www.mmclean.pt/img/project/image5.jpg",
+  "https://www.mmclean.pt/img/project/image3.jpg",
+  "https://www.mmclean.pt/img/project/consumiveis_galeria6.jpg",
+  "https://www.mmclean.pt/img/project/image17.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

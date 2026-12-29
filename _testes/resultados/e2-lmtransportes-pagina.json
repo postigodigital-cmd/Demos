@@ -1,0 +1,42 @@
+{
+ "site": "https://www.lmtransportes.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://lmtransportes.pt/",
+ "emails": [
+  "contato@lmtransportes.pt"
+ ],
+ "telefones": [
+  "+351 936 296 404"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/sharer.php?u=https://lmtransportes.pt/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?text=**%0A%0Ahttps://lmtransportes.pt/"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "LM Transportes e Mudanças",
+ "feito_com": "Elementor 4.4.4; features: e_font_icon_svg, additional_custo",
+ "imagens": [
+  "https://lmtransportes.pt/wp-content/uploads/Featured-Meta-Final.webp",
+  "https://lmtransportes.pt/wp-content/uploads/mudancas2.webp",
+  "https://lmtransportes.pt/wp-content/uploads/elevador.webp",
+  "https://lmtransportes.pt/wp-content/uploads/embalamento.webp",
+  "https://lmtransportes.pt/wp-content/uploads/mercadorias.webp",
+  "https://lmtransportes.pt/wp-content/uploads/mudancas-empresariais.webp",
+  "https://lmtransportes.pt/wp-content/uploads/montagem.webp",
+  "https://lmtransportes.pt/wp-content/uploads/equipe.webp",
+  "https://lmtransportes.pt/wp-content/uploads/gps.webp",
+  "https://lmtransportes.pt/wp-content/uploads/finsdesemana.webp",
+  "https://lmtransportes.pt/wp-content/uploads/nacionalinternacional.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

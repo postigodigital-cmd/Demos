@@ -1,0 +1,16 @@
+{
+ "site": "https://www.piscinasalgarve.com/",
+ "data": "2026-12-29T18:10:07.516Z",
+ "modo": "telemóvel",
+ "velocidade": 50,
+ "acessibilidade": 77,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "3.1 s",
+ "maior_conteudo": "9.8 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0.231",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

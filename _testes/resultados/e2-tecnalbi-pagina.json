@@ -1,0 +1,48 @@
+{
+ "site": "https://www.tecnalbi.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://tecnalbi.com/",
+ "emails": [
+  "geral@tecnalbi.com"
+ ],
+ "telefones": [
+  "+351 968 392 681",
+  "258 216.365",
+  "281588131",
+  "292391715",
+  "298.558 298",
+  "934 104.934"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/tecnalbi"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351968392681"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Tecnalbi | Home",
+ "feito_com": null,
+ "imagens": [
+  "https://tecnalbi-c8115.web.app/opengraph-image.png?e55c7a1d68c73434",
+  "https://tecnalbi.com/assets/images/hero/shape-5.png",
+  "https://tecnalbi.com/assets/images/service/Projetos_de_Engenharia_(640x500).png",
+  "https://tecnalbi.com/assets/images/service/Certificacao_Energetica_(640x500).png",
+  "https://tecnalbi.com/assets/images/service/Auditorias_Energeticas_(640x500).png",
+  "https://tecnalbi.com/assets/images/service/Assistencia_Tecnica_(640x500).png",
+  "https://tecnalbi.com/assets/images/service/Operacao_e_Manutencao_(640x500).png",
+  "https://tecnalbi.com/assets/images/cta/pattern-2.png",
+  "https://tecnalbi.com/assets/images/about/new_about_1.jpg",
+  "https://tecnalbi.com/_next/static/media/pattern-1.0fe43105.png",
+  "https://tecnalbi.com/assets/images/about/new_about_2.jpg",
+  "https://tecnalbi.com/assets/images/about/new_about_3.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

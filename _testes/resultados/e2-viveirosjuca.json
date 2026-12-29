@@ -1,0 +1,16 @@
+{
+ "site": "https://www.viveirosjuca.pt/",
+ "data": "2026-12-29T18:11:08.369Z",
+ "modo": "telemóvel",
+ "velocidade": 100,
+ "acessibilidade": 90,
+ "boas_praticas": 82,
+ "seo": 91,
+ "primeiro_conteudo": "0.8 s",
+ "maior_conteudo": "1.2 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

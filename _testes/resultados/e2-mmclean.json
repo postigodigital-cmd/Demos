@@ -1,0 +1,16 @@
+{
+ "site": "https://www.mmclean.pt/",
+ "data": "2026-12-29T18:09:39.725Z",
+ "modo": "telemóvel",
+ "velocidade": 58,
+ "acessibilidade": 83,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "5.2 s",
+ "maior_conteudo": "15.5 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
