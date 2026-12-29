@@ -1,0 +1,43 @@
+{
+ "site": "https://villajardins.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://villajardins.pt/",
+ "emails": [
+  "geral@villajardins.pt",
+  "oseuemail@mail.pt"
+ ],
+ "telefones": [
+  "228779129",
+  "912 413 765"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/villajardinsportugal"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351912413765&"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Empresa de Jardinagem - Jardineiros - Construção de Jardins",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://villajardins.pt/wp-content/uploads/2021/10/IMG_4183_edit_web.jpg",
+  "https://villajardins.pt/wp-content/uploads/2021/10/IMG_4011_edit2_web.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/IMG_4041.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/IMG_4198_edit_web.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/servico4_web.png",
+  "https://villajardins.pt/wp-content/uploads/2024/02/Ativo-20.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/Ativo-18.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/Ativo-20.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/Ativo-13.png",
+  "https://villajardins.pt/wp-content/uploads/2021/10/Ativo-28.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

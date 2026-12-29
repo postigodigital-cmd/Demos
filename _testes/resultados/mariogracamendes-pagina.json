@@ -1,0 +1,50 @@
+{
+ "site": "https://portaseautomatismosmgm.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://portaseautomatismosmgm.com/",
+ "emails": [
+  "geral@mariogracamendes.com"
+ ],
+ "telefones": [
+  "+351 244 800 210",
+  "+351 913 476 664",
+  "214.307692",
+  "230.461538",
+  "232189596",
+  "248369864"
+ ],
+ "instagram": [
+  "https://www.instagram.com/mgmportaseautomatismos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/mgmportaseautomatismos",
+  "https://www.facebook.com/sharer/sharer.php?u=https://portaseautomatismosmgm.com/",
+  "https://www.facebook.com/sharer/sharer.php?u=https://portaseautomatismosmgm.com/contactos/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Home - Portas e Automatismos MGM",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2021/12/Asset-1.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2023/11/Untitled-2-1.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2023/11/Untitled-4.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2023/11/Untitled-2.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2023/11/Untitled-1-2.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2023/11/Untitled-1-1.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2023/11/Untitled-3.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2021/12/Automatismos-1.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2021/12/Kit-de-Batente-L400-L600-1-1-1-1.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2021/12/unnamed-file.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2021/11/WhatsApp-Image-2021-10-20-at-15.01-60x60.png",
+  "https://portaseautomatismosmgm.com/wp-content/uploads/2021/11/WhatsApp-Image-2021-10-20-at-15.01.30-2-60x60.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
