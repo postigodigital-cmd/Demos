@@ -1,0 +1,38 @@
+{
+ "site": "https://www.autoalbinopires.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.autoalbinopires.pt/",
+ "emails": [
+  "autoapires@hotmail.com"
+ ],
+ "telefones": [
+  "208448668",
+  "209058457",
+  "243667655",
+  "253858808",
+  "276 333 291",
+  "276 342 380"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Auto Albino Pires | Oficina Chaves - Reboques",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/ebaa50209058457e8bd43d18f53217d5/dms3rep/multi/opt/644-432w.jpg",
+  "https://le-de.cdn-website.com/ebaa50209058457e8bd43d18f53217d5/dms3rep/multi/opt/645-432w.jpg",
+  "https://le-de.cdn-website.com/ebaa50209058457e8bd43d18f53217d5/dms3rep/multi/opt/i006570+-122w.png",
+  "https://le-de.cdn-website.com/ebaa50209058457e8bd43d18f53217d5/dms3rep/multi/opt/631-640w.png",
+  "https://le-de.cdn-website.com/ebaa50209058457e8bd43d18f53217d5/dms3rep/multi/opt/632-640w.jpg",
+  "https://le-de.cdn-website.com/ebaa50209058457e8bd43d18f53217d5/dms3rep/multi/opt/i006570+-640w.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

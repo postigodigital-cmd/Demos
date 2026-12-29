@@ -1,0 +1,7 @@
+{
+ "site": "https://jfceletricistas.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://jfceletricistas.pt/",
+ "erro": "<urlopen error [Errno 111] Connection refused>"
+}
