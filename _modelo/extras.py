@@ -37,7 +37,28 @@ ICO = {
     "tlm": '<rect x="7" y="3" width="10" height="18" rx="2.500"/><path d="M11 18h2"/>',
 }
 
-CSS = """
+# Ouvir e parar (Francisco, 29/12): dois ícones pequenos e meio transparentes no canto da fotografia. O texto fica escondido, para leitores de ecrã, e aparece
+# ao passar o rato (title). A área de toque é maior do que o círculo. Usado também por modelo_freguesia.py e modelo_empresa.py.
+DISCRETO = """
+.topo-btns{position:absolute;top:12px;left:var(--tb,12px);z-index:3;display:flex;gap:10px}
+.tb{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0;border:0;border-radius:99px;background:rgba(20,30,28,.35);color:#fff;cursor:pointer;opacity:.75;transition:opacity .2s,background .2s}.tb[hidden]{display:none}.tb:before{content:"";position:absolute;inset:-5px}
+.tb:hover,.tb:focus-visible,.tb.on{opacity:1;background:rgba(20,30,28,.6)}.tb:focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 2px rgba(20,30,28,.6)}
+.tb svg{width:15px;height:15px;fill:currentColor;stroke:none}.tb .p2,.tb.on .p1{display:none}.tb.on .p2{display:block}
+.tb span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.tb.diz{padding:0 14px;opacity:1;background:rgba(20,30,28,.75);font:500 13.5px system-ui,sans-serif}.tb.diz svg{display:none}.tb.diz span{position:static;width:auto;height:auto;clip-path:none}
+"""
+# muda o ícone e o texto de um botão; on = a ler / parado
+LBL = "function lbl(b,on){var t=on?b.dataset.off:b.dataset.on;b.classList.remove('diz');b.classList.toggle('on',on);b.querySelector('span').textContent=t;b.title=t}"
+
+def botoes(ler=""):
+    """Ouvir a página (escondido até se saber que o aparelho tem voz) e parar o movimento (WCAG 2.2.2)."""
+    def b(c, on, off, p1, p2, x=""):
+        return (f'<button class="tb {c}" type="button" title="{on}" data-on="{on}" data-off="{off}"{x}><svg viewBox="0 0 24 24" aria-hidden="true"><g class="p1">{p1}</g><g class="p2">{p2}</g></svg><span>{on}</span></button>')
+    return ('<div class="topo-btns">' +
+            b("ouve", "Ouvir a página", "Parar a leitura", '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>', '<rect x="6" y="6" width="12" height="12" rx="1.5"/>', ler + " hidden") +
+            b("par", "Parar o movimento", "Retomar o movimento", '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>', '<path d="M8 5l11 7-11 7z"/>') + '</div>')
+
+CSS = DISCRETO + """
+.mexe{--tb:max(20px,calc(50% - 500px))}
 .cab{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:var(--hc);text-decoration:none}.cab .marca{flex:1}.logo{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:min(var(--r2),12px);overflow:hidden;background:var(--h);color:var(--bg);font:700 16px/1 system-ui,sans-serif;letter-spacing:.02em}.logo.im{background:none}.logo img{width:100%;height:100%;object-fit:contain}
 @media(max-width:420px){header .hb{display:none}}
 .marca{display:flex;flex-direction:column;justify-content:center;min-height:44px}.nm{display:block;overflow:hidden;text-overflow:ellipsis}.marca.cp .nm{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
@@ -48,9 +69,9 @@ CSS = """
 @keyframes voa{0%{transform:translate(-50px,30px)}30%{transform:translate(30vw,-6px)}60%{transform:translate(62vw,14px)}100%{transform:translate(104vw,-34px)}}@keyframes asa{from{transform:scaleY(1.15)}to{transform:scaleY(.3)}}
 .mov i{position:absolute;top:-16px;width:calc(13px*var(--k));height:calc(11px*var(--k));border-radius:80% 0 80% 20%;background:#FBE3E8;animation:cai var(--t) linear var(--a0) infinite}.folhas i{background:#A9B65A;width:calc(14px*var(--k));height:calc(8px*var(--k))}
 @keyframes cai{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.95}50%{transform:translate(var(--x),38vh) rotate(170deg) rotateX(50deg)}90%{opacity:.9}100%{transform:translate(calc(var(--x)*.4),78vh) rotate(380deg);opacity:0}}
-.par{position:absolute;right:8px;top:8px;z-index:3;width:44px;height:44px;border:0;background:none;padding:8px;cursor:pointer}.par svg{display:block;width:28px;height:28px;border-radius:50%;background:rgba(10,16,22,.55);fill:none;stroke:#fff;stroke-width:2;padding:5px}.par .p2,.parado .p1{display:none}.parado .p2{display:block;fill:#fff}.parado .ft,.parado .mov *{animation-play-state:paused}
+.parado .ft,.parado .mov *{animation-play-state:paused}
 .dst{padding:20px 20px 0}.dst>div{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--cb);border:1.5px solid var(--a2)}.dst small{display:block;font:600 12.5px system-ui,sans-serif;color:var(--a2)}.dst b{display:block;line-height:1.3;margin:2px 0;color:var(--tx)}.dst p{font-size:15px;color:var(--sv)}.dst.novo>div{animation:novo 1.6s ease-out}@keyframes novo{from{box-shadow:0 0 0 7px var(--a2)}to{box-shadow:0 0 0 0 transparent}}
-.bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}.ouve{position:absolute;left:8px;top:8px;z-index:3}.ouve[hidden]{display:none}.ouve .bt2{position:relative;isolation:isolate;border:0;background:none;color:#20252B;min-height:44px;padding:0 13px 0 11px;gap:6px;font-size:13.5px;font-weight:500}.ouve .bt2:before{content:"";position:absolute;z-index:-1;inset:6px 0;border-radius:99px;background:rgba(255,255,255,.56);box-shadow:0 0 0 1px rgba(20,25,30,.08);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.ouve .ico{stroke:#20252B;width:17px;height:17px}
+.bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}
 .form .chips span,.form .chips button{display:inline-flex;align-items:center;min-height:44px}.chips button{border:1px solid var(--ln);border-radius:99px;padding:8px 13px;font:500 14px system-ui,sans-serif;background:var(--cb);color:var(--tx);cursor:pointer}.chips button.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips button:disabled{opacity:.45;text-decoration:line-through;cursor:default}
 input.campo,textarea.campo{width:100%;min-height:48px;color:var(--tx);resize:vertical}.campo::placeholder{color:var(--sv);opacity:1}input.campo:focus-visible,textarea.campo:focus-visible,label.campo:focus-within{outline:3px solid var(--a2);outline-offset:1px}
 label.campo,button.campo{position:relative;display:block;width:100%;min-height:48px;text-align:left;cursor:pointer}label.campo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:0;cursor:pointer}
@@ -74,7 +95,7 @@ h2{font-size:36px}.lead{max-width:56ch}.ctas{grid-template-columns:repeat(2,max-
 .duo{grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:24px;align-items:start}
 .barra{left:auto;right:24px;bottom:24px;width:auto;max-width:none;margin:0;padding:0;display:block;background:none;border:0;backdrop-filter:none;transform:translateY(120px)}.barra>.p{display:none}.barra .w{width:auto;background:var(--h);color:var(--bg);border:2px solid var(--bg);border-radius:99px;padding:12px 22px;box-shadow:0 6px 20px rgba(0,0,0,.25)}.fala{left:auto;right:0;width:300px}}
 @media(prefers-reduced-motion:reduce){.ft,.mov *,.dst>div{animation:none!important}.par,.mov{display:none}.barra{transition:none}}
-@media print{.barra,.par,.mov{display:none}}
+@media print{.barra,.topo-btns,.mov{display:none}}
 """
 
 def ico(n, extra=None):
@@ -93,8 +114,7 @@ def capa(m, url):
                     ((6, 13, 2, 1, 70), (17, 16, 9, .7, 40), (29, 12, 5, .85, 90), (41, 17, 13, 1.1, 50), (53, 14, 7, .65, 80), (64, 15, 1, .9, 30), (75, 13, 10, .75, 60), (86, 18, 4, 1.05, -40), (94, 14, 12, .8, -70)))
     mov = f'<div class="mov {tipo}" aria-hidden="true">{h}</div>' if h else ""
     pos = f';background-position:{e(m["hero_pos"])}' if m.get("hero_pos") else ""
-    return (f'<div class="ft" style="background-image:url({url}){pos}"></div>{mov}<button class="par" type="button" aria-label="Parar a animação">'
-            '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M9 6v12M15 6v12"/><path class="p2" d="M9 6l9 6-9 6z"/></svg></button>' + ouvir(m))
+    return (f'<div class="ft" style="background-image:url({url}){pos}"></div>{mov}' + botoes())
 
 def _pal(t): return {x for x in t.lower().replace(",", " ").replace("·", " ").replace("-", " ").split() if x not in ("de", "da", "do", "das", "dos", "e", "a", "o")}
 
@@ -114,10 +134,6 @@ def destaque(m):
     if d is False or not (d or i in USA["destaque"]): return ""
     t, x = d or DESTAQUE[i]
     return f'<div class="dst" id="destaque"><div>{ico("alerta" if i == "junta" else "msg")}<div><small>Exemplo de aviso</small><b>{e(t)}</b><p>{e(x)}</p></div></div></div>'
-
-def ouvir(m):
-    """Etiqueta discreta sobre a fotografia (Francisco, 27/12): branco translúcido e letra escura, que se lê sobre qualquer imagem."""
-    return f'<div class="ouve" hidden><button class="bt2" type="button">{ico("som")}<span>Ouvir a página</span></button></div>'
 
 def publicar(m):
     """Do lado do dono: muda o aviso em destaque. Só muda na página aberta."""
@@ -229,7 +245,8 @@ def ficheiros(m, saida):
 
 JS = r"""(function(){var d=document,F=__F__,q=function(s,x){return (x||d).querySelector(s)},qa=function(s,x){return [].slice.call((x||d).querySelectorAll(s))};
 function el(t,c,h){var x=d.createElement(t);if(c)x.className=c;if(h!=null)x.textContent=h;return x}
-var pa=q('.par');if(pa)pa.onclick=function(){var z=pa.parentNode.classList.toggle('parado');pa.setAttribute('aria-label',z?'Retomar a animação':'Parar a animação')};
+""" + LBL + r"""
+var pa=q('.par');if(pa)pa.onclick=function(){lbl(pa,pa.closest('.mexe').classList.toggle('parado'))};
 // contactos
 var br=q('.barra'),bw=q('.w',br),bs=q('.fala>small',br);function fala(v){br.classList.toggle('ab',v);bw.setAttribute('aria-expanded',String(v));bs.textContent=''}
 bw.onclick=function(){fala(!br.classList.contains('ab'))};
@@ -302,8 +319,8 @@ q('[data-responde]',ch).onclick=function(){no.textContent='No site, abre a conve
 var pu=q('#publicar');if(pu){var pi=q('input',pu),pf=q('.feito',pu),ds=q('#destaque');function pub(){var t=pi.value.trim();if(!t){pi.focus();return}q('b',ds).textContent=t;q('p',ds).textContent='Publicado agora mesmo.';ds.classList.remove('novo');pf.replaceChildren(el('b','','O aviso já está no topo da página.'));
 var l=el('a','bt2','Ver o aviso');l.href='#destaque';l.onclick=function(){ds.classList.add('novo')};pf.append(l);pf.hidden=false}q('button',pu).onclick=pub;pi.onkeydown=function(x){if(x.key==='Enter')pub()}}
 // ouvir a página
-var ov=q('.ouve'),sy=window.speechSynthesis;if(ov&&sy&&window.SpeechSynthesisUtterance){ov.hidden=false;var ob=q('button',ov),ot=q('span',ob),vez=0;function cala(){vez++;sy.cancel();ot.textContent='Ouvir a página'}
-ob.onclick=function(){if(ot.textContent!=='Ouvir a página')return cala();sy.cancel();ot.textContent='Parar de ouvir';var eu=++vez,vo=sy.getVoices(),z=vo.filter(function(x){return /^pt[-_]PT/i.test(x.lang)})[0]||vo.filter(function(x){return /^pt/i.test(x.lang)})[0];
+var ov=q('.ouve'),sy=window.speechSynthesis;if(ov&&sy&&window.SpeechSynthesisUtterance){ov.hidden=false;var vez=0,le=false;function cala(){vez++;sy.cancel();le=false;lbl(ov,false)}
+ov.onclick=function(){if(le)return cala();sy.cancel();le=true;lbl(ov,true);var eu=++vez,vo=sy.getVoices(),z=vo.filter(function(x){return /^pt[-_]PT/i.test(x.lang)})[0]||vo.filter(function(x){return /^pt/i.test(x.lang)})[0];
 var ts=qa('main h1,main .hero p,main .dst b,main .dst p,main h2,main .card .ct,main a.form,main .lista li>span:first-child,main .evs li>span:nth-child(2),main .lead,main .info span').filter(function(x){return !x.closest('#publicar,#instalar,.chega')}).map(function(x){return [].map.call(x.children.length?x.children:[x],function(y){return y.textContent.trim()}).filter(Boolean).join('. ')});
 ts.forEach(function(t,k){var u=new SpeechSynthesisUtterance(t);u.lang='pt-PT';if(z)u.voice=z;u.onend=function(){if(eu===vez&&k===ts.length-1)cala()};sy.speak(u)})};addEventListener('pagehide',function(){sy.cancel()})}
 // instalar

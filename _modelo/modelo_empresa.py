@@ -93,13 +93,14 @@ if(p.f<3){var b=el('button','av',BT[p.f]);b.type='button';b.onclick=function(){p
 b2.type='button';b2.setAttribute('aria-expanded',String(!!p.ab));b2.onclick=function(){p.ab=p.ab?0:1;r.hidden=!p.ab;b2.setAttribute('aria-expanded',String(!!p.ab))};a.append(b2);l.append(a,r);u.append(l)});
 var s=PD.filter(function(p){return !p.f}).length,m=PD.filter(function(p){return p.f===2}).length;q('#cont').textContent=(s?s+(s===1?' pedido por responder':' pedidos por responder'):'Nenhum pedido por responder')+' · '+m+(m===1?' orçamento à espera do cliente':' orçamentos à espera do cliente')}
 lista();pinta();
-var ss=window.speechSynthesis,b=q('.ouve'),vz=0;function cala(){vz++;if(ss)ss.cancel();b.setAttribute('aria-pressed','false');b.querySelector('span').textContent='Ouvir a página'}
+""" + X.LBL + r"""
+var ss=window.speechSynthesis,b=q('.ouve'),vz=0,le=false;function cala(){vz++;if(ss)ss.cancel();le=false;lbl(b,false)}
 function tx(z){return z?z.textContent.replace(/\s+/g,' ').trim():''}
-if(!ss||!window.SpeechSynthesisUtterance)b.hidden=true;else{ss.getVoices();addEventListener('pagehide',cala)}
-b.onclick=function(){var on=b.getAttribute('aria-pressed')==='true';cala();if(on)return;var k=vz,L=[tx(q('h1')),tx(q('h1 + p'))];qa('.fct li').forEach(function(l){L.push(tx(l.querySelector('b'))+'. '+tx(l.querySelector('span')))});qa('.sv a>span').forEach(function(l){L.push(tx(l.querySelector('b'))+'. '+tx(l.querySelector('small')))});L.push('Contactos.');qa('#contactos .info span').forEach(function(z){L.push(tx(z))});
-var V=ss.getVoices(),w=V.filter(function(z){return/^pt[-_]PT/i.test(z.lang)})[0]||V.filter(function(z){return/^pt/i.test(z.lang)})[0];if(V.length&&!w){b.querySelector('span').textContent='Sem voz em português neste aparelho';return}
-b.setAttribute('aria-pressed','true');b.querySelector('span').textContent='Parar a leitura';L.forEach(function(t,j){var y=new SpeechSynthesisUtterance(t);y.lang='pt-PT';if(w)y.voice=w;y.rate=.95;var fim=function(){if(k===vz&&j===L.length-1)cala()};y.onend=fim;y.onerror=fim;ss.speak(y)})};
-var pa=q('.par');pa.onclick=function(){var z=pa.parentNode.classList.toggle('parado');pa.setAttribute('aria-pressed',String(z));pa.setAttribute('aria-label',z?'Retomar a animação':'Parar a animação')};
+if(!ss||!window.SpeechSynthesisUtterance)b.hidden=true;else{b.hidden=false;ss.getVoices();addEventListener('pagehide',cala)}
+b.onclick=function(){var on=le;cala();if(on)return;var k=vz,L=[tx(q('h1')),tx(q('h1 + p'))];qa('.fct li').forEach(function(l){L.push(tx(l.querySelector('b'))+'. '+tx(l.querySelector('span')))});qa('.sv a>span').forEach(function(l){L.push(tx(l.querySelector('b'))+'. '+tx(l.querySelector('small')))});L.push('Contactos.');qa('#contactos .info span').forEach(function(z){L.push(tx(z))});
+var V=ss.getVoices(),w=V.filter(function(z){return/^pt[-_]PT/i.test(z.lang)})[0]||V.filter(function(z){return/^pt/i.test(z.lang)})[0];if(V.length&&!w){b.classList.add('diz');b.querySelector('span').textContent='Sem voz em português neste aparelho';return}
+le=true;lbl(b,true);L.forEach(function(t,j){var y=new SpeechSynthesisUtterance(t);y.lang='pt-PT';if(w)y.voice=w;y.rate=.95;var fim=function(){if(k===vz&&j===L.length-1)cala()};y.onend=fim;y.onerror=fim;ss.speak(y)})};
+var pa=q('.par');pa.onclick=function(){lbl(pa,pa.closest('.mexe').classList.toggle('parado'))};
 var fa=q('.fala'),fo=fa.querySelector('button');function fal(z){fa.classList.toggle('on',z);fo.setAttribute('aria-expanded',String(z));fo.setAttribute('aria-label',z?'Fechar contactos':'Contactar a empresa')}
 function ver(){fa.classList.toggle('ver',scrollY>120)}addEventListener('scroll',ver,{passive:true});ver();
 fo.onclick=function(){fal(!fa.classList.contains('on'))};d.addEventListener('click',function(x){if(!fa.contains(x.target)||x.target.closest('.fala a'))fal(false)});
