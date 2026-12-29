@@ -1,5 +1,6 @@
 {
  "demo": true,
+ "nota_exemplo": "4,9",
  "tipo": "empresas",
  "modelo": "empresa",
  "nome": "Serra & Vidal",
