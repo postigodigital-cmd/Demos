@@ -1,0 +1,51 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "CMEB – Advanced Oral Care Clinic",
+ "marca": "CMEB",
+ "local": "Bragança",
+ "cor": "#1F2B3A",
+ "acento": "#1B6E86",
+ "etiqueta": "Clínica dentária",
+ "kicker": "Medicina dentária · Bragança",
+ "titulo": "O seu sorriso, tratado em Bragança.",
+ "sub": "Implantes, ortodontia, estética dentária e consultas para os mais novos, de segunda a sábado.",
+ "k_serv": "Consultas",
+ "t_serv": "Que consulta procura?",
+ "servicos": [
+  {
+   "nome": "Ortodontia",
+   "desc": "E estudo da oclusão",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Implantologia",
+   "desc": "E periodontologia e endodontia"
+  },
+  {
+   "nome": "Odontopediatria",
+   "desc": "Para as primeiras consultas"
+  },
+  {
+   "nome": "Estética dentária",
+   "desc": "E medicina estética"
+  }
+ ],
+ "horario": [
+  "Seg. a sex.: 9h00–20h00",
+  "Sábado: 9h00–14h00"
+ ],
+ "telefone": "273 328 637",
+ "morada": "Rua do Ouro Negro 2, 5300-580 Bragança",
+ "linguas": "PT · ES",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🦷 Implantes",
+  "😁 Ortodontia",
+  "👶 Odontopediatria",
+  "📍 Bragança"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Verdemar",
+ "local": "Cercal do Alentejo",
+ "cor": "#4A2A1C",
+ "acento": "#A5522D",
+ "etiqueta": "Turismo rural",
+ "kicker": "Bed & breakfast · Costa Vicentina",
+ "titulo": "O campo alentejano, em família desde 1989.",
+ "sub": "Quartos com entrada privada, casas com cozinha e pequeno-almoço buffet, a seis quilómetros do Cercal.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Quarto, casa ou cabana?",
+ "morada": "Casas Novas, 7555-026 Cercal do Alentejo",
+ "telefone": "914 583 067",
+ "linguas": "PT · NL · EN · DE · ES",
+ "destaques": [
+  "🌿 Desde 1989",
+  "🥐 Pequeno-almoço buffet",
+  "🫏 O burro Julio",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 113
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos",
+   "desc": "Sete, todos com entrada privada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casas e Loveshack",
+   "desc": "Três casas com cozinha e uma cabana de madeira",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A quinta",
+   "desc": "Com o burro Julio à sua espera",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Verdemar",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Alvesgaspar",
+   "foto": "https://commons.wikimedia.org/wiki/File:Campilhas_March_2015_edit.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Alvesgaspar, CC BY-SA 4.0 · Wikimedia Commons"
+}

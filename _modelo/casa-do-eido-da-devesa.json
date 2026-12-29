@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa do Eido da Devesa",
+ "marca": "Eido da Devesa",
+ "local": "Bárrio · Ponte de Lima",
+ "cor": "#173F6B",
+ "acento": "#1F6FB0",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Ponte de Lima",
+ "titulo": "Uma casa do século XVII para a família toda.",
+ "sub": "Oito quartos, até 22 pessoas, com piscina, sauna, jacuzzi e sala de jogos, recebidos pela Lúcia.",
+ "k_unid": "A casa",
+ "t_unid": "Espaço para todos.",
+ "morada": "Lugar da Devesa, Bárrio, Ponte de Lima",
+ "telefone": "939 531 372",
+ "destaques": [
+  "👨‍👩‍👧‍👦 Até 22 pessoas",
+  "🏊 Piscina",
+  "🧖 Sauna e jacuzzi",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,6",
+   "fonte": "Google",
+   "total": 68
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Piscina, sauna e jacuzzi",
+   "desc": "E sala de jogos para os dias de chuva",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Oito quartos",
+   "desc": "Seis suites e dois quartos twin",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A quinta",
+   "desc": "Com animais e churrasqueira",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Hugo Ferreira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponte_Velha_de_Ponte_de_Lima_%287%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Hugo Ferreira, CC BY-SA 4.0 · Wikimedia Commons"
+}

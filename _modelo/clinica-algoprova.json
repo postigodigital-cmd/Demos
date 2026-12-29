@@ -1,0 +1,50 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Algoprova",
+ "marca": "Algoprova",
+ "local": "Portalegre",
+ "cor": "#143B66",
+ "acento": "#0B6FA4",
+ "etiqueta": "Clínica e análises",
+ "kicker": "Clínica médica · Portalegre",
+ "titulo": "A consulta e as análises, no mesmo sítio.",
+ "sub": "Análises clínicas, medicina geral e várias especialidades, de segunda a sexta, em Portalegre.",
+ "k_serv": "Consultas e exames",
+ "t_serv": "O que precisa de marcar?",
+ "servicos": [
+  {
+   "nome": "Análises clínicas",
+   "desc": "Para exames pedidos pelo seu médico",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Medicina geral e familiar",
+   "desc": "E cardiologia, pneumologia e ginecologia"
+  },
+  {
+   "nome": "Fisioterapia e osteopatia",
+   "desc": "Para recuperar o movimento"
+  },
+  {
+   "nome": "Psicologia e terapia da fala",
+   "desc": "E estomatologia"
+  }
+ ],
+ "horario": [
+  "Segunda a sexta, 8h00–19h00"
+ ],
+ "telefone": "245 331 037",
+ "morada": "Rua Eng. Cipriano Caleya 6, Portalegre",
+ "linguas": "PT",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🧪 Análises clínicas",
+  "🩺 Várias especialidades",
+  "🕗 Desde as 8h00",
+  "📍 Portalegre"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

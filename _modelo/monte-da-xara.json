@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Monte da Xara",
+ "local": "Rogil · Aljezur",
+ "cor": "#4A2433",
+ "acento": "#B32650",
+ "etiqueta": "Casa de campo",
+ "kicker": "Casa de campo · Aljezur",
+ "titulo": "Uma casa só para vocês, em Aljezur.",
+ "sub": "Kitchenette, terraço com duche exterior e grelhador, recebidos pela Isabel Lobato.",
+ "k_unid": "A casa",
+ "t_unid": "Silêncio, terraço e praia.",
+ "morada": "Monte Velho da Seiceira, Rogil, Aljezur",
+ "telefone": "965 337 214",
+ "destaques": [
+  "🏡 Casa independente",
+  "🚿 Duche exterior",
+  "🔥 Grelhador",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,6",
+   "fonte": "Google",
+   "total": 30
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "A casa",
+   "desc": "Independente, para dois adultos e duas crianças",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Terraço",
+   "desc": "Com duche exterior e grelhador",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Costa Vicentina",
+   "desc": "As praias de Aljezur por perto",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Monte da Xara",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Geerd-Olaf Freyer",
+   "foto": "https://commons.wikimedia.org/wiki/File:Praia_da_Amoreira_%286142878287%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Matthias Süßen",
+   "foto": "https://commons.wikimedia.org/wiki/File:Aljezur_river_%28Aljezur%29-2025-msu--8699.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Geerd-Olaf Freyer, CC BY-SA 2.0 · Wikimedia Commons"
+}

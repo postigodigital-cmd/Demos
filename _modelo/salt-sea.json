@@ -1,0 +1,65 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Salt & Sea Boat Tours",
+ "marca": "Salt & Sea",
+ "local": "Olhão · Ria Formosa",
+ "cor": "#0E3553",
+ "acento": "#A85400",
+ "etiqueta": "Passeios de barco",
+ "kicker": "Passeios privados · Olhão",
+ "titulo": "Um barco só para o seu grupo.",
+ "sub": "Passeios privados pela Ria Formosa em catamarã, até 24 pessoas, ou em lancha, até 12 pessoas.",
+ "k_serv": "Passeios",
+ "t_serv": "Manhã, tarde ou pôr do sol?",
+ "servicos": [
+  {
+   "nome": "Um dia inteiro",
+   "desc": "Com tempo para as ilhas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "À Descoberta da Ria Formosa",
+   "desc": "Os canais, com calma"
+  },
+  {
+   "nome": "Manhã ou tarde",
+   "desc": "Meio dia no mar"
+  },
+  {
+   "nome": "Pôr do sol",
+   "desc": "Para acabar bem o dia"
+  }
+ ],
+ "horario": [
+  "Reservas: 961 010 907"
+ ],
+ "telefone": "961 010 907",
+ "morada": "Marina de Olhão",
+ "linguas": "PT · EN · FR",
+ "cta1": "Pedir reserva",
+ "cta_curto": "Reservar",
+ "destaques": [
+  "⛵ Catamarã Lagoon 42",
+  "👥 Até 24 pessoas",
+  "🌅 Pôr do sol",
+  "📍 Marina de Olhão"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Sailing_catamaran_anchored_off_the_Seichelles_Beach%2C_Ikaria%2C_Greece_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Antiga_Esta%C3%A7%C3%A3o_Salva-Vidas_da_Fuseta_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2853883879217%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Jules Verne Times Two, CC BY-SA 4.0 · Wikimedia Commons"
+}
