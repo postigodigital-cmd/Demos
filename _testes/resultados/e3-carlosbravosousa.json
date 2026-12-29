@@ -1,0 +1,16 @@
+{
+ "site": "https://carlosbravosousa.pt",
+ "data": "2026-12-29T22:52:41.449Z",
+ "modo": "telemóvel",
+ "velocidade": 73,
+ "acessibilidade": 91,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "2.2 s",
+ "maior_conteudo": "7.4 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

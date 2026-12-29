@@ -1,0 +1,42 @@
+{
+ "site": "https://controlopragas.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://controlopragas.com",
+ "emails": [
+  "geral@controlopragas.com",
+  "privacidade@controlopragas.com",
+  "seu@email.com"
+ ],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Controlo de Pragas em Portugal — Desinfestação Perto de Si",
+ "feito_com": null,
+ "imagens": [
+  "https://controlopragas.com/images/og-image.png",
+  "https://controlopragas.com/storage/blog/controlo-da-processionaria-aIB552.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-aranhas-e-escorpioes-8EWylX.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-aves-4XjpyU.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-carracas-X9XYxc.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-carunchos-F3qsus.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-formigas-FqYNDc.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-moscas-OjhdIY.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-mosquitos-Rl2Amm.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-peixinhos-de-prata-0aCkk4.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-percevejos-HMqb08.jpg",
+  "https://controlopragas.com/storage/blog/controlo-de-pulgas-HCr337.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
