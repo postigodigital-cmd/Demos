@@ -1,0 +1,50 @@
+{
+ "site": "https://www.troviscal.com/pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://troviscal.com/",
+ "emails": [
+  "flatpickr@4.6.13",
+  "troviscalturismo@gmail.com"
+ ],
+ "telefones": [
+  "+351 917 333 456",
+  "+351 963 958 593",
+  "+351917333456"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt",
+  "ru",
+  "uk",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta do Troviscal — turismo rural com piscina em Castelo de Bode, Tomar",
+ "feito_com": null,
+ "imagens": [
+  "https://troviscal.com/img/hero.jpg",
+  "https://troviscal.com/img/entrada.jpg",
+  "https://troviscal.com/img/piscina.jpg",
+  "https://troviscal.com/img/g_lago_dourado.jpg",
+  "https://troviscal.com/img/jardim.jpg",
+  "https://troviscal.com/img/g_casa.jpg",
+  "https://troviscal.com/img/g_sala.jpg",
+  "https://troviscal.com/img/g_noite.jpg",
+  "https://troviscal.com/img/g_piscina.jpg",
+  "https://troviscal.com/img/g_patio.jpg",
+  "https://troviscal.com/img/g_arcoiris.jpg",
+  "https://troviscal.com/img/g_azulejo.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,59 @@
+{
+ "site": "https://www.rebologym.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.rebologym.com",
+ "emails": [
+  "carlosrebologinasio@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rebologym@gmail.com",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "203542217",
+  "205493631",
+  "209302325",
+  "209302326",
+  "209999999",
+  "214285714"
+ ],
+ "instagram": [
+  "https://www.instagram.com/rebolo_gym",
+  "https://www.instagram.com/rebolo_gym/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/rebologym/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "REBOLO GYM | Funchal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/d37d39_f77a1dbde65047fe8965581b72f1d21c~mv2.png/v1/fill/w_1200,h_628,al_c/d37d39_f77a1dbde65047fe8965581b72f1d21c~mv2.png",
+  "https://static.wixstatic.com/media/d37d39_263eaa6568dc44439f97c9c7cb1a0351~mv2.png/v1/fill/w_173,h_137,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled-1-18.png",
+  "https://static.wixstatic.com/media/d37d39_7815ce3984964931a657e95ddddd2db5~mv2.png/v1/crop/x_11,y_4455,w_8323,h_1822/fill/w_280,h_61,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d37d39_7815ce3984964931a657e95ddddd2db5~mv2.png",
+  "https://static.wixstatic.com/media/d37d39_fd0a623c7bbf4e24911141849b767096~mv2.png/v1/fill/w_80,h_45,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d37d39_fd0a623c7bbf4e24911141849b767096~mv2.png",
+  "https://static.wixstatic.com/media/d37d39_0b1bc15327864e2bb797f0d4cb53f24a~mv2.png/v1/crop/x_2748,y_3308,w_4312,h_1735/fill/w_309,h_129,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d37d39_0b1bc15327864e2bb797f0d4cb53f24a~mv2.png",
+  "https://static.wixstatic.com/media/d37d39_f1a9c2097d93418fa3ed04d0b3b51fb5~mv2.jpg/v1/fit/w_280,h_280,q_90,enc_avif,quality_auto/d37d39_f1a9c2097d93418fa3ed04d0b3b51fb5~mv2.jpg",
+  "https://static.wixstatic.com/media/d37d39_e9a494c555bc479eac721c7808122c3d~mv2.jpg/v1/fit/w_280,h_280,q_90,enc_avif,quality_auto/d37d39_e9a494c555bc479eac721c7808122c3d~mv2.jpg",
+  "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958124818_1843033053617073_57779110562818108_n.jpg",
+  "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/960686710_2770862200022371_100838377152927557_n.jpg",
+  "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958682150_1528341672499671_1101719357940115423_n.jpg",
+  "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958347148_3064034850615610_2270469052655740634_n.jpg",
+  "https://static.wixstatic.com/media/d37d39_852a851381e34b518f3d8a146de54337~mv2.png/v1/fill/w_80,h_45,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/d37d39_852a851381e34b518f3d8a146de54337~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

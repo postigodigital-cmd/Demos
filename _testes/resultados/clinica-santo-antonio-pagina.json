@@ -1,0 +1,48 @@
+{
+ "site": "https://www.clinicasantoantonio.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://clinicasantoantonio.pt/",
+ "emails": [],
+ "telefones": [
+  "916841385",
+  "916841729",
+  "917471312",
+  "917478462",
+  "917516184",
+  "917516370"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinicasantoantonio.pt/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/clinicasantoantonio.pt/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://clinicasantoantonio.pt/wp-content/plugins/creame-whatsapp-me/public/css/joinchat.min.css?ver=6.4.7"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Clínicas dentárias em Portugal | Clínicas Santo António",
+ "feito_com": "Powered by WPBakery Page Builder - drag and drop page builde",
+ "imagens": [
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/07/dental-xray-risks-1200x900-1.jpg",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2026/10/Hero-Home-Clinica-Santo-Antonio-768x422.jpg",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/07/nurse.png",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/07/old-man-sitting-dentist-s-office-1.avif",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/07/woman-smiling-while-male-dentist-keeping-teeth-color-range.avif",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/07/girl-with-braces-during-routine-dental-examination.avif",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/08/clareamento_antes-_1_-300x206.webp",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/08/clareamento_depois-_1_-300x206.webp",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/08/1000x700_tratamento-invisalign.webp",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/08/Dentista-a-consultar-as-noticias-300x198.webp",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/08/adse.avif",
+  "https://clinicasantoantonio.pt/wp-content/uploads/2023/08/Medicare.avif"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
