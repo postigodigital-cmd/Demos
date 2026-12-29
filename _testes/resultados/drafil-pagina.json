@@ -1,0 +1,40 @@
+{
+ "site": "https://www.drafil.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.drafil.pt/",
+ "emails": [
+  "financeiro@drafil.pt",
+  "geral@drafil.pt"
+ ],
+ "telefones": [
+  "253 413 192",
+  "963 408 232"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/carpintariadrafil"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 1976,
+ "titulo": "Drafil – Mobiliário & Carpintaria",
+ "feito_com": "WordPress 6.9.4",
+ "imagens": [
+  "https://www.drafil.pt/wp-content/uploads/2024/01/drafil-v2.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2024/09/033.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2024/01/drafil-v3.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2024/01/drafil-13-1.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2024/09/010.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2022/12/drafil_s3-1-684x1024.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2022/12/drafil-s2-1-683x1024.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2022/12/drafil_s1-1-683x1024.jpg",
+  "https://www.drafil.pt/wp-content/uploads/2022/12/website-desenvolvido-por-willbe-collective.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
