@@ -1,0 +1,50 @@
+{
+ "site": "https://www.declutter.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://declutter.pt/",
+ "emails": [
+  "info@declutter.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "289 142 654",
+  "916 733 661",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/declutter_portugal/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/declutter.algarve/",
+  "https://www.facebook.com/tecnoconcept/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://declutter.pt/wp-content/plugins/wp-whatsapp-chat/assets/frontend/css/frontend.css?ver=4.8.1"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Home - Empresa Limpezas Industriais no Algarve",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://declutter.pt/wp-content/uploads/2021/04/291386-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/1-20.jpg",
+  "https://declutter.pt/wp-content/uploads/2021/04/291389-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/291370-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/291401-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/291399-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/291371-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/291375-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/04/291379-1.png",
+  "https://declutter.pt/wp-content/uploads/2021/12/Untitled-5.fw_.png",
+  "https://declutter.pt/wp-content/uploads/2021/05/5.jpg",
+  "https://declutter.pt/wp-content/uploads/2021/05/3.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
