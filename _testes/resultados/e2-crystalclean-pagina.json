@@ -1,0 +1,39 @@
+{
+ "site": "https://www.crystalclean.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.crystalclean.pt/",
+ "emails": [
+  "geral@crystalclean.pt"
+ ],
+ "telefones": [
+  "+351 927 327 953"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "CrystalClean | Serviços de Limpeza AVEIRO",
+ "feito_com": null,
+ "imagens": [
+  "https://www.crystalclean.pt/img/d826ce6c8b85a9104dfc9b8ed4a9b11a.jpg",
+  "https://www.crystalclean.pt/img/lcarpetes.png",
+  "https://www.crystalclean.pt/img/lcolchoes.png",
+  "https://www.crystalclean.pt/img/lfabricas.png",
+  "https://www.crystalclean.pt/img/cleaningo-about.png",
+  "https://www.crystalclean.pt/img/divider.jpg",
+  "https://www.crystalclean.pt/img/about-us1.jpg",
+  "https://www.crystalclean.pt/img/about-us2.jpg",
+  "https://www.crystalclean.pt/img/about-us3.jpg",
+  "https://www.crystalclean.pt/img/about-us4.jpg",
+  "https://www.crystalclean.pt/img/client1.png",
+  "https://www.crystalclean.pt/img/client2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

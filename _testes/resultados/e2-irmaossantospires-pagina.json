@@ -1,0 +1,41 @@
+{
+ "site": "https://www.irmaossantospires.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.irmaossantospires.com/",
+ "emails": [
+  "geral@irmaossantospires.com"
+ ],
+ "telefones": [
+  "272 326 307",
+  "272 347 256"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/flaviodavidsoarespires"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 1987,
+ "titulo": "Irmãos Santos Pires, Lda.",
+ "feito_com": null,
+ "imagens": [
+  "https://www.irmaossantospires.com/images/img-1.png",
+  "https://www.irmaossantospires.com/images/img-2.png",
+  "https://www.irmaossantospires.com/images/img-3.png",
+  "https://www.irmaossantospires.com/images/left-arrow.png",
+  "https://www.irmaossantospires.com/images/right-arrow.png",
+  "https://www.irmaossantospires.com/images/sede.jpg",
+  "https://www.irmaossantospires.com/images/raio.png",
+  "https://www.irmaossantospires.com/images/poste.png",
+  "https://www.irmaossantospires.com/images/quadro.png",
+  "https://www.irmaossantospires.com/images/telecom.png",
+  "https://www.irmaossantospires.com/images/mapa.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,36 @@
+{
+ "site": "https://www.edutransportes.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.edutransportes.pt/",
+ "emails": [
+  "geral@edutransportes.pt"
+ ],
+ "telefones": [
+  "+351932706995",
+  "932 706 995",
+  "932706995"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/people/Edu-Transporte/61590642301452/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351932706995"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Edu Transportes e Mudanças — Mudanças e transportes em todo Portugal",
+ "feito_com": null,
+ "imagens": [
+  "https://edutransportes.pt/assets/img/og-image.jpg",
+  "https://www.edutransportes.pt/assets/img/carrinha.jpg",
+  "https://www.edutransportes.pt/assets/img/interior.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

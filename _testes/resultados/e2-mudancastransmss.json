@@ -1,0 +1,16 @@
+{
+ "site": "https://www.mudancastransmss.pt/",
+ "data": "2026-12-29T18:08:49.869Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 84,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "1.5 s",
+ "maior_conteudo": "4.1 s",
+ "tempo_total_bloqueio": "1,410 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

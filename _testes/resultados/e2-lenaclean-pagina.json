@@ -1,0 +1,37 @@
+{
+ "site": "https://www.lenaclean.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.lenaclean.pt/",
+ "emails": [
+  "geral@lenaclean.pt"
+ ],
+ "telefones": [
+  "+351 244 882 270",
+  "916 528 993"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2017,
+ "titulo": "LENA CLEAN - EMPRESA",
+ "feito_com": null,
+ "imagens": [
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/published/verde_3.png",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/line_5.png",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/maos333_orig.jpg",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/published/perfil.jpg",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/line_6.png",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/published/casal2_1.png",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/published/azul-copy.png",
+  "http://www.lenaclean.pt/maqueta/uploads/9/7/8/2/97828962/line_7.png",
+  "https://www.lenaclean.pt/uploads/9/7/8/2/97828962/line_9.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

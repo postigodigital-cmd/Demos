@@ -1,0 +1,16 @@
+{
+ "site": "https://www.irmaossantospires.com/",
+ "data": "2026-12-29T18:10:30.654Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 80,
+ "boas_praticas": 96,
+ "seo": 82,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "8.3 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

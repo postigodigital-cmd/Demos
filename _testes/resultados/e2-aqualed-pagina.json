@@ -1,0 +1,40 @@
+{
+ "site": "https://www.aqualed.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.aqualed.pt/",
+ "emails": [
+  "geral@aqualed.pt"
+ ],
+ "telefones": [
+  "+351 933 171 388",
+  "+351933171388",
+  "933 171 388"
+ ],
+ "instagram": [
+  "https://www.instagram.com/aqualed.pt/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351933171388"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Aqualed — Eletricidade e canalização em Aveiro | Instalações Técnicas",
+ "feito_com": null,
+ "imagens": [
+  "https://aqualed.pt/assets/img/og-aqualed.jpg",
+  "https://www.aqualed.pt/assets/img/canalizacao-coletor.webp",
+  "https://www.aqualed.pt/assets/img/eletricidade-quadro.webp",
+  "https://www.aqualed.pt/assets/img/gas-instalacao.webp",
+  "https://www.aqualed.pt/assets/img/climatizacao-split.webp",
+  "https://www.aqualed.pt/assets/img/ited-telecomunicacoes.webp",
+  "https://www.aqualed.pt/assets/img/carotes-betao.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
