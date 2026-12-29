@@ -1,0 +1,16 @@
+{
+ "site": "https://casasaorafael.com",
+ "data": "2026-12-29T18:14:21.927Z",
+ "modo": "telemóvel",
+ "velocidade": 49,
+ "acessibilidade": 92,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "3.2 s",
+ "maior_conteudo": "12.7 s",
+ "tempo_total_bloqueio": "470 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

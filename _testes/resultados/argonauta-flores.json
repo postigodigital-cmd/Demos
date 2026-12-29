@@ -1,0 +1,16 @@
+{
+ "site": "https://www.argonauta-flores.com",
+ "data": "2026-12-29T18:15:43.513Z",
+ "modo": "telemóvel",
+ "velocidade": 35,
+ "acessibilidade": 92,
+ "boas_praticas": 75,
+ "seo": 92,
+ "primeiro_conteudo": "4.3 s",
+ "maior_conteudo": "15.5 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0.774",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
