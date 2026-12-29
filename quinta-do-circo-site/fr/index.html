@@ -6,6 +6,8 @@
 <meta name="color-scheme" content="only light">
 <title>Quinta do Circo · Maison en pierre avec piscine dans la Serra da Estrela</title>
 <meta name="description" content="Maison en pierre jusqu’à 8 personnes, avec piscine, cheminée et rivière au bout du domaine, à Bouça (Cortes do Meio, Covilhã), Parc naturel de la Serra da Estrela. Réservez en direct.">
+<link rel="preload" as="image" href="../img/piscina.jpg" fetchpriority="high" media="(min-width:761px)">
+<link rel="preload" as="image" href="../img/piscina-m.jpg" fetchpriority="high" media="(max-width:760px)">
 <link rel="canonical" href="https://quintadocirco.pt/fr/">
 <link rel="alternate" hreflang="pt" href="https://quintadocirco.pt/">
 <link rel="alternate" hreflang="en" href="https://quintadocirco.pt/en/">
@@ -24,7 +26,7 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "Quinta do Circo", "url": "https://quintadocirco.pt/fr/", "description": "Maison en pierre jusqu’à 8 personnes, avec piscine, cheminée et rivière au bout du domaine, à Bouça (Cortes do Meio, Covilhã), Parc naturel de la Serra da Estrela. Réservez en direct.", "image": ["https://quintadocirco.pt/img/piscina.jpg", "https://quintadocirco.pt/img/casa.jpg"], "telephone": "+351919990379", "email": "casadocirco@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Quinta do Circo, Bouça", "postalCode": "6215-121", "addressLocality": "Cortes do Meio, Covilhã", "addressRegion": "Castelo Branco", "addressCountry": "PT"}, "checkinTime": "15:00", "checkoutTime": "11:00", "petsAllowed": true, "numberOfRooms": 4, "priceRange": "160–320 €", "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Piscine", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Cheminée", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Chauffage central", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Climatisation", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Wi-Fi gratuit", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Parking gratuit", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true}], "sameAs": ["https://www.facebook.com/quintadocirco/", "https://www.booking.com/hotel/pt/casas-do-circo.html", "https://www.airbnb.pt/rooms/3172246"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "9.6", "bestRating": "10", "ratingCount": "20"}}</script>
 <style>
-:root{color-scheme:only light;--verde:#24434B;--terra:#4C808C;--papel:#FAF6EE;--creme:#F1E9DA;--pedra:#E3D9C6;--tinta:#25261F;--suave:#6C6A5D;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+:root{color-scheme:only light;--verde:#24434B;--terra:#3F7380;--papel:#FAF6EE;--creme:#F1E9DA;--pedra:#E3D9C6;--tinta:#25261F;--suave:#6C6A5D;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{font-family:var(--sans);background:var(--papel);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -40,7 +42,7 @@ header{position:relative;z-index:20;background:rgba(250,246,238,.96);backdrop-fi
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--verde)}
 .selo{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--verde);display:grid;place-items:center;font:600 15px var(--serif);letter-spacing:.02em}
 .marca b{font:400 21px/1 var(--serif);white-space:nowrap}
-.marca small{display:block;font:600 9.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#4C808C;margin-top:4px}
+.marca small{display:block;font:600 9.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#3B6A75;margin-top:4px}
 nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;color:var(--verde)}nav.menu a:hover{color:var(--terra)}
 .hact{display:flex;align-items:center;gap:12px}
 .lang{font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--suave)}
@@ -64,9 +66,9 @@ nav.menu{display:flex;gap:26px;font-size:14.5px}nav.menu a{text-decoration:none;
 /* hero */
 .hero{position:relative;overflow:hidden;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#24434B}
 .hero .bg{position:absolute;inset:-2%;background:center 55%/cover;animation:kb 18s ease-in-out infinite alternate}
-.hero .bg1{background-image:url(../img/piscina.jpg)}
+.hero .bg1{background-image:url(../img/piscina.jpg)}@media(max-width:760px){.hero .bg1{background-image:url(../img/piscina-m.jpg);background-position:center}}
 @media(max-width:760px){.hero .bg2{background-position:center 60%!important}}
-.hero .bg2{background-image:url(../img/inv-piscina-casa.jpg);background-position:center 47%;opacity:0;animation:kb 18s ease-in-out infinite alternate,troca 16s ease-in-out infinite}
+.hero.dois .bg2{background-image:url(../img/inv-piscina-casa.jpg)}.hero .bg2{background-position:center 47%;opacity:0;animation:kb 18s ease-in-out infinite alternate,troca 16s ease-in-out infinite}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
 @keyframes troca{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
 .hero:before{z-index:1}.hero .wrap{z-index:2}
@@ -145,7 +147,7 @@ h2{font:400 clamp(30px,4.4vw,46px)/1.1 var(--serif);color:var(--verde);margin:12
 @media(max-width:760px){.estacoes{grid-template-columns:1fr 1fr;row-gap:18px}}
 
 /* noite */
-.noite{position:relative;color:#fff;padding:120px 0;background:#0b1430 url(../img/bouca.jpg) center/cover}
+.noite{position:relative;color:#fff;padding:120px 0;background:#0b1430 center/cover}.noite.vis-bg{background-image:url(../img/bouca.jpg)}
 .noite:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,30,.78),rgba(8,12,30,.2))}
 .noite .wrap{position:relative}.noite h2{color:#fff;max-width:16ch}.noite p{font:400 19px/1.6 var(--serif);max-width:44ch;opacity:.92}
 
@@ -178,8 +180,8 @@ h2{font:400 clamp(30px,4.4vw,46px)/1.1 var(--serif);color:var(--verde);margin:12
 footer{background:#1B3238;color:#bdb7a7;padding:48px 0 110px;font-size:14px}
 footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
 footer b{color:#fff;font:400 20px var(--serif);display:block;margin-bottom:8px}
-footer a{color:#e3d9c6;text-decoration:none}
-footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#8f8a7d}
+footer a{color:#e3d9c6;text-decoration:none}footer .fg a{display:inline-block;padding:5px 0}footer .leg a{display:inline-block;padding:3px 0}
+footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#b3ad9f}
 @media(max-width:760px){footer .fg{grid-template-columns:1fr}}
 
 /* botões fixos no telemóvel */
@@ -209,6 +211,26 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 .pedido .alt{display:none;gap:10px;margin-top:12px}.pedido .alt.on{display:grid}
 @media(max-width:560px){.pedido .pg2{grid-template-columns:1fr}}
 .leg a{color:inherit}
+/* botões no topo da fotografia */
+.topo-btns{position:absolute;top:16px;left:max(22px,calc((100% - 1120px)/2));z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.tb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:7px 12px;border:0;border-radius:999px;background:rgba(255,255,255,.82);color:#1E3227;font:600 13px var(--sans);cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tb svg{width:16px;height:16px;fill:currentColor}
+.hero.parado .bg,.hero.parado .wrap>*{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#parar{display:none}}
+/* botão de contacto */
+.ct{position:fixed;right:18px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:31;display:flex;flex-direction:column;align-items:flex-end;gap:10px;transition:opacity .25s,transform .25s}
+.ct.escondido{opacity:0;transform:translateY(12px);pointer-events:none}
+.ct-btn{width:58px;height:58px;border-radius:50%;border:0;background:var(--verde);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+.ct-btn svg{width:28px;height:28px}
+.ct-menu{background:#fff;border:1px solid #e3d8c4;border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:6px;min-width:220px}
+.ct-menu a{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 12px;border-radius:10px;color:var(--verde);text-decoration:none;font-size:15px;font-weight:600}
+.ct-menu a:hover{background:var(--creme)}
+.ct-menu svg{width:20px;height:20px;flex:none}
+/* estimativa do pedido */
+.est{grid-column:1/-1;background:var(--creme);border-radius:12px;padding:12px 14px;font-size:14px;color:#3f4136}
+.est b{color:var(--verde);font-size:16px}
+.est small{display:block;color:var(--suave);font-size:12.5px;margin-top:4px}
+.est.aviso b{color:#8a3b12}
 </style>
 </head>
 <body>
@@ -216,7 +238,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 
 <header>
   <div class="wrap hin">
-    <a class="marca" href="./"><img src="../img/logo.png" alt="" width="44" height="44" style="width:44px;height:44px"><span><b>Quinta do Circo</b><small>Serra da Estrela</small></span></a>
+    <a class="marca" href="./"><img src="../img/logo-168.png" alt="" width="44" height="44" style="width:44px;height:44px"><span><b>Quinta do Circo</b><small>Serra da Estrela</small></span></a>
     <nav class="menu"><a href="#quinta">La Quinta</a><a href="#casa">La Maison</a><a href="#inverno">Hiver</a><a href="#ribeira">La Rivière</a><a href="#precos">Tarifs</a><a href="#opinioes">Avis</a><a href="#chegar">Accès</a></nav>
     <div class="hact"><span class="lang"><a href="../" hreflang="pt" lang="pt">PT</a> · <a href="../en/" hreflang="en" lang="en">EN</a> · <a href="../fr/" hreflang="fr" lang="fr" aria-current="true" class="on">FR</a> · <a href="../es/" hreflang="es" lang="es">ES</a></span><a class="pill p-terra" href="#reservar">Réserver</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="menu-m" aria-label="Menu"><span></span><span></span><span></span></button></div>
   </div>
@@ -224,8 +246,10 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 <nav class="menu-m" id="menu-m" aria-label="Menu" hidden><a href="#quinta">La Quinta</a><a href="#casa">La Maison</a><a href="#inverno">Hiver</a><a href="#ribeira">La Rivière</a><a href="#precos">Tarifs et conditions</a><a href="#opinioes">Avis</a><a href="#reservar">Réserver</a><a href="#chegar">Accès</a><div class="lg"><a href="../" hreflang="pt" lang="pt">PT</a> · <a href="../en/" hreflang="en" lang="en">EN</a> · <a href="../fr/" hreflang="fr" lang="fr" aria-current="true" class="on">FR</a> · <a href="../es/" hreflang="es" lang="es">ES</a></div></nav>
 </div>
 
+<main id="conteudo">
 <div class="hero">
   <div class="bg bg1" aria-hidden="true"></div><div class="bg bg2" aria-hidden="true"></div>
+  <div class="topo-btns"><button type="button" class="tb" id="ouvir" hidden data-on="Écouter la page" data-off="Arrêter la lecture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Écouter la page</span></button><button type="button" class="tb" id="parar" data-on="Arrêter le mouvement" data-off="Reprendre le mouvement" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span>Arrêter le mouvement</span></button></div>
   <div class="wrap">
     <div class="k">Tourisme rural · Bouça · Cortes do Meio</div>
     <h1>Une maison en pierre au pied de la Serra.</h1>
@@ -402,6 +426,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
           <label>Départ<input type="date" name="saida" required></label>
           <label>Personnes<select name="pessoas"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
           <label>Animaux<select name="animais"><option>Non</option><option>Oui</option></select></label>
+          <div class="est" id="est" hidden data-noite="nuit" data-noites="nuits" data-limpeza="ménage" data-animal="animal" data-curta="Moins de 2 nuits : le séjour minimum est de 2 nuits." data-nota="Estimation sans engagement. Les enfants jusqu’à 6 ans ne paient pas. Séjour minimum : 2 nuits (3 pendant les fêtes, 7 en été, du samedi au samedi). Nous confirmons la disponibilité et le prix final." data-rotulo="Estimation"><span id="est-txt"></span><small></small></div>
           <label class="full">Message (facultatif)<textarea name="mensagem" rows="3" maxlength="1500"></textarea></label>
         </div>
         <button class="pill p-terra p-grande" type="submit">Envoyer la demande par email</button>
@@ -427,10 +452,12 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap">
     <div class="fg">
-      <div><img src="../img/logo.png" alt="Quinta do Circo" width="84" height="84" style="margin-bottom:12px"><b>Quinta do Circo</b>Quinta do Circo, Bouça<br>6215-121 Cortes do Meio · Covilhã</div>
+      <div><img src="../img/logo-168.png" alt="Quinta do Circo" width="84" height="84" loading="lazy" style="margin-bottom:12px"><b>Quinta do Circo</b>Quinta do Circo, Bouça<br>6215-121 Cortes do Meio · Covilhã</div>
       <div><b>Contact</b><a href="tel:+351919990379">919 990 379</a><br><a href="https://wa.me/351919990379">WhatsApp</a><br><a href="mailto:casadocirco@gmail.com">casadocirco@gmail.com</a></div>
       <div><b>Suivez-nous</b><a href="https://www.facebook.com/quintadocirco/">Facebook</a><br>Instagram (bientôt)</div>
     </div>
@@ -438,7 +465,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
   </div>
 </footer>
 
-<a class="wa-flut" href="https://wa.me/351919990379?text=Bonjour%2C%20je%20souhaite%20conna%C3%AEtre%20les%20disponibilit%C3%A9s%20de%20la%20Quinta%20do%20Circo." aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
+<div class="ct escondido" id="ct"><div class="ct-menu" id="ct-menu" hidden><a href="https://wa.me/351919990379?text=Bonjour%2C%20je%20souhaite%20conna%C3%AEtre%20les%20disponibilit%C3%A9s%20de%20la%20Quinta%20do%20Circo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp</a><a href="tel:+351919990379"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler · +351 919 990 379</a><a href="mailto:casadocirco@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a href="#chegar"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Accès</a></div><button type="button" class="ct-btn" aria-expanded="false" aria-controls="ct-menu" aria-label="Nous contacter"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg></button></div>
 
 <script>
 (function(){var els=document.querySelectorAll('.rv');
@@ -448,7 +475,7 @@ els.forEach(function(e){io.observe(e)})})();
 </script>
 <script>
 (function(){var f=document.getElementById('pedido');if(!f)return;
-function msg(){var d=new FormData(f);return "Demande de r\u00e9servation - Quinta do Circo\n\n"+"Nom: "+d.get('nome')+'\n'+"Email: "+d.get('email')+'\n'+"Arriv\u00e9e: "+d.get('chegada')+'\n'+"D\u00e9part: "+d.get('saida')+'\n'+"Personnes: "+d.get('pessoas')+'\n'+"Animaux: "+d.get('animais')+(d.get('mensagem')?'\n\n'+d.get('mensagem'):'')}
+function msg(){var d=new FormData(f);return "Demande de r\u00e9servation - Quinta do Circo\n\n"+"Nom: "+d.get('nome')+'\n'+"Email: "+d.get('email')+'\n'+"Arriv\u00e9e: "+d.get('chegada')+'\n'+"D\u00e9part: "+d.get('saida')+'\n'+"Personnes: "+d.get('pessoas')+'\n'+"Animaux: "+d.get('animais')+(d.get('mensagem')?'\n\n'+d.get('mensagem'):'')+(document.getElementById('est')&&!document.getElementById('est').hidden?'\n\n'+document.getElementById('est-txt').textContent:'')}
 f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var t=msg();
 document.getElementById('pedido-wa').href='https://wa.me/351919990379?text='+encodeURIComponent(t);f.querySelector('.alt').classList.add('on');
 location.href='mailto:casadocirco@gmail.com?subject='+encodeURIComponent("Demande de r\u00e9servation - Quinta do Circo")+'&body='+encodeURIComponent(t)})})();
@@ -456,7 +483,44 @@ location.href='mailto:casadocirco@gmail.com?subject='+encodeURIComponent("Demand
 <script>
 (function(){var b=document.querySelector('.mbtn'),m=document.getElementById('menu-m');if(!b||!m)return;
 function f(o){b.setAttribute('aria-expanded',o);m.hidden=!o}
-b.addEventListener('click',function(){f(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName=='A')f(false)})})();
+b.addEventListener('click',function(){f(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName=='A')f(false)});document.addEventListener('keydown',function(e){if(e.key=='Escape'&&!m.hidden){f(false);b.focus()}})})();
+</script>
+<script>
+(function(){
+/* segunda fotografia do topo e fundo da Bouça só depois de a página abrir */
+addEventListener('load',function(){setTimeout(function(){document.querySelector('.hero').classList.add('dois')},1500)});
+var nb=document.querySelector('.noite');if(nb){if('IntersectionObserver' in window){var io2=new IntersectionObserver(function(x){if(x[0].isIntersecting){nb.classList.add('vis-bg');io2.disconnect()}},{rootMargin:'600px 0px'});io2.observe(nb)}else nb.classList.add('vis-bg')}
+/* parar o movimento do topo */
+var h=document.querySelector('.hero'),p=document.getElementById('parar');
+function lbl(b,on){b.querySelector('span').textContent=on?b.dataset.off:b.dataset.on}
+if(p)p.addEventListener('click',function(){var on=!h.classList.contains('parado');h.classList.toggle('parado',on);p.setAttribute('aria-pressed',on);lbl(p,on)});
+/* ouvir a página, com a voz do próprio aparelho */
+var o=document.getElementById('ouvir');
+if(o&&'speechSynthesis' in window){o.hidden=false;var a=false;
+ o.addEventListener('click',function(){var ss=window.speechSynthesis;if(a){ss.cancel();a=false;lbl(o,false);return}
+  var t=[].map.call(document.querySelectorAll('main h1,main h2,main .lead,main .hero p,main .comod div,main .estacoes div,main .tabela tr,main .cond dl div,main .lista li,main .chegar li'),function(e){return e.textContent.replace(/\s+/g,' ').trim()}).join('. ');
+  var u=new SpeechSynthesisUtterance(t);u.lang=document.documentElement.lang;u.onend=u.onerror=function(){a=false;lbl(o,false)};ss.cancel();ss.speak(u);a=true;lbl(o,true)})}
+/* botão de contacto: no telemóvel só depois de passar os botões da capa */
+var c=document.getElementById('ct'),cb=c&&c.querySelector('.ct-btn'),cm=document.getElementById('ct-menu');
+if(c){function abre(v){cm.hidden=!v;cb.setAttribute('aria-expanded',v)}
+ cb.addEventListener('click',function(){abre(cm.hidden)});cm.addEventListener('click',function(){abre(false)});
+ document.addEventListener('keydown',function(e){if(e.key=='Escape')abre(false)});
+ document.addEventListener('click',function(e){if(!c.contains(e.target))abre(false)});
+ var alvo=document.querySelector('.hero .ctas');
+ if(!alvo||!('IntersectionObserver' in window)||matchMedia('(min-width:761px)').matches)c.classList.remove('escondido');
+ else new IntersectionObserver(function(x){c.classList.toggle('escondido',x[0].isIntersecting);if(x[0].isIntersecting)abre(false)}).observe(alvo)}
+/* estimativa do pedido de reserva */
+var f=document.getElementById('pedido'),es=document.getElementById('est');
+if(f&&es){var d=es.dataset,ci=f.chegada,so=f.saida,hoje=new Date().toISOString().slice(0,10);ci.min=hoje;so.min=hoje;
+ function calc(){if(ci.value){var m=new Date(ci.value);m.setDate(m.getDate()+1);so.min=m.toISOString().slice(0,10)}
+  if(!ci.value||!so.value){es.hidden=true;return}
+  var n=Math.round((new Date(so.value)-new Date(ci.value))/864e5);if(n<1){es.hidden=true;return}
+  var g=+f.pessoas.value,noite=g<=4?160:g*40,ani=f.animais.selectedIndex==1?35:0,tot=n*noite+50+ani;
+  es.hidden=false;es.classList.toggle('aviso',n<2);
+  document.getElementById('est-txt').innerHTML=(n<2?'<b>'+d.curta+'</b> <br>':'')+d.rotulo+': <b>'+tot+' €</b> · '+n+' '+(n==1?d.noite:d.noites)+' × '+noite+' € + '+d.limpeza+' 50 €'+(ani?' + '+d.animal+' 35 €':'');
+  es.querySelector('small').textContent=d.nota}
+ ['change','input'].forEach(function(ev){f.addEventListener(ev,calc)})}
+})();
 </script>
 </body>
 </html>

@@ -12,7 +12,6 @@ TABELA = [
     ('>Opiniões<', '>Reviews<', '>Avis<', '>Opiniones<'),
     ('>Como chegar<', '>Getting here<', '>Accès<', '>Cómo llegar<'),
     ('>Reservar<', '>Book<', '>Réserver<', '>Reservar<'),
-    ('aria-label="Falar por WhatsApp"', 'aria-label="Chat on WhatsApp"', 'aria-label="Écrire sur WhatsApp"', 'aria-label="Escribir por WhatsApp"'),
     # capa
     ('Turismo rural · Bouça · Cortes do Meio', 'Rural tourism · Bouça · Cortes do Meio', 'Tourisme rural · Bouça · Cortes do Meio', 'Turismo rural · Bouça · Cortes do Meio'),
     ('Uma casa de pedra no sopé da Serra.', 'A stone house at the foot of the mountains.', 'Une maison en pierre au pied de la Serra.', 'Una casa de piedra al pie de la sierra.'),
@@ -210,6 +209,23 @@ TABELA = [
      'Turismo rural (Turismo no Espaço Rural) · Registro n.º 4322 (Turismo de Portugal) · Licencia de uso turístico n.º 183/13 (Ayuntamiento de Covilhã)'),
     ('Explorado por José Armando Serra dos Reis', 'Run by José Armando Serra dos Reis', 'Exploité par José Armando Serra dos Reis', 'Explotado por José Armando Serra dos Reis'),
     ('>Livro de Reclamações<', '>Complaints book (Livro de Reclamações)<', '>Livre de réclamations (Livro de Reclamações)<', '>Libro de reclamaciones (Livro de Reclamações)<'),
+    # melhorias de 29/12: ouvir, parar, contacto, estimativa
+    ('Ouvir a página', 'Listen to this page', 'Écouter la page', 'Escuchar la página'),
+    ('Parar a leitura', 'Stop reading', 'Arrêter la lecture', 'Detener la lectura'),
+    ('Parar o movimento', 'Pause the motion', 'Arrêter le mouvement', 'Parar el movimiento'),
+    ('Retomar o movimento', 'Resume the motion', 'Reprendre le mouvement', 'Reanudar el movimiento'),
+    ('aria-label="Contactar"', 'aria-label="Contact us"', 'aria-label="Nous contacter"', 'aria-label="Contactar"'),
+    ('Ligar · 919 990 379', 'Call · +351 919 990 379', 'Appeler · +351 919 990 379', 'Llamar · +351 919 990 379'),
+    ('data-noite="noite" data-noites="noites" data-limpeza="limpeza" data-animal="animal"',
+     'data-noite="night" data-noites="nights" data-limpeza="cleaning" data-animal="pet"',
+     'data-noite="nuit" data-noites="nuits" data-limpeza="ménage" data-animal="animal"',
+     'data-noite="noche" data-noites="noches" data-limpeza="limpieza" data-animal="mascota"'),
+    ('Menos de 2 noites: a estadia mínima é de 2 noites.', 'Less than 2 nights: the minimum stay is 2 nights.', 'Moins de 2 nuits : le séjour minimum est de 2 nuits.', 'Menos de 2 noches: la estancia mínima es de 2 noches.'),
+    ('Estimativa sem compromisso. Crianças até aos 6 anos não pagam. Estadia mínima: 2 noites (3 em épocas festivas, 7 no verão, de sábado a sábado). Confirmamos a disponibilidade e o preço final.',
+     'Estimate only, with no commitment. Children up to 6 stay free. Minimum stay: 2 nights (3 at holidays, 7 in summer, Saturday to Saturday). We will confirm availability and the final price.',
+     'Estimation sans engagement. Les enfants jusqu’à 6 ans ne paient pas. Séjour minimum : 2 nuits (3 pendant les fêtes, 7 en été, du samedi au samedi). Nous confirmons la disponibilité et le prix final.',
+     'Estimación sin compromiso. Los niños hasta 6 años no pagan. Estancia mínima: 2 noches (3 en fiestas, 7 en verano, de sábado a sábado). Confirmamos la disponibilidad y el precio final.'),
+    ('data-rotulo="Estimativa"', 'data-rotulo="Estimate"', 'data-rotulo="Estimation"', 'data-rotulo="Estimación"'),
 ]
 
 COMUM = {
