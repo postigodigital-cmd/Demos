@@ -1,0 +1,51 @@
+{
+ "site": "https://segmon.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://segmon.pt",
+ "emails": [
+  "coimbra@segmon.pt",
+  "faro@segmon.pt",
+  "geral@segmon.pt",
+  "oeste@segmon.pt",
+  "suportetecnico@segmon.pt",
+  "viseu@segmon.pt"
+ ],
+ "telefones": [
+  "+351232243814",
+  "+351239404045",
+  "+351262841054",
+  "+351289807301",
+  "232 243 814",
+  "239 404 035"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/share/1BcwBhxRDs/?mibextid=wwXIfr"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Segurança Contra Incêndio e SCIE | SEGMON",
+ "feito_com": null,
+ "imagens": [
+  "https://www.segmon.pt/assets/img/f29f82372fd0e368.webp",
+  "https:///assets/img/f29f82372fd0e368.webp",
+  "https://i.ytimg.com/vi/fLSAMj22L10/hqdefault.jpg",
+  "https:///assets/img/segmon-presto-poster.webp",
+  "https:///assets/img/f6e34d45829bc2da.webp",
+  "https:///assets/img/595d5fd0b0ad7c56.webp",
+  "https:///assets/img/287b213ef9198e1b.webp",
+  "https:///assets/img/04f0664496f947ac.webp",
+  "https:///assets/img/bb6e3f1f582c476b.webp",
+  "https:///assets/img/94002a4074a1f8b8.webp",
+  "https:///assets/img/b9dc16b64c9bd4f3.webp",
+  "https:///assets/img/a49e09acaecda8d7.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,29 @@
+{
+ "site": "https://alchaves.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://alchaves.pt",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/alchaveslda/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Canalização, Gás, Climatização, Energia Solar e Aspiração Central",
+ "feito_com": null,
+ "imagens": [
+  "https:///images/stories/img01.jpg",
+  "https:///images/stories/img02.jpg",
+  "https:///images/stories/img03.jpg",
+  "https:///images/stories/img04.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

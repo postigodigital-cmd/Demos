@@ -1,0 +1,16 @@
+{
+ "site": "https://espelhos-liz.pt",
+ "data": "2026-12-29T22:52:23.385Z",
+ "modo": "telemóvel",
+ "velocidade": 39,
+ "acessibilidade": 57,
+ "boas_praticas": 96,
+ "seo": 85,
+ "primeiro_conteudo": "4.5 s",
+ "maior_conteudo": "20.5 s",
+ "tempo_total_bloqueio": "410 ms",
+ "estabilidade_cls": "0.179",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
