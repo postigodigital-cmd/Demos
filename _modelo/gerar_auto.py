@@ -4,8 +4,9 @@
 # Campos opcionais no JSON:
 #   "tipo":   alojamentos | restauracao | comercio | empresas | instituicoes   (se faltar: "unidades" => alojamentos; senão comercio)
 #   "modelo": id de um dos 10 modelos (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, junta, associacao) para forçar;
+#             "empresa" (modelo_empresa.py) é o modelo das pequenas empresas, com página própria;
 #             "freguesia" (modelo_freguesia.py) é o modelo das juntas e escolhe-se sozinho; "junta" é o antigo, só para esboços já feitos
-# Sem "modelo", os 2 modelos do tipo ALTERNAM (decisão do Francisco, 16/12): um prospeto novo recebe o modelo do tipo que foi
+# Sem "modelo", os modelos do tipo ALTERNAM (decisão do Francisco, 16/12): um prospeto novo recebe o modelo do tipo que foi
 # menos usado até agora (empate: decide o nome). O registo fica em _modelo/modelos-usados.json (slug -> modelo), por isso
 # gerar outra vez o mesmo slug dá sempre o mesmo modelo.
 # Os esboços já enviados não se regeneram: continuam a usar gerar.py / gerar_local.py.
@@ -17,7 +18,7 @@ from extras import chega
 e = html.escape
 
 POR_TIPO = {"alojamentos": ["refugio", "luminosa"], "restauracao": ["balcao", "mesa"], "comercio": ["loja", "estudio"],
-            "empresas": ["obra", "tecnico"], "instituicoes": ["associacao"]}  # as juntas levam sempre o modelo "freguesia" (e_junta)
+            "empresas": ["empresa", "obra", "tecnico"], "instituicoes": ["associacao"]}  # as juntas levam sempre o modelo "freguesia" (e_junta)
 # As visitas da Postigo não contam: abrir uma vez qualquer esboço com ?nos=1 marca esse navegador (?nos=0 desmarca).
 BEACON = """<!-- Cloudflare Web Analytics --><script>(function(){var n;try{var q=/[?&]nos=([01])/.exec(location.search);if(q)q[1]==='1'?localStorage.setItem('pd_nos','1'):localStorage.removeItem('pd_nos');n=localStorage.getItem('pd_nos')}catch(x){}if(!n)document.write("<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\\"token\\": \\"a3b89414fee64e46a75b1ccb7246c2ec\\"}'><\\/script>")})()</script><!-- End Cloudflare Web Analytics -->"""
 
@@ -33,19 +34,19 @@ def e_junta(d):
     n = f'{d["nome"]} {d.get("marca", "")}'.lower()
     return d.get("tipo") == "instituicoes" and ("freguesia" in n or n.startswith("junta "))
 
-def escolher(d, forcado=None, slug=None):
+def escolher_id(d, forcado=None, slug=None):
     reg = registo()
     mid = forcado or d.get("modelo") or (reg.get(slug) if slug else None)
     if not mid:
         tipo = d.get("tipo") or ("alojamentos" if "unidades" in d else "comercio")
         ids = POR_TIPO[tipo]
         usos = [sum(1 for v in reg.values() if v == x) for x in ids]
-        if len(ids) == 1:
-            mid = ids[0]
-        elif usos[0] != usos[1]:
-            mid = ids[0] if usos[0] < usos[1] else ids[1]
-        else:
-            mid = ids[int(hashlib.md5(d["nome"].encode("utf-8")).hexdigest(), 16) % 2]
+        ids = [x for x, u in zip(ids, usos) if u == min(usos)]
+        mid = ids[int(hashlib.md5(d["nome"].encode("utf-8")).hexdigest(), 16) % len(ids)]
+    return mid
+
+def escolher(d, forcado=None, slug=None):
+    mid = escolher_id(d, forcado, slug)
     return next(m for m in G.MODELOS if m["id"] == mid)
 
 def _lum(c):
@@ -210,6 +211,15 @@ def gerar(d, saida, forcado=None):
         reg = registo(); reg[slug] = "freguesia"
         json.dump(dict(sorted(reg.items())), open(REGISTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return "freguesia"
+    if escolher_id(d, forcado, slug) == "empresa":  # pequenas empresas, com página própria (29/12)
+        import modelo_empresa, modelo_freguesia
+        os.makedirs(saida, exist_ok=True)
+        open(os.path.join(saida, "index.html"), "w", encoding="utf-8").write(modelo_empresa.pagina(d, slug, sys.modules[__name__]))
+        modelo_freguesia.instalavel({**d, "placa": d.get("sigla") or d.get("marca") or d["nome"], "cor": contraste(d.get("cor", "#1F3F5B"), 7)}, saida)
+        if d.get("demo"): return "empresa"  # o exemplo de modelos/empresa não conta na alternância
+        reg = registo(); reg[slug] = "empresa"
+        json.dump(dict(sorted(reg.items())), open(REGISTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return "empresa"
     m0 = escolher(d, forcado, slug)
     m, itens = montar(d, m0)
     corpo_html = corpo(m, d, itens)

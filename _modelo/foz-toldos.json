@@ -1,0 +1,89 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Foz Toldos",
+ "marca": "Foz Toldos",
+ "sigla": "FT",
+ "local": "Lavos · Figueira da Foz",
+ "etiqueta": "Lavos, Figueira da Foz",
+ "cor": "#6E1F2C",
+ "acento": "#A32B3C",
+ "titulo": "Sombra à medida da sua casa ou esplanada.",
+ "sub": "Toldos, estores, cortinas de vidro e encerados, na Figueira da Foz.",
+ "t_serv": "Para casa e para o negócio",
+ "servicos": [
+  {
+   "nome": "Toldos e capotas",
+   "desc": "Para lojas, esplanadas e varandas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Estores interiores",
+   "desc": "Para escolher a luz de cada divisão",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cortinas de vidro",
+   "desc": "Para aproveitar a varanda todo o ano",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Encerados e coberturas",
+   "desc": "Proteção para carga e exterior",
+   "ico": "casa"
+  }
+ ],
+ "detalhe": [
+  "Onde vai ficar?",
+  [
+   "Varanda ou terraço",
+   "Loja",
+   "Esplanada",
+   "Outro sítio"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Lona rasgada",
+   "Não abre ou fecha",
+   "Motor parado",
+   "Limpeza"
+  ]
+ ],
+ "dica": "Por exemplo: 3 m de largura por 2 m, virado a sul",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Lona rasgada",
+   "Buarcos · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Cortinas de vidro",
+   "Figueira da Foz",
+   2
+  ]
+ ],
+ "morada": "Rua Lidónio de Carvalho 3, 3090-457 Lavos",
+ "telefone": "233 946 146",
+ "email": "cardoso@foztoldos.pt",
+ "creditos": [
+  {
+   "autor": "Gregory Ford Henderson",
+   "foto": "https://commons.wikimedia.org/wiki/File:El_Paseo_Building_with_striped_awning.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_kitchen_with_red_cabinets_and_natural_light_in_a_bright_living_space.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Gregory Ford Henderson, CC BY-SA 4.0; Shixart1985, CC BY 2.0 · Wikimedia Commons",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

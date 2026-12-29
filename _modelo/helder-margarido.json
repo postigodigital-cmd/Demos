@@ -1,0 +1,98 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Hélder Margarido",
+ "marca": "Hélder Margarido",
+ "sigla": "HM",
+ "local": "Beja",
+ "etiqueta": "Frio e climatização · Beja",
+ "cor": "#0F4557",
+ "acento": "#1A6E8E",
+ "titulo": "Uma avaria no frio não espera. O pedido também não.",
+ "sub": "Ar condicionado, refrigeração comercial e frio de transporte, com assistência em Beja.",
+ "t_serv": "Para casa, para o negócio e para a estrada",
+ "servicos": [
+  {
+   "nome": "Ar condicionado",
+   "desc": "Instalação e manutenção, e painéis solares",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Refrigeração comercial",
+   "desc": "Para lojas, restauração e indústria",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Frio de transporte",
+   "desc": "Viaturas, máquinas agrícolas e climatização auto",
+   "ico": "neve"
+  },
+  {
+   "nome": "Equipamento de hotelaria",
+   "desc": "Para cozinhas, bares e restaurantes",
+   "ico": "loja"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1992",
+   "no setor do frio"
+  ],
+  [
+   "Casa e negócio",
+   "E também viaturas e máquinas agrícolas"
+  ],
+  [
+   "Assistência",
+   "e manutenção de equipamentos"
+  ]
+ ],
+ "detalhe": [
+  "Para que espaço?",
+  [
+   "Casa",
+   "Loja ou restaurante",
+   "Viatura",
+   "Indústria"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não arrefece",
+   "Perde água",
+   "Faz barulho",
+   "Não liga"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: a câmara está a 9 graus desde manhã",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não arrefece",
+   "Restaurante em Serpa · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Ar condicionado",
+   "Beja",
+   2
+  ]
+ ],
+ "morada": "Estrada Nacional 121, km 70,750, 7800-249 Beja",
+ "telefone": "284 403 331",
+ "email": "geral@heldermargarido.pt",
+ "creditos": [
+  {
+   "autor": "Dinkun Chen",
+   "foto": "https://commons.wikimedia.org/wiki/File:McQuay_AIR_CONDITIONING_AIR_CONDITIONER_OUTDOOR_UNIT.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Dinkun Chen, CC BY-SA 4.0 · Wikimedia Commons",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

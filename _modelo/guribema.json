@@ -1,0 +1,107 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Guribema Carpintaria",
+ "marca": "Guribema Carpintaria",
+ "marca_curta": "Guribema",
+ "sigla": "G",
+ "local": "Guimarães",
+ "etiqueta": "Carpintaria · Guimarães",
+ "cor": "#22382E",
+ "acento": "#3B6B4F",
+ "titulo": "Da ideia à carpintaria montada em sua casa.",
+ "sub": "Projetos de interiores, obras chave-na-mão, lacagem e corte de precisão, com oficina própria.",
+ "t_serv": "O que fazemos na oficina",
+ "servicos": [
+  {
+   "nome": "Projetos de interiores",
+   "desc": "Cozinhas, roupeiros e móveis por medida",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Obra chave-na-mão",
+   "desc": "Do primeiro desenho à entrega",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Lacagem",
+   "desc": "Feita na própria oficina",
+   "ico": "gota"
+  },
+  {
+   "nome": "Corte CNC",
+   "desc": "Corte, fresagem e furação em 5 eixos",
+   "img": "img/u2.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 40 anos",
+   "de experiência"
+  ],
+  [
+   "Empresa familiar",
+   "Gerida por três irmãos"
+  ],
+  [
+   "Oficina própria",
+   "Lacagem e CNC de 5 eixos"
+  ]
+ ],
+ "detalhe": [
+  "Já tem projeto ou medidas?",
+  [
+   "Tenho projeto",
+   "Tenho medidas",
+   "Só a ideia"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: roupeiro de 2,40 m, lacado a branco",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Cozinha por medida",
+   "Braga · 4 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Lacagem",
+   "Fafe",
+   2
+  ]
+ ],
+ "morada": "Parque Industrial de Linhares, Lote 2A, 4805-486 Guimarães",
+ "telefone": "935 768 585",
+ "email": "geral@guribema.com",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Carpenters_workbench_in_a_shop.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:This_space_features_a_stylish_kitchen_with_a_wooden_countertop_and_shelves.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Carpenter_cutting_wood_in_his_workshop.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Carpenter_measuring_a_piece_of_wood_in_his_workshop.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0 · Wikimedia Commons",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

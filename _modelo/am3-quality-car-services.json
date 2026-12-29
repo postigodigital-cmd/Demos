@@ -1,0 +1,158 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "AM3 Quality Car Services",
+ "marca": "AM3 Quality Car Services",
+ "marca_curta": "AM3",
+ "sigla": "AM3",
+ "local": "Caldas da Rainha",
+ "etiqueta": "Oficina · Caldas da Rainha",
+ "cor": "#23262E",
+ "acento": "#B3261E",
+ "titulo": "Marque a entrada do carro sem telefonar.",
+ "sub": "Revisões, diagnóstico, travões e ar condicionado, em Tornada, Caldas da Rainha.",
+ "t_serv": "Do que o seu carro precisa?",
+ "servicos": [
+  {
+   "nome": "Revisão programada",
+   "desc": "Por tempo ou quilómetros, com óleo e filtros",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Diagnóstico e eletrónica",
+   "desc": "Motor, caixa e sistemas eletrónicos",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Travões e suspensão",
+   "desc": "Pastilhas, discos, direção e amortecedores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ar condicionado",
+   "desc": "Verificação e carga de gás",
+   "ico": "neve"
+  }
+ ],
+ "factos": [
+  [
+   "4,7 no Google",
+   "86 opiniões, em dezembro de 2026"
+  ],
+  [
+   "Mais de 12 anos",
+   "de experiência do fundador"
+  ],
+  [
+   "Pré-inspeção",
+   "Verificação antes da IPO"
+  ]
+ ],
+ "detalhe": [
+  "Quando foi a última revisão?",
+  [
+   "Há menos de 1 ano",
+   "Há mais de 1 ano",
+   "Não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que nota no carro?",
+  [
+   "Luz no painel",
+   "Barulho estranho",
+   "Não pega",
+   "Trava mal"
+  ]
+ ],
+ "abre": "visita",
+ "dica": "Por exemplo: a luz do motor acendeu ontem",
+ "horas_visita": [
+  "9h00",
+  "10h00",
+  "11h00",
+  "12h00",
+  "14h30",
+  "15h30",
+  "16h30",
+  "17h30"
+ ],
+ "textos": {
+  "visita": "Marcação",
+  "fases": [
+   "Recebido",
+   "Entrada marcada",
+   "Orçamento enviado",
+   "Aceite"
+  ],
+  "botoes": [
+   "Marcar entrada",
+   "Enviar orçamento",
+   "Marcar como aceite"
+  ],
+  "feito": "Entrada pedida para",
+  "para_que": "Para que serviço?",
+  "local": [
+   "Que carro é?",
+   "Marca, modelo e ano",
+   "Carro",
+   "Mercedes Classe C, 2018"
+  ],
+  "l_pedir": "Experimente: escolha o dia e a hora, ou junte uma fotografia do painel, e veja como o pedido chega à oficina.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Que dia lhe dá jeito para trazer o carro?",
+   "a entrada do carro ficou marcada{v}. Se precisar de mudar, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Só avançamos com o seu acordo. Ficou com alguma dúvida?",
+   "obrigado pela confiança. Avisamos assim que o carro estiver pronto."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Luz no painel",
+   "Volkswagen Golf, 2016 · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Travões e suspensão",
+   "Renault Clio, 2014",
+   2
+  ]
+ ],
+ "horario": [
+  "Segunda a sexta, 9h00 às 13h00 e 14h30 às 18h30"
+ ],
+ "morada": "Estrada Nacional 8, km 93/94, Tornada, 2500-315 Caldas da Rainha",
+ "telefone": "960 099 296",
+ "email": "am3@am3.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Young_mechanic_with_modern_laptop_doing_car_diagnostic_at_automobile_repair.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Auto_mechanic_checking_old_car_battery_voltage.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_with_drill_in_garage.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Car_engine_part_shows_details_of_throttle_body_and_surrounding_components_during_a_repair_in_a_garage.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0 · Wikimedia Commons",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

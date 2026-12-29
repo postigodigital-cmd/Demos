@@ -1,0 +1,100 @@
+{
+ "demo": true,
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Serra & Vidal",
+ "marca": "Serra & Vidal",
+ "sigla": "SV",
+ "local": "Tondela · Viseu",
+ "etiqueta": "Caixilharia e serralharia",
+ "cor": "#14424A",
+ "acento": "#1F7A78",
+ "hero": "img/hero.jpg",
+ "aviso_html": "<b>Modelo “Empresa”</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b>",
+ "titulo": "Do orçamento à obra acabada, sem perder um pedido.",
+ "sub": "Janelas, portas e trabalhos em ferro, com visita marcada e orçamento por escrito.",
+ "servicos": [
+  {
+   "nome": "Janelas e portas",
+   "desc": "Alumínio e PVC, por medida",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portões e gradeamentos",
+   "desc": "Ferro e aço, com ou sem motor",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Estores e redes",
+   "desc": "Novos, reparação e troca de fitas",
+   "ico": "casa"
+  },
+  {
+   "nome": "Remodelações",
+   "desc": "Troca de caixilhos sem partir paredes",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "detalhe": [
+  "Quantas peças são?",
+  [
+   "1 ou 2",
+   "3 a 6",
+   "Casa toda",
+   "Não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Janela que não fecha",
+   "Estore avariado",
+   "Portão parado",
+   "Outro"
+  ]
+ ],
+ "zonas": [
+  "Tondela",
+  "Viseu",
+  "Santa Comba Dão",
+  "Carregal do Sal",
+  "Mortágua",
+  "Nelas",
+  "Mangualde"
+ ],
+ "factos": [
+  [
+   "Visita marcada",
+   "Escolhe o dia e a hora no site"
+  ],
+  [
+   "Por escrito",
+   "Orçamento discriminado antes de começar"
+  ],
+  [
+   "7 concelhos",
+   "Do Dão à serra do Caramulo"
+  ]
+ ],
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Portão parado",
+   "Nelas",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Janelas e portas",
+   "Viseu · 3 fotografias",
+   2
+  ]
+ ],
+ "dica": "Por exemplo: 1,20 m por 1,00 m, em branco",
+ "horario": [
+  "Segunda a sexta, 9h00 às 18h00"
+ ],
+ "morada": "Tondela",
+ "telefone": "",
+ "email": ""
+}
