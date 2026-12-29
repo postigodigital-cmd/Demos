@@ -400,3 +400,24 @@ maro-piscina swimming pool countryside
 maro-lago lake reservoir
 vinh-aldeia trás-os-montes
 vinh-floresta chestnut tree
+
+e2-moving moving boxes
+e2-boxes cardboard boxes
+e2-cleaning cleaning
+e2-window-clean window cleaning
+e2-pool swimming pool
+e2-pool2 pool villa
+e2-electric electrician
+e2-panel electrical
+e2-garden garden
+e2-lawn lawn
+e2-marble marble
+e2-kitchen kitchen
+e2-bathroom bathroom
+e2-truck truck
+e2-road road
+e2-gate gate
+e2-garage garage
+e2-door glass door
+e2-solar solar panels
+e2-living living room
