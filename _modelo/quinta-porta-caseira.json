@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Quinta Porta Caseira",
+ "local": "Resende · Douro",
+ "cor": "#16384A",
+ "acento": "#24698A",
+ "etiqueta": "Casa de campo no Douro",
+ "kicker": "Casa de campo · Resende",
+ "titulo": "Uma quinta com cais no Douro.",
+ "sub": "Uma casa para oito e um chalé para dois, com piscina, jardins e passeios de barco no rio.",
+ "k_unid": "As casas",
+ "t_unid": "Família, amigos ou só dois.",
+ "morada": "Mirão, Resende",
+ "telefone": "966 151 100",
+ "linguas": "PT · EN · ES · FR",
+ "destaques": [
+  "⛵ Cais e barco",
+  "🏊 Piscina",
+  "🌿 Jardins",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 74
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Porta Caseira",
+   "desc": "Quatro quartos, até oito hóspedes",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Chalé",
+   "desc": "Um quarto, para dois, com vista para o Douro",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina e jardins",
+   "desc": "Para os dias de sol na quinta",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Quinta Porta Caseira",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rio_Douro_-_Porto_de_Rei_-_Portugal_%2831093195396%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

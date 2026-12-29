@@ -1,0 +1,44 @@
+{
+ "modelo": "refugio",
+ "nome": "Quinta do Vale",
+ "local": "Flamengos · Faial, Açores",
+ "cor": "#1F3556",
+ "acento": "#3A639C",
+ "etiqueta": "Alojamento familiar",
+ "kicker": "Alojamento · Ilha do Faial",
+ "titulo": "O Faial, com calma e em família.",
+ "sub": "Quartos para um, dois ou três, com piscina interior e pequeno-almoço de produtos locais.",
+ "k_unid": "Os quartos",
+ "t_unid": "Para um, dois ou três.",
+ "morada": "Rua da Travessa 49, Flamengos, Horta",
+ "telefone": "292 200 780",
+ "linguas": "PT · EN · ES · FR · DE · IT",
+ "destaques": [
+  "🏊 Piscina interior",
+  "🧖 Sauna",
+  "☕ Produtos locais",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quarto duplo",
+   "desc": "Para dois",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Individual e familiar",
+   "desc": "De um a três hóspedes",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "Com produtos locais",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Quinta do Vale",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

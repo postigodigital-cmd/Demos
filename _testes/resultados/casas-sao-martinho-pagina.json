@@ -1,0 +1,35 @@
+{
+ "site": "https://www.casasdesaomartinho.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casasdesaomartinho.pt",
+ "emails": [
+  "geral@casasdesaomartinho.pt"
+ ],
+ "telefones": [
+  "+351 962 022 882"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casassaomartinho/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casasdesaomartinho"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Casas de São Martinho - Alojamento Local em Arcos de Valdevez",
+ "feito_com": null,
+ "imagens": [
+  "https:///images/1.png",
+  "https:///images/2.png",
+  "https:///images/3.png",
+  "https:///images/4.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

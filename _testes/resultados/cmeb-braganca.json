@@ -1,0 +1,16 @@
+{
+ "site": "https://www.cmeb.pt",
+ "data": "2026-12-29T18:18:45.041Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "3.2 s",
+ "maior_conteudo": "9.1 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

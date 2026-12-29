@@ -1,0 +1,53 @@
+{
+ "modelo": "luminosa",
+ "nome": "Quinta São José dos Montes",
+ "marca": "São José dos Montes",
+ "local": "Olalhas · Tomar",
+ "cor": "#22452C",
+ "acento": "#2F7A45",
+ "etiqueta": "Turismo rural e ecológico",
+ "kicker": "Turismo rural e glamping · Tomar",
+ "titulo": "Do quarto à yurt, com a albufeira à vista.",
+ "sub": "Turismo rural, hostel, glamping e camping na mesma quinta, em Olalhas, Tomar.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Cama, yurt ou tenda?",
+ "morada": "Estrada dos Montes 134, Olalhas, Tomar",
+ "telefone": "936 814 475",
+ "destaques": [
+  "⛺ Glamping e camping",
+  "🏊 Piscina",
+  "🧘 Retiros",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos e apartamentos",
+   "desc": "Na casa principal e à volta da piscina",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Yurts, domes e bell tents",
+   "desc": "Glamping com vista para a albufeira",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Camping",
+   "desc": "Junto à natureza, com duches quentes",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Albufeira_de_Castelo_de_Bode_-_Portugal_%285986938725%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

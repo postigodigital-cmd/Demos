@@ -1,0 +1,30 @@
+{
+ "site": "https://www.origami.com.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://origami.com.pt/",
+ "emails": [
+  "geral@origami.com.pt",
+  "wght@9..144"
+ ],
+ "telefones": [
+  "+351968028579",
+  "966381801"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Origami Fisioterapia · Clínica de Fisioterapia na Covilhã",
+ "feito_com": null,
+ "imagens": [
+  "https://origami.com.pt/uploads/c7436fe0-3eb8-44f0-9d58-08a54d4a177f.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

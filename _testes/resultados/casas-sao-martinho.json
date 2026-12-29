@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casasdesaomartinho.pt",
+ "data": "2026-12-29T18:17:42.694Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 87,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "4.4 s",
+ "maior_conteudo": "42.4 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

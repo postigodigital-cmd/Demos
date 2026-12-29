@@ -1,0 +1,42 @@
+{
+ "site": "https://www.oficinadevora.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.oficinadevora.pt",
+ "emails": [
+  "contato@exemplo.pt",
+  "oficinadevora@gmail.com"
+ ],
+ "telefones": [
+  "+351965166201",
+  "200000002",
+  "200000020",
+  "207217835",
+  "211783540",
+  "214178360"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351965166201?text=Ol%C3%A1%20Lu%C3%ADs%2C%20sei%20que%20%C3%A9s%20o%20mec%C3%A2nico%20da%20Oficina%20de%20%C3%89vora%2C%20queria%20saber%20a%20tua%20disponibilidade%20para%20or%C3%A7amentar%20as%20necessidades%20do%20meu%20carro"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Oficina d'Évora | Mecânico Automóvel em Évora | Revisões, Diagnóstico e Reparações",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://d06e738fdd.clvaw-cdnwnd.com/92b40669b2958bdaa3b7fc97b397deba/200000012-0b1980b19a/700/49388.png?ph=d06e738fdd",
+  "https://d06e738fdd.clvaw-cdnwnd.com/92b40669b2958bdaa3b7fc97b397deba/200000000-493594935b/48839.png",
+  "https://d06e738fdd.clvaw-cdnwnd.com/92b40669b2958bdaa3b7fc97b397deba/200000002-c127ec127f/49344.png",
+  "https://d06e738fdd.clvaw-cdnwnd.com/92b40669b2958bdaa3b7fc97b397deba/200000012-0b1980b19a/49388.png",
+  "https://duyn491kcolsw.cloudfront.net/files/3g/3g0/3g0grb.png",
+  "https://d06e738fdd.clvaw-cdnwnd.com/92b40669b2958bdaa3b7fc97b397deba/200000010-491d8491da/49372.png",
+  "https://d06e738fdd.clvaw-cdnwnd.com/92b40669b2958bdaa3b7fc97b397deba/200000016-5b1445b146/49449.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

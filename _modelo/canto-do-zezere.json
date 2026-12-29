@@ -1,0 +1,53 @@
+{
+ "modelo": "luminosa",
+ "nome": "Canto do Zêzere",
+ "local": "Cernache do Bonjardim · Sertã",
+ "cor": "#17413A",
+ "acento": "#25776A",
+ "etiqueta": "Casas junto ao rio",
+ "kicker": "Duas casas · Rio Zêzere",
+ "titulo": "Duas casas à beira do Zêzere.",
+ "sub": "Varanda com vista rio, churrasqueira e cais, numa aldeia sossegada de Cernache do Bonjardim.",
+ "k_unid": "As casas",
+ "t_unid": "Seis pessoas ou quatro?",
+ "morada": "Estrada do Rio, Várzea de Pedro Mouro",
+ "telefone": "912 104 912",
+ "destaques": [
+  "🛶 Cais e barco a remos",
+  "🔥 Churrasqueira",
+  "🏞️ Vista rio",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Canto do Zêzere 1",
+   "desc": "Três quartos, até seis pessoas, com jardim",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Canto do Zêzere 2",
+   "desc": "Casa rústica, dois quartos, até quatro pessoas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cais e churrasqueira",
+   "desc": "Com um barco a remos à disposição",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Canto do Zêzere",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Pedro",
+   "foto": "https://commons.wikimedia.org/wiki/File:The_Z%C3%AAzere_at_Dornes_%2842521391811%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Pedro, CC BY 2.0 · Wikimedia Commons"
+}

@@ -1,0 +1,47 @@
+{
+ "site": "https://www.casadobidos.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadobidos.com/index.php/pt/",
+ "emails": [
+  "info@casadobidos.com",
+  "simple-line-icons@2.4.1"
+ ],
+ "telefones": [
+  "262 950 924"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de-DE",
+  "en-GB",
+  "fr-FR",
+  "pt-PT",
+  "ru-RU",
+  "x-default"
+ ],
+ "ano_rodape": 2003,
+ "titulo": "Casa d'Óbidos - Óbidos, Hotel, Férias, Alojamento, Oeste, Turismo",
+ "feito_com": "Joomla! - Open Source Content Management",
+ "imagens": [
+  "https://www.casadobidos.com/media/com_uniterevolution2/assets/images/transparent.png",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-entrada_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-exterior_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-exterior2_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-exterior3_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-exterior4_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-vista_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-piscina-vista_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-court-tenis_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-rececao_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-pequenos-almocos_thumb.jpg",
+  "https://www.casadobidos.com/images/speasyimagegallery/albums/1/images/casadobidos-sala-jogos_thumb.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

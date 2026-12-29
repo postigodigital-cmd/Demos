@@ -1,0 +1,35 @@
+{
+ "site": "https://www.paraisoazul.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.paraisoazul.pt",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "paraisoazul@hotmail.com",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "254535241",
+  "965852838"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Paraiso Azul / alojamento / castelo de bode / tomar",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/16b4d1_ab9a8921d6bf425a841d9fe9dcf2e56f.jpg/v1/fit/w_2500,h_1330,al_c/16b4d1_ab9a8921d6bf425a841d9fe9dcf2e56f.jpg",
+  "https://static.wixstatic.com/media/16b4d1_5661741919374a0985c826fefae7fa67~mv2_d_4000_2250_s_2.jpg/v1/fill/w_280,h_79,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/16b4d1_5661741919374a0985c826fefae7fa67~mv2_d_4000_2250_s_2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

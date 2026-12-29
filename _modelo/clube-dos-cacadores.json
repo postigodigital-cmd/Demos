@@ -1,0 +1,51 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "Restaurante Clube dos Caçadores",
+ "marca": "Clube dos Caçadores",
+ "local": "Lordosa · Viseu",
+ "cor": "#26301E",
+ "acento": "#8E2F2A",
+ "etiqueta": "Cozinha de caça",
+ "kicker": "Restaurante · Viseu",
+ "titulo": "A caça, à moda da Beira.",
+ "sub": "Perdiz, javali, veado e cozinha regional, à mesa há mais de trinta anos, às portas de Viseu.",
+ "k_serv": "Menu",
+ "t_serv": "Da perdiz ao cabrito.",
+ "servicos": [
+  {
+   "nome": "Caça",
+   "desc": "Arroz de perdiz com míscaros, javali na púcara",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Da região",
+   "desc": "Vitelinha na púcara e cabrito de churrasco"
+  },
+  {
+   "nome": "Peixe",
+   "desc": "Bacalhau à lagareiro e polvo frito"
+  },
+  {
+   "nome": "Para levar",
+   "desc": "Encomende e levante no restaurante"
+  }
+ ],
+ "horario": [
+  "Almoço até às 15h00 · Jantar 19h00–22h00",
+  "Domingo só ao almoço",
+  "Encerra à quinta-feira"
+ ],
+ "telefone": "232 450 401",
+ "morada": "Avenida do Aeródromo, Muna, Lordosa, Viseu",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🍲 Pratos de caça",
+  "🥡 Para levar",
+  "🍷 Mais de 30 anos",
+  "📍 Viseu"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

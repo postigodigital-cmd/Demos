@@ -1,0 +1,16 @@
+{
+ "site": "https://www.vazsaude.pt",
+ "data": "2026-12-29T18:19:35.433Z",
+ "modo": "telemóvel",
+ "velocidade": 50,
+ "acessibilidade": 76,
+ "boas_praticas": 71,
+ "seo": 100,
+ "primeiro_conteudo": "5.8 s",
+ "maior_conteudo": "8.3 s",
+ "tempo_total_bloqueio": "170 ms",
+ "estabilidade_cls": "0.122",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

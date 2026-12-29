@@ -1,0 +1,16 @@
+{
+ "site": "https://www.origami.com.pt",
+ "data": "2026-12-29T18:15:52.676Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 94,
+ "boas_praticas": 93,
+ "seo": 92,
+ "primeiro_conteudo": "3.6 s",
+ "maior_conteudo": "8.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.002",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

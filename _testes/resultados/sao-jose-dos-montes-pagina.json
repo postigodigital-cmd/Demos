@@ -1,0 +1,50 @@
+{
+ "site": "https://quintasaojosedosmontes.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintasaojosedosmontes.com/",
+ "emails": [
+  "centroderetirosqsjm@gmail.com",
+  "reservasqsjm@gmail.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "923076923",
+  "936 814 475"
+ ],
+ "instagram": [
+  "https://instagram.com/quintasaojosedosmontes"
+ ],
+ "facebook": [],
+ "booking": [
+  "https://www.booking.com/hotel/pt/quinta-de-sao-jose-dos-montes.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta São José dos Montes – Turismo Rural e Ecológico | Alojamento Turístico | Tomar",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home1.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home2.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home3.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home4.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home5.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home6.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home7.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home14.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home8.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home8a.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home9.jpg",
+  "https://quintasaojosedosmontes.com/wp-content/uploads/2021/09/home10.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

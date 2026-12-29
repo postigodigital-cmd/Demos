@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Ani Guest House",
+ "local": "Ponta Delgada · São Miguel, Açores",
+ "cor": "#17434B",
+ "acento": "#1D7A80",
+ "etiqueta": "Casa em Ponta Delgada",
+ "kicker": "Alojamento local · São Miguel",
+ "titulo": "Uma casa em Ponta Delgada, para todos.",
+ "sub": "Quatro quartos, terraço e quintal com churrasqueira, numa zona tranquila da cidade.",
+ "k_unid": "A casa",
+ "t_unid": "Para famílias e grupos.",
+ "morada": "Rua Padre Joaquim 24, Ponta Delgada",
+ "telefone": "966 777 506",
+ "destaques": [
+  "🛏️ 4 quartos",
+  "🔥 Churrasqueira",
+  "💻 Espaço de trabalho",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 23
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quatro quartos",
+   "desc": "E duas casas de banho",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Duas salas",
+   "desc": "E cozinha totalmente equipada",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Terraço e quintal",
+   "desc": "Com churrasqueira",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Ani Guest House",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Diego Delso",
+   "foto": "https://commons.wikimedia.org/wiki/File:Portas_de_Cidade%2C_Ponta_Delgada%2C_isla_de_San_Miguel%2C_Azores%2C_Portugal%2C_2020-07-30%2C_DD_81.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Diego Delso, CC BY-SA 4.0 · Wikimedia Commons"
+}

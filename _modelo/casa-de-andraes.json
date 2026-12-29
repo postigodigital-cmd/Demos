@@ -1,0 +1,51 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa de Andrães",
+ "local": "Marco de Canaveses · Douro",
+ "cor": "#3A3F35",
+ "acento": "#A03A62",
+ "etiqueta": "Casas de granito",
+ "kicker": "Casas de campo · Marco de Canaveses",
+ "titulo": "Cinco casas com nome de flor e pomar.",
+ "sub": "Casas de granito numa quinta de quatro hectares, com piscina e a estação de comboio a cinco minutos a pé.",
+ "k_unid": "As casas",
+ "t_unid": "Camélias, Glicínias, Magnólias, Heras e Pomar.",
+ "morada": "Rua de Andrães de Baixo 91, Santo Isidoro, Marco de Canaveses",
+ "telefone": "910 480 659",
+ "destaques": [
+  "🏡 5 casas de granito",
+  "🏊 Piscina",
+  "🐾 Aceita animais",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 46
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Camélias e Magnólias",
+   "desc": "Casas com duas suites cada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Glicínias, Heras e Pomar",
+   "desc": "Para casais ou uma família pequena",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina e quatro hectares",
+   "desc": "Partilhados pelas cinco casas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa de Andrães",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

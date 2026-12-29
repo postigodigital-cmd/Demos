@@ -1,0 +1,47 @@
+{
+ "site": "https://casasaorafael.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casasaorafael.com",
+ "emails": [
+  "info@casasaorafael.com"
+ ],
+ "telefones": [
+  "262 950 582"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/casadecamposaorafael"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2005,
+ "titulo": "Alojamento em Óbidos - Casa de Campo São Rafael",
+ "feito_com": "WPML ver:5.4.2 stt:1,4,41,2;",
+ "imagens": [
+  "https://casasaorafael.com/wp-content/uploads/2022/12/large-leaf.png",
+  "https://casasaorafael.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/quarto-casal.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/apartamentos.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2022/12/small-leaf.png",
+  "https://casasaorafael.com/wp-content/uploads/2022/12/medium-leaf.png",
+  "https://casasaorafael.com/wp-content/uploads/2022/12/Rectangle-13-copy@2x.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/home-3.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/home-1.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/home-2.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/quarto-twin.jpg",
+  "https://casasaorafael.com/wp-content/uploads/2023/05/apartamentos-1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

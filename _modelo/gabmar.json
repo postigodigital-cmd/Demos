@@ -1,0 +1,110 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Gabmar Granitos e Mármores",
+ "marca": "Gabmar",
+ "sigla": "G",
+ "local": "Braga",
+ "cor": "#1D2A24",
+ "acento": "#0B7A43",
+ "etiqueta": "Granitos e mármores · Braga",
+ "titulo": "A pedra certa para a sua casa.",
+ "sub": "Mármore, granito, ardósia e quartzo para cozinhas, casas de banho e revestimentos, em Adaúfe, Braga.",
+ "t_serv": "Escolha a pedra",
+ "servicos": [
+  {
+   "nome": "Mármore e travertino",
+   "desc": "E outras pedras nobres, como o ónix",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Granito",
+   "desc": "Para bancadas, pavimentos e exteriores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Calcário e ardósia",
+   "desc": "Para interior e exterior",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Quartzo",
+   "desc": "Silestone e Compac",
+   "ico": "gota"
+  }
+ ],
+ "detalhe": [
+  "Já tem medidas?",
+  [
+   "Tenho medidas",
+   "Tenho projeto",
+   "Só a ideia"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: bancada de cozinha com 2,80 m e lava-loiça",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Bancada em granito",
+   "Braga · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Mármore para casa de banho",
+   "Vila Verde",
+   2
+  ]
+ ],
+ "factos": [
+  [
+   "Pedra natural",
+   "mármore, granito, ardósia, calcário"
+  ],
+  [
+   "Quartzo",
+   "Silestone e Compac"
+  ],
+  [
+   "Orçamento grátis",
+   "a partir das suas medidas"
+  ]
+ ],
+ "horario": [
+  "Telefone: 253 283 651"
+ ],
+ "telefone": "253 283 651",
+ "email": "geral@gabmar.pt",
+ "morada": "Parque Industrial de Adaúfe, Braga",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "PattayaPatrol",
+   "foto": "https://commons.wikimedia.org/wiki/File:DZ6_0462_A_clean_marble-tiled_hotel_bathroom_with_a_granite_sink_countertop_large_mirror_and_a_shower_tucked_behind_a_curved_curtain_rod.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Mack Male",
+   "foto": "https://commons.wikimedia.org/wiki/File:Marble_Slab_%282542222119%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Stilfehler",
+   "foto": "https://commons.wikimedia.org/wiki/File:Granite_for_Countertops_07.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Vmenkov",
+   "foto": "https://commons.wikimedia.org/wiki/File:Blocks_of_marble_in_Carrara_marble_quarry_6386.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: PattayaPatrol, CC BY-SA 4.0; Mack Male, CC BY-SA 2.0; Stilfehler, CC BY-SA 4.0 · Wikimedia Commons"
+}

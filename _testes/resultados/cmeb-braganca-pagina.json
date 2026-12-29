@@ -1,0 +1,37 @@
+{
+ "site": "https://www.cmeb.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cmeb.pt/",
+ "emails": [
+  "geral@cmeb.pt"
+ ],
+ "telefones": [
+  "273 328 637"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cmeb_oralcare/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/p/CMEB-Advanced-Oral-Care-Clinic-100042935636310/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "es",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2025,
+ "titulo": "CMEB – Advanced Oral Care Clinic",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://cmeb.pt/wp-content/uploads/2025/01/testecmeb1.jpg",
+  "https://cmeb.pt/wp-content/uploads/2025/01/testecmeb2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

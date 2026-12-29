@@ -1,0 +1,45 @@
+{
+ "site": "https://www.valleparaizo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.valleparaizo.com",
+ "emails": [
+  "info@valleparaizo.com"
+ ],
+ "telefones": [
+  "+351962939357",
+  "208448668",
+  "215958357",
+  "243667655",
+  "289956021"
+ ],
+ "instagram": [
+  "http://instagram.com/valleparaizo/",
+  "https://www.instagram.com/valleparaizo/"
+ ],
+ "facebook": [
+  "https://facebook.com/valleparaizo/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Valle Paraizo Madeira | Camacha",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/DSCF2815-XAROPEMAC-A-1920w.jpg",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/dscf2309--660ec3ecb9c44-640w.jpg",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/dscf2288--6617b9c936b06-640w.jpg",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/dscf2383--6617b9de775bf-640w.jpg",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/dscf2376-vaquinha--6617b9eabd629-640w.jpg",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/dscf2884-hdr-pinhas--660ec4294eafa-640w.jpg",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/dscf2325-vaquinha--660ec3d8676c7-640w.jpg",
+  "https://irp.cdn-website.com//f49f126e/dms3rep/multi/opt/user-male-black-shape-256x256-640w.png",
+  "https://irp.cdn-website.com/a40b92fa/dms3rep/multi/opt/Principal-640w.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

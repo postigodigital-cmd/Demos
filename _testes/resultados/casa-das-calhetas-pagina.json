@@ -1,0 +1,32 @@
+{
+ "site": "https://www.casadascalhetas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadascalhetas.pt/",
+ "emails": [
+  "info@casadascalhetas.com"
+ ],
+ "telefones": [
+  "+351 916 870 134",
+  "+351 962 566 588",
+  "200000003",
+  "219372058",
+  "242230000"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Casa das Calhetas - TH",
+ "feito_com": null,
+ "imagens": [
+  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfFqCwv0ho0f3fuHnyfCnxYWKAsxCC_fSmIb99ySoSsyhYFJgd5uG0D9_rTGNn88aJD73sEZ0fAqpO_cmC5ukUVNLpn4dG9s3_9RRIzItqjs4mFgxi5qgS7dWyZ8bFPFdHCS3_6uNCnPn3pKLpw_3B-sZijR6xa=w16383"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

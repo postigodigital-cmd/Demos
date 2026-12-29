@@ -1,0 +1,16 @@
+{
+ "site": "https://www.clinicavetloule.pt",
+ "data": "2026-12-29T18:15:45.732Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 82,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "6.4 s",
+ "tempo_total_bloqueio": "260 ms",
+ "estabilidade_cls": "0.102",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

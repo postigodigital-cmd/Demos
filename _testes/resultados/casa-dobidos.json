@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casadobidos.com",
+ "data": "2026-12-29T18:14:06.136Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 69,
+ "boas_praticas": 71,
+ "seo": 83,
+ "primeiro_conteudo": "3.9 s",
+ "maior_conteudo": "3.9 s",
+ "tempo_total_bloqueio": "290 ms",
+ "estabilidade_cls": "0.038",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
