@@ -12,7 +12,7 @@ REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 url=f'file://{REPO}/{s}/index.html'
 # linha com o autor, só quando a foto principal o exige ("credito_imagem" no JSON do esboço)
 j=f'{REPO}/_modelo/{s}.json'; credito=json.load(open(j,encoding='utf-8')).get('credito_imagem') if os.path.exists(j) else None
-CRED=f'<div style="position:absolute;left:95px;width:530px;bottom:2px;text-align:center;font-size:18px;line-height:20px;color:#666">{H.escape(credito)}</div>' if credito else ''
+CRED=f'<div style="position:absolute;left:95px;width:530px;bottom:2px;text-align:center;font-size:{min(18,int(1000/len(credito)))}px;line-height:20px;white-space:nowrap;color:#666">{H.escape(credito)}</div>' if credito else ''
 SB='''<div class="sb"><b>9:41</b><span><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.2 6.6a6.8 6.8 0 0 1 9.6 0l-1.6 1.6a4.5 4.5 0 0 0-6.4 0zM.8 4.2a10.2 10.2 0 0 1 14.4 0l-1.6 1.6a7.9 7.9 0 0 0-11.2 0z"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="17" height="8" rx="2"/><rect x="23.5" y="4" width="2" height="4" rx="1"/></svg></span></div>'''
 with sync_playwright() as p:
     b=p.chromium.launch()
