@@ -1,0 +1,35 @@
+{
+ "site": "https://www.transportesassis.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://transportesassis.pt/",
+ "emails": [
+  "transportes.assis@gmail.com"
+ ],
+ "telefones": [
+  "+351 253 216 151",
+  "+351 918 100 645"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Transportes Assis – Transportes Mudanças Logística",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://transportesassis.pt/wp-content/uploads/2023/03/man.jpg",
+  "https://transportesassis.pt/wp-content/uploads/2023/03/merce1-scaled.jpg",
+  "https://transportesassis.pt/wp-content/uploads/2023/03/iveco.jpg",
+  "https://transportesassis.pt/wp-content/uploads/2023/03/Imagem-merce.jpg",
+  "https://transportesassis.pt/wp-content/uploads/2023/03/Kt.jpg",
+  "https://transportesassis.pt/wp-content/uploads/2023/03/IMG_5324-scaled.jpeg",
+  "https://transportesassis.pt/wp-content/uploads/2023/03/iveco3500-1024x768.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

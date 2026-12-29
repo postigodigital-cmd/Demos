@@ -1,0 +1,35 @@
+{
+ "site": "https://www.manuclean.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.manuclean.pt/",
+ "emails": [
+  "contacto@manuclean.pt"
+ ],
+ "telefones": [
+  "244 110 486",
+  "964 933 160",
+  "964 933 504"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2021,
+ "titulo": "Manuclean - Serviços de limpeza",
+ "feito_com": null,
+ "imagens": [
+  "https://www.manuclean.pt/content/img/produtos/limpeza-altura.png",
+  "https://www.manuclean.pt/content/img/produtos/plataforma-equipamentos.png",
+  "https://www.manuclean.pt/content/img/produtos/AutolavadoraSwingo400.png",
+  "https://www.manuclean.pt/content/img/cnt/empregados.png",
+  "https://www.manuclean.pt/content/img/cnt/parcerias/objectividade.png",
+  "https://www.manuclean.pt/content/img/cnt/parcerias/dulci-home.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

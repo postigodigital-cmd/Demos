@@ -1,0 +1,44 @@
+{
+ "site": "https://www.transportespaixao.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.transportespaixao.pt/",
+ "emails": [
+  "transportespaixao@hotmail.com"
+ ],
+ "telefones": [
+  "239982082",
+  "293299209",
+  "293300968",
+  "293302109",
+  "293304514",
+  "293307088"
+ ],
+ "instagram": [
+  "https://www.instagram.com/transportespaixao/"
+ ],
+ "facebook": [
+  "https://pt-pt.facebook.com/transportespaixao",
+  "https://www.facebook.com/transportespaixao/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Transportes Paixão",
+ "feito_com": "WordPress 6.3.15",
+ "imagens": [
+  "https://www.transportespaixao.pt/wp-content/uploads/0144f93c-d08d-4fde-874e-aaa226883d82.jpg",
+  "https://www.transportespaixao.pt/wp-content/uploads/26f96c8b-0ac9-4a3b-977f-a9a49024f323.jpg",
+  "https://www.transportespaixao.pt/wp-content/uploads/b7f2bb5a-baba-4255-8af6-1222cc525403.jpg",
+  "https://www.transportespaixao.pt/wp-content/uploads/mudancas.jpg",
+  "https://www.transportespaixao.pt/wp-content/uploads/embalamento.jpg",
+  "https://www.transportespaixao.pt/wp-content/uploads/montagem.jpg",
+  "https://www.transportespaixao.pt/wp-content/uploads/elevador.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

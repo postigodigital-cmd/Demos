@@ -1,0 +1,16 @@
+{
+ "site": "https://www.limpaveiro.pt/",
+ "data": "2026-12-29T18:11:10.364Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 92,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "6.9 s",
+ "maior_conteudo": "11.4 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
