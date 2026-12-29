@@ -1,0 +1,22 @@
+{
+ "site": "http://www.douroturismo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.douroturismo.com",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "One moment, please...",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casacalcada.com",
+ "data": "2026-12-29T18:15:37.990Z",
+ "modo": "telemóvel",
+ "velocidade": 74,
+ "acessibilidade": 71,
+ "boas_praticas": 82,
+ "seo": 83,
+ "primeiro_conteudo": "2.5 s",
+ "maior_conteudo": "6.2 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.014",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

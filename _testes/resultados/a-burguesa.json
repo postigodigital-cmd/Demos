@@ -1,0 +1,16 @@
+{
+ "site": "https://aburguesa.pt/",
+ "data": "2026-12-29T18:15:25.039Z",
+ "modo": "telemóvel",
+ "velocidade": 59,
+ "acessibilidade": 90,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "4.2 s",
+ "maior_conteudo": "9.4 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

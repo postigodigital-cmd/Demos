@@ -1,0 +1,69 @@
+{
+ "tipo": "empresas",
+ "modelo": "obra",
+ "nome": "Drafil Mobiliário & Carpintaria",
+ "marca": "Drafil",
+ "local": "Guimarães",
+ "cor": "#2B2A29",
+ "acento": "#7B5330",
+ "etiqueta": "Mobiliário e carpintaria",
+ "kicker": "Mobiliário e carpintaria · Guimarães",
+ "titulo": "A arte de trabalhar a madeira, desde 1976.",
+ "sub": "Cozinhas, portas interiores e painéis, feitos e montados pela equipa da Drafil, em Guimarães.",
+ "k_serv": "Produtos",
+ "t_serv": "Da oficina à sua casa.",
+ "servicos": [
+  {
+   "nome": "Cozinhas",
+   "desc": "Fabrico e montagem",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portas interiores",
+   "desc": "Para casas e projetos maiores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Painéis",
+   "desc": "E outras soluções de carpintaria",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "horario": [
+  "Telefone: 253 413 192"
+ ],
+ "telefone": "253 413 192",
+ "morada": "Rua da Bela Vista 357, Guimarães",
+ "cta1": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "destaques": [
+  "🪵 Desde 1976",
+  "🍳 Cozinhas",
+  "🚪 Portas interiores",
+  "📍 Guimarães"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_carpenters_hand_sandpapering_the_wood.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Carpenter%27s_workshop.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Shixart1985, CC BY 2.0 · Wikimedia Commons"
+}

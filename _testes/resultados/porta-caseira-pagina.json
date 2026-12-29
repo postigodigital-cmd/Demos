@@ -1,0 +1,50 @@
+{
+ "site": "https://www.portacaseira.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.portacaseira.com/",
+ "emails": [
+  "geral@portacaseira.com"
+ ],
+ "telefones": [
+  "254 878 278",
+  "275999124",
+  "966 151 100"
+ ],
+ "instagram": [
+  "https://www.instagram.com/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintaportacaseira"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta Porta Caseira – Alojamento Turístico no Rio Douro em Portugal, casa de turismo na região do Douro, Viseu",
+ "feito_com": null,
+ "imagens": [
+  "https://www.portacaseira.com/static/_img/share.jpg",
+  "https://www.portacaseira.com/static/_img/client/banner001.jpg",
+  "https://www.portacaseira.com/static/_img/client/bannerhome/banner002.jpg",
+  "https://www.portacaseira.com/static/_img/client/bannerhome/banner003.jpg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/238/gallery/thumb_home-principal_image00124.jpeg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/239/gallery/thumb_home-principal_1381.jpg",
+  "https://www.portacaseira.com/static/_img/client/house002.jpg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/255/gallery/thumb_home_cais.jpg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/254/gallery/thumb_home_penedo.jpg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/253/gallery/thumb_home_baiao_terra_cultura_feq_banner.jpg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/252/gallery/thumb_home_museu-do-douro.jpg",
+  "https://www.portacaseira.com/iegest/uploads/backoffice/209/gallery/thumb_home_1459439385.1144-300x300.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

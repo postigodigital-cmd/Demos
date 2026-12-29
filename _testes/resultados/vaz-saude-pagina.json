@@ -1,0 +1,55 @@
+{
+ "site": "https://www.vazsaude.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vazsaude.pt/",
+ "emails": [
+  "geral@vazsaude.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "260914425",
+  "273 404 493",
+  "923076923",
+  "931 353 981"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinicavazsaude/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/clinicavazsaude"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://vazsaude.pt/wp-content/plugins/creame-whatsapp-me/public/css/joinchat.min.css?ver=4.5.15"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "es",
+  "es-ES",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2022,
+ "titulo": "Clínica Médico Dentária - Clínica Vaz Saúde",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://vazsaude.pt/wp-content/uploads/2022/08/Medicina-Geral-e-Familiar_Cor.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/barra_feder-1024x132.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/2.png",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/Símbolo_Cores-cópia-1.png",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/Dentária_Cor-scaled.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/Psicologia_Cor-scaled.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/rating_Asset-3-1024x153.png",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/DSC03310-min-683x1024.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2022/08/DSC03306-min-683x1024.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2026/03/Vaz_Saude_-2-de-22.jpg-683x1024.jpeg",
+  "https://vazsaude.pt/wp-content/uploads/2026/06/06_Vaz_Saude-26-de-30-683x1024.jpg",
+  "https://vazsaude.pt/wp-content/uploads/2026/06/06_Vaz_Saude-19-de-30-683x1024.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

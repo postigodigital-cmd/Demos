@@ -1,0 +1,66 @@
+{
+ "modelo": "luminosa",
+ "nome": "A Burguesa Guesthouse",
+ "marca": "A Burguesa",
+ "local": "Castelo de Vide · Alentejo",
+ "cor": "#5A2A33",
+ "acento": "#96424F",
+ "etiqueta": "Guesthouse",
+ "kicker": "Guesthouse · Castelo de Vide",
+ "titulo": "No centro histórico, com piscina.",
+ "sub": "Seis quartos e um apartamento com pequeno-almoço, a três minutos a pé da Praça Dom Pedro V.",
+ "k_unid": "A casa",
+ "t_unid": "Rústico ou Nobre?",
+ "morada": "Rua de Santo Amaro 41, Castelo de Vide",
+ "telefone": "967 505 466",
+ "destaques": [
+  "🏊 Piscina exterior",
+  "☕ Pequeno-almoço",
+  "🏰 Centro histórico",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 143
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Rústico",
+   "desc": "Três quartos no 1.º andar, com vista para a vila",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Nobre",
+   "desc": "Três quartos no 2.º andar e um apartamento",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A serra ao lado",
+   "desc": "Marvão a quinze minutos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Castelo_de_Vide_-_Portugal_%2853400941607%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Marv%C3%A3o_e_a_Barragem_da_Apartadura_vistos_do_Alto_da_Serra_de_S%C3%A3o_Mamede_-_Portugal_%2845419285112%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

@@ -1,0 +1,63 @@
+{
+ "site": "https://www.villaspomardomoinho.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.villaspomardomoinho.com",
+ "emails": [
+  "info@villaspomardomoinho.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 262 830 300",
+  "+351 262 833 507",
+  "+351 262 955 040",
+  "+351 262 955 100",
+  "+351 262 955 222",
+  "+351 262243358"
+ ],
+ "instagram": [
+  "https://www.instagram.com/villaspomardomoinho?igsh=dDhyZzlxazRyamh6&amp;utm_source=qr"
+ ],
+ "facebook": [
+  "https://www.facebook.com/p/Villas-Pomar-do-Moinho-100088354125556/?locale=en_GB"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/villas-pomar-do-moinho.html?aid=304142&amp;label=gen173nr-1FCAEoggI46AdIM1gEaFCIAQGYATG4AQfIAQ3YAQHoAQH4AQKIAgGoAgO4AtXK08AGwAIB0gIkNjVkNTc3YzYtYjg2OS00M2U2LWI2NGMtNjIyNGMzOTYyNTcy2AIF4AIB&amp;sid=b57814a39875e8df8cc7f5be5cc48ca3&amp;dest_id=-2178026&amp;dest_type=city&amp;dist=0&amp;group_adults=2&amp;group_children=0&amp;hapos=3&amp;hpos=3&amp;no_rooms=1&amp;req_adults=2&amp;req_children=0&amp;room1=A%2CA&amp;sb_price_type=total&amp;sr_order=popularity&amp;srepoch=1746199902&amp;srpvid=1a216d2d7b8001d1&amp;type=total&amp;ucfs=1&amp;"
+ ],
+ "airbnb": [
+  "https://www.airbnb.co.uk/rooms/1182059889735420457?adults=1&amp;search_mode=regular_search&amp;check_in=2025-05-02&amp;check_out=2025-05-07&amp;children=0&amp;infants=0&amp;pets=0&amp;source_impression_id=p3_1746199945_P3McQNIHiPLJMKhL&amp;previous_page_section_name=1000&amp;federated_search_id=1875c60d-6a4f-4faf-a307-2a52fb70ce6f"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-us",
+  "es-es",
+  "fr-fr",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Alojamento Rural em Óbidos | Villa's Pomar do Moinho – Usseira, Portugal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/766d1b_64e4b70f6c2947788702b009a0187f85~mv2.jpg/v1/fill/w_2500,h_1661,al_c/766d1b_64e4b70f6c2947788702b009a0187f85~mv2.jpg",
+  "https://static.wixstatic.com/media/766d1b_9a9d5df8119b469697b850993ee07230~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/VPM_Outside_chairs.jpg",
+  "https://static.wixstatic.com/media/766d1b_5c65d52517b94a8c949d19c6c56485fc~mv2.jpg/v1/fill/w_147,h_111,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/VPM_Bedroom_Yellow.jpg",
+  "https://static.wixstatic.com/media/766d1b_82346a0a2acf46eaa8ab39d245e74d92~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/VPM_Outside_snackbar_JPG.jpg",
+  "https://static.wixstatic.com/media/766d1b_fd5bb68eaf9346158edead8d8395bbb4~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/VillasPomarDoMoinhoLandscape.jpg",
+  "https://static.wixstatic.com/media/766d1b_e5adb8107ba04dd5943f3f2ae44ee86a~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/DSCF3119-HDR.jpg",
+  "https://static.wixstatic.com/media/766d1b_6066ed0f4d7f4cbb95965f3ed83e6f94~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/DSCF2984-HDR.jpg",
+  "https://static.wixstatic.com/media/766d1b_7a2bc0bf9c0f4981b4ebf38a24fcbb29~mv2.png",
+  "https://static.wixstatic.com/media/766d1b_ad7fba310f534d0d9b2656a6b1481e66~mv2.png",
+  "https://static.wixstatic.com/media/766d1b_5832f21f81aa47e8b8d5263180f82eef~mv2.png",
+  "https://static.wixstatic.com/media/766d1b_8ba55bbde01d4827997b1189539149db~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/DSCF2759-HDR.jpg",
+  "https://static.wixstatic.com/media/766d1b_5fb8bac70a5b4f66b4a9506467faacff~mv2.jpeg/v1/fill/w_147,h_111,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/IMG_0329_JPEG.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,139 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Oficina d'Évora",
+ "marca": "Oficina d'Évora",
+ "sigla": "OÉ",
+ "local": "Évora",
+ "cor": "#1E1F22",
+ "acento": "#7A5C00",
+ "etiqueta": "Carros e motas · Évora",
+ "titulo": "Carro ou mota: marque a oficina sem telefonar.",
+ "sub": "Revisões, travões, suspensão e eletricidade, em Évora, com orçamento transparente.",
+ "t_serv": "Do que precisa o seu carro?",
+ "servicos": [
+  {
+   "nome": "Revisão",
+   "desc": "Periódica e completa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Eletricidade automóvel",
+   "desc": "Baterias, alternadores e motores de arranque",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Travagem",
+   "desc": "Discos, pastilhas e sistema hidráulico",
+   "ico": "alerta"
+  },
+  {
+   "nome": "Suspensão",
+   "desc": "Amortecedores, molas, braços e terminais",
+   "ico": "chave"
+  }
+ ],
+ "detalhe": [
+  "É para quê?",
+  [
+   "Carro",
+   "Mota"
+  ]
+ ],
+ "assistencia": [
+  "O que nota?",
+  [
+   "Luz no painel",
+   "Barulho estranho",
+   "Não pega",
+   "Trava mal"
+  ]
+ ],
+ "abre": "visita",
+ "dica": "Por exemplo: a luz do motor acendeu ontem",
+ "factos": [
+  [
+   "4,7 no Google",
+   "13 opiniões, em dezembro de 2026"
+  ],
+  [
+   "Carros e motas",
+   "na mesma oficina"
+  ],
+  [
+   "Atendimento pessoal",
+   "e orçamento transparente"
+  ]
+ ],
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Luz no painel",
+   "Volkswagen Golf, 2016 · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Travagem",
+   "Honda CB500, 2019",
+   2
+  ]
+ ],
+ "textos": {
+  "visita": "Marcação",
+  "fases": [
+   "Recebido",
+   "Entrada marcada",
+   "Orçamento enviado",
+   "Aceite"
+  ],
+  "botoes": [
+   "Marcar entrada",
+   "Enviar orçamento",
+   "Marcar como aceite"
+  ],
+  "feito": "Entrada pedida para",
+  "para_que": "Para que serviço?",
+  "local": [
+   "Que carro é?",
+   "Marca, modelo e ano",
+   "Carro",
+   "Renault Clio, 2018"
+  ],
+  "l_pedir": "Experimente: escolha o dia e a hora, ou junte uma fotografia do painel, e veja como o pedido chega à oficina.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Que dia lhe dá jeito para trazer o carro?",
+   "a entrada do carro ficou marcada{v}. Se precisar de mudar, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Só avançamos com o seu acordo. Ficou com alguma dúvida?",
+   "obrigado pela confiança. Avisamos assim que o carro estiver pronto."
+  ],
+  "cta": [
+   "Marcar entrada",
+   "Marcar"
+  ]
+ },
+ "horario": [
+  "Telemóvel: 965 166 201"
+ ],
+ "telefone": "965 166 201",
+ "email": "oficinadevora@gmail.com",
+ "morada": "Évora",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Young_mechanic_with_modern_laptop_doing_car_diagnostic_at_automobile_repair.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Auto_mechanic_checking_old_car_battery_voltage.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0 · Wikimedia Commons"
+}

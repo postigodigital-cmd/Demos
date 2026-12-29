@@ -1,0 +1,7 @@
+{
+ "site": "https://www.hubemcasa.com",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.hubemcasa.com",
+ "erro": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+}

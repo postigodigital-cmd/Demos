@@ -1,0 +1,16 @@
+{
+ "site": "https://www.clinicasantoantonio.pt",
+ "data": "2026-12-29T18:16:34.939Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 86,
+ "boas_praticas": 75,
+ "seo": 92,
+ "primeiro_conteudo": "6.2 s",
+ "maior_conteudo": "7.0 s",
+ "tempo_total_bloqueio": "170 ms",
+ "estabilidade_cls": "0.033",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

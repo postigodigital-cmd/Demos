@@ -1,0 +1,67 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Veterinária de Loulé",
+ "marca": "Veterinária de Loulé",
+ "local": "Loulé · Algarve",
+ "cor": "#2E3033",
+ "acento": "#B3500E",
+ "etiqueta": "Clínica veterinária",
+ "kicker": "Clínica veterinária · Loulé",
+ "titulo": "Do gato ao cavalo, em Loulé.",
+ "sub": "Consultas, cirurgia e visitas ao domicílio para animais de companhia, cavalos, burros e animais de quinta.",
+ "k_serv": "Serviços",
+ "t_serv": "Quem vamos ver hoje?",
+ "servicos": [
+  {
+   "nome": "Animais de companhia",
+   "desc": "Consultas na clínica, em Loulé",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Cavalos e burros",
+   "desc": "E outros animais de quinta",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cirurgia",
+   "desc": "Incluindo esterilização"
+  },
+  {
+   "nome": "Domicílio",
+   "desc": "Vamos até si"
+  }
+ ],
+ "horario": [
+  "Marcações: 289 414 040",
+  "Telemóvel: 965 263 004"
+ ],
+ "telefone": "289 414 040",
+ "morada": "Avenida José da Costa Mealha 131 A, Loulé",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🐴 Cavalos e burros",
+  "🐶 Animais de companhia",
+  "🏠 Domicílios",
+  "📍 Loulé"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 177
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Nenad Stojkovic",
+   "foto": "https://commons.wikimedia.org/wiki/File:Dog_portrait_with_a_veterinarian_in_blue_uniform_holding_a_stethoscope_-_51647083727.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ]
+}

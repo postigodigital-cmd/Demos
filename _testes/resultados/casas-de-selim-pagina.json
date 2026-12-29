@@ -1,0 +1,62 @@
+{
+ "site": "https://www.casasdeselim.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casasdeselim.com",
+ "emails": [
+  "geral@casasdeselim.com",
+  "info@mysite.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 960 208 252",
+  "200000000",
+  "203564425",
+  "210098469",
+  "214748364",
+  "216735942"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casasdeselim/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casasdeselim"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "http://wa.me/+351960208252",
+  "https://api.whatsapp.com/send?phone=351960208252"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en-us",
+  "fr-fr",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casas de Selim • Arcos de Valdevez • Peneda Gerês",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/1433d7_8aea5af4bd484dd394d6ecb6e6aa7e38%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/1433d7_8aea5af4bd484dd394d6ecb6e6aa7e38%7Emv2.jpg",
+  "https://static.wixstatic.com/media/1433d7_3db300bb598646e6a536cccc96e5e9a5~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1433d7_3db300bb598646e6a536cccc96e5e9a5~mv2.jpg",
+  "https://static.wixstatic.com/media/1433d7_8aea5af4bd484dd394d6ecb6e6aa7e38~mv2.jpg/v1/fill/w_320,h_221,q_90,enc_avif,quality_auto/1433d7_8aea5af4bd484dd394d6ecb6e6aa7e38~mv2.jpg",
+  "https://static.wixstatic.com/media/1433d7_70ca1bfe61ee415b877c928be4f1050a~mv2.jpg/v1/fill/w_320,h_221,q_90,enc_avif,quality_auto/1433d7_70ca1bfe61ee415b877c928be4f1050a~mv2.jpg",
+  "https://static.wixstatic.com/media/1433d7_51103926a1bd469e80db07a887650395~mv2.jpg/v1/fill/w_67,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1%20(1).jpg",
+  "https://static.wixstatic.com/media/1433d7_70c3a55f673c48eba8e8622b93af3a57~mv2.jpg/v1/fill/w_70,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1%20(1).jpg",
+  "https://static.wixstatic.com/media/1433d7_2782c4f11dd54d0b9dfaeed58a505d09~mv2.jpg/v1/fill/w_68,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1%20(1).jpg",
+  "https://static.wixstatic.com/media/1433d7_df562c29c77a4a13809e6da19e7e35bf~mv2.jpg/v1/fill/w_68,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1%20(1).jpg",
+  "https://static.wixstatic.com/media/1433d7_198ed8fc7d834b5baebd6d3d170648de~mv2.jpg/v1/fill/w_68,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1%20(1).jpg",
+  "https://static.wixstatic.com/media/1433d7_048b6020a5034875a849ce878e6929e9~mv2.jpg/v1/fill/w_68,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/1%20(1).jpg",
+  "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+  "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

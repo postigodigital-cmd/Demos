@@ -1,0 +1,57 @@
+{
+ "site": "https://www.casaldaserrana.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casaldaserrana.com/",
+ "emails": [
+  "casaldaserrana@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351912389075",
+  "203494650",
+  "206896551",
+  "216071924",
+  "235202010",
+  "237048401"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casaldaserrana/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CasaldaSerranaCountryHouse/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casal da Serrana – Turismo Rural Charmoso em Óbidos e Peniche",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/c31b10_3f13c6d703694c68b1f49c5db36200e1%7Emv2.png/v1/fit/w_2500,h_1330,al_c/c31b10_3f13c6d703694c68b1f49c5db36200e1%7Emv2.png",
+  "https://static.wixstatic.com/media/11062b_d578b9d4ffba48c68d086ec29fe9e6f0f000.jpg/v1/fill/w_80,h_45,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_d578b9d4ffba48c68d086ec29fe9e6f0f000.jpg",
+  "https://static.wixstatic.com/media/c31b10_81fa991b6686434b83eaf85a706703da~mv2.jpg/v1/fill/w_75,h_50,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_81fa991b6686434b83eaf85a706703da~mv2.jpg",
+  "https://static.wixstatic.com/media/c31b10_94e0c9b9179a4d37a370b069c7e9e1ae~mv2.jpg/v1/fill/w_67,h_50,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_94e0c9b9179a4d37a370b069c7e9e1ae~mv2.jpg",
+  "https://static.wixstatic.com/media/c31b10_4631eacf485e446695b4a44e02fe0393~mv2.jpg/v1/fill/w_53,h_50,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_4631eacf485e446695b4a44e02fe0393~mv2.jpg",
+  "https://static.wixstatic.com/media/c31b10_b3cdde73761c453b9353d90d662df880~mv2.jpg/v1/fill/w_80,h_41,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_b3cdde73761c453b9353d90d662df880~mv2.jpg",
+  "https://static.wixstatic.com/media/11062b_0a946984560d4f93b4615ebc75f01822~mv2.jpg/v1/fill/w_73,h_52,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_0a946984560d4f93b4615ebc75f01822~mv2.jpg",
+  "https://static.wixstatic.com/media/c31b10_b8cea5cda410405781efc73b2485c031~mv2.jpg/v1/fill/w_40,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_b8cea5cda410405781efc73b2485c031~mv2.jpg",
+  "https://static.wixstatic.com/media/11062b_10d3319ca3c0422c8f704a747e0b534b~mv2.jpg/v1/fill/w_80,h_40,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_10d3319ca3c0422c8f704a747e0b534b~mv2.jpg",
+  "https://static.wixstatic.com/media/c31b10_1a94b467f1694302813e2ff7601e0811~mv2.jpg/v1/fill/w_62,h_52,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_1a94b467f1694302813e2ff7601e0811~mv2.jpg",
+  "https://static.wixstatic.com/media/c31b10_79b628ced5e348a4850925d85ff2f013~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c31b10_79b628ced5e348a4850925d85ff2f013~mv2.jpg",
+  "https://static.wixstatic.com/media/11062b_ca1d837ce7194421b781ee7384061a8e~mv2.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_ca1d837ce7194421b781ee7384061a8e~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

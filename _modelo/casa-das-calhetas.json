@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa das Calhetas",
+ "local": "Ribeira Grande · São Miguel, Açores",
+ "cor": "#1F3A33",
+ "acento": "#37705F",
+ "etiqueta": "Turismo de habitação",
+ "kicker": "Turismo de habitação · Costa norte",
+ "titulo": "Um solar de 1723, junto ao mar.",
+ "sub": "Três quartos numa casa senhorial das Calhetas, com jardim inglês e pequeno-almoço incluído.",
+ "k_unid": "Os quartos",
+ "t_unid": "Três quartos, muita história.",
+ "morada": "Travessa do Morgado, Calhetas, Ribeira Grande",
+ "telefone": "962 566 588",
+ "destaques": [
+  "🏛️ Casa de 1723",
+  "🌳 Jardim inglês",
+  "☕ Pequeno-almoço",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,5",
+   "fonte": "Google",
+   "total": 24
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quarto duplo",
+   "desc": "Com vista para o jardim",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Twin e individual",
+   "desc": "O individual com vista para o mar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pequeno-almoço",
+   "desc": "Incluído em todos os quartos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa das Calhetas",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Coastline%2C_Calhetas%2C_S%C3%A3o_Miguel_Island%2C_Azores%2C_Portugal_%28PPL1-Corrected%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Jules Verne Times Two, CC BY-SA 4.0 · Wikimedia Commons"
+}

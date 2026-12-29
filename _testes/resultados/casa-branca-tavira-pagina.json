@@ -1,0 +1,33 @@
+{
+ "site": "https://www.casabranca-tavira.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casabranca-tavira.com/",
+ "emails": [
+  "lucasneto@me.com"
+ ],
+ "telefones": [
+  "+351 917 282 209",
+  "936840066",
+  "965473522"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa Branca Turismo Rural - Casa Branca Turismo Rural, Tavira, Algarve",
+ "feito_com": "Guestcentric website builder",
+ "imagens": [
+  "https://www.casabranca-tavira.com/media/casa-branca-bannerimage00162-2-.jpg",
+  "https://static.guestcentric.net/bin/fbc2c00ea2eb8ed7/casa-branca-bannerimage00162-2-.jpg",
+  "https://static.guestcentric.net/bin/fbc2c00ea2eb8ed7/casa-branca-imageLinkimage00162-2-1.jpg",
+  "https://static.guestcentric.net/bin/fbc2c00ea2eb8ed7/casa-branca-imageLinkimage00151-2-1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

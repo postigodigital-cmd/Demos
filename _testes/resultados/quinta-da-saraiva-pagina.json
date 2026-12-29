@@ -1,0 +1,55 @@
+{
+ "site": "https://www.quintadasaraiva.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadasaraiva.com",
+ "emails": [
+  "info@quintadasaraiva.com"
+ ],
+ "telefones": [
+  "+351 291 146 660",
+  "+351291000000",
+  "+351291146660"
+ ],
+ "instagram": [
+  "https://www.instagram.com/p/CvXurIVKOOl/?img_index=1",
+  "https://www.instagram.com/quintadasaraiva"
+ ],
+ "facebook": [
+  "https://www.facebook.com/QuintaDaSaraivaMadeira"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351967061791"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "fr",
+  "nl",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Home | Quinta da Saraiva | Madeira | Official Website",
+ "feito_com": null,
+ "imagens": [
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/header_offers.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/group_3650.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/img_master.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/img_master-1.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/clip_path_group-2.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/travel.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/timout-1.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/Artboard1_2-1.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/Artboard1-4.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/Artboard9-4.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/Artboard8-4.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1970/Artboard7-4.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

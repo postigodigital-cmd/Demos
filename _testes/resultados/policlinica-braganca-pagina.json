@@ -1,0 +1,45 @@
+{
+ "site": "https://www.policlinicabraganca.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.policlinicabraganca.pt",
+ "emails": [
+  "f18350@farmalink.pt"
+ ],
+ "telefones": [
+  "214748364",
+  "249 791 262",
+  "926 604 160"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://facebook.com/people/Policlinica-Bragança/100063738240954/?fref=ts"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send/?phone=926604160&text&type=phone_number&app_absent=0"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "A sua Clínica Médica em Casais da Igreja | Policlínica Bragança | Torres Novas",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/ChatGPT-Image-20_05_2026--14_18_45-444w.jpg",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/pexels-photo-8413183-444w.png",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/ChatGPT-Image-20_05_2026--14_18_45-640w.jpg",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/963-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/965-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/966-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/967-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/981-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/982-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/988-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/980-640w.webp",
+  "https://le-de.cdn-website.com/8aeeef77b832496c92ca1564b0e8a505/dms3rep/multi/opt/987-640w.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

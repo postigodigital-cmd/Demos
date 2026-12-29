@@ -1,0 +1,58 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "O Churrasco",
+ "marca": "O Churrasco",
+ "local": "Ponta Delgada · São Miguel, Açores",
+ "cor": "#2B1B17",
+ "acento": "#A8361F",
+ "etiqueta": "Grelhados na brasa",
+ "kicker": "Restaurante · Ponta Delgada",
+ "titulo": "Da brasa para a mesa.",
+ "sub": "Carnes na grelha a carvão, buffet e alguns pratos de mar, no centro de Ponta Delgada.",
+ "k_serv": "Menu",
+ "t_serv": "Hoje apetece brasa?",
+ "servicos": [
+  {
+   "nome": "Carnes na brasa",
+   "desc": "Entrecosto, picanha e entrecôte",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Buffet",
+   "desc": "Ao almoço e ao jantar"
+  },
+  {
+   "nome": "Do mar",
+   "desc": "Polvo grelhado e arroz de marisco"
+  },
+  {
+   "nome": "Vinhos",
+   "desc": "Regionais e nacionais"
+  }
+ ],
+ "horario": [
+  "12h00–15h00 e 18h00–23h00",
+  "Encerra à terça-feira"
+ ],
+ "telefone": "296 710 656",
+ "morada": "Rua da Misericórdia 36, Ponta Delgada",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🔥 Grelha a carvão",
+  "🍽️ Buffet",
+  "🐙 Polvo grelhado",
+  "📍 Ponta Delgada"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "André Luís",
+   "foto": "https://commons.wikimedia.org/wiki/File:Grilled_meat_%285838023392%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ]
+}

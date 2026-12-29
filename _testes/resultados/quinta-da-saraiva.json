@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadasaraiva.com",
+ "data": "2026-12-29T18:15:20.683Z",
+ "modo": "telemóvel",
+ "velocidade": 32,
+ "acessibilidade": 89,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "6.3 s",
+ "maior_conteudo": "17.6 s",
+ "tempo_total_bloqueio": "1,430 ms",
+ "estabilidade_cls": "0.008",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,53 @@
+{
+ "site": "https://www.qdvmadeira.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.qdvmadeira.com/",
+ "emails": [
+  "ie10-viewport-bug-workaround.js@1.0.0",
+  "info@qdvmadeira.com",
+  "jquery@3.3.1",
+  "lazysizes@4.0.1",
+  "leaflet@1.3.1",
+  "lodash3@3.10.1",
+  "moment@2.19.4",
+  "photoswipe@4.1.2",
+  "picturefill@3.0.2",
+  "proto-polyfill@1.5.0",
+  "smooth-scroll@12.1.5",
+  "swiper@4.0.7",
+  "vanilla-text-mask@3.2.2"
+ ],
+ "telefones": [
+  "+351 291 824 086"
+ ],
+ "instagram": [
+  "https://www.instagram.com/qdv_madeira/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/WelcomeToQuintaDasVinhas/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de",
+  "en",
+  "fr",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Hotel and Cottages in Calheta | Boutique Vineyard Hotel and Cottages",
+ "feito_com": null,
+ "imagens": [
+  "https://webbox.imgix.net/images/wwvgqgkdbnrqdefw/4f0b3b02-ff1d-4895-82d4-74fa66011265.png",
+  "https://webbox.imgix.net/images/wwvgqgkdbnrqdefw/a8cc7963-2201-4f59-82c6-a22be620a2f9.jpeg",
+  "https://webbox.imgix.net/images/wwvgqgkdbnrqdefw/7bbe2233-dabf-442f-9c2b-070c41395a37.png",
+  "https://webbox-assets.siteminder.com/assets/wwvgqgkdbnrqdefw/3adede33-10e1-4c36-a49f-47a32e4c5232.png",
+  "https://webbox-assets.siteminder.com/assets/wwvgqgkdbnrqdefw/9c66f682-2d69-4f9b-8963-dd176654f333.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

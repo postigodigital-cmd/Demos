@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Monte da Choça",
+ "local": "São Teotónio · Odemira",
+ "cor": "#24402F",
+ "acento": "#3F6F4C",
+ "etiqueta": "Casas de campo",
+ "kicker": "Casas de campo · Costa Vicentina",
+ "titulo": "O campo a cinco quilómetros do mar.",
+ "sub": "Cinco casas de taipa com piscina, em nove hectares, recebidos por Angélica e Rudolfo há mais de vinte anos.",
+ "k_unid": "As casas",
+ "t_unid": "Do estúdio ao T2.",
+ "morada": "Monte da Choça, São Teotónio, Odemira",
+ "telefone": "962 608 325",
+ "linguas": "PT · EN · DE",
+ "destaques": [
+  "🏊 Piscina",
+  "🥾 Rota Vicentina",
+  "🐐 Animais da quinta",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 117
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Três casas T2",
+   "desc": "Para quatro ou cinco pessoas, com cozinha",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "T1 e estúdio",
+   "desc": "Para casais, com lareira ou salamandra",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Nove hectares",
+   "desc": "Trilhos, árvores de fruto e animais",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Monte da Choça",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Praia_do_Carvalhal_-_Portugal_%2842187670741%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.ajsalvadinha.com",
+ "data": "2026-12-29T18:18:29.681Z",
+ "modo": "telemóvel",
+ "velocidade": 84,
+ "acessibilidade": 74,
+ "boas_praticas": 82,
+ "seo": 91,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "3.8 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

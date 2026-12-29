@@ -1,0 +1,16 @@
+{
+ "site": "https://montedovale.com/",
+ "data": "2026-12-29T18:14:37.772Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 92,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.5 s",
+ "maior_conteudo": "7.1 s",
+ "tempo_total_bloqueio": "160 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
