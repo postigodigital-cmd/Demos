@@ -1,0 +1,16 @@
+{
+ "site": "https://www.finecleaning.pt/",
+ "data": "2026-12-29T00:08:25.861Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 91,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "2.0 s",
+ "maior_conteudo": "7.1 s",
+ "tempo_total_bloqueio": "390 ms",
+ "estabilidade_cls": "0.01",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
