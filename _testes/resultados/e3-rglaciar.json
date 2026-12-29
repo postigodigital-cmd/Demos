@@ -1,0 +1,16 @@
+{
+ "site": "https://rglaciar.pt",
+ "data": "2026-12-29T22:51:45.201Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 83,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "4.5 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

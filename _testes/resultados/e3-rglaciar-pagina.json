@@ -1,0 +1,44 @@
+{
+ "site": "https://rglaciar.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://rglaciar.pt",
+ "emails": [],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "296 093 271",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/referenciaglaciar/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/referenciaglaciar/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Referência Glaciar",
+ "feito_com": null,
+ "imagens": [
+  "https://rglaciar.pt/wp-content/uploads/2023/02/facebook-rglaciar.jpg",
+  "https://rglaciar.pt/wp-content/uploads/2024/12/piscina-infinita-1920x1281.jpg",
+  "https://rglaciar.pt/wp-content/uploads/2023/04/rglaciar-imagem-v02-1920x376.png",
+  "https://rglaciar.pt/wp-content/uploads/2025/01/projetos-400x267.jpg",
+  "https://rglaciar.pt/wp-content/uploads/2025/01/piscina-400x261.jpg",
+  "https://rglaciar.pt/wp-content/uploads/2025/01/canalizacao-400x267.jpg",
+  "https://rglaciar.pt/wp-content/uploads/2025/01/porque-a-referencia-glaciar-e1736118868526.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

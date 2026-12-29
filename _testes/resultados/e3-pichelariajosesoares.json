@@ -1,0 +1,16 @@
+{
+ "site": "https://pichelariajosesoares.com",
+ "data": "2026-12-29T22:51:31.031Z",
+ "modo": "telemóvel",
+ "velocidade": 83,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "1.7 s",
+ "maior_conteudo": "4.5 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

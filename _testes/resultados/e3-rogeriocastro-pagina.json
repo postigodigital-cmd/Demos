@@ -1,0 +1,37 @@
+{
+ "site": "https://rogeriocastro.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.rogeriocastro.pt/",
+ "emails": [
+  "rogeriopmc@gmail.com"
+ ],
+ "telefones": [
+  "224 933 672",
+  "270232081",
+  "274326344",
+  "283.333333",
+  "916 291 195",
+  "919429510"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Rogério Castro - Estofador - Especialista em Restauro e Reparação de Estofos - Porto",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/bd0e52da23cb47668e493853c3d857b7/dms3rep/multi/opt/IMG-20221216-WA0005-1920w+%281%29-1920w.webp",
+  "https://le-de.cdn-website.com/bd0e52da23cb47668e493853c3d857b7/dms3rep/multi/opt/pexels-photo-2725675-640w.jpeg",
+  "https://le-de.cdn-website.com/bd0e52da23cb47668e493853c3d857b7/dms3rep/multi/opt/IMG-20230930-WA0000-3f30a48b-1920w-640w.webp",
+  "https://le-de.cdn-website.com/bd0e52da23cb47668e493853c3d857b7/dms3rep/multi/opt/livro_re-640w.webp",
+  "https://le-de.cdn-website.com/bd0e52da23cb47668e493853c3d857b7/dms3rep/multi/opt/iStock-1442115423-1920w-640w.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

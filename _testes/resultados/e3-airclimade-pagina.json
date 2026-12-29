@@ -1,0 +1,44 @@
+{
+ "site": "https://airclimade.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://airclimade.com",
+ "emails": [
+  "indri.kudiarto@gmail.com",
+  "info@airclimade.com"
+ ],
+ "telefones": [
+  "+351 964 891 907",
+  "+351964891907",
+  "964 891 907"
+ ],
+ "instagram": [
+  "https://www.instagram.com/airclimade/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Airclimade"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351964891907?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20%C3%A0%20Airclimade."
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en-US",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Empresa de Climatização na Madeira | Airclimade",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://airclimade.com/wp-content/uploads/2026/09/seorank.png",
+  "https://airclimade.com/wp-content/uploads/2026/11/airclimade-hero-sala-ar-condicionado-1024x683.webp",
+  "https://airclimade.com/wp-content/uploads/2026/09/airclimade_home1-1024x1024.png",
+  "https://airclimade.com/wp-content/uploads/2026/11/hero-tecnico-ajustado.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

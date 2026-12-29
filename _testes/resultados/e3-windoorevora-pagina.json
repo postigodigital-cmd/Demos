@@ -1,0 +1,36 @@
+{
+ "site": "https://windoorevora.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://windoorevora.pt",
+ "emails": [
+  "geral@windoorevora.pt"
+ ],
+ "telefones": [
+  "+351 266 704 854",
+  "+351 924 709 881",
+  "+351 960 362 705"
+ ],
+ "instagram": [
+  "https://www.instagram.com/windoorevora.pt/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send/?phone=351924709881&",
+  "https://api.whatsapp.com/send/?phone=351960362705&"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Janelas e Portas em PVC em Évora e Alentejo | Windoor",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://windoorevora.pt/wp-content/uploads/2024/12/E-nossos-descontos-tambem-1-e1734093732803.png",
+  "https://windoorevora.pt/wp-content/uploads/2024/12/PAGINA-INICIAL-CONTACTOS-SITE--724x1024.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
