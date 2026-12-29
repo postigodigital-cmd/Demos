@@ -1,0 +1,29 @@
+{
+ "site": "https://sos-pichelar.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://sos-pichelar.com",
+ "emails": [],
+ "telefones": [
+  "964 032 648"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Sos-pichelar - Empresa",
+ "feito_com": null,
+ "imagens": [
+  "http://sos-pichelar.com/smarty/templates/6/contactos.jpg",
+  "http://sos-pichelar.com/smarty/templates/6/photum.jpg",
+  "http://www.blogtok.com/paginas/25872/imagens/IMG4.jpg",
+  "http://www.blogtok.com/smarty/templates/6/topo_1024.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

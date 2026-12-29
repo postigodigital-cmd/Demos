@@ -1,0 +1,16 @@
+{
+ "site": "https://multiestores.pt",
+ "data": "2026-12-29T22:52:21.424Z",
+ "modo": "telemóvel",
+ "velocidade": 75,
+ "acessibilidade": 97,
+ "boas_praticas": 75,
+ "seo": 100,
+ "primeiro_conteudo": "2.4 s",
+ "maior_conteudo": "3.4 s",
+ "tempo_total_bloqueio": "480 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

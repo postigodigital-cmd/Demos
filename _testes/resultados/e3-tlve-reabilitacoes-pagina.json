@@ -1,0 +1,29 @@
+{
+ "site": "https://tlve-reabilitacoes.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.tlve-reabilitacoes.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/TLVE.Lda"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "TLVE - Reabilitações e Construção Civil",
+ "feito_com": "WordPress 5.6.1",
+ "imagens": [
+  "https://www.tlve-reabilitacoes.pt/wp-content/uploads/2015/08/construcao-civil-slide.jpg",
+  "https://www.tlve-reabilitacoes.pt/wp-content/uploads/2015/08/isolamento-slider.jpg",
+  "https://www.tlve-reabilitacoes.pt/wp-content/uploads/2015/08/remodelacoes-slider.jpg",
+  "https://www.tlve-reabilitacoes.pt/wp-content/uploads/2015/08/telhado-slider.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://moveishenriques.pt",
+ "data": "2026-12-29T22:53:00.340Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 91,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "2.1 s",
+ "maior_conteudo": "9.6 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

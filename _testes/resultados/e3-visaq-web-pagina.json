@@ -1,0 +1,43 @@
+{
+ "site": "https://visaq-web.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://visaq-web.com",
+ "emails": [
+  "geral@visaq-web.com"
+ ],
+ "telefones": [
+  "961 855 219",
+  "966 670 174"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/pages/Visaq-assist&",
+  "https://www.facebook.com/pages/Visaq-assistência24h/483236261782173"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2015,
+ "titulo": "Visaq | Canalizações e Climatizações",
+ "feito_com": null,
+ "imagens": [
+  "https:///images/slider/banner1.jpg",
+  "https:///images/slider/banner2.jpg",
+  "https:///images/slider/banner3.jpg",
+  "https:///images/mercado/climatizacao.jpg",
+  "https:///images/mercado/canalizacao.jpg",
+  "https:///images/mercado/biomassa.jpg",
+  "https:///images/marcas/baxi.jpg",
+  "https:///images/marcas/lg.jpg",
+  "https:///images/marcas/facody.jpg",
+  "https:///images/marcas/thermital.jpg",
+  "https:///images/marcas/zantia.jpg",
+  "https:///images/marcas/solahart.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

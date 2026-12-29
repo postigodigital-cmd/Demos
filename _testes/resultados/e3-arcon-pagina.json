@@ -1,0 +1,53 @@
+{
+ "site": "https://arcon.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.arcon.pt/",
+ "emails": [
+  "arcon.geral@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 933 257 636",
+  "200214358",
+  "201596078",
+  "201716738",
+  "202821781",
+  "204712054"
+ ],
+ "instagram": [
+  "https://www.instagram.com/arcon.madeira/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/arconmadeira"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Home Page | Arcon - AVAC - Climatização",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/391763_eaff67b2364b4a3cbd796ea5ed0e85a8%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/391763_eaff67b2364b4a3cbd796ea5ed0e85a8%7Emv2.jpg",
+  "https://static.wixstatic.com/media/391763_07a2a69269cd43709fee2a4c15a74906~mv2.png",
+  "https://static.wixstatic.com/media/11062b_e5682b07ba5f45fa9cc99bef05f42456f000.jpg/v1/fill/w_100,h_56,al_c,q_80,usm_0.66_1.00_0.01,blur_3,enc_avif,quality_auto/11062b_e5682b07ba5f45fa9cc99bef05f42456f000.jpg",
+  "https://static.wixstatic.com/media/391763_8ed9723714244397b9b19d9620656330~mv2.png/v1/fill/w_49,h_65,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/9706239a-f9d1-4d64-94da-47e862a8c88d.png",
+  "https://static.wixstatic.com/media/391763_44c3cacdffda4a589f233ee2e7324291~mv2.jpeg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/391763_44c3cacdffda4a589f233ee2e7324291~mv2.jpeg",
+  "https://static.wixstatic.com/media/391763_763fb6de2c284547834a474e93a3f4be~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/391763_763fb6de2c284547834a474e93a3f4be~mv2.jpg",
+  "https://static.wixstatic.com/media/391763_6c943c71392f4554bfbc72431555462d~mv2.jpg/v1/fit/w_886,h_664,q_90,enc_avif,quality_auto/391763_6c943c71392f4554bfbc72431555462d~mv2.jpg",
+  "https://static.wixstatic.com/media/391763_8a62460fdac64cb29e41991eb96458e3~mv2.jpeg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/391763_8a62460fdac64cb29e41991eb96458e3~mv2.jpeg",
+  "https://static.wixstatic.com/media/391763_d693a087f62a4212826ae351ec700e86~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/391763_d693a087f62a4212826ae351ec700e86~mv2.jpg",
+  "https://static.wixstatic.com/media/391763_0dfb7b3a010946ef87cff3eec2aa6678~mv2.jpeg/v1/fit/w_886,h_664,q_90,enc_avif,quality_auto/391763_0dfb7b3a010946ef87cff3eec2aa6678~mv2.jpeg",
+  "https://static.wixstatic.com/media/391763_d6fc3e1acec24ed9bf0e2ec3cd2b73ff~mv2.jpeg/v1/fit/w_886,h_664,q_90,enc_avif,quality_auto/391763_d6fc3e1acec24ed9bf0e2ec3cd2b73ff~mv2.jpeg",
+  "https://static.wixstatic.com/media/391763_9c253940c0a84834abaa41bb9c287447~mv2.jpeg/v1/fit/w_886,h_664,q_90,enc_avif,quality_auto/391763_9c253940c0a84834abaa41bb9c287447~mv2.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

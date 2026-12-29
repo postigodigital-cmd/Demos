@@ -1,0 +1,50 @@
+{
+ "site": "https://multiestores.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://multiestores.pt",
+ "emails": [
+  "info@multiestores.pt",
+  "info@multiestores.pt?subject=Pedido%20de%20garantia",
+  "o.seu@email.pt"
+ ],
+ "telefones": [
+  "+351 912 211 409",
+  "+351912211409",
+  "912 211 409",
+  "912211409"
+ ],
+ "instagram": [
+  "https://www.instagram.com/multiestores24hs/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/multiestores/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "/whatsapp",
+  "https://multiestores.pt/wp-content/plugins/creame-whatsapp-me/public/css/joinchat.min.css?ver=6.4.6",
+  "https://wa.me/351912211409?text="
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Reparação de Estores em Lisboa 24h | Multi Estores",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-hero.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-antes-depois.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-real-estore-novo-instalado.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-real-substituicao-em-curso.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-real-reparacao-em-altura.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-real-caixa-aberta.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-real-fita-rota.jpg",
+  "https://multiestores.pt/wp-content/uploads/2026/12/me-real-enrolador-novo.jpg"
+ ],
+ "acessibilidade": [
+  "https://multiestores.pt/declaracao-de-acessibilidade/"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,39 @@
+{
+ "site": "https://turmaresolvente.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://turmaresolvente.com",
+ "emails": [
+  "turmaresolvente@gmail.com"
+ ],
+ "telefones": [
+  "+351 928 063 670",
+  "928 063 670"
+ ],
+ "instagram": [
+  "https://www.instagram.com/turmaresolvente_canalizador/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/TRCanalizador/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351928063670"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Canalizador e eletricista em Viseu | Turma Resolvente",
+ "feito_com": null,
+ "imagens": [
+  "https:///media/turmaresolvente-fugas-de-agua-960x538.webp",
+  "https:///media/turmaresolvente-canalizacao-960x640.webp",
+  "https:///media/turmaresolvente-desentupimento-960x560.webp",
+  "https:///media/turmaresolvente-eletricidade.webp",
+  "https:///media/albergaria-depois-960x1280.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

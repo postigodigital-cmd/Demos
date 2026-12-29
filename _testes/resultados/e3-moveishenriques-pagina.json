@@ -1,0 +1,39 @@
+{
+ "site": "https://moveishenriques.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.moveishenriques.pt/",
+ "emails": [
+  "geral@moveishenriques.pt"
+ ],
+ "telefones": [
+  "210596573",
+  "221782332",
+  "261 241 221",
+  "261241221",
+  "263214713",
+  "270615543"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/movhenriques/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Móveis Henriques  | Móveis por medida - Torres Vedras",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/8f7f163c510b48f79960da3716219b09/dms3rep/multi/opt/292787993_536826321471355_7847664428293043799_n-1920w.jpg",
+  "https://le-de.cdn-website.com/8f7f163c510b48f79960da3716219b09/dms3rep/multi/opt/20221004_110012-2cefc101-640w.jpg",
+  "https://le-de.cdn-website.com/8f7f163c510b48f79960da3716219b09/dms3rep/multi/opt/modern-bathroom-with-shower.jpg_s-1024x1024-w-is-k-20-c-GAG17CEa5G61OZ8SgUsJ4cx04pdI5EKszBYq-eNEw-8-+%281%29+%281%29-640w.jpg",
+  "https://le-de.cdn-website.com/8f7f163c510b48f79960da3716219b09/dms3rep/multi/opt/SJ06-640w.jpg",
+  "https://le-de.cdn-website.com/8f7f163c510b48f79960da3716219b09/dms3rep/multi/opt/marie-george-buffet-consola-quadro-na-parede-cinza.jpg_s-1024x1024-w-is-k-20-c-dA-rOSm0IdhExdjiL7XM5F5vQbvwdTPBbgrlEABCRjo--640w.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
