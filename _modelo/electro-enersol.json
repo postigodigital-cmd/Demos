@@ -1,0 +1,98 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Electro Enersol",
+ "marca": "Electro Enersol",
+ "sigla": "EE",
+ "local": "Évora",
+ "etiqueta": "Évora",
+ "cor": "#3A3A1E",
+ "acento": "#8C5A00",
+ "titulo": "Casa fresca no verão e quente no inverno, em Évora.",
+ "sub": "Ar condicionado, aquecimento central, energia solar, ventilação e geotermia.",
+ "t_serv": "Conforto o ano inteiro",
+ "servicos": [
+  {
+   "nome": "Ar condicionado",
+   "desc": "Para casa e para o negócio",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Aquecimento central",
+   "desc": "Radiadores e caldeiras",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Energia solar",
+   "desc": "Aproveitar o sol do Alentejo",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Geotermia e ventilação",
+   "desc": "Soluções para o edifício inteiro",
+   "ico": "gota"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 40 anos",
+   "de atividade, segundo o Google"
+  ],
+  [
+   "Cinco áreas",
+   "Do ar condicionado à geotermia"
+  ]
+ ],
+ "detalhe": [
+  "Para que espaço?",
+  [
+   "Moradia",
+   "Apartamento",
+   "Loja ou escritório",
+   "Monte ou alojamento"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não aquece",
+   "Não arrefece",
+   "Perde água",
+   "Dá erro"
+  ]
+ ],
+ "dica": "Por exemplo: monte com 4 quartos e lareira",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não aquece",
+   "Arraiolos · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Energia solar",
+   "Évora",
+   2
+  ]
+ ],
+ "telefone": "266 759 320",
+ "email": "louro@electroenersol.com",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Woman_adjusting_air_conditioning_remote_in_modern_living_room_undefined.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "gailhampshire",
+   "foto": "https://commons.wikimedia.org/wiki/File:Living_room_with_radiator_%28_central_heating_throughout_ground_floor_rooms%29_-_Flickr_-_gailhampshire.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; gailhampshire, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

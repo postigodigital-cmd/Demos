@@ -1,0 +1,104 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Antártica Piscinas",
+ "marca": "Antártica",
+ "sigla": "AP",
+ "local": "Silveira, Torres Vedras",
+ "etiqueta": "Torres Vedras",
+ "cor": "#0C3B5E",
+ "acento": "#0A6A9C",
+ "titulo": "Água verde ou bomba parada? Mostre numa fotografia.",
+ "sub": "Construção, manutenção e assistência técnica de piscinas e spas, na Silveira, Torres Vedras.",
+ "t_serv": "Da obra à água limpa",
+ "servicos": [
+  {
+   "nome": "Construção de piscinas",
+   "desc": "Em casas e em hotelaria",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Manutenção",
+   "desc": "Limpeza, aspiração e filtros",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Assistência técnica",
+   "desc": "Reparação de equipamentos",
+   "ico": "chave"
+  },
+  {
+   "nome": "Spa e banho turco",
+   "desc": "Para casa ou para o alojamento",
+   "ico": "gota"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2002",
+   "na construção de piscinas"
+  ],
+  [
+   "Casa e hotelaria",
+   "Piscinas, spas e banho turco"
+  ],
+  [
+   "Assistência própria",
+   "Reparação de equipamentos"
+  ]
+ ],
+ "detalhe": [
+  "Em que ponto está?",
+  [
+   "Só a ideia",
+   "Tenho o espaço",
+   "A piscina já existe"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa com a piscina?",
+  [
+   "Água verde",
+   "Perde água",
+   "A bomba não liga",
+   "Filtro sujo"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: a água ficou verde depois da chuva",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é a piscina?",
+   "Localidade ou código postal",
+   "Local",
+   "Torres Vedras"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Água verde",
+   "Santa Cruz · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Construção de piscinas",
+   "Lourinhã",
+   2
+  ]
+ ],
+ "horario": [
+  "Segunda a sexta, 8h00 às 18h00"
+ ],
+ "morada": "Rua Principal, 41, Cerca, 2560-408 Silveira",
+ "telefone": "261 931 212",
+ "email": "geral@antarticapiscinas.pt",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
