@@ -1,0 +1,24 @@
+{
+ "site": "https://www.foztoldos.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.foztoldos.pt/",
+ "emails": [
+  "cardoso@foztoldos.pt"
+ ],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "FozToldos",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}
