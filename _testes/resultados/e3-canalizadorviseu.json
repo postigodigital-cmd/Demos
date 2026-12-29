@@ -1,0 +1,16 @@
+{
+ "site": "https://canalizadorviseu.pt",
+ "data": "2026-12-29T22:51:22.389Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 75,
+ "boas_praticas": 93,
+ "seo": 85,
+ "primeiro_conteudo": "3.5 s",
+ "maior_conteudo": "12.5 s",
+ "tempo_total_bloqueio": "420 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

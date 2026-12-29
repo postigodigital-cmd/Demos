@@ -1,0 +1,31 @@
+{
+ "site": "https://energiaja.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://energiaja.pt",
+ "emails": [
+  "geral@energiaja.pt"
+ ],
+ "telefones": [
+  "939 988 424"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/p/Energiajapt-61573464852161/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351939988424",
+  "https://wa.me/351939988424?text=Olá%2C%20gostaria%20de%20solicitar%20um%20orçamento."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Energia Já — Conforto e Eficiência",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

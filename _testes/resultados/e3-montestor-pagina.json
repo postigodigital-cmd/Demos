@@ -1,0 +1,41 @@
+{
+ "site": "https://montestor.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.montestor.com/",
+ "emails": [
+  "montestor@gmail.com"
+ ],
+ "telefones": [
+  "210663634",
+  "211622639",
+  "217085268",
+  "253858808",
+  "266 893 241",
+  "266 899 055"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/people/Montestor-Com%C3%A9rcio-e-Representa%C3%A7%C3%A3o-de-Estores-Lda/100066818674060/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Estores e Persianas - Montemor-O-Novo - Montestor",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/1slide9-1920w.jpg",
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/Montestor-Com%C3%A9rcio-640w.jpg",
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/1imagw-330w.jpg",
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/1slide-640w.jpg",
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/1slide1-640w.jpg",
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/1slide2-640w.jpg",
+  "https://le-de.cdn-website.com/d290cbaaca1847258a297da3bbbbccf3/dms3rep/multi/opt/livro-139w.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

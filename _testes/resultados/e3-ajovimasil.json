@@ -1,0 +1,16 @@
+{
+ "site": "https://ajovimasil.com",
+ "data": "2026-12-29T22:53:55.409Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 89,
+ "boas_praticas": 93,
+ "seo": 85,
+ "primeiro_conteudo": "4.3 s",
+ "maior_conteudo": "8.5 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0.004",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://vismarq.com",
+ "data": "2026-12-29T22:51:41.613Z",
+ "modo": "telemóvel",
+ "velocidade": 41,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "11.4 s",
+ "tempo_total_bloqueio": "1,290 ms",
+ "estabilidade_cls": "0.032",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
