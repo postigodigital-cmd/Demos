@@ -1,0 +1,60 @@
+{
+ "modelo": "luminosa",
+ "nome": "Quinta da Boa Ventura",
+ "marca": "Boa Ventura",
+ "local": "Samil · Bragança",
+ "cor": "#2F3F16",
+ "acento": "#5F7A12",
+ "etiqueta": "Agroturismo",
+ "kicker": "Agroturismo · Bragança",
+ "titulo": "Alecrim, Jasmim ou Villa Magnólia?",
+ "sub": "Cinco quartos e três villas com nomes de plantas, com piscina e ténis, às portas de Bragança.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Escolha pelo nome.",
+ "morada": "Estrada do Turismo 39, Cabeça Boa, Samil, Bragança",
+ "telefone": "961 639 111",
+ "destaques": [
+  "🌼 5 quartos e 3 villas",
+  "🏊 Piscina",
+  "🎾 Ténis",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,4",
+   "fonte": "Google",
+   "total": 137
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos com nome de planta",
+   "desc": "Sarmentinho, Lírio, Alecrim, Jasmim e Amor Perfeito",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Três villas",
+   "desc": "Magnólia, Alfazema e Azevinho",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina e ténis",
+   "desc": "Para todos os hóspedes",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Bikerhiker75",
+   "foto": "https://commons.wikimedia.org/wiki/File:Castelo_de_Bragan%C3%A7a_from_South.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Bikerhiker75, CC BY-SA 4.0 · Wikimedia Commons"
+}

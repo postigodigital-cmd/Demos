@@ -1,0 +1,66 @@
+{
+ "modelo": "luminosa",
+ "nome": "Paraíso Azul",
+ "local": "Serra · Tomar",
+ "cor": "#143F5E",
+ "acento": "#1B75A6",
+ "etiqueta": "Apartamentos na albufeira",
+ "kicker": "Apartamentos · Castelo do Bode",
+ "titulo": "Da varanda para a albufeira.",
+ "sub": "Apartamentos T1 e T2 com ar condicionado, piscina e acesso direto à água, em Castelo do Bode.",
+ "k_unid": "Os apartamentos",
+ "t_unid": "Quatro ou seis pessoas?",
+ "morada": "Vila Nova 52, Serra, 2300 Tomar",
+ "telefone": "965 852 838",
+ "destaques": [
+  "🌊 Acesso à água",
+  "🏊 Piscina",
+  "❄️ Ar condicionado",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,8",
+   "fonte": "Google",
+   "total": 208
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Apartamento T1",
+   "desc": "Até quatro pessoas, com kitchenette",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Apartamento T2",
+   "desc": "Até seis pessoas, com varanda",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "À beira da água",
+   "desc": "Com acesso direto à albufeira",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Paraíso Azul",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Albufeira_de_Castelo_de_Bode_-_Portugal_%285723000425%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Albufeira_de_Castelo_de_Bode_-_Portugal_%285986938725%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

@@ -1,0 +1,58 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "Restaurante São Pedro",
+ "marca": "São Pedro",
+ "local": "Ponta Delgada · São Miguel, Açores",
+ "cor": "#14202E",
+ "acento": "#9A6A1E",
+ "etiqueta": "Cozinha açoriana",
+ "kicker": "Cozinha açoriana · Clube Naval",
+ "titulo": "Açores à mesa, com vista para a marina.",
+ "sub": "Lapas grelhadas, almôndegas de alheira e bolo de bolacha, no Clube Naval de Ponta Delgada, desde 2004.",
+ "k_serv": "Menu",
+ "t_serv": "Para começar, lapas?",
+ "servicos": [
+  {
+   "nome": "Lapas grelhadas",
+   "desc": "Um clássico dos Açores",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Almôndegas de alheira",
+   "desc": "Para partilhar"
+  },
+  {
+   "nome": "Cozinha açoriana",
+   "desc": "Pratos de carne e de peixe"
+  },
+  {
+   "nome": "Bolo de bolacha",
+   "desc": "Para acabar bem"
+  }
+ ],
+ "horario": [
+  "12h00–15h00 e 19h00–22h00"
+ ],
+ "telefone": "296 285 276",
+ "morada": "Av. João Bosco Mota Amaral, Clube Naval, Ponta Delgada",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "⚓ Vista para a marina",
+  "🍽️ Desde 2004",
+  "🐚 Lapas grelhadas",
+  "📍 Ponta Delgada"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Robert Cutts",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponta_Delgada_Marina_%2816656159407%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Robert Cutts, CC BY 2.0 · Wikimedia Commons"
+}

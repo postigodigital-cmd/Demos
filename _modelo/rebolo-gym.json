@@ -1,0 +1,67 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Rebolo Gym",
+ "marca": "Rebolo Gym",
+ "local": "Funchal · Madeira",
+ "cor": "#0F2F33",
+ "acento": "#8A6400",
+ "etiqueta": "Ginásio no Funchal",
+ "kicker": "Ginásio · Funchal",
+ "titulo": "Mais de 70 máquinas para treinar a sério.",
+ "sub": "Treino de força e hipertrofia, com passes diários e semanais e uma primeira experiência gratuita.",
+ "k_serv": "Treinar",
+ "t_serv": "Como quer começar?",
+ "servicos": [
+  {
+   "nome": "Experiência gratuita",
+   "desc": "Conheça o espaço antes de decidir",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Treino de força",
+   "desc": "Mais de 70 máquinas e apoio de treinadores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Passes",
+   "desc": "Diários e semanais, para quem está de visita"
+  },
+  {
+   "nome": "Consultoria",
+   "desc": "Treino, nutrição e suplementação"
+  }
+ ],
+ "horario": [
+  "Telefone: 291 773 909"
+ ],
+ "telefone": "291 773 909",
+ "morada": "Rua Bela de São Tiago, Travessa das Torres 26, Funchal",
+ "cta1": "Quero experimentar",
+ "cta_curto": "Experimentar",
+ "destaques": [
+  "🏋️ Mais de 70 máquinas",
+  "🎟️ Passes diários",
+  "🎁 Experiência gratuita",
+  "📍 Funchal"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 322
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Woman_standing_in_front_of_a_dumbbell_rack_doing_bicep_curls.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Shixart1985, CC BY 2.0 · Wikimedia Commons"
+}

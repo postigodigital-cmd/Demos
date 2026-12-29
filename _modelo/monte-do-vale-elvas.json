@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Monte do Vale",
+ "local": "Vila Boim · Elvas",
+ "cor": "#3B2A1E",
+ "acento": "#B4540F",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Alto Alentejo",
+ "titulo": "Um monte alentejano com 106 hectares.",
+ "sub": "Sete quartos e um apartamento, com piscina, sauna, banho turco e sala com lareira.",
+ "k_unid": "O monte",
+ "t_unid": "Um quarto ou o monte inteiro.",
+ "morada": "Vila Boim, 7350-491 Elvas",
+ "telefone": "964 243 749",
+ "destaques": [
+  "🌳 106 hectares",
+  "🏊 Piscina",
+  "🔥 Lareira",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 84
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos e apartamento",
+   "desc": "Sete quartos e um apartamento",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina e sauna",
+   "desc": "E banho turco, para descansar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "O monte em exclusivo",
+   "desc": "Até 18 pessoas, em 106 hectares",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Monte do Vale",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "AndréMiranda77",
+   "foto": "https://commons.wikimedia.org/wiki/File:Olival_ao_P%C3%B4r_do_Sol.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: AndréMiranda77, CC BY-SA 3.0 · Wikimedia Commons"
+}

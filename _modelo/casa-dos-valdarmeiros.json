@@ -1,0 +1,59 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa dos Valdarmeiros",
+ "marca": "Valdarmeiros",
+ "local": "Vinhais · Trás-os-Montes",
+ "cor": "#3A2416",
+ "acento": "#8C4F1A",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Vinhais",
+ "titulo": "Lareira, forno de lenha e a serra à porta.",
+ "sub": "Cinco quartos numa casa com salas de lareira, cozinha tradicional, horta e animais, em Vinhais.",
+ "k_unid": "A casa",
+ "t_unid": "Vinhais, com tempo.",
+ "morada": "Bairro do Campo, 5320-306 Vinhais",
+ "telefone": "934 892 115",
+ "destaques": [
+  "🔥 Lareira",
+  "🍞 Forno de lenha",
+  "🐑 Horta e animais",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Cinco quartos",
+   "desc": "Três com casa de banho privativa",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Salas com lareira",
+   "desc": "E cozinha tradicional com forno de lenha",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Horta e animais",
+   "desc": "Em cerca de um hectare",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Parque_Natural_de_Montezinho_-_Portugal_%284035831166%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Parque_Biol%C3%B3gico_de_Vinhais_-_Portugal_%2826012454695%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

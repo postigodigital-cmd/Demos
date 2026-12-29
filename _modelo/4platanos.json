@@ -1,0 +1,65 @@
+{
+ "tipo": "restauracao",
+ "modelo": "mesa",
+ "nome": "4Plátanos",
+ "marca": "4Plátanos",
+ "local": "Santo António · São Miguel, Açores",
+ "cor": "#1C1A17",
+ "acento": "#A3331F",
+ "etiqueta": "Café e restaurante",
+ "kicker": "Café-restaurante · Santo António",
+ "titulo": "Lapas, bife e arroz de marisco à Plátano.",
+ "sub": "Cozinha de terça a domingo, das 7h às 22h, e bar aberto todos os dias, em Santo António.",
+ "k_serv": "Menu",
+ "t_serv": "O que vai ser hoje?",
+ "servicos": [
+  {
+   "nome": "Lapas grelhadas",
+   "desc": "E morcela com ananás",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Arroz de marisco",
+   "desc": "E filetes de abrótea"
+  },
+  {
+   "nome": "À Plátano",
+   "desc": "O bife e o bacalhau da casa"
+  },
+  {
+   "nome": "Vegetarianos",
+   "desc": "Também há, no menu"
+  }
+ ],
+ "horario": [
+  "Cozinha: terça a domingo, 7h00–22h00",
+  "Bar: todos os dias"
+ ],
+ "telefone": "296 918 241",
+ "morada": "Estrada Regional 39A, Santo António, Ponta Delgada",
+ "cta1": "Reservar mesa",
+ "destaques": [
+  "🥩 Bife à Plátano",
+  "🐚 Lapas grelhadas",
+  "🥗 Vegetarianos",
+  "📍 Santo António"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Juan Emilio Prades Bel",
+   "foto": "https://commons.wikimedia.org/wiki/File:Arroz_caldoso_con_bogavante_y_caldo_de_pescado.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Thomas Schoch",
+   "foto": "https://commons.wikimedia.org/wiki/File:Patella_vulgata_Madeira_1.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Juan Emilio Prades Bel, CC BY-SA 4.0 · Wikimedia Commons"
+}

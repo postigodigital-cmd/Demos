@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Casas do Capelo",
+ "local": "Capelo · Faial, Açores",
+ "cor": "#1D3B2A",
+ "acento": "#2F7A4B",
+ "etiqueta": "Casas de férias no Faial",
+ "kicker": "Casas de férias · Ilha do Faial",
+ "titulo": "Uma casa no Faial, à sua espera.",
+ "sub": "Sete casas no Capelo, entre o Varadouro e o Areeiro, recebidos por uma família desde 2000.",
+ "k_unid": "As casas",
+ "t_unid": "Qual combina com a sua viagem?",
+ "morada": "Capelo, Horta, Faial",
+ "telefone": "912 803 359",
+ "linguas": "PT · EN · FR",
+ "destaques": [
+  "🏡 7 casas",
+  "👨‍👩‍👧 Empresa familiar",
+  "📶 Wi-Fi",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 39
+  }
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "No Varadouro",
+   "desc": "Casa do Chafariz e Casa do Nuno, para duas ou quatro pessoas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "No Areeiro",
+   "desc": "Casa da Tia Garcia e Casa da Eduardina, para quatro",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Para casais",
+   "desc": "Casa do André, na Fajã, e Garden Oasis, na Ribeira do Cabo",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casas do Capelo",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Josep M. Gracia",
+   "foto": "https://commons.wikimedia.org/wiki/File:Capelinhos_Lighthouse_and_volcanic_coast%2C_Faial_Island%2C_2014.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Piscinas_Naturais_do_Varadouro_-_Ilha_do_Faial_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2853815050720%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Josep M. Gracia, CC BY-SA 4.0 · Wikimedia Commons"
+}
