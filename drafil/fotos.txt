@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg/1920px-Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Close-up_of_a_carpenters_hand_sandpapering_the_wood.jpg/1920px-Close-up_of_a_carpenters_hand_sandpapering_the_wood.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carpenter%27s_workshop.jpg/1920px-Carpenter%27s_workshop.jpg

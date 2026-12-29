@@ -1,2 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vineyard_during_sunrise_%28Unsplash%29.jpg/1920px-Vineyard_during_sunrise_%28Unsplash%29.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Vista_geral_do_Castelo_de_%C3%93bidos.jpg/1920px-Vista_geral_do_Castelo_de_%C3%93bidos.jpg

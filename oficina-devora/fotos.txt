@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Young_mechanic_with_modern_laptop_doing_car_diagnostic_at_automobile_repair.jpg/1920px-Young_mechanic_with_modern_laptop_doing_car_diagnostic_at_automobile_repair.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mechanic_repairing_car_engine.jpg/1920px-Mechanic_repairing_car_engine.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Auto_mechanic_checking_old_car_battery_voltage.jpg/1920px-Auto_mechanic_checking_old_car_battery_voltage.jpg
