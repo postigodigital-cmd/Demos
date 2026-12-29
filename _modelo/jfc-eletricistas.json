@@ -1,0 +1,104 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "JFC Eletricistas",
+ "marca": "JFC",
+ "sigla": "JFC",
+ "local": "Castelo Branco",
+ "etiqueta": "Castelo Branco",
+ "cor": "#1F3A5F",
+ "acento": "#A8481B",
+ "titulo": "Fotografe o quadro. Chegamos já a saber o que levar.",
+ "sub": "Instalações, avarias, iluminação e carregadores para carros elétricos, em Castelo Branco.",
+ "t_serv": "O que precisa de ligar?",
+ "servicos": [
+  {
+   "nome": "Avarias e reparações",
+   "desc": "Tomadas, circuitos e quadros",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Instalações novas",
+   "desc": "Casas, lojas e obras",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Iluminação",
+   "desc": "Interior e exterior",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Carregadores elétricos",
+   "desc": "Para o carro, em casa ou na empresa",
+   "ico": "tomada"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1970",
+   "em Castelo Branco"
+  ],
+  [
+   "Casas e empresas",
+   "Também construção e indústria"
+  ],
+  [
+   "Manutenção",
+   "preventiva de instalações"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Casa",
+   "Loja ou escritório",
+   "Obra nova",
+   "Indústria"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "O quadro dispara",
+   "Sem luz numa divisão",
+   "Tomada estragada",
+   "Outra avaria"
+  ]
+ ],
+ "dica": "Por exemplo: o quadro dispara quando ligo o forno",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "O quadro dispara",
+   "Alcains · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Carregadores elétricos",
+   "Castelo Branco",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": 42
+  }
+ ],
+ "morada": "Zona Industrial, Rua A, Lote J-4, 6000-459 Castelo Branco",
+ "telefone": "935 481 234",
+ "email": "geral@jfceletricistas.com",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Electric_circuit_breaker_fuse_box_in_private_home.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

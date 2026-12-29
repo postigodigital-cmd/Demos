@@ -1,0 +1,110 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Villa Jardins",
+ "marca": "Villa Jardins",
+ "sigla": "VJ",
+ "local": "Porto e Braga",
+ "etiqueta": "Porto e Braga",
+ "cor": "#1D4A2C",
+ "acento": "#2F6F3E",
+ "titulo": "Um jardim tratado, sem ter de se lembrar dele.",
+ "sub": "Construção e manutenção de jardins, rega e limpeza de terrenos, nos distritos do Porto e de Braga.",
+ "t_serv": "O que o seu jardim precisa",
+ "servicos": [
+  {
+   "nome": "Manutenção de jardins",
+   "desc": "Relva, sebes e canteiros",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Construção de jardins",
+   "desc": "Do terreno ao jardim pronto",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Sistemas de rega",
+   "desc": "Instalação à medida do espaço",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Limpeza de terrenos",
+   "desc": "Matas e terrenos, na altura certa",
+   "ico": "sol"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 25 anos",
+   "de experiência em jardinagem"
+  ],
+  [
+   "Porto e Braga",
+   "Distritos onde trabalham"
+  ],
+  [
+   "Horário flexível",
+   "Combinado com cada cliente"
+  ]
+ ],
+ "zonas": [
+  "Porto",
+  "Braga",
+  "Trofa",
+  "Santo Tirso",
+  "Vila Nova de Famalicão"
+ ],
+ "detalhe": [
+  "Que tamanho tem?",
+  [
+   "Até 100 m²",
+   "100 a 500 m²",
+   "Mais de 500 m²",
+   "Não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: relva com falhas e uma sebe de 20 m",
+ "textos": {
+  "local": [
+   "Onde é o jardim?",
+   "Localidade ou código postal",
+   "Local",
+   "Trofa"
+  ],
+  "l_pedir": "Experimente: escolha o trabalho, junte fotografias do jardim e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Limpeza de terrenos",
+   "Santo Tirso · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Manutenção de jardins",
+   "Trofa",
+   2
+  ]
+ ],
+ "telefone": "912 413 765",
+ "email": "geral@villajardins.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Bright_garden_with_flowers_and_trees.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Acabashi",
+   "foto": "https://commons.wikimedia.org/wiki/File:City_of_London_Cemetery_Memorial_Garden_sprinkler_9.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Acabashi, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

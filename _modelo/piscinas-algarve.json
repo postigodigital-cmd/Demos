@@ -1,0 +1,106 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Piscinas Algarve",
+ "marca": "Piscinas Algarve",
+ "sigla": "PA",
+ "local": "Gorjões, Faro",
+ "etiqueta": "Faro",
+ "cor": "#0D3440",
+ "acento": "#0B6E8C",
+ "titulo": "A sua piscina começa com uma fotografia do terreno.",
+ "sub": "Construção, desenho e reparação de piscinas, com o espaço à volta incluído, no Algarve.",
+ "t_serv": "Da ideia ao primeiro mergulho",
+ "servicos": [
+  {
+   "nome": "Construção",
+   "desc": "Desenho e obra à medida do espaço",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Remodelação",
+   "desc": "Dar vida nova a uma piscina antiga",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Reparação",
+   "desc": "Fugas, revestimento e equipamento",
+   "ico": "chave"
+  },
+  {
+   "nome": "À volta da piscina",
+   "desc": "Pátios, decks, pérgolas e spas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 30 anos",
+   "de experiência"
+  ],
+  [
+   "Desenho e obra",
+   "A piscina e o espaço à volta"
+  ]
+ ],
+ "detalhe": [
+  "Em que ponto está?",
+  [
+   "Só a ideia",
+   "Tenho projeto",
+   "A piscina já existe"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: 8 por 4 m, com degraus largos",
+ "textos": {
+  "local": [
+   "Onde é a casa?",
+   "Localidade ou código postal",
+   "Local",
+   "Loulé"
+  ],
+  "l_pedir": "Experimente: junte fotografias do terreno ou da piscina e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Remodelação",
+   "Tavira · 4 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Construção",
+   "Loulé",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,8",
+   "total": 10
+  }
+ ],
+ "morada": "Santa Bárbara de Nexe 611A, 8005-488 Gorjões, Faro",
+ "telefone": "962 482 309",
+ "email": "info@piscinasalgarve.com",
+ "creditos": [
+  {
+   "autor": "Kgbo",
+   "foto": "https://commons.wikimedia.org/wiki/File:Backyard_swimming_pool_in_Queensland.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Mwirig",
+   "foto": "https://commons.wikimedia.org/wiki/File:Backyard_Las_Vegas_Pool.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Kgbo, CC BY-SA 4.0; Mwirig, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

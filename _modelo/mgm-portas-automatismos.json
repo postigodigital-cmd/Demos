@@ -1,0 +1,113 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Portas e Automatismos MGM",
+ "marca": "MGM",
+ "sigla": "MGM",
+ "local": "Pousos, Leiria",
+ "etiqueta": "Portões · Leiria",
+ "cor": "#2A2A2D",
+ "acento": "#B3231C",
+ "titulo": "O portão não abre? Conte-nos em um minuto.",
+ "sub": "Portas seccionadas, portões, portas de vidro automáticas e assistência, em Leiria.",
+ "t_serv": "Para casa, para a loja e para o armazém",
+ "servicos": [
+  {
+   "nome": "Portas seccionadas",
+   "desc": "Para garagens e armazéns",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portões",
+   "desc": "De correr e de batente",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Portas automáticas",
+   "desc": "Em vidro, para lojas e serviços",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Grades de enrolar",
+   "desc": "Segurança para montras e entradas",
+   "ico": "loja"
+  }
+ ],
+ "factos": [
+  [
+   "60 anos",
+   "de experiência, segundo a empresa"
+  ],
+  [
+   "Assistência",
+   "e reparação de portas e automatismos"
+  ],
+  [
+   "Manutenção",
+   "preventiva, com visita marcada"
+  ]
+ ],
+ "detalhe": [
+  "Já tem porta ou portão?",
+  [
+   "Sim, é para trocar",
+   "Não, é novo",
+   "É para automatizar"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não abre",
+   "Não fecha",
+   "O comando não responde",
+   "Faz barulho"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: para a meio e volta a abrir",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "para_que": "Para que porta?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Leiria"
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "O comando não responde",
+   "Batalha · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Portas seccionadas",
+   "Leiria",
+   2
+  ]
+ ],
+ "horario": [
+  "Segunda a sexta, 9h00 às 13h00 e 14h00 às 18h00"
+ ],
+ "morada": "Rua Coronel José Pereira Pascoal, 59, 2410-234 Pousos, Leiria",
+ "telefone": "244 800 210",
+ "email": "geral@mariogracamendes.com",
+ "creditos": [
+  {
+   "autor": "Doordoctor",
+   "foto": "https://commons.wikimedia.org/wiki/File:Garage_Doors_Markham.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Doordoctor, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

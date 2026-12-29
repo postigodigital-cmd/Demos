@@ -1,0 +1,132 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "MG Mudanças",
+ "marca": "MG Mudanças",
+ "sigla": "MG",
+ "local": "Seixal",
+ "etiqueta": "Mudanças · Seixal",
+ "cor": "#10294F",
+ "acento": "#B5241B",
+ "titulo": "Mostre o que vai mudar. O orçamento fica mais certo.",
+ "sub": "Mudanças de casa, escritórios e lojas, com embalamento, desmontagem e montagem.",
+ "t_serv": "Do sofá à última caixa",
+ "servicos": [
+  {
+   "nome": "Mudança de casa",
+   "desc": "Com desmontagem e montagem dos móveis",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escritórios e lojas",
+   "desc": "Mudança planeada com a equipa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Embalamento",
+   "desc": "Película, enchimento e cartão canelado",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Elevador exterior",
+   "desc": "Para pisos altos e móveis grandes",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "12 anos",
+   "de trabalho, segundo a empresa"
+  ],
+  [
+   "Todo o país",
+   "E também para a Europa"
+  ],
+  [
+   "Armazenagem",
+   "em boxes, se for preciso esperar"
+  ]
+ ],
+ "zonas": [
+  "Seixal",
+  "Almada",
+  "Barreiro",
+  "Moita",
+  "Montijo",
+  "Alcochete",
+  "Setúbal",
+  "Sesimbra",
+  "Lisboa",
+  "Oeiras",
+  "Cascais",
+  "Sintra",
+  "Loures"
+ ],
+ "detalhe": [
+  "Que casa é?",
+  [
+   "T0 ou T1",
+   "T2 ou T3",
+   "T4 ou maior",
+   "Escritório ou loja"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: 3.º andar sem elevador, com um piano",
+ "textos": {
+  "local": [
+   "De onde para onde?",
+   "Por exemplo: Amora para Setúbal",
+   "Percurso",
+   "Amora para Setúbal"
+  ],
+  "l_pedir": "Experimente: fotografe as divisões, diga de onde para onde, e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver o volume? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Confirmamos a hora na véspera da mudança."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Mudança de casa",
+   "Almada para Montijo · 4 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Embalamento",
+   "Seixal",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,6",
+   "total": 113
+  }
+ ],
+ "morada": "Rua Dr. Emídio Guilherme Garcia Mendes, 2845-608 Amora",
+ "telefone": "924 740 687",
+ "email": "geral@mgmudancas.pt",
+ "creditos": [
+  {
+   "autor": "brownpau",
+   "foto": "https://commons.wikimedia.org/wiki/File:An_Overview_of_Moving_Companies_and_Their_Use_of_Moving_Boxes.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: brownpau, CC BY 2.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

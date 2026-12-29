@@ -1,0 +1,160 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Felisberto Reboques",
+ "marca": "Felisberto",
+ "sigla": "FR",
+ "local": "Santa Cruz, Madeira",
+ "etiqueta": "24 horas · Madeira",
+ "cor": "#0B4A3A",
+ "acento": "#8A6100",
+ "titulo": "O carro parou? Diga onde está e o que aconteceu.",
+ "sub": "Reboque e pronto-socorro automóvel em toda a Madeira, 24 horas por dia.",
+ "t_serv": "O que precisa de rebocar?",
+ "servicos": [
+  {
+   "nome": "Ligeiros",
+   "desc": "Avaria ou acidente",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Motas",
+   "desc": "Recolha e transporte",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Furgões",
+   "desc": "Particulares e empresas",
+   "ico": "chave"
+  },
+  {
+   "nome": "Pesados até 7500 kg",
+   "desc": "Recolha e transporte",
+   "ico": "alerta"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1994",
+   "no serviço de reboque"
+  ],
+  [
+   "24 horas",
+   "Todos os dias do ano"
+  ],
+  [
+   "Toda a Madeira",
+   "E transporte de viaturas em Porto Santo"
+  ]
+ ],
+ "zonas": [
+  "Santa Cruz",
+  "Funchal",
+  "Machico",
+  "Câmara de Lobos",
+  "Ribeira Brava",
+  "Ponta do Sol",
+  "Calheta",
+  "Santana",
+  "São Vicente",
+  "Porto Moniz",
+  "Porto Santo"
+ ],
+ "detalhe": [
+  "O veículo anda?",
+  [
+   "Anda",
+   "Não anda",
+   "Está acidentado"
+  ]
+ ],
+ "assistencia": [
+  "O que aconteceu?",
+  [
+   "Não pega",
+   "Furo",
+   "Acidente",
+   "Outra avaria"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: estou na berma, antes do túnel",
+ "textos": {
+  "visita": "Marcação",
+  "fases": [
+   "Recebido",
+   "Recolha marcada",
+   "Valor enviado",
+   "Aceite"
+  ],
+  "botoes": [
+   "Marcar recolha",
+   "Enviar valor",
+   "Marcar como aceite"
+  ],
+  "feito": "Recolha pedida para",
+  "para_que": "Que veículo é?",
+  "local": [
+   "Onde está o veículo?",
+   "Estrada ou freguesia",
+   "Local",
+   "Via Rápida, Caniço"
+  ],
+  "cta": [
+   "Pedir reboque",
+   "Reboque"
+  ],
+  "t_pedir": "Tudo numa mensagem",
+  "l_pedir": "Experimente: diga onde está e junte uma fotografia, e veja como o pedido chega. Numa urgência, o telefone continua a ser o mais rápido.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Ligamos já para confirmar o local.",
+   "a recolha ficou marcada{v}. Se precisar de mudar, basta responder a esta mensagem.",
+   "enviámos o valor do transporte. Só avançamos com o seu acordo. Ficou com alguma dúvida?",
+   "obrigado pela confiança. Avisamos assim que o veículo for entregue."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não pega",
+   "Aeroporto, Santa Cruz · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Furgões",
+   "Machico para o Funchal",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": 53
+  }
+ ],
+ "horario": [
+  "Todos os dias, 24 horas"
+ ],
+ "morada": "Estrada do Lombo, Gaula, Santa Cruz, Madeira",
+ "telefone": "919 402 677",
+ "email": "geral@felisbertoreboques.pt",
+ "creditos": [
+  {
+   "autor": "Michael Gaylard",
+   "foto": "https://commons.wikimedia.org/wiki/File:Madeira_-_Curral_Das_Freiras_-_Mountainside_Road_%287645776974%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Nesnad",
+   "foto": "https://commons.wikimedia.org/wiki/File:Broken-down_car_on_side_of_road_-_kanagawa_japan_-_2017_6_11.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Michael Gaylard, CC BY 2.0; Nesnad, CC BY 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

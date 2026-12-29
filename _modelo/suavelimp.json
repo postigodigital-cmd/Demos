@@ -1,0 +1,133 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Suavelimp",
+ "marca": "Suavelimp",
+ "sigla": "SL",
+ "local": "Leiria",
+ "etiqueta": "Limpezas · Leiria",
+ "cor": "#17406B",
+ "acento": "#0B6F80",
+ "titulo": "Uma casa ou um prédio limpo, com tudo combinado antes.",
+ "sub": "Limpeza de casas, condomínios, escritórios e fim de obra, na zona de Leiria.",
+ "t_serv": "Que espaço quer limpar?",
+ "servicos": [
+  {
+   "nome": "Casas",
+   "desc": "Limpeza doméstica e engomadoria",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Condomínios",
+   "desc": "Escadas, entradas e garagens",
+   "ico": "pessoas"
+  },
+  {
+   "nome": "Escritórios e lojas",
+   "desc": "Limpeza regular, com vidros e montras",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Fim de obra ou mudança",
+   "desc": "Limpeza pontual, antes de entrar",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Com seguro",
+   "Acidentes de trabalho e responsabilidade civil"
+  ],
+  [
+   "Particulares e empresas",
+   "Casas, condomínios e indústria"
+  ],
+  [
+   "Também ao sábado",
+   "Atendimento de manhã, 9h00 às 13h00"
+  ]
+ ],
+ "detalhe": [
+  "Com que frequência?",
+  [
+   "Uma vez",
+   "Todas as semanas",
+   "De 15 em 15 dias",
+   "Ainda não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: prédio de 4 andares, sem elevador",
+ "textos": {
+  "para_que": "Que espaço é?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local"
+  ],
+  "l_pedir": "Experimente: escolha o espaço e a frequência, junte fotografias e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver o espaço? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Se precisar de mudar, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Confirmamos o dia da primeira limpeza por aqui."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Condomínios",
+   "Marinha Grande · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Escritórios e lojas",
+   "Leiria",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,5",
+   "total": 100
+  }
+ ],
+ "horario": [
+  "Segunda a sexta, 9h00 às 13h00 e 14h00 às 19h30",
+  "Sábado, 9h00 às 13h00"
+ ],
+ "morada": "Rua Paulo VI, Bloco A, Lote 5, Escritório 4, 2410-149 Leiria",
+ "telefone": "911 737 679",
+ "email": "geral@suavelimp.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Woman_cleaning_kitchen_cabinets_in_a_bright_home.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Person_cleaning_living_room_floor_with_vacuum_cleaner_in_modern_home.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Middle-aged_woman_cleaning_a_window_with_a_cloth_and_spray_cleaner.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cleaning_the_floor_with_a_vacuum_cleaner_in_a_home_setting.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

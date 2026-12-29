@@ -1,0 +1,106 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Granimanos",
+ "marca": "Granimanos",
+ "sigla": "G",
+ "local": "Airão São João, Guimarães",
+ "etiqueta": "Pedra · Guimarães",
+ "cor": "#2B2B2E",
+ "acento": "#9A5410",
+ "titulo": "A bancada certa começa numa fotografia da cozinha.",
+ "sub": "Cozinhas, casas de banho e revestimentos em quartzo, mármore e granito.",
+ "t_serv": "Pedra para cada espaço",
+ "servicos": [
+  {
+   "nome": "Cozinhas",
+   "desc": "Bancadas, ilhas e frentes",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casas de banho",
+   "desc": "Lavatórios e bancadas à medida",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Revestimentos interiores",
+   "desc": "Paredes, pavimentos e escadas",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Revestimentos exteriores",
+   "desc": "Fachadas, muros e pátios",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Três materiais",
+   "Quartzo, mármore e granito"
+  ],
+  [
+   "Ver a chapa inteira",
+   "em tamanho real, no armazém"
+  ]
+ ],
+ "detalhe": [
+  "Que material prefere?",
+  [
+   "Quartzo",
+   "Mármore",
+   "Granito",
+   "Ainda não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: bancada em L, 2,80 m por 1,60 m",
+ "textos": {
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos marcar um dia para tirar medidas ou para ver as chapas no armazém?",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos na véspera da montagem."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Cozinhas",
+   "Braga · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Casas de banho",
+   "Guimarães",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,6",
+   "total": 75
+  }
+ ],
+ "morada": "Rua São João Baptista, 105, 4805-494 Airão São João, Guimarães",
+ "telefone": "252 996 980",
+ "email": "geral@granimanos.com",
+ "creditos": [
+  {
+   "autor": "Chris Feser",
+   "foto": "https://commons.wikimedia.org/wiki/File:Kitchen_stone_countertops.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "PattayaPatrol",
+   "foto": "https://commons.wikimedia.org/wiki/File:DZ6_0462_A_clean_marble-tiled_hotel_bathroom_with_a_granite_sink_countertop_large_mirror_and_a_shower_tucked_behind_a_curved_curtain_rod.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Chris Feser, CC BY 2.0; PattayaPatrol, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
