@@ -1,0 +1,16 @@
+{
+ "site": "https://www.carpiguima.pt/",
+ "data": "2026-12-29T00:13:49.616Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 85,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "5.7 s",
+ "maior_conteudo": "10.0 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
