@@ -23,6 +23,7 @@ TABELA = [
     ('<b>Excecional</b> · 20 comentários no Booking.com', '<b>Exceptional</b> · 20 reviews on Booking.com',
      '<b>Exceptionnel</b> · 20 commentaires sur Booking.com', '<b>Excepcional</b> · 20 comentarios en Booking.com'),
     ('>9,6<', '>9.6<', '>9,6<', '>9,6<'),
+    ('>4,7<', '>4.7<', '>4,7<', '>4,7<'),
     # a quinta
     ('Rodeada de caminhos de pastores.', 'Surrounded by shepherds’ paths.', 'Entourée de chemins de bergers.', 'Rodeada de caminos de pastores.'),
     ('O nome vem de "Quinta do Cerco": uma propriedade cercada pelos caminhos por onde os pastores levavam os rebanhos. Com o tempo, a língua do povo fez dela Quinta do Circo, e assim ficou.',
@@ -169,6 +170,14 @@ TABELA = [
      '<b>Exceptionnel</b><span>20 commentaires sur Booking.com · Propreté 9,6 · Personnel 9,6',
      '<b>Excepcional</b><span>20 comentarios en Booking.com · Limpieza 9,6 · Personal 9,6'),
     ('· Booking.com</cite>', '· Booking.com (in Portuguese)</cite>', '· Booking.com (en portugais)</cite>', '· Booking.com (en portugués)</cite>'),
+    ('· Google</cite>', '· Google (in Portuguese)</cite>', '· Google (en portugais)</cite>', '· Google (en portugués)</cite>'),
+    ('<b>No Google</b><span>42 avaliações · 32 de 5 estrelas', '<b>On Google</b><span>42 reviews · 32 five-star', '<b>Sur Google</b><span>42 avis · 32 à 5 étoiles', '<b>En Google</b><span>42 opiniones · 32 de 5 estrellas'),
+    ('aria-label="Opiniões dos hóspedes"', 'aria-label="Guest reviews"', 'aria-label="Avis des hôtes"', 'aria-label="Opiniones de los huéspedes"'),
+    ('aria-roledescription="carrossel"', 'aria-roledescription="carousel"', 'aria-roledescription="carrousel"', 'aria-roledescription="carrusel"'),
+    ('title="Ouvir a página"', 'title="Listen to this page"', 'title="Écouter la page"', 'title="Escuchar la página"'),
+    ('title="Parar o movimento"', 'title="Pause the motion"', 'title="Arrêter le mouvement"', 'title="Parar el movimiento"'),
+    ('aria-label="Opinião anterior"', 'aria-label="Previous review"', 'aria-label="Avis précédent"', 'aria-label="Opinión anterior"'),
+    ('aria-label="Opinião seguinte"', 'aria-label="Next review"', 'aria-label="Avis suivant"', 'aria-label="Opinión siguiente"'),
     # reservar
     ('Reserve diretamente connosco.', 'Book directly with us.', 'Réservez directement chez nous.', 'Reserve directamente con nosotros.'),
     ('Diga-nos as datas e quantas pessoas são. Respondemos pessoalmente, sem intermediários.', 'Tell us your dates and how many you are. We reply personally, with no middlemen.',

@@ -138,10 +138,10 @@ h2{font:400 clamp(30px,4.4vw,46px)/1.1 var(--serif);color:var(--verde);margin:12
 .top-op{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .nb{background:#003b95;color:#fff;font:700 26px var(--sans);border-radius:12px 12px 12px 0;padding:10px 14px}
 .top-op b{font:400 24px var(--serif);color:var(--verde);display:block}.top-op span{font-size:14px;color:var(--suave)}
-.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.ops{display:flex;gap:14px;margin-top:30px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:4px}.ops::-webkit-scrollbar{display:none}.ops blockquote{flex:0 0 calc((100% - 28px)/3);scroll-snap-align:start;margin:0}.carr-n{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}.cb{width:44px;height:44px;border-radius:50%;border:1px solid #d9cfbd;background:#fff;color:var(--verde);font:400 26px/1 var(--sans);cursor:pointer}.top-op .nb.nb-g{background:#fff;color:var(--verde);border:1px solid #d9cfbd;margin-left:14px}@media(prefers-reduced-motion:reduce){.ops{scroll-behavior:auto}}
 .ops blockquote{background:#fff;border:1px solid #e8dfcf;border-radius:16px;padding:22px;font:400 17px/1.55 var(--serif);color:#34352c}
 .ops cite{display:block;margin-top:12px;font:600 13px var(--sans);font-style:normal;color:var(--suave)}
-@media(max-width:860px){.ops{grid-template-columns:1fr}}
+@media(max-width:860px){.ops blockquote{flex-basis:86%}.carr-n{justify-content:flex-start}.top-op .nb.nb-g{margin-left:0}}
 
 /* reservar */
 .reservar{background:var(--creme)}
@@ -195,9 +195,9 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 @media(max-width:560px){.pedido .pg2{grid-template-columns:1fr}}
 .leg a{color:inherit}
 /* botões no topo da fotografia */
-.topo-btns{position:absolute;top:16px;left:max(22px,calc((100% - 1120px)/2));z-index:3;display:flex;gap:8px;flex-wrap:wrap}
-.tb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:7px 12px;border:0;border-radius:999px;background:rgba(255,255,255,.82);color:#1E3227;font:600 13px var(--sans);cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.tb svg{width:16px;height:16px;fill:currentColor}
+.topo-btns{position:absolute;top:12px;left:max(22px,calc((100% - 1120px)/2));z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.tb{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(20,30,28,.35);color:#fff;cursor:pointer;opacity:.75;transition:opacity .2s,background .2s}.tb:hover,.tb:focus-visible{opacity:1;background:rgba(20,30,28,.6)}.tb span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tb svg{width:15px;height:15px;fill:currentColor}
 .hero.parado .bg,.hero.parado .wrap>*{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){#parar{display:none}}
 /* botão de contacto */
@@ -233,7 +233,7 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
 <main id="conteudo">
 <div class="hero">
   <div class="bg bg1" aria-hidden="true"></div><div class="bg bg2" aria-hidden="true"></div>
-  <div class="topo-btns"><button type="button" class="tb" id="ouvir" hidden data-on="Ouvir a página" data-off="Parar a leitura"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Ouvir a página</span></button><button type="button" class="tb" id="parar" data-on="Parar o movimento" data-off="Retomar o movimento" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span>Parar o movimento</span></button></div>
+  <div class="topo-btns"><button type="button" class="tb" id="ouvir" hidden title="Ouvir a página" data-on="Ouvir a página" data-off="Parar a leitura"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Ouvir a página</span></button><button type="button" class="tb" id="parar" title="Parar o movimento" data-on="Parar o movimento" data-off="Retomar o movimento" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><span>Parar o movimento</span></button></div>
   <div class="wrap">
     <div class="k">Turismo rural · Bouça · Cortes do Meio</div>
     <h1>Uma casa de pedra no sopé da Serra.</h1>
@@ -380,11 +380,22 @@ footer .leg{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,2
   <div class="wrap">
     <div class="rv k t">Opiniões</div>
     <h2 class="rv">O que dizem os hóspedes.</h2>
-    <div class="rv top-op"><span class="nb">9,6</span><div><b>Excecional</b><span>20 comentários no Booking.com · Limpeza 9,6 · Funcionários 9,6</span></div></div>
-    <div class="rv ops">
+    <div class="rv top-op"><span class="nb">9,6</span><div><b>Excecional</b><span>20 comentários no Booking.com · Limpeza 9,6 · Funcionários 9,6</span></div><span class="nb nb-g">4,7</span><div><b>No Google</b><span>42 avaliações · 32 de 5 estrelas</span></div></div>
+    <div class="rv carr" aria-roledescription="carrossel" aria-label="Opiniões dos hóspedes">
+      <div class="ops" id="ops" tabindex="0">
       <blockquote>"Ambiente muito acolhedor, vista muito gira, o proprietário muito simpático e prestável."<cite>João · Booking.com</cite></blockquote>
+      <blockquote>"Adorámos a hospitalidade dos donos da quinta. Super simpáticos! Gostámos muito do ambiente, da tranquilidade da quinta, da piscina maravilhosa e do som dos animais."<cite>Manuela · Google</cite></blockquote>
       <blockquote>"Boa tarde, gostamos muito de tudo. A localização é ótima, ao redor da montanha, com um rio abaixo."<cite>Oleg · Booking.com</cite></blockquote>
+      <blockquote>"Casa grande, confortável e bem equipada, num local muito tranquilo e lindo, onde se pode passear junto ao rio."<cite>Jorge · Google</cite></blockquote>
+      <blockquote>"Espaço fantástico de pessoas fantásticas!"<cite>Irina · Google</cite></blockquote>
       <blockquote>"Piscina e espaço envolvente bem cuidado e agradável. Trilhos e rio perto para passeios pedestres."<cite>Nuno · Booking.com</cite></blockquote>
+      <blockquote>"Muito acolhedora, uma paisagem linda!"<cite>Joana · Google</cite></blockquote>
+      <blockquote>"Excelente local para descansar. Lindo."<cite>Miguel · Google</cite></blockquote>
+      <blockquote>"Verdadeira experiência de montanha."<cite>Próxima Paragem · Google</cite></blockquote>
+      <blockquote>"Local calmo, muito serrano."<cite>Bento · Google</cite></blockquote>
+      <blockquote>"Local fantástico."<cite>Pedro · Google</cite></blockquote>
+      </div>
+      <div class="carr-n"><button type="button" class="cb" id="op-ant" aria-label="Opinião anterior">‹</button><button type="button" class="cb" id="op-seg" aria-label="Opinião seguinte">›</button></div>
     </div>
   </div>
 </section>
@@ -476,7 +487,7 @@ addEventListener('load',function(){setTimeout(function(){document.querySelector(
 var nb=document.querySelector('.noite');if(nb){if('IntersectionObserver' in window){var io2=new IntersectionObserver(function(x){if(x[0].isIntersecting){nb.classList.add('vis-bg');io2.disconnect()}},{rootMargin:'600px 0px'});io2.observe(nb)}else nb.classList.add('vis-bg')}
 /* parar o movimento do topo */
 var h=document.querySelector('.hero'),p=document.getElementById('parar');
-function lbl(b,on){b.querySelector('span').textContent=on?b.dataset.off:b.dataset.on}
+function lbl(b,on){var t=on?b.dataset.off:b.dataset.on;b.querySelector('span').textContent=t;b.title=t}
 if(p)p.addEventListener('click',function(){var on=!h.classList.contains('parado');h.classList.toggle('parado',on);p.setAttribute('aria-pressed',on);lbl(p,on)});
 /* ouvir a página, com a voz do próprio aparelho */
 var o=document.getElementById('ouvir');
@@ -505,6 +516,15 @@ if(f&&es){var d=es.dataset,ci=f.chegada,so=f.saida,hoje=new Date().toISOString()
   es.querySelector('small').textContent=d.nota}
  ['change','input'].forEach(function(ev){f.addEventListener(ev,calc)})}
 })();
+(function(){var t=document.getElementById('ops');if(!t)return;var h=document.querySelector('.hero');
+function passo(d){var c=t.querySelector('blockquote');var w=c?c.offsetWidth+14:t.clientWidth;var fim=t.scrollLeft+t.clientWidth>=t.scrollWidth-5;
+if(d>0&&fim)t.scrollTo({left:0});else t.scrollBy({left:d*w})}
+document.getElementById('op-ant').addEventListener('click',function(){passo(-1)});document.getElementById('op-seg').addEventListener('click',function(){passo(1)});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var pausa=false,vis=false;
+['mouseenter','focusin','touchstart'].forEach(function(e){t.addEventListener(e,function(){pausa=true},{passive:true})});
+t.addEventListener('mouseleave',function(){pausa=false});
+if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(t);
+setInterval(function(){if(vis&&!pausa&&!(h&&h.classList.contains('parado'))&&!document.hidden)passo(1)},5500)})();
 </script>
 </body>
 </html>
