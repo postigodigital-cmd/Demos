@@ -1,0 +1,43 @@
+{
+ "site": "https://www.cantodozezere.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.cantodozezere.pt",
+ "emails": [
+  "cantodozezere@gmail.com",
+  "contato@exemplo.pt"
+ ],
+ "telefones": [
+  "+351 912104912",
+  "200000029",
+  "200000692",
+  "254222068",
+  "915177246"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100092233568669"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/canto-do-rio-zezere-dornes-castelo-do-bode.pt-br.html?aid=356980&amp;label=gog235jc-1DCAsouwFCKmNhbnRvLWRvLXJpby16ZXplcmUtZG9ybmVzLWNhc3RlbG8tZG8tYm9kZUgzWANouwGIAQGYAS24ARfIAQzYAQPoAQGIAgGoAgO4Asz5n6UGwAIB0gIkNmRkYWM3YTMtMDgxZS00ZTIwLWJkYTctNGVmMmI3MDk2ZjI42AIE4AIB&amp;sid=ef1ecb993e4e55ed04f227473704523d&amp;dist=0&amp;group_adults=2&amp;keep_landing=1&amp;sb_price_type=total&amp;type=total&amp;&amp;fbclid=IwAR1Q7wOJ9zN2WKStkbPokqkS9KNyrla6sIclS-lUCnJ7zhSC7Pv93RNBlXw"
+ ],
+ "airbnb": [
+  "https://www.airbnb.pt/rooms/50340207?preview_for_ml=true&amp;source_impression_id&amp;"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Canto do Zêzere",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://2a664d8170.clvaw-cdnwnd.com/27f70b0f9375a3d5a2e5b0c7bb27ab46/200000153-c5288c5289/700/Canto%20do%20Z%C3%AAzere_alojamento%20local.jpeg?ph=2a664d8170",
+  "https://2a664d8170.clvaw-cdnwnd.com/27f70b0f9375a3d5a2e5b0c7bb27ab46/200000187-977ee977f0/Canto%20do%20Z%C3%AAzere_Alojamento%20Local.png",
+  "https://2a664d8170.clvaw-cdnwnd.com/27f70b0f9375a3d5a2e5b0c7bb27ab46/200000153-c5288c5289/Canto%20do%20Z%C3%AAzere_alojamento%20local.jpeg",
+  "https://2a664d8170.clvaw-cdnwnd.com/27f70b0f9375a3d5a2e5b0c7bb27ab46/200000191-3cd6e3cd6f/transferir.png",
+  "https://2a664d8170.clvaw-cdnwnd.com/27f70b0f9375a3d5a2e5b0c7bb27ab46/200000193-c9d02c9d04/screen-shot-2017-10-24-at-9-54-22-am.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

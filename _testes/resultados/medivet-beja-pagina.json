@@ -1,0 +1,42 @@
+{
+ "site": "https://www.medivet.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://medivet.pt/",
+ "emails": [
+  "geralmedivet@gmail.com",
+  "medivetbeja@gmail.com"
+ ],
+ "telefones": [
+  "+351284323141",
+  "+351925404749",
+  "+351932640808",
+  "284 323 141",
+  "925 404 749",
+  "932 640 808"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Medivet | Clínica Veterinária em Beja e Ourique · Urgências até às 00h",
+ "feito_com": null,
+ "imagens": [
+  "https://medivet.pt/__l5e/og-image/aCjv7e4RtJ8naDIAjvI-4B0kZY-dTRBjRCvy_BOSKjs/lovp_7848mpra7f8w68vxfeqxmpknrv/71ce40a5246bd1b70da1370cc2c52b59_1798538753080.png",
+  "https://medivet.pt/images/clinica/clinica-img_6833.webp",
+  "https://medivet.pt/images/clinica/clinica-img_2124.webp",
+  "https://medivet.pt/images/clinica/clinica-img_6891-1.webp",
+  "https://medivet.pt/images/clinica/clinica-img_6768-1.webp",
+  "https://medivet.pt/images/clinica/clinica-img_6868.webp",
+  "https://medivet.pt/images/clinica/clinica-img_2146.webp",
+  "https://medivet.pt/images/clinica/clinica-img_6854.webp",
+  "https://medivet.pt/images/equipa/equipa-6.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

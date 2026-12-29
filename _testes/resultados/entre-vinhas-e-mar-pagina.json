@@ -1,0 +1,43 @@
+{
+ "site": "https://www.entrevinhasemar.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://entrevinhasemar.com/",
+ "emails": [
+  "info@entrevinhasemar.com"
+ ],
+ "telefones": [
+  "228155326",
+  "262 968 062",
+  "283.191830",
+  "965 007 059"
+ ],
+ "instagram": [
+  "https://www.instagram.com/entrevinhasemar/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/entrevinhasemar"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Início - Entre Vinhas e Mar",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://entrevinhasemar.com/wp-content/uploads/2019/06/turismo-de-centor-150x150.png",
+  "https://entrevinhasemar.com/wp-content/uploads/2019/06/turismo-de-portugal-150x150.png",
+  "https://entrevinhasemar.com/wp-content/uploads/2021/07/JARDIM-E-HORTA-16.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

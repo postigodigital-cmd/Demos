@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casaldaserrana.com/",
+ "data": "2026-12-29T18:15:55.095Z",
+ "modo": "telemóvel",
+ "velocidade": 53,
+ "acessibilidade": 93,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "5.3 s",
+ "tempo_total_bloqueio": "1,040 ms",
+ "estabilidade_cls": "0.02",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
