@@ -1,0 +1,16 @@
+{
+ "site": "https://www.guribema.com/",
+ "data": "2026-12-29T00:13:09.593Z",
+ "modo": "telemóvel",
+ "velocidade": 52,
+ "acessibilidade": 82,
+ "boas_praticas": 75,
+ "seo": 77,
+ "primeiro_conteudo": "7.5 s",
+ "maior_conteudo": "12.9 s",
+ "tempo_total_bloqueio": "80 ms",
+ "estabilidade_cls": "0.122",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
