@@ -1,0 +1,44 @@
+{
+ "site": "https://www.heldermargarido.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://heldermargarido.pt/",
+ "emails": [
+  "geral@heldermargarido.pt",
+  "helder@margarido.net"
+ ],
+ "telefones": [
+  "284 403 331",
+  "969 543 999",
+  "969543999"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Helder-Margarido-1282753501749580"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Helder Margarido - Ar condicionado, frio comercial e indústria.",
+ "feito_com": null,
+ "imagens": [
+  "https://heldermargarido.pt/uploads/imagem/imagem_617434da93fc1.jpg",
+  "https://app-tools.pro/templates/main/assets/img/verified.png",
+  "https://heldermargarido.pt/uploads/imagem/imagem_61743561f1f96.jpg",
+  "https://heldermargarido.pt/uploads/imagemb/imagemb_5c960cfb2fccc.jpg",
+  "https://heldermargarido.pt/uploads/imagem/imagem_5c9f682cc60cc.jpg",
+  "https://heldermargarido.pt/uploads/imagem/imagem_5c9f6a285c934.jpg",
+  "https://heldermargarido.pt/uploads/imagem/imagem_61743379364f9.jpg",
+  "https://heldermargarido.pt/uploads/imagem/imagem_5c9f667a08825.jpg",
+  "https://heldermargarido.pt/uploads/servicos/servicos_5c959567394fb.jpg",
+  "https://heldermargarido.pt/uploads/imagem/imagem_617435c280ecf.jpg",
+  "https://heldermargarido.pt/uploads/servicos/servicos_5c957b49c7d3a.jpg",
+  "https://heldermargarido.pt/uploads/servicos/servicos_5c957bb8cc4a7.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

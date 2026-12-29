@@ -17,7 +17,7 @@ Os esboços novos usam `gerar_auto.py` (10 modelos, 2 por tipo, com menu ☰). `
 | --- | --- | --- |
 | Alojamentos | `python3 _modelo/gerar.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_unid, t_unid, unidades[{nome,desc,img}], preco, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
 | Negócios, empresas, instituições | `python3 _modelo/gerar_local.py _modelo/<slug>.json <slug>` | `nome, marca, local, kicker, titulo, sub, hero, k_serv, t_serv, servicos[{nome,desc,img?}], marcacoes, t_marcar?, horario[], morada, linguas, cta1, t_dest, destaques[], cor, acento, promo?, extra?, avaliacoes?, fotos_ilustrativas?` |
-| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Alterna os 2 modelos do tipo: um prospeto novo recebe o que foi menos usado (registo em `_modelo/modelos-usados.json`; o mesmo slug dá sempre o mesmo modelo). `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, obra, tecnico, freguesia, associacao) ou `--modelo <id>` na linha de comandos |
+| **Novos esboços (desde 12/12)**: qualquer tipo | `python3 _modelo/gerar_auto.py _modelo/<slug>.json <slug>` | o mesmo JSON dos geradores atuais, mais `"tipo"` (alojamentos, restauracao, comercio, empresas, instituicoes). Alterna os 2 modelos do tipo: um prospeto novo recebe o que foi menos usado (registo em `_modelo/modelos-usados.json`; o mesmo slug dá sempre o mesmo modelo). `"modelo": "<id>"` força um (refugio, luminosa, balcao, mesa, loja, estudio, empresa, obra, tecnico, freguesia, associacao) ou `--modelo <id>` na linha de comandos |
 | Imagem para a mensagem | `python3 _modelo/teaser2.py <slug> <pasta>` | gera `<slug>-email.png` e `<slug>-ig.jpg` (aprovado a 3/12, não mexer) |
 | Kit de parceiro | `_modelo/kit/gerar_kit.py` | — |
 
@@ -68,7 +68,7 @@ Todos têm o menu ☰ (pendente 41): gaveta lateral com as secções, PT · EN p
 | Alojamentos | Refúgio (foto a toda a altura, serifa, tons de terra) | Casa luminosa (claro, letra sem serifa, botões redondos) |
 | Restauração | Balcão (bloco de cor + 3 fotos, encomendas com hora de levantamento) | Mesa (escuro e elegante, menu e reserva de mesa) |
 | Comércio e serviços | Loja (foto com cartão, grelha de produtos, vales de oferta) | Estúdio (claro, lista de serviços com duração, marcação dia/hora) |
-| Empresas | Obra (foto de obra, galeria de trabalhos, orçamento com fotos) | Serviço técnico (azul, 3 passos, pedido de assistência, zonas) |
+| Empresas | Obra (foto de obra, galeria de trabalhos, orçamento com fotos) | Serviço técnico (azul, 3 passos, pedido de assistência, zonas). Desde 29/12 há um terceiro, Empresa (`modelo_empresa.py`, ver "Modelo das pequenas empresas") |
 | Instituições | Junta (balcão online que se experimenta, avisos, agenda; código em `modelo_freguesia.py`) | Associação (atividades, agenda, inscrições, ser sócio) |
 
 ## 7. Exemplos dos serviços online (13/12)
@@ -126,6 +126,14 @@ Um exemplo fictício por módulo da secção "Serviços online" do site, no mesm
 - Aviso urgente (Francisco, 27/12): `urgente` no JSON, por baixo da fotografia. Leva sempre a etiqueta "Exemplo de aviso urgente" e nunca um lugar real, para ninguém o tomar por verdadeiro.
 - Topo (Francisco, 27/12: o nome numa moldura dava um ar antigo): fotografia de cantos redondos ao lado do título, letra sem serifa e quatro cartões de serviço. O nome da terra vai no título e no cabeçalho, nunca numa placa ou moldura. Lugares, festas, horários e documentos só entram se estiverem no site da própria junta; os avisos são sempre exemplos.
 - Se a junta já tem balcão virtual próprio (por exemplo, sites da GESAutarquia ou da GesGov), não é bom prospeto para este esboço.
+
+## Modelo das pequenas empresas: "empresa" (29/12)
+- Para obra, instalação, oficina e assistência: empresas pequenas em que os pedidos chegam por telefone, incompletos, e alguns ficam sem resposta. Código em `_modelo/modelo_empresa.py`, com a lista de campos no topo; exemplo em `modelos/empresa/` (`_modelo/modelo-empresa.json`). Entra na alternância com Obra e Serviço técnico; como tem menos usos, sai primeiro. `"modelo": "obra"` ou `"tecnico"` continuam a forçar os outros.
+- Experimenta-se de verdade: três pedidos (orçamento, assistência, visita), até 4 fotografias, "Assim chega o pedido", fases do pedido e a secção "Do vosso lado", onde o pedido enviado aparece na lista e a empresa o faz avançar. O que muda de um lado muda do outro. Nada é enviado nem guardado.
+- Cada ofício pede ajustes: `detalhe` (pergunta própria), `assistencia` (problemas típicos ou `false`), `abre` (separador que aparece primeiro) e `textos` (por exemplo, numa oficina a visita passa a marcação e o local passa a ser o carro). Ver `am3-quality-car-services.json` e `helder-margarido.json`.
+- `zonas` e `factos` só com o que está na página ou no Google da empresa. Sem eles, as peças não aparecem. Fora da lista de zonas, a página nunca responde que não: diz para enviar o pedido.
+- "Do vosso lado" é uma lista opcional, com custo próprio: não prometer que vem com o site Essencial.
+- O rodapé leva o Livro de Reclamações e o lugar da política de privacidade.
 
 ## 8. Melhorias da freguesia nos 10 modelos (27/12)
 Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as juntas. Código em `_modelo/extras.py`, usado por `gerar_modelos.py` e `gerar_auto.py`. Só para esboços novos: os que já existem não se regeneram.

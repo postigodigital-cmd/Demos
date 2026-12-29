@@ -1,0 +1,45 @@
+{
+ "site": "https://www.carpiguima.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://carpiguima.pt/",
+ "emails": [
+  "carpiguima@gmail.com"
+ ],
+ "telefones": [
+  "+351 253 432 839",
+  "214.307692",
+  "222222222",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/carpiguima"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Carpiguima – Oficina de Projeto – A Carpiguima é uma oficina de projeto de carpintaria, localizada na cidade de Guimarãe",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-01-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-01-mobile-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-02-min-819x1024.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-03-min-1024x683.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-03-mobile-min-1024x1024.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-04-min-819x1024.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-04-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/slider-03-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/slider-02-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/slider-05-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/slider-04-min.jpg",
+  "https://carpiguima.pt/wp-content/uploads/2021/11/homepage-05-min-819x1024.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

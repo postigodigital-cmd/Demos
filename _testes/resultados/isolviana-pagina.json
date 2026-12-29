@@ -1,0 +1,28 @@
+{
+ "site": "https://www.isolviana.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.isolviana.com/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2010,
+ "titulo": "ISOLVIANA",
+ "feito_com": null,
+ "imagens": [
+  "https://www.isolviana.com/rw_common/images/isollogweb2white2.png",
+  "https://www.isolviana.com/files/blocks_image_1_1.png",
+  "https://www.isolviana.com/files/blocks_image_2_1.png",
+  "https://www.isolviana.com/files/blocks_image_3_1.png",
+  "https://www.isolviana.com/files/blocks_image_4_1.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

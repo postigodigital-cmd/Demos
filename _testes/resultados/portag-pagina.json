@@ -1,0 +1,34 @@
+{
+ "site": "https://www.portag.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://portag.pt/",
+ "emails": [
+  "geral@portag.pt",
+  "tonigaio@portag.pt"
+ ],
+ "telefones": [
+  "916 516 595"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/PortagAutomatismos"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Portag — Portas e Automatismos em Leiria",
+ "feito_com": null,
+ "imagens": [
+  "https://portag.pt/img/portoes-seccionados.jpg",
+  "https://portag.pt/img/acabamento-3.jpg",
+  "https://portag.pt/img/acabamento-1.jpg",
+  "https://portag.pt/img/acabamento-2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

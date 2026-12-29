@@ -1,0 +1,48 @@
+{
+ "site": "https://www.granimanos.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://granimanos.com/",
+ "emails": [
+  "geral@granimanos.com"
+ ],
+ "telefones": [
+  "+351 252 996 980",
+  "214.307692",
+  "230.461538",
+  "252 996 980",
+  "923076923",
+  "926 243 002"
+ ],
+ "instagram": [
+  "https://www.instagram.com/granimanos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/granimanos/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Granimanos – Comércio de Granitos e Mármores",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://granimanos.com/wp-content/uploads/2022/03/ezgif-2-3bd127c27f.png",
+  "https://granimanos.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://granimanos.com/wp-content/uploads/2023/06/D7CBA5E6-63EE-4A0A-831C-E55D68B8071E.webp",
+  "https://granimanos.com/wp-content/uploads/2023/03/IMG_2805-1.jpg",
+  "https://granimanos.com/wp-content/uploads/2023/03/IMG_2806-1-1024x682.jpg",
+  "https://granimanos.com/wp-content/uploads/2023/03/IMG_1877-2.jpg",
+  "https://granimanos.com/wp-content/uploads/2023/03/IMG_5660-1.jpg",
+  "https://granimanos.com/wp-content/uploads/2023/06/68B2B754-7E45-4EBF-935F-295E58D56473-574x1024.jpeg",
+  "https://granimanos.com/wp-content/uploads/2023/03/IMG_8431-1-1024x576.jpg",
+  "https://granimanos.com/wp-content/uploads/2023/03/IMG_7555-1-768x1024.jpg",
+  "https://granimanos.com/wp-content/uploads/2023/06/B9072055-AABE-4C2B-BB57-E4C1A730B704-768x1024.jpeg",
+  "https://granimanos.com/wp-content/uploads/2023/06/A0E5C4BE-FD05-4E5F-8EB3-84B13917FB86-768x1024.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

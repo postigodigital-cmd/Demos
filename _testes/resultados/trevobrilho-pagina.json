@@ -1,0 +1,45 @@
+{
+ "site": "https://trevobrilho.online/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://trevobrilho.online/pt/limpezas/",
+ "emails": [],
+ "telefones": [
+  "+351939465176",
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "de-DE",
+  "en",
+  "en-US",
+  "es",
+  "es-ES",
+  "fr",
+  "fr-FR",
+  "nl",
+  "nl-NL",
+  "pt",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Trevo Brilho | Limpezas Profissionais em Faro",
+ "feito_com": null,
+ "imagens": [
+  "https://trevobrilho.online/wp-content/uploads/2026/08/Trevo-Brilho-Faro-Algarve.png",
+  "https://trevobrilho.online/wp-content/uploads/2026/08/Trevo-640x480-1.png",
+  "https://trevobrilho.online/wp-content/uploads/2026/08/Trevo-512x512-2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.drafil.pt/",
+ "data": "2026-12-29T00:14:21.215Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 90,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "3.3 s",
+ "maior_conteudo": "7.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.158",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

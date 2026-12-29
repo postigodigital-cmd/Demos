@@ -1,0 +1,16 @@
+{
+ "site": "https://www.rcautomacao.pt/",
+ "data": "2026-12-29T00:13:38.554Z",
+ "modo": "telemóvel",
+ "velocidade": 57,
+ "acessibilidade": 86,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "26.7 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,56 @@
+{
+ "site": "https://www.vicores.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vicores.pt/",
+ "emails": [
+  "ciab.altotamegaebarroso@cimat.pt",
+  "ciab.viana@cm-viana-castelo.pt",
+  "geral@ciab.pt",
+  "info@vicores.pt"
+ ],
+ "telefones": [
+  "200323423",
+  "200324062",
+  "200352564",
+  "200352674",
+  "200352781",
+  "200359910"
+ ],
+ "instagram": [
+  "https://www.instagram.com/ciab.tribunalarbitraldeconsumo/?ref=instagramabak.com&amp;hl=da"
+ ],
+ "facebook": [
+  "https://www.facebook.com/ciab.pt",
+  "https://www.facebook.com/vicores.pt"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2024,
+ "titulo": "Vicores – Loja de Construção, Reabilitação & Casa!",
+ "feito_com": "WordPress 6.0.19",
+ "imagens": [
+  "https://vicores.pt/wp-content/uploads/2022/06/Vicores-casa-yellow-plastic-kitchen-utensils-over-turquoise-blu-2021-08-27-09-26-26-utc.jpg",
+  "https://vicores.pt/wp-content/uploads/2022/06/vicores-reabilitacao-two-workers-at-a-construction-site-speaking-about-2021-08-29-09-27-59-utc.jpg",
+  "https://vicores.pt/wp-content/uploads/2022/06/Vicores-contrucao-builder-at-the-construction-site-2021-12-13-23-00-44-utc.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/07/vicores-casa-home-choosing-a-paint-color-V8C2SY6.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/07/vicores-casa-tintas-flat-lay-of-paint-roller-isolated-on-white-PF7C39D.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/07/vicores-profissionais-white-paint-and-brush-PDDQS2N.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/09/maputo-0114002.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/09/quilosa-liteplast-madeiras.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/07/vicores-profissionais-preparing-for-painting-work-WTY3DAP.jpg",
+  "https://vicores.pt/wp-content/uploads/2019/07/vicores-profissionais-decorators-work-table-with-tools-PGQCYYD.jpg",
+  "https://vicores.pt/wp-content/uploads/2022/06/Vicores-piscinas-friends-in-the-swimming-pool-2022-01-18-23-56-09-utc.jpg",
+  "https://vicores.pt/wp-content/uploads/2022/06/Vicores-automovel-car-washing-process-foaming-detergent-covers-side-2021-09-01-06-27-24-utc.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

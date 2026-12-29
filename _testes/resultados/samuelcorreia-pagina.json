@@ -1,0 +1,37 @@
+{
+ "site": "https://samuelcorreiaauto.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://samuelcorreiaauto.com/",
+ "emails": [
+  "geral@samuelcorreiaauto.com",
+  "nome@exemplo.com"
+ ],
+ "telefones": [
+  "+351 927 098 390",
+  "+351927098390",
+  "927 098 390"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351927098390"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Samuel Correia Auto | Chaparia e Reparação Automóvel em Chaves",
+ "feito_com": null,
+ "imagens": [
+  "https://samuelcorreiaauto.com/media/oficina.jpg",
+  "https://samuelcorreiaauto.com/media/veiculo-eletrico.jpg",
+  "https://samuelcorreiaauto.com/media/diagnostico-baterias.jpg",
+  "https://samuelcorreiaauto.com/media/climatizacao.jpg",
+  "https://samuelcorreiaauto.com/media/soldadura.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,37 @@
+{
+ "site": "https://pooldaire.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://pooldaire.com/",
+ "emails": [
+  "geral@pooldaire.com"
+ ],
+ "telefones": [
+  "+351 249 831 678",
+  "+351 918 625 661",
+  "253 619 107"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://pt-pt.facebook.com/pages/Pooldaire/481907711850567"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "POOLDAIRE - Constru��o, Instala��o e Manuten��o de Piscinas, SPA e Saunas",
+ "feito_com": null,
+ "imagens": [
+  "https://pooldaire.com/images/produtos/thumb/f84thumb.jpg",
+  "https://pooldaire.com/images/produtos/thumb/20100421_poolvac2.jpg",
+  "https://pooldaire.com/images/produtos/thumb/f77thumb.jpg",
+  "https://pooldaire.com/images/produtos/thumb/f88thumb.jpg",
+  "https://pooldaire.com/images/produtos/thumb/20090302_outcast3.jpg",
+  "https://pooldaire.com/images/produtos/thumb/f87thumb.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

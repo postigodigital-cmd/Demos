@@ -1,0 +1,28 @@
+{
+ "site": "http://www.domingosnareagostinho.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.domingosnareagostinho.com/",
+ "emails": [
+  "bootstrap@5.0.0-beta2",
+  "mail@domingosnareagostinho.com"
+ ],
+ "telefones": [
+  "+351 272 345 494",
+  "+351 969 088 397"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Domingos Naré Agostinho",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

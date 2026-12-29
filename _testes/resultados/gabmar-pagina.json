@@ -1,0 +1,32 @@
+{
+ "site": "https://www.gabmar.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://gabmar.pt/",
+ "emails": [
+  "geral@gabmar.pt"
+ ],
+ "telefones": [
+  "+351 253 283 651",
+  "214.307692",
+  "230.461538",
+  "253 283 651",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Início - Gabmar",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://gabmar.pt/wp-content/uploads/2024/02/091fe0a0a198b7104766f60b10786017.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

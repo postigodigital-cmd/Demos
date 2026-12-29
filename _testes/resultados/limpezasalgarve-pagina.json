@@ -1,0 +1,27 @@
+{
+ "site": "https://www.limpezasalgarve.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.limpezasalgarve.pt/",
+ "emails": [],
+ "telefones": [
+  "917 257 848",
+  "917 751 431"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2021,
+ "titulo": "Empresa de limpeza Algarve | Faro | Loulé | Tavira| Vilamoura",
+ "feito_com": "All in One SEO (AIOSEO) 5.0.7",
+ "imagens": [
+  "https://www.limpezasalgarve.pt/wp-content/plugins/revslider/sr6/assets/assets/dummy.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

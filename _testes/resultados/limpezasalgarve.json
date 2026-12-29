@@ -1,0 +1,16 @@
+{
+ "site": "https://www.limpezasalgarve.pt/",
+ "data": "2026-12-29T00:08:53.933Z",
+ "modo": "telemóvel",
+ "velocidade": 49,
+ "acessibilidade": 82,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "5.0 s",
+ "maior_conteudo": "5.6 s",
+ "tempo_total_bloqueio": "450 ms",
+ "estabilidade_cls": "0.019",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

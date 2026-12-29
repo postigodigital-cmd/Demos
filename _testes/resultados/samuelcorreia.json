@@ -1,0 +1,16 @@
+{
+ "site": "https://samuelcorreiaauto.com/",
+ "data": "2026-12-29T00:08:29.176Z",
+ "modo": "telemóvel",
+ "velocidade": 85,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "2.2 s",
+ "maior_conteudo": "4.0 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

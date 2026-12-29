@@ -1,0 +1,36 @@
+{
+ "site": "https://www.alenclima.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.alenclima.com/",
+ "emails": [
+  "a.morais@alenclima.com",
+  "geral@alenclima.com",
+  "j.saiote@alenclima.com",
+  "orcamentos@alenclima.com"
+ ],
+ "telefones": [
+  "284 320 380",
+  "284 320 381"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Alenclima @ Alenclima",
+ "feito_com": "WordPress 4.0.38",
+ "imagens": [
+  "http://www.alenclima.com/wp-content/uploads/2012/04/1333530050slide01.jpg",
+  "http://www.alenclima.com/wp-content/uploads/2012/04/slide2.jpg",
+  "http://www.alenclima.com/wp-content/uploads/2012/04/slide3.jpg",
+  "http://www.alenclima.com/wp-content/uploads/2012/04/1333373890slide4.jpg",
+  "http://www.alenclima.com/wp-content/uploads/2012/04/1333373899slide5.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

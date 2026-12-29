@@ -1,0 +1,42 @@
+{
+ "site": "https://www.sppiscinas.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.sppiscinas.pt/",
+ "emails": [
+  "contato@exemplo.pt",
+  "sppclientes@gmail.com"
+ ],
+ "telefones": [
+  "200000011",
+  "200000032",
+  "211773940",
+  "231773940",
+  "250017739",
+  "270317739"
+ ],
+ "instagram": [
+  "https://www.instagram.com/limpeza_piscinas_/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Home",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000014-e3671e3674/700/relatoriopequeno.jpeg?ph=7f6be23806",
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000024-4547545476/wesley-tingey-9-OCsKoyQlk-unsplash.jpeg",
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000014-e3671e3674/relatoriopequeno.jpeg",
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000006-a3adca3adf/piscinaVerdePequena.jpeg",
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000026-3061f30621/20250717_191413.jpeg",
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000018-6d66c6d66e/20251230_142234.jpeg",
+  "https://7f6be23806.clvaw-cdnwnd.com/7fec011b6ffc076402d0197162e87b1d/200000020-1330413306/20260115_114357.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

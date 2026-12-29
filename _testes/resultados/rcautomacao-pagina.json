@@ -1,0 +1,40 @@
+{
+ "site": "https://www.rcautomacao.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://rcautomacao.pt/",
+ "emails": [],
+ "telefones": [
+  "+351 291 624 498",
+  "+351 915 686 679",
+  "222.059 256",
+  "256 222.059",
+  "256 289.941",
+  "277777777"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/rcautomacao/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "RC Automação - Engenharia / Construção",
+ "feito_com": "Elementor 3.22.3; features: e_optimized_assets_loading, e_op",
+ "imagens": [
+  "https://rcautomacao.pt/wp-content/uploads/2024/10/nvent.png",
+  "https://rcautomacao.pt/wp-content/uploads/2024/10/Mor-vetor.jpg",
+  "https://rcautomacao.pt/wp-content/uploads/2024/10/PCE-MERZ.jpg",
+  "https://rcautomacao.pt/wp-content/uploads/2024/10/HUAWEI-SOLAR.webp",
+  "https://rcautomacao.pt/wp-content/uploads/2024/10/VICTRON.jpg",
+  "https://rcautomacao.pt/wp-content/uploads/2024/11/Tesla-Powerwall-CI-Black.png",
+  "https://rcautomacao.pt/wp-content/uploads/2023/05/rodape-cofinanciado-1024x99.png",
+  "https://rcautomacao.pt/wp-content/uploads/2023/05/rc-automacao-mapa-1024x633.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

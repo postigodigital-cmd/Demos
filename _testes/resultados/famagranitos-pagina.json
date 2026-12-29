@@ -1,0 +1,50 @@
+{
+ "site": "https://www.famagranitos.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.famagranitos.com/",
+ "emails": [
+  "geral@famagranitos.com",
+  "geral@famagranitos.com."
+ ],
+ "telefones": [
+  "+351 253 821 441",
+  "+351 253 831 734",
+  "+351253831734"
+ ],
+ "instagram": [
+  "https://www.instagram.com/famagranitos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/FamagranitosPerf"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "fr",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Mármores e granitos em Barcelos — Fama Granitos",
+ "feito_com": null,
+ "imagens": [
+  "https://www.famagranitos.com/uploads/2023/06/1466496608_3.1-1536x672.jpg",
+  "https://www.famagranitos.com/uploads/2023/06/LF_ISLE_NY-Showroom_6_LR_FranParente-684x1024.jpg",
+  "https://www.famagranitos.com/uploads/2023/07/Aspen-Grey.jpg",
+  "https://www.famagranitos.com/uploads/2023/07/6141-Ocean-Foam.jpg",
+  "https://www.famagranitos.com/uploads/2023/07/Ethereal-Glow.jpg",
+  "https://www.famagranitos.com/uploads/2026/02/ARABESCASTO-ORO.png",
+  "https://www.famagranitos.com/uploads/2023/07/2230-Linen.jpg",
+  "https://www.famagranitos.com/uploads/2026/03/ICE-MAX-GOLD.jpg",
+  "https://www.famagranitos.com/uploads/2023/06/Spiral-and-Flight-Sculptures_09_Photo-by-Origin-Made.jpg",
+  "https://www.famagranitos.com/uploads/2023/06/Coliseu-Pedestals_04_Photo-by-Origin-Made.jpg",
+  "https://www.famagranitos.com/uploads/2023/06/LF_ISLE_NY-Showroom_4_LR_FranParente.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.vicores.pt/",
+ "data": "2026-12-29T00:13:20.682Z",
+ "modo": "telemóvel",
+ "velocidade": 38,
+ "acessibilidade": 89,
+ "boas_praticas": 79,
+ "seo": 85,
+ "primeiro_conteudo": "9.1 s",
+ "maior_conteudo": "23.4 s",
+ "tempo_total_bloqueio": "440 ms",
+ "estabilidade_cls": "0.154",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

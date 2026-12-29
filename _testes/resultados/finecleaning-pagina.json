@@ -1,0 +1,45 @@
+{
+ "site": "https://www.finecleaning.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.finecleaning.pt/",
+ "emails": [
+  "info@finecleaning.pt",
+  "lenis@1.3.23",
+  "yourname@gmail.com"
+ ],
+ "telefones": [
+  "+351 912 104 525",
+  "214748300",
+  "912104525"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351912104525?text=Hi!%20I%20found%20your%20website%20and%20I%20would%20like%20to%20know%20more."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Fine Cleaning | Luxury Cleaning in the Algarve",
+ "feito_com": "Framer b599969",
+ "imagens": [
+  "https://framerusercontent.com/assets/JpRyO7zbvthVvUFJaIsdROWc8k.jpg",
+  "https://framerusercontent.com/images/JpRyO7zbvthVvUFJaIsdROWc8k.jpg",
+  "https://framerusercontent.com/images/wxXlvy1w8tAet0rOgePubpEILI.jpg",
+  "https://framerusercontent.com/images/ZxbtVe0sZI0XDM7kTv70ve1MAhs.jpg",
+  "https://framerusercontent.com/images/9Kwb5XNJhdS9ioKmv0vkIxWUKkU.png",
+  "https://framerusercontent.com/images/rv7ZNktSaJqVrjgBglJcvMk0JE.png",
+  "https://framerusercontent.com/images/r6r72s53oG4slHXTmkGxUniJfL4.png",
+  "https://framerusercontent.com/images/AsTwb1zZ0KDgKo9aGpXP31e0yw.jpg",
+  "https://framerusercontent.com/images/ayUM0vwyg1zOeISvLfj6jBRQFU.jpg",
+  "https://framerusercontent.com/images/qKlJIkfUD9wbekozlV5RNqRjQ.jpg",
+  "https://framerusercontent.com/images/W8Z2s3H87TfrCykK3IV1KeZXm8k.webp",
+  "https://framerusercontent.com/images/h4pXTDAjk7nf28Djbz5thGYH8o.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

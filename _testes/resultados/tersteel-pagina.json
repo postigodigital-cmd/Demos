@@ -1,0 +1,44 @@
+{
+ "site": "https://tersteel.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.tersteel.pt/",
+ "emails": [
+  "geral@tersteel.pt"
+ ],
+ "telefones": [
+  "+351 295 215 219",
+  "+351 926 622 639",
+  "209662061",
+  "214.307692",
+  "222234801",
+  "230.461538"
+ ],
+ "instagram": [
+  "https://www.instagram.com/tersteel_/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/tersteel"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Tersteel - Construção em LSF | Light Steel Framing",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.tersteel.pt/wp-content/uploads/2022/01/banner.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2022/01/242788358_397457445248507_5232277847418298559_n.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2021/12/Fase-de-placagem-placas-OSB-destaque-740x600.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2021/12/Moradia-unifamiliar-T2-Quinta-da-Francesa-Destaque-740x600.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2021/12/Isolamento-termico-pelo-exterior-de-fachadas-destaque-740x600.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2021/12/Loteamento-de-12-moradias-LSF-destaque-740x600.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2021/12/Preparacao-e-Betonagem-das-Fundacoes-LSF-destaque-740x600.jpg",
+  "https://www.tersteel.pt/wp-content/uploads/2018/09/Moradia-unifamiliar-T3-em-LSF-Tersteel-destaque-740x600.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,40 @@
+{
+ "site": "https://www.guribema.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.guribema.com/",
+ "emails": [
+  "geral@guribema.com"
+ ],
+ "telefones": [],
+ "instagram": [
+  "https://www.instagram.com/guribemacarpintaria/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/guribema/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Guribema Carpintaria – Recuperar o valor da arte da carpintaria, através da sensibilidade e da forma como produzimos o t",
+ "feito_com": "WordPress 5.2.21",
+ "imagens": [
+  "https://guribema.com/wp-content/uploads/2019/07/palntas.jpg",
+  "https://guribema.com/wp-content/uploads/2019/11/guribema-carpintaria-01.jpg",
+  "https://guribema.com/wp-content/uploads/2019/11/guribema-lacagem.jpg",
+  "https://guribema.com/wp-content/uploads/2026/03/ap_guribema_17-650x650.jpeg",
+  "https://guribema.com/wp-content/uploads/2024/12/LI_08-650x600.jpg",
+  "https://guribema.com/wp-content/uploads/2024/05/moradia_vpa_28-650x600.jpg",
+  "https://guribema.com/wp-content/uploads/2023/01/moradia_HB_bk_02-650x600.jpg",
+  "https://guribema.com/wp-content/uploads/2018/11/Studio-home-process-img-1.png",
+  "https://guribema.com/wp-content/uploads/2018/11/Studio-home-process-img-2.png",
+  "https://guribema.com/wp-content/uploads/2018/11/Studio-home-process-img-3.png",
+  "https://guribema.com/wp-content/uploads/2018/11/Studio-home-process-img-4.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

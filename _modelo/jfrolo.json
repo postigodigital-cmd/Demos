@@ -1,0 +1,104 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "J. F. Rolo Alumínios",
+ "marca": "J. F. Rolo Alumínios",
+ "marca_curta": "J. F. Rolo",
+ "sigla": "JFR",
+ "local": "Viseu",
+ "etiqueta": "Alumínio e PVC · Viseu",
+ "cor": "#1D3A5F",
+ "acento": "#2B6CA3",
+ "titulo": "Janelas e portas feitas em Viseu, do estudo à instalação.",
+ "sub": "Alumínio, PVC, ferro e inox, com fabrico, montagem e apoio depois da obra.",
+ "t_serv": "O que fabricamos",
+ "servicos": [
+  {
+   "nome": "Janelas e portas",
+   "desc": "De batente e de correr, em alumínio ou PVC",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Fachadas e claraboias",
+   "desc": "Para edifícios e espaços comerciais",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Portões e gradeamentos",
+   "desc": "Portões, grades e vedações",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Guardas e corrimões",
+   "desc": "Em vidro, inox ou ferro",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "25 anos",
+   "de atividade, segundo a empresa"
+  ],
+  [
+   "Orçamento grátis",
+   "Com estudo da obra"
+  ],
+  [
+   "Fabricante oficial",
+   "Kömmerling"
+  ]
+ ],
+ "detalhe": [
+  "Quantas peças são?",
+  [
+   "1 ou 2",
+   "3 a 6",
+   "Casa toda",
+   "Não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não fecha bem",
+   "Entra ar ou água",
+   "Vidro partido",
+   "Fechadura"
+  ]
+ ],
+ "dica": "Por exemplo: 1,20 m por 1,00 m, em branco",
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não fecha bem",
+   "Viseu · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Janelas e portas",
+   "Mangualde · 3 fotografias",
+   2
+  ]
+ ],
+ "morada": "Estrada do Aeródromo, Campo, 3515-342 Viseu",
+ "telefone": "232 451 494",
+ "email": "geral@jfrolo.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:A_stylish_living_area_features_a_modern_kitchen%2C_comfortable_seating%2C_and_large_windows_allowing_ample_natural_ligh.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Minja Klarić",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wrought-iron_courtyard_gate_in_Adema_Bu%C4%87a_Street%2C_Cernica%2C_Mostar_%282026%29-bs.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
