@@ -1,0 +1,42 @@
+{
+ "site": "https://www.hegilimpa.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://hegilimpa.pt/",
+ "emails": [
+  "info@hegilimpa.pt"
+ ],
+ "telefones": [
+  "+351 244 838 955",
+  "+351 916 594 310"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/hegilimpa/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Hegilimpa - A sua estrela na limpeza!",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/rtp_positivo_vert_RGB1-300x222.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/nof.jpg",
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/RED-GROUP-VERMELHO.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/querido-300x260.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/meigal.jpg",
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/clinifatima.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/01/reboques-sousa-300x73.png",
+  "https://hegilimpa.pt/wp-content/uploads/2023/12/Grupo-24.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/04/brand_cvi_2022.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/04/g3027.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/04/pngegg-1024x577.png",
+  "https://hegilimpa.pt/wp-content/uploads/2024/04/Subtracao-4.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

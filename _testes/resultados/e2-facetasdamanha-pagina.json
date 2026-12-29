@@ -1,0 +1,42 @@
+{
+ "site": "https://www.facetasdamanha.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.facetasdamanha.pt/",
+ "emails": [
+  "contact@sellsfor.app",
+  "contato@exemplo.pt",
+  "facetasdamanha@gmail.com"
+ ],
+ "telefones": [
+  "+351 939 009 721",
+  "200000042",
+  "200000222",
+  "200000226",
+  "232176437",
+  "247.231.197"
+ ],
+ "instagram": [
+  "https://www.instagram.com/facetasdamanha?utm_source=qr&amp;igsh=NnFuZ3Fld29vMGJ5"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61563849329692"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351939009721?text=Ol%C3%A1%20Facetas,%20gostaria%20de%20obter%20um%20or%C3%A7amento"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Facetas D'Amanhã | Viseu",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://duyn491kcolsw.cloudfront.net/files/2f/2f1/700/2f1grj.jpg?ph=8b96896d87",
+  "https://duyn491kcolsw.cloudfront.net/files/2f/2f1/2f1grj.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,30 @@
+{
+ "site": "https://www.transportesreis.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.transportesreis.com/",
+ "emails": [
+  "transportesreis@gmail.com"
+ ],
+ "telefones": [
+  "+351 253 263 058",
+  "253 263 058"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Transportes Reis",
+ "feito_com": null,
+ "imagens": [
+  "https://www.transportesreis.com/images/2.jpeg",
+  "https://www.transportesreis.com/images/3.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

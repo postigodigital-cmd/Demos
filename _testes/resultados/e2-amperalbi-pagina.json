@@ -1,0 +1,33 @@
+{
+ "site": "https://www.amperalbi.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://amperalbi.com/",
+ "emails": [
+  "geral@amperalbi.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "246183861",
+  "248304594",
+  "272 323 190",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Amperalbi — Ligados ao seu próximo projeto.",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://amperalbi.com/wp-content/themes/amperalbi-institucional/assets/amperalbi-tratada-web.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
