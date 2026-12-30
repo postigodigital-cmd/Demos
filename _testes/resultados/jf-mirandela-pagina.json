@@ -1,0 +1,51 @@
+{
+ "site": "https://www.jf-mirandela.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-mirandela.pt/",
+ "emails": [
+  "geral@jf-mirandela.pt",
+  "geral@jf-mirandela.pttelemóvel"
+ ],
+ "telefones": [
+  "238 240 236",
+  "278 201 580",
+  "961 557 618",
+  "964 783 113"
+ ],
+ "instagram": [
+  "https://www.instagram.com/freguesiamirandela/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/JFMirandela",
+  "https://www.facebook.com/bvmirandela/?ref=pages_you_manage",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-mirandela.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Mirandela",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-mirandela.pt/images/homepage/slider/slide_1776077062.jpg",
+  "https://www.jf-mirandela.pt/images/homepage/slider/slide_1798469962.jpg",
+  "https://www.jf-mirandela.pt/images/homepage/slider/slide_1798469637.jpg",
+  "https://www.jf-mirandela.pt/images/homepage/slider/slide_1776077693.jpg",
+  "https://www.jf-mirandela.pt/images/homepage/slider/slide_1776077883.jpg",
+  "https://www.jf-mirandela.pt/images/autarquia/noticias/3995/imagem_3995.jpg",
+  "https://www.jf-mirandela.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jf-mirandela.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jf-mirandela.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jf-mirandela.pt/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.jf-mirandela.pt/images/autarquia/noticias/3994/imagem_3994.jpg",
+  "https://www.jf-mirandela.pt/images/autarquia/documentos/802/imagem1798467776.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

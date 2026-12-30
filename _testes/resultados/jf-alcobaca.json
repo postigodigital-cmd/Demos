@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-alcobacaevestiaria.pt/",
+ "data": "2026-12-30T23:29:25.637Z",
+ "modo": "telemóvel",
+ "velocidade": 91,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "3.2 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0.038",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://jffundao.pt/",
+ "data": "2026-12-30T23:28:59.319Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 98,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "3.3 s",
+ "maior_conteudo": "14.5 s",
+ "tempo_total_bloqueio": "230 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
