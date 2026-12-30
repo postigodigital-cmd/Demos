@@ -400,3 +400,15 @@ maro-piscina swimming pool countryside
 maro-lago lake reservoir
 vinh-aldeia trás-os-montes
 vinh-floresta chestnut tree
+ca30-massagem massage therapy
+ca30-pedras spa stones
+ca30-oleos essential oils
+ca30-flor orchid spa
+ca30-toalha rolled towels
+ca30-plantas indoor plants calm
+lm30-jacuzzi hot tub outdoor
+lm30-alentejo alentejo plain
+jr30-salao game room
+jr30-aldeia portuguese village stone
+dh30-eletric electrician
+dh30-telhado roof tiles
