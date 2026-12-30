@@ -1,0 +1,50 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Quinta JR",
+ "marca": "Quinta JR",
+ "local": "Carregal · Vouzela",
+ "cor": "#2F4A3A",
+ "acento": "#4A6B7D",
+ "etiqueta": "Casa de campo em Vouzela",
+ "kicker": "Casa de campo · Lafões",
+ "titulo": "Uma casa de campo em Lafões.",
+ "sub": "Na aldeia de Carregal, em Vouzela: casa para 4 a 6 pessoas, com animais bem-vindos e trilhos à porta.",
+ "k_unid": "A casa",
+ "t_unid": "A casa inteira para vocês.",
+ "unidades": [
+  {
+   "nome": "Casa de campo",
+   "desc": "Para 4 a 6 pessoas · animais bem-vindos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Dois quartos",
+   "desc": "Cama de casal em cada um e berço para bebé",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ecopista do Vouga",
+   "desc": "A 2,5 km da entrada em Moçâmedes",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Carregal, Vouzela, Viseu",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🏡 Casa inteira, 4 a 6 pessoas",
+  "🐾 Animais bem-vindos",
+  "🎲 Salão de jogos",
+  "🚲 Ecopista do Vouga"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": "28"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "anima": "folhas"
+}

@@ -1,0 +1,49 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Lugar do Monte",
+ "marca": "Lugar do Monte",
+ "local": "Moura · Alentejo",
+ "cor": "#4A4A24",
+ "acento": "#A0782A",
+ "etiqueta": "Alojamento no campo em Moura",
+ "kicker": "Alojamento · Moura",
+ "titulo": "Desligar do barulho do mundo.",
+ "sub": "Um refúgio no campo em Moura, com piscina e jacuzzi privados.",
+ "k_unid": "O monte",
+ "t_unid": "Só para vocês.",
+ "unidades": [
+  {
+   "nome": "Piscina privada",
+   "desc": "E jacuzzi privado, só para vocês",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Olival à volta",
+   "desc": "Silêncio e ar puro do Alentejo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pôr do sol no campo",
+   "desc": "Finais de tarde sem pressas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Moura, Alentejo",
+ "t_dest": "Reserve os vossos dias de paz diretamente connosco.",
+ "destaques": [
+  "🏊 Piscina privada",
+  "🛁 Jacuzzi privado",
+  "🌾 Campo alentejano",
+  "💬 Reserva direta"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Airbnb",
+   "nota": "5,0",
+   "total": "22"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}

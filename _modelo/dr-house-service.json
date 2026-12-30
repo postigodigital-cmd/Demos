@@ -1,0 +1,60 @@
+{
+ "tipo": "empresas",
+ "nome": "Dr House Service",
+ "marca": "Dr House Service",
+ "local": "Viseu",
+ "cor": "#1F4A57",
+ "acento": "#2C6E80",
+ "etiqueta": "Remodelações e reparações",
+ "kicker": "Remodelações · Viseu",
+ "titulo": "Remodelações e reparações em Viseu.",
+ "sub": "Pintura, eletricidade, casas de banho e telhados. Orçamento sem compromisso.",
+ "k_serv": "Serviços",
+ "t_serv": "O que fazemos.",
+ "servicos": [
+  {
+   "nome": "Pintura",
+   "desc": "Paredes e tetos, interior e exterior"
+  },
+  {
+   "nome": "Eletricidade",
+   "desc": "Instalações e reparações"
+  },
+  {
+   "nome": "Casas de banho",
+   "desc": "Remodelação completa"
+  },
+  {
+   "nome": "Telhados",
+   "desc": "Limpeza, tratamento e pintura"
+  }
+ ],
+ "icos": [
+  "casa",
+  "tomada",
+  "gota",
+  "sol"
+ ],
+ "morada": "Viseu",
+ "t_dest": "Peça o orçamento com fotografias.",
+ "destaques": [
+  "🎨 Pintura",
+  "⚡ Eletricidade",
+  "🛁 Casas de banho",
+  "🏠 Telhados"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT",
+ "cta1": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "creditos": [
+  {
+   "autor": "Michael Cory",
+   "foto": "https://commons.wikimedia.org/wiki/File:Paint_roller_4.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Michael Cory, CC BY 2.0 · Wikimedia Commons"
+}
