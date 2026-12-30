@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-fridao.pt/",
+ "data": "2026-12-30T23:28:11.198Z",
+ "modo": "telemóvel",
+ "velocidade": 59,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "10.1 s",
+ "tempo_total_bloqueio": "550 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
