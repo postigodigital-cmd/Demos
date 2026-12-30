@@ -1,4 +1,4 @@
-hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Winter_view_of_Sorraia_river_at_dusk%2C_Coruche%2C_Portugal_%28PPL3-Altered%29_julesvernex2-2.jpg/1920px-Winter_view_of_Sorraia_river_at_dusk%2C_Coruche%2C_Portugal_%28PPL3-Altered%29_julesvernex2-2.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Rio_Sorraia_-_Coruche_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2855240453051%29.jpg/1920px-Rio_Sorraia_-_Coruche_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2855240453051%29.jpg
-u2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Rio_Soraia.jpg/1920px-Rio_Soraia.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Winter_view_of_Sorraia_river_at_dusk%2C_Coruche%2C_Portugal_%28PPL3-Altered%29_julesvernex2-2.jpg/1920px-Winter_view_of_Sorraia_river_at_dusk%2C_Coruche%2C_Portugal_%28PPL3-Altered%29_julesvernex2-2.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rio_Sorraia_-_Coruche_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2855240453051%29.jpg/1920px-Rio_Sorraia_-_Coruche_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2855240453051%29.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Rio_Soraia.jpg/1920px-Rio_Soraia.jpg
 brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/e/e4/CCH-coruche.png

@@ -1,3 +1,3 @@
-hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Albufeira_de_Castelo_de_Bode_-_Portugal_%2814379599422%29.jpg/1920px-Albufeira_de_Castelo_de_Bode_-_Portugal_%2814379599422%29.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Igreja_Matriz_de_Olalhas_-_Portugal_%2813892703423%29.jpg/1920px-Igreja_Matriz_de_Olalhas_-_Portugal_%2813892703423%29.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Albufeira_de_Castelo_de_Bode_-_Portugal_%2814379599422%29.jpg/1920px-Albufeira_de_Castelo_de_Bode_-_Portugal_%2814379599422%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Igreja_Matriz_de_Olalhas_-_Portugal_%2813892703423%29.jpg/1920px-Igreja_Matriz_de_Olalhas_-_Portugal_%2813892703423%29.jpg
 brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/7/7a/TMR-olalhas.png

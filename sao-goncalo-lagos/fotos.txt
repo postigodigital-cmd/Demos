@@ -1,3 +1,3 @@
-hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2841767605084%29.jpg/1920px-Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2841767605084%29.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Antiga_Porta_de_Portugal_em_Lagos_-_30.11.2022.jpg/1920px-Antiga_Porta_de_Portugal_em_Lagos_-_30.11.2022.jpg
-u2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2828345251348%29.jpg/1920px-Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2828345251348%29.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2841767605084%29.jpg/1920px-Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2841767605084%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Antiga_Porta_de_Portugal_em_Lagos_-_30.11.2022.jpg/1920px-Antiga_Porta_de_Portugal_em_Lagos_-_30.11.2022.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2828345251348%29.jpg/1920px-Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2828345251348%29.jpg

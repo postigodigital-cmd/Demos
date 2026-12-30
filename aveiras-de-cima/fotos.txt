@@ -1,3 +1,3 @@
-hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Horse_and_pony%2C_Parque_Rural_Tambor%2C_Aveiras_de_Cima%2C_Portugal_julesvernex2.jpg/1920px-Horse_and_pony%2C_Parque_Rural_Tambor%2C_Aveiras_de_Cima%2C_Portugal_julesvernex2.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Igreja_Matriz_de_Aveiras_de_Cima_-_Portugal_%2819479559261%29.jpg/1920px-Igreja_Matriz_de_Aveiras_de_Cima_-_Portugal_%2819479559261%29.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Horse_and_pony%2C_Parque_Rural_Tambor%2C_Aveiras_de_Cima%2C_Portugal_julesvernex2.jpg/1920px-Horse_and_pony%2C_Parque_Rural_Tambor%2C_Aveiras_de_Cima%2C_Portugal_julesvernex2.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Igreja_Matriz_de_Aveiras_de_Cima_-_Portugal_%2819479559261%29.jpg/1920px-Igreja_Matriz_de_Aveiras_de_Cima_-_Portugal_%2819479559261%29.jpg
 brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/6/6a/AZB-aveirascima.png

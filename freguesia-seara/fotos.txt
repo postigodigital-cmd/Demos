@@ -1,2 +1,2 @@
-hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ponte_Velha_de_Ponte_de_Lima_%281%29.jpg/1920px-Ponte_Velha_de_Ponte_de_Lima_%281%29.jpg
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Ponte_Velha_de_Ponte_de_Lima_%285%29.jpg/1920px-Ponte_Velha_de_Ponte_de_Lima_%285%29.jpg
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ponte_Velha_de_Ponte_de_Lima_%281%29.jpg/1920px-Ponte_Velha_de_Ponte_de_Lima_%281%29.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ponte_Velha_de_Ponte_de_Lima_%285%29.jpg/1920px-Ponte_Velha_de_Ponte_de_Lima_%285%29.jpg

@@ -1,4 +1,4 @@
 hero.jpg https://upload.wikimedia.org/wikipedia/commons/2/2b/Vista_fundao_21-10-2007.JPG
-u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Flor_de_cerejeira.JPG/1920px-Flor_de_cerejeira.JPG
-u2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Serra_da_Gardunha%2C_2011.02.14.jpg/1920px-Serra_da_Gardunha%2C_2011.02.14.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Flor_de_cerejeira.JPG/1920px-Flor_de_cerejeira.JPG
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Serra_da_Gardunha%2C_2011.02.14.jpg/1920px-Serra_da_Gardunha%2C_2011.02.14.jpg
 brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/5/5f/FND-fundao.png
