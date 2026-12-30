@@ -1,0 +1,3 @@
+hero.jpg https://upload.wikimedia.org/wikipedia/commons/d/d7/Capela_Nova_-_Vila_Real_-_Portugal_%2850442144597%29.jpg
+u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/VilaRealCathedral.jpg/1920px-VilaRealCathedral.jpg
+brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/1/1a/Freguesia_de_Vila_Real_bras%C3%A3o.gif

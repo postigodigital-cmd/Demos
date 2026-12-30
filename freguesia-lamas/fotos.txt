@@ -1,0 +1,4 @@
+hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mamoa_de_Lamas.JPG/1920px-Mamoa_de_Lamas.JPG
+u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Igreja_Nova_de_Lamas_%281%29.jpg/1920px-Igreja_Nova_de_Lamas_%281%29.jpg
+u2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mamoa_de_Lamas_2018_%281%29.jpg/1920px-Mamoa_de_Lamas_2018_%281%29.jpg
+brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/e/e1/BRG-lamas.png

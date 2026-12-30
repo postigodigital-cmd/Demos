@@ -1,0 +1,4 @@
+hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Miradouro_da_Faj%C3%A3_do_Vimes%2C_vista_da_faj%C3%A3%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG/1920px-Miradouro_da_Faj%C3%A3_do_Vimes%2C_vista_da_faj%C3%A3%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG
+u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Igreja_de_S%C3%A3o_Tiago_Maior%2C_Fachada%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG/1920px-Igreja_de_S%C3%A3o_Tiago_Maior%2C_Fachada%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG
+u2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Montanha_di_Pico_vista_dos_Lourais%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG/1920px-Montanha_di_Pico_vista_dos_Lourais%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG
+brasao-orig.png https://upload.wikimedia.org/wikipedia/commons/a/ab/CHT-ribeiraseca.png

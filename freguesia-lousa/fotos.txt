@@ -1,0 +1,3 @@
+hero.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Castelo_de_Lous%C3%A3_%282%29.jpg/1920px-Castelo_de_Lous%C3%A3_%282%29.jpg
+u1.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/A_vila_da_Lous%C3%A3_desde_a_Serra_da_Lous%C3%A3.jpg/1920px-A_vila_da_Lous%C3%A3_desde_a_Serra_da_Lous%C3%A3.jpg
+u2.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Talasnal_-_Portugal_%2833770594542%29.jpg/1920px-Talasnal_-_Portugal_%2833770594542%29.jpg
