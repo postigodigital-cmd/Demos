@@ -1,0 +1,49 @@
+{
+ "site": "https://www.jf-silves.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jf-silves.pt/",
+ "emails": [
+  "geral@jf-silves.pt",
+  "presidente@jf-silves.pt"
+ ],
+ "telefones": [
+  "282 442 642",
+  "282440020",
+  "282440290",
+  "282442411",
+  "282442642",
+  "963 622 735"
+ ],
+ "instagram": [
+  "https://www.instagram.com/jf.silves/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100069392071622"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Junta de Freguesia de Silves – Site Oficial",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://jf-silves.pt/wp-content/uploads/2023/10/Capa-4-jpg.webp",
+  "https://jf-silves.pt/wp-content/uploads/2026/12/bolsas-de-estudo-2027-site-560x315.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2026/12/passagem-ano-cartaz-2-site-2-560x380.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2026/12/cabaz-funcionarios-site-560x555.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2026/06/Marco-Joia-site.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2023/10/2-jpg.webp",
+  "https://jf-silves.pt/wp-content/uploads/2026/09/juntaemarcha-2026.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2026/09/WhatsApp-Image-2026-08-27-at-10.53.45.jpeg",
+  "https://jf-silves.pt/wp-content/uploads/2023/10/papas-de-milho-2023.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2023/10/encontro-motos-2023-1.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2023/10/Mercado-Fora-d-horas-2019-1.jpg",
+  "https://jf-silves.pt/wp-content/uploads/2023/10/Feira-jardinagem-2023-primavera-1.jpg"
+ ],
+ "acessibilidade": true,
+ "viewport_telemovel": true
+}

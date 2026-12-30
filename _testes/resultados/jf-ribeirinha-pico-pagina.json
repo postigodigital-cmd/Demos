@@ -1,0 +1,46 @@
+{
+ "site": "https://freguesiaderibeirinhapico.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.freguesiaderibeirinhapico.com/",
+ "emails": [
+  "jfribeirinhapico@gmail.com"
+ ],
+ "telefones": [
+  "230 244 250",
+  "292 666 648"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.freguesiaderibeirinhapico.com%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.freguesiaderibeirinhapico.com%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.freguesiaderibeirinhapico.com%2Fautarquia%2Fnoticias%2Ffisco-prolonga-ate-2030-prazo-para-corrigir-faturas-e-regularizar-o-iva"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Freguesia da Ribeirinha",
+ "feito_com": null,
+ "imagens": [
+  "https://www.freguesiaderibeirinhapico.com/images/homepage/slider/slide_1755884446.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/homepage/slider/slide_1755884452.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/homepage/slider/slide_1755884458.jpg",
+  "https://www.freguesiaderibeirinhapico.com/frontend/images/toponimia.jpg",
+  "https://www.freguesiaderibeirinhapico.com/frontend/images/incidentes.jpg",
+  "https://www.freguesiaderibeirinhapico.com/frontend/images/balcao_virtual.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/website/1797964264_noticia_cov230.jpg",
+  "https://www.freguesiaderibeirinhapico.com/images/website/1797964524_noticia_cov232.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

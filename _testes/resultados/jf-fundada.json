@@ -1,0 +1,16 @@
+{
+ "site": "https://jf-fundada.pt/",
+ "data": "2026-12-30T23:28:40.990Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 79,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "4.2 s",
+ "maior_conteudo": "5.0 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.04",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

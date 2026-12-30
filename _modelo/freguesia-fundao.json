@@ -1,0 +1,135 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "União das Freguesias do Fundão",
+ "marca": "União das Freguesias do Fundão",
+ "prep": "União das Freguesias do",
+ "placa": "Fundão",
+ "local": "Fundão · Beira Baixa",
+ "etiqueta": "Beira Baixa",
+ "cor": "#7A2142",
+ "acento": "#8A5A14",
+ "anima": "petalas",
+ "urgente": [
+  "Perigo de incêndio rural muito elevado",
+  "Não faça queimas nem queimadas nestes dias. Se vir fumo ou fogo, ligue 112."
+ ],
+ "ipma": [
+  "Tempo quente",
+  "muito elevado"
+ ],
+ "titulo": "O Fundão em flor, com a junta sempre à mão.",
+ "sub": "Pedidos, avisos e a agenda das tradições, do Madeiro ao Presépio ao Vivo.",
+ "morada": "Rua Conde Idanha-a-Nova 68, 6230-348 Fundão",
+ "horario": [
+  "Dias úteis, 9h00–12h30 e 14h30–18h00"
+ ],
+ "horas": [
+  [
+   "1-5",
+   "09:00",
+   "12:30"
+  ],
+  [
+   "1-5",
+   "14:30",
+   "18:00"
+  ]
+ ],
+ "telefone": "275 087 550",
+ "email": "geral@jffundao.pt",
+ "servicos": [
+  {
+   "nome": "Pedir um documento",
+   "desc": "Atestados e declarações",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Marcar atendimento",
+   "desc": "Escolher o dia e a hora",
+   "ico": "cal",
+   "pedido": "atendimento"
+  },
+  {
+   "nome": "Agenda e tradições",
+   "desc": "O calendário do ano",
+   "ico": "cal",
+   "para": "freguesia"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "agenda",
+   "titulo": "Presépio ao Vivo",
+   "desc": "Data, local e programa"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Madeiro",
+   "desc": "A noite, a hora e o sítio"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Limpeza de terrenos",
+   "desc": "Prazos e regras deste ano"
+  }
+ ],
+ "lugares": {
+  "titulo": "A serra, a flor e as tradições",
+  "menu": "A freguesia",
+  "itens": [
+   {
+    "nome": "Cerejeiras em flor",
+    "desc": "Quando florescem e por onde passear.",
+    "img": "img/u1.jpg"
+   },
+   {
+    "nome": "Serra da Gardunha",
+    "desc": "Caminhos e miradouros, com o ponto no mapa.",
+    "img": "img/u2.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "Bruno Esteves",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vista_fundao_21-10-2007.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Rodolfo Lino",
+   "foto": "https://commons.wikimedia.org/wiki/File:Flor_de_cerejeira.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Nuno Morão",
+   "foto": "https://commons.wikimedia.org/wiki/File:Serra_da_Gardunha%2C_2011.02.14.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Foto: Bruno Esteves · CC BY-SA 3.0 · Wikimedia Commons",
+ "brasao": {
+  "de": "Wikimedia Commons",
+  "fonte": "https://commons.wikimedia.org/wiki/File:FND-fundao.png",
+  "licenca": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "site": "https://www.jfgradecarralcova.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jfgradecarralcova.pt/",
+ "emails": [
+  "jfgrade.carralcova@gmail.com"
+ ],
+ "telefones": [
+  "230 244 250",
+  "258 522 111",
+  "961303871"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/grade.carralcova",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jfgradecarralcova.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jfgradecarralcova.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "União de Freguesias de Grade e Carralcova",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jfgradecarralcova.pt/images/homepage/slider/slide_1776967533.jpeg",
+  "https://www.jfgradecarralcova.pt/images/homepage/slider/slide_1633704684.png",
+  "https://www.jfgradecarralcova.pt/images/homepage/slider/slide_1633705178.png",
+  "https://www.jfgradecarralcova.pt/images/homepage/slider/slide_1633705811.png",
+  "https://www.jfgradecarralcova.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jfgradecarralcova.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jfgradecarralcova.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jfgradecarralcova.pt/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.jfgradecarralcova.pt/images/website/1797964264_noticia_cov230.jpg",
+  "https://www.jfgradecarralcova.pt/images/website/1797964524_noticia_cov232.jpg",
+  "https://www.jfgradecarralcova.pt/frontend/images/denuncia-incidente.jpg",
+  "https://www.jfgradecarralcova.pt/images/homepage/imagelink/imagelink_1644606908.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

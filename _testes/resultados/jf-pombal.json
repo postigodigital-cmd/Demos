@@ -1,0 +1,16 @@
+{
+ "site": "https://www.freguesia-pombal.pt/",
+ "data": "2026-12-30T23:30:04.504Z",
+ "modo": "telemóvel",
+ "velocidade": 62,
+ "acessibilidade": 63,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "3.3 s",
+ "maior_conteudo": "10.0 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

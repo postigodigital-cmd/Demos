@@ -1,0 +1,41 @@
+{
+ "site": "https://freguesiaprainha.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://freguesiaprainha.com/",
+ "emails": [
+  "geral@freguesiaprainha.com",
+  "jfprainha@sapo.pt"
+ ],
+ "telefones": [
+  "203906565",
+  "214.307692",
+  "230.461538",
+  "292 655 343",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/freguesia.deprainha/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Freguesia da Prainha",
+ "feito_com": null,
+ "imagens": [
+  "https://freguesiaprainha.com/stidoapt/2017/01/IMG_6900.jpg",
+  "https://freguesiaprainha.com/stidoapt/2017/01/IMG_6906.jpg",
+  "https://freguesiaprainha.com/stidoapt/2017/01/IMG_6904.jpg",
+  "https://freguesiaprainha.com/stidoapt/2017/01/IMG_6903.jpg",
+  "https://freguesiaprainha.com/stidoapt/2017/01/IMG_6902.jpg",
+  "https://freguesiaprainha.com/stidoapt/2017/01/IMG_6901.jpg",
+  "https://freguesiaprainha.com/stidoapt/2025/10/Captura-de-ecra-2025-10-27-154651.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

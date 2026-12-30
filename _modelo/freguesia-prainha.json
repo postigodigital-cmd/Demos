@@ -1,0 +1,128 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia da Prainha",
+ "marca": "Freguesia da Prainha",
+ "prep": "Freguesia da",
+ "placa": "Prainha",
+ "local": "São Roque do Pico · Ilha do Pico · Açores",
+ "etiqueta": "Ilha do Pico · Açores",
+ "cor": "#26415C",
+ "acento": "#2B6B3F",
+ "anima": "aves",
+ "urgente": [
+  "Vento forte e mar agitado",
+  "Afaste-se da costa e prenda o que o vento possa levar. Em emergência, ligue 112."
+ ],
+ "ipma": [
+  "Vento e agitação marítima",
+  null
+ ],
+ "uteis": [
+  [
+   "112",
+   "Emergência"
+  ],
+  [
+   "808 24 60 24",
+   "Linha de Saúde Açores"
+  ]
+ ],
+ "titulo": "A Prainha, entre a floresta e o mar.",
+ "sub": "Os trilhos e a floresta para quem visita. Os avisos e os pedidos à junta para quem cá vive.",
+ "morada": "Ladeira dos Castanheiros 3, 9940-040 Prainha",
+ "telefone": "292 655 343",
+ "email": "geral@freguesiaprainha.com",
+ "servicos": [
+  {
+   "nome": "Trilhos e floresta",
+   "desc": "Com mapa e fotografias",
+   "ico": "pin",
+   "para": "freguesia"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Pedir um documento",
+   "desc": "Também para quem vive fora",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Avisos e editais",
+   "desc": "Organizados por tipo",
+   "ico": "msg"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "agenda",
+   "titulo": "Limpeza da orla costeira",
+   "desc": "Sábado, com inscrição online"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Trilhos: estado dos percursos",
+   "desc": "Abertos, condicionados e fechados"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Corte de água para reparação",
+   "desc": "Terça-feira, das 9h00 às 13h00"
+  }
+ ],
+ "lugares": {
+  "titulo": "Trilhos, floresta e tradição",
+  "texto": "Cada lugar com fotografia, uma frase e o caminho no mapa. Pode ter versão em inglês.",
+  "menu": "Sítios a visitar",
+  "itens": [
+   {
+    "nome": "Reserva Florestal de Recreio",
+    "desc": "As mesas, as casas de pedra e a sombra.",
+    "img": "img/u2.jpg"
+   },
+   {
+    "nome": "Trilho da Prainha",
+    "desc": "O percurso, a distância e os cuidados a ter.",
+    "img": "img/hero.jpg"
+   },
+   {
+    "nome": "Império do Espírito Santo",
+    "desc": "As festas da freguesia.",
+    "img": "img/u1.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Prainha%2C_vista_parcial%2C_concelho_de_S%C3%A3o_Roque_do_Pico%2C_ilha_do_Pico%2C_A%C3%A7ores%2C_Portugal.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Prainha%2C_vista_parcial%2C_concelho_de_S%C3%A3o_Roque_do_Pico%2C_ilha_do_Pico%2C_A%C3%A7ores%2C_Portugal.JPG"
+  },
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Imp%C3%A9rio_do_Esp%C3%ADrito_Santo_da_Prainha%2C_concelho_de_S%C3%A3o_Roque_do_Pico%2C_ilha_do_Pico%2C_A%C3%A7ores%2C_Portugal.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Imp%C3%A9rio_do_Esp%C3%ADrito_Santo_da_Prainha%2C_concelho_de_S%C3%A3o_Roque_do_Pico%2C_ilha_do_Pico%2C_A%C3%A7ores%2C_Portugal.JPG"
+  },
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Parque_Florestal_da_Prainha%2C_casa_tradicional_dos_A%C3%A7ores%2C_concelho_de_S%C3%A3o_Roque_do_Pico%2C_ilha_do_Pico%2C_A%C3%A7ores%2C_Portugal.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Parque_Florestal_da_Prainha%2C_casa_tradicional_dos_A%C3%A7ores%2C_concelho_de_S%C3%A3o_Roque_do_Pico%2C_ilha_do_Pico%2C_A%C3%A7ores%2C_Portugal.JPG"
+  }
+ ]
+}

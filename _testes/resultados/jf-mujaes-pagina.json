@@ -1,0 +1,48 @@
+{
+ "site": "https://www.jf-mujaes.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-mujaes.pt/",
+ "emails": [
+  "geral@jf-mujaes.pt"
+ ],
+ "telefones": [
+  "251 245 236",
+  "255 196 113",
+  "258 971 799",
+  "969653278"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/freguesiamujaes",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-mujaes.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-mujaes.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Mujães",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-mujaes.pt/images/homepage/slider/slide_1782670901.png",
+  "https://www.jf-mujaes.pt/images/homepage/slider/slide_1633705178.png",
+  "https://www.jf-mujaes.pt/images/homepage/slider/slide_1633704684.png",
+  "https://www.jf-mujaes.pt/images/homepage/slider/slide_1767178710.png",
+  "https://www.jf-mujaes.pt/frontend/images/toponimia.jpg",
+  "https://www.jf-mujaes.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-mujaes.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-mujaes.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jf-mujaes.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jf-mujaes.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jf-mujaes.pt/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.jf-mujaes.pt/images/website/1797964264_noticia_cov230.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

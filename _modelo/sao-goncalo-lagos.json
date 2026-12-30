@@ -1,0 +1,114 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia de São Gonçalo de Lagos",
+ "marca": "Freguesia de São Gonçalo de Lagos",
+ "placa": "São Gonçalo de Lagos",
+ "placa_curta": "S. Gonçalo de Lagos",
+ "local": "Lagos · Algarve",
+ "cor": "#0B5A73",
+ "acento": "#A3461B",
+ "anima": "aves",
+ "urgente": [
+  "Arribas: risco de queda de pedras",
+  "Não se sente junto à arriba e respeite a sinalização. Em emergência, ligue 112."
+ ],
+ "ipma": [
+  "Agitação marítima",
+  "reduzido"
+ ],
+ "titulo": "São Gonçalo de Lagos, para quem cá vive e para quem chega.",
+ "sub": "O que mais se procura logo no primeiro ecrã, com a informação toda a um toque.",
+ "morada": "Rua das Juntas de Freguesia, Lote 12, Lagos",
+ "telefone": "282 763 827",
+ "email": "geral@jfsgoncalolagos.pt",
+ "servicos": [
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Pedir um documento",
+   "desc": "Atestados e declarações",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Marcar atendimento",
+   "desc": "Escolher o dia e a hora",
+   "ico": "cal",
+   "pedido": "atendimento"
+  },
+  {
+   "nome": "Sítios a visitar",
+   "desc": "Praias, muralhas e mercado",
+   "ico": "pin",
+   "para": "freguesia"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "aviso",
+   "titulo": "Praias: arribas sinalizadas",
+   "desc": "Zonas a evitar e mapa"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Passeio à Ponta da Piedade",
+   "desc": "Domingo, com inscrição online"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Recolha de monos",
+   "desc": "Dias e contacto para marcar"
+  }
+ ],
+ "lugares": {
+  "titulo": "Sítios a visitar",
+  "texto": "Cada lugar com fotografia, uma frase e o caminho no mapa. Pode ter versão em inglês.",
+  "menu": "Sítios a visitar",
+  "itens": [
+   {
+    "nome": "Ponta da Piedade",
+    "desc": "As arribas e o miradouro.",
+    "img": "img/u2.jpg"
+   },
+   {
+    "nome": "Porta de Portugal",
+    "desc": "A entrada antiga da cidade.",
+    "img": "img/u1.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "Jose A.",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2841767605084%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Ajpvalente",
+   "foto": "https://commons.wikimedia.org/wiki/File:Antiga_Porta_de_Portugal_em_Lagos_-_30.11.2022.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Jose A.",
+   "foto": "https://commons.wikimedia.org/wiki/File:Ponta_da_Piedade_%28Lagos%29_%28Portugal%29_%2828345251348%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Foto: Jose A. · CC BY 2.0 · Wikimedia Commons"
+}

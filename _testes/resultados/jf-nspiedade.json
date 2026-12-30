@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-nspiedade.pt/",
+ "data": "2026-12-30T23:29:21.062Z",
+ "modo": "telemóvel",
+ "velocidade": 67,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "2.0 s",
+ "maior_conteudo": "5.8 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.116",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

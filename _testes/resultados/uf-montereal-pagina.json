@@ -1,0 +1,47 @@
+{
+ "site": "https://ufmonterealcarvide.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ufmonterealcarvide.pt/",
+ "emails": [
+  "geral@ufmonterealcarvide.pt"
+ ],
+ "telefones": [
+  "+351 244 612 606",
+  "+351 244 612 777"
+ ],
+ "instagram": [
+  "https://www.instagram.com/uf.monterealecarvide"
+ ],
+ "facebook": [
+  "https://www.facebook.com/UFMonteRealeCarvide"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "União de Freguesias de Monte Real e Carvide | Início",
+ "feito_com": null,
+ "imagens": [
+  "https://ufmonterealcarvide.pt/assets/img/defaults/share/share-image.jpg",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/cm-leiria.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/gov-pt.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/arte.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/presidencia-republica.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/assembleia-republica.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/anmp.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/anafre.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/seguranca-social.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/autoridade-tributaria.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/gnr.png",
+  "https://ufmonterealcarvide.pt/uploads/conteudos/img/anpc.png"
+ ],
+ "acessibilidade": [
+  "https://ufmonterealcarvide.pt/acessibilidade",
+  "https://ufmonterealcarvide.pt/conteudos/declaracao-acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

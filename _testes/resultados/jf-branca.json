@@ -1,0 +1,16 @@
+{
+ "site": "https://freguesiadebranca.pt/",
+ "data": "2026-12-30T23:29:52.819Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 100,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "7.2 s",
+ "maior_conteudo": "18.9 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

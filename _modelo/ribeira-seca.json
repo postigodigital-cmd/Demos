@@ -1,0 +1,134 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia da Ribeira Seca",
+ "marca": "Freguesia da Ribeira Seca",
+ "prep": "Freguesia da",
+ "placa": "Ribeira Seca",
+ "local": "Calheta · Ilha de São Jorge · Açores",
+ "etiqueta": "São Jorge · Açores",
+ "cor": "#1D5A3C",
+ "acento": "#1F5F8A",
+ "anima": "aves",
+ "urgente": [
+  "Estrada cortada por queda de pedras",
+  "Não passe a sinalização e siga pelo desvio. Em emergência, ligue 112."
+ ],
+ "ipma": [
+  "Vento e agitação marítima",
+  null
+ ],
+ "uteis": [
+  [
+   "112",
+   "Emergência"
+  ],
+  [
+   "808 24 60 24",
+   "Linha de Saúde Açores"
+  ]
+ ],
+ "titulo": "Da Ribeira Seca vê-se o Pico.",
+ "sub": "Miradouros, percursos e fajãs para quem visita. Pedidos e avisos para quem cá vive.",
+ "morada": "Grotão Seco 11, 9850-219 Ribeira Seca",
+ "telefone": "295 416 576",
+ "email": "geral@freguesiaderibeirasecasaojorge.com",
+ "servicos": [
+  {
+   "nome": "Miradouros e percursos",
+   "desc": "Com mapa e fotografias",
+   "ico": "pin",
+   "para": "freguesia"
+  },
+  {
+   "nome": "Pedir um documento",
+   "desc": "Também para quem vive fora",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Avisos e editais",
+   "desc": "Organizados por tipo",
+   "ico": "msg"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "aviso",
+   "titulo": "Estrada condicionada",
+   "desc": "Quarta-feira, das 8h00 às 17h00"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Passeio às fajãs",
+   "desc": "Domingo, com inscrição online"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Percursos: estado dos trilhos",
+   "desc": "Abertos, condicionados e fechados"
+  }
+ ],
+ "lugares": {
+  "titulo": "Sítios a visitar",
+  "texto": "Cada lugar com fotografia, uma frase e o caminho no mapa. Pode ter versão em inglês.",
+  "menu": "Sítios a visitar",
+  "itens": [
+   {
+    "nome": "Fajã dos Vimes",
+    "desc": "A vista a partir do miradouro.",
+    "img": "img/hero.jpg"
+   },
+   {
+    "nome": "Igreja de São Tiago Maior",
+    "desc": "O património da freguesia, em fotografias.",
+    "img": "img/u1.jpg"
+   },
+   {
+    "nome": "Lourais",
+    "desc": "A montanha do Pico, do outro lado do canal.",
+    "img": "img/u2.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Miradouro_da_Faj%C3%A3_do_Vimes%2C_vista_da_faj%C3%A3%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Miradouro_da_Faj%C3%A3_do_Vimes%2C_vista_da_faj%C3%A3%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG"
+  },
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Igreja_de_S%C3%A3o_Tiago_Maior%2C_Fachada%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Igreja_de_S%C3%A3o_Tiago_Maior%2C_Fachada%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG"
+  },
+  {
+   "autor": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Montanha_di_Pico_vista_dos_Lourais%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG",
+   "licenca": "Domínio público",
+   "url": "https://commons.wikimedia.org/wiki/File:Montanha_di_Pico_vista_dos_Lourais%2C_Ribeira_Seca%2C_Calheta%2C_ilha_de_S%C3%A3o_Jorge%2C_A%C3%A7ores.JPG"
+  }
+ ],
+ "brasao": {
+  "de": "Wikimedia Commons",
+  "fonte": "https://commons.wikimedia.org/wiki/File:CHT-ribeiraseca.png",
+  "licenca": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+ }
+}

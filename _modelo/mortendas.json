@@ -1,0 +1,130 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "MorTendas",
+ "marca": "MorTendas",
+ "sigla": "MT",
+ "local": "Évora",
+ "etiqueta": "Tendas para eventos",
+ "cor": "#2F4632",
+ "acento": "#8A5410",
+ "titulo": "Diga a data e quantos são. A tenda vem depois.",
+ "sub": "Aluguer de tendas para casamentos e festas, com montagem, luz e pista, no Alentejo e não só.",
+ "t_serv": "Para o dia correr bem",
+ "servicos": [
+  {
+   "nome": "Tendas",
+   "desc": "Transparentes, de madeira e beduínas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Mesas e mobiliário",
+   "desc": "Para o número certo de convidados",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Pista, som e luz",
+   "desc": "Para a festa continuar",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Pérgolas",
+   "desc": "Para a cerimónia ao ar livre",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2014",
+   "a montar tendas"
+  ],
+  [
+   "Montagem incluída",
+   "Transporte, entrega e recolha"
+  ],
+  [
+   "De Évora a Porto Covo",
+   "E noutros pontos do país"
+  ]
+ ],
+ "detalhe": [
+  "Quantos convidados?",
+  [
+   "Até 50",
+   "50 a 100",
+   "100 a 200",
+   "Mais de 200"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: casamento em junho, 120 pessoas, num monte",
+ "textos": {
+  "visita": "Visita ao espaço",
+  "para_que": "O que precisa para a festa?",
+  "local": [
+   "Onde é a festa?",
+   "Localidade ou código postal",
+   "Local",
+   "Évora"
+  ],
+  "l_pedir": "Experimente: fotografe o terreno, diga quantos são e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos ir ver o espaço? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Confirmamos a hora da montagem na véspera."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Tendas",
+   "Arraiolos · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Pista, som e luz",
+   "Montemor-o-Novo",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Casamentos.pt",
+   "nota": "4,7",
+   "total": 32
+  }
+ ],
+ "telefone": "925 367 374",
+ "email": "geral@mortendas.com",
+ "creditos": [
+  {
+   "autor": "Catalyst",
+   "foto": "https://commons.wikimedia.org/wiki/File:Where_Is_the_Logic_team_building_by_Catalyst%2C_large_white_tent_from_inside_with_set_round_tables_and_red_chairs.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Jim Barton",
+   "foto": "https://commons.wikimedia.org/wiki/File:Refreshment_tent%2C_Haystoun_Gardens_open_day_-_geograph.org.uk_-_7497053.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Bhullargraphic",
+   "foto": "https://commons.wikimedia.org/wiki/File:Legant_table_setting_with_white_floral_centerpiece.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Hermes XX",
+   "foto": "https://commons.wikimedia.org/wiki/File:Schlafsaal_Ulm_Volksfest_15072011.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Catalyst, CC BY-SA 4.0; Jim Barton, CC BY-SA 2.0; Bhullargraphic, CC BY-SA 4.0; Hermes XX, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

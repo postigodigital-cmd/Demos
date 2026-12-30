@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-oliveira-arcosdevaldevez.pt/",
+ "data": "2026-12-30T23:28:25.541Z",
+ "modo": "telemóvel",
+ "velocidade": 90,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "2.2 s",
+ "tempo_total_bloqueio": "170 ms",
+ "estabilidade_cls": "0.117",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

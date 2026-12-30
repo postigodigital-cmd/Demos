@@ -15,13 +15,14 @@
 #   "servicos":  [{nome, desc, ico, pedido}]  pedido = ocorrencia | documento | atendimento (abre logo esse formulário); para = secção de destino (se faltar: avisos)
 #   "documentos", "ocorrencias": listas de opções do formulário
 #   "vagas":     horas de atendimento de exemplo (se faltar: tiradas de "horas", a secretaria aberta nos dias úteis)
+#   "dias_atende": dias da semana com atendimento (0 = domingo), por exemplo [0]; sem o campo, os dias úteis
 #   "atende":    com quem se marca atendimento; "abre": formulário que aparece primeiro
 #   "avisos":    [{tipo: aviso|edital|agenda, titulo, desc}]  (se faltar: exemplos, sempre marcados como exemplos)
 #   "urgente":   [título, texto]  aviso urgente por baixo da fotografia, sempre com a etiqueta "Exemplo de aviso urgente"; sem lugares reais
 #   "brasao":    {"de", "fonte", "licenca"?, "url"?}  usa img/brasao.png (400 px, fundo transparente) no ícone e img/brasao-p.png (132 px) no topo; a fonte vai no rodapé
 #   "uteis":     [[número, para que serve], ...]  números úteis (se faltar: os do continente)
 #   "lugares":   {"titulo", "texto", "itens": [{nome, desc, img?}]}  só com factos verificados
-import html, json, os
+import datetime, html, json, os
 from urllib.parse import quote
 import gerar_modelos as G, extras as X
 e = html.escape
@@ -169,7 +170,7 @@ var ol=d.createElement('ol');ol.className='fases';['Recebido','Em análise','Res
 var bb=d.createElement('b');bb.textContent='Pedido n.º '+n+', '+(k.e>1?'em análise':'recebido')+'.';pp.append(bb,' '+k.t+'. '+k.n);o.append(ol,pp)};
 var SM=['dom','seg','ter','qua','qui','sex','sáb'],MS=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],hj=new Date(),dsd=[];
 function quadro(o,x){o.querySelectorAll('small')[0].textContent=SM[x.getDay()];o.querySelector('b,i').textContent=x.getDate();o.querySelectorAll('small')[1].textContent=MS[x.getMonth()]}
-for(var n=1;dsd.length<32;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n);if(x.getDay()%6&&__FER__.indexOf(x.getDate()+'/'+(x.getMonth()+1))<0)dsd.push(x)}
+for(var n=1;dsd.length<32;n++){var x=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+n);if(__DIAS__.indexOf(x.getDay())>=0&&__FER__.indexOf(x.getDate()+'/'+(x.getMonth()+1))<0)dsd.push(x)}
 // quatro dias de cada vez, com setas para mais; dias cheios e horas ocupadas são inventados
 var pg=0,dsel=null,rd=qa('[name=dia]'),rh=qa('[name=hora]'),na=q('.nd .an'),ns=q('.nd .se');
 function dm(x){return x.getDate()+' '+MS[x.getMonth()]}function dv(x){return SM[x.getDay()]+', '+dm(x)}function cheio(x){return x.getDate()%9===5}
@@ -280,8 +281,9 @@ def pagina(d, slug, A):
     foto = lambda u: f"background-image:url({u})"
     serv = "".join(f'<li><a href="#{"balcao" if s.get("pedido") else s.get("para", "avisos")}"' + (f' data-abre="{s["pedido"]}"' if s.get("pedido") else "") +
                    f'>{G.ico(s.get("ico", "doc"))}<span><b>{e(s["nome"])}</b><span>{e(s["desc"])}</span></span></a></li>' for s in d.get("servicos") or SERV)
+    dsem = d.get("dias_atende") or [1, 2, 3, 4, 5]
     # quatro próximos dias úteis, sem feriados nacionais. O script refaz a lista quando a página abre.
-    dias = [x for x in A.proximos_dias(9) if x.weekday() < 5 and f"{x.day}/{x.month}" not in FERIADOS][:4]
+    dias = [x for x in [datetime.date.today() + datetime.timedelta(days=k) for k in range(1, 50)] if (x.weekday() + 1) % 7 in dsem and f"{x.day}/{x.month}" not in FERIADOS][:4]
     dn = "".join(f'<label><input type="radio" name="dia" value="{X.SEM[x.weekday()]}, {x.day} {X.MES[x.month - 1]}"{"" if k else " checked"}><small>{X.SEM[x.weekday()]}</small><b>{x.day}</b><small>{X.MES[x.month - 1]}</small></label>' for k, x in enumerate(dias))
     quadro = lambda x: f'<span class="dia"><small>{X.SEM[x.weekday()]}</small><i>{x.day}</i><small>{X.MES[x.month - 1]}</small></span>'
     tempo, fg = d.get("ipma") or ["Chuva", "reduzido"]
@@ -325,7 +327,7 @@ def pagina(d, slug, A):
     ilus = " · fotografias ilustrativas" if d.get("fotos_ilustrativas") else ""
     menu = [("balcao", "Balcão online"), ("avisos", "Avisos e editais")] + ([("freguesia", d["lugares"].get("menu", "A freguesia"))] if lug else []) + [("acesso", "Acessibilidade"), ("contactos", "Contactos")]
     faixa = d.get("aviso_html") or f'<b>Esboço de demonstração</b> preparado pela <a href="https://postigodigital.pt/">Postigo Digital</a> para a {e(d["nome"])} · não é o site oficial{ilus} · <b>tudo ajustável ao vosso gosto</b>'
-    js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0))).replace("__FER__", json.dumps(FERIADOS))
+    js = JS.replace("HORAS", json.dumps(d.get("horas", []))).replace("DESVIO", str(d.get("fuso", 0))).replace("__FER__", json.dumps(FERIADOS)).replace("__DIAS__", json.dumps(dsem))
     mov = anima(d.get("anima")); fundo = f'{foto(d["hero"])};background-position:{e(d.get("hero_pos") or "center")}'
     tit = f'<h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>'
     if d.get("abertura") != "arredondada":

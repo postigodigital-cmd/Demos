@@ -1,0 +1,48 @@
+{
+ "site": "https://www.jf-alcobacaevestiaria.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-alcobacaevestiaria.pt/",
+ "emails": [
+  "alcobaca@jf-alcobacaevestiaria.pt"
+ ],
+ "telefones": [
+  "249 237 236",
+  "255 150 147",
+  "255 169 166",
+  "262 581 130"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/jfalcobacaevestiaria",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-alcobacaevestiaria.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-alcobacaevestiaria.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "União das Freguesias de Alcobaça e Vestiaria",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-alcobacaevestiaria.pt/images/homepage/slider/slide_1682075542.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/homepage/slider/slide_1737374842.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/homepage/slider/slide_1648033047.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/homepage/slider/slide_1647348229.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/homepage/imagelink/imagelink_1785334330.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.jf-alcobacaevestiaria.pt/images/website/1797964264_noticia_cov230.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

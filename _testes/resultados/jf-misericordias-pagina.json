@@ -1,0 +1,36 @@
+{
+ "site": "https://www.jf-misericordias.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-misericordias.pt/",
+ "emails": [
+  "jf_misericordias@sapo.pt"
+ ],
+ "telefones": [
+  "249 543 734",
+  "918 210 876"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Home - Junta Freguesia Nª Sª das Misericórdias",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-misericordias.pt/images/slideshow/Slide-06.jpg",
+  "https://www.jf-misericordias.pt/images/slideshow/Slide-XXIITorneioVelhourem.png",
+  "https://www.jf-misericordias.pt/images/slideshow/Slide-01.jpg",
+  "https://www.jf-misericordias.pt/modules/mod_djimageslider/themes/default/images/prev.png",
+  "https://www.jf-misericordias.pt/modules/mod_djimageslider/themes/default/images/next.png",
+  "https://www.jf-misericordias.pt/images/latestnewsplus/imagecache/4a99f0a50f57a9127022fe30b001edc0.png",
+  "https://www.jf-misericordias.pt/images/latestnewsplus/imagecache/3630b9fe66eb6db3538d7823976cb935.png",
+  "https://www.jf-misericordias.pt/images/latestnewsplus/imagecache/00226f5d9d59640d4bf67227796091ac.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

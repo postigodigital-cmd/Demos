@@ -1,0 +1,36 @@
+{
+ "site": "https://jf-fundada.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jf-fundada.pt/",
+ "emails": [
+  "jffundada@gmail.com"
+ ],
+ "telefones": [
+  "+351 274489410",
+  "274 107 002",
+  "274 890 020",
+  "274 890 030",
+  "274 891 410",
+  "916666666"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Junta de Freguesia da Fundada",
+ "feito_com": "Powered by LayerSlider 6.10.0 - Multi-Purpose, Responsive, P",
+ "imagens": [
+  "https://jf-fundada.pt/wp-content/uploads/2022/08/DSCN0069.jpg",
+  "https://jf-fundada.pt/wp-content/uploads/2022/08/DSCN0067.jpg",
+  "https://jf-fundada.pt/wp-content/uploads/2022/08/DSCN0068.jpg",
+  "http://www.jf-guilheiro.pt/wp-content/uploads/2021/02/fresoft.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,118 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Visaq",
+ "marca": "Visaq",
+ "sigla": "VQ",
+ "local": "Cavernães, Viseu",
+ "etiqueta": "Aquecimento · Viseu",
+ "cor": "#5B2A1E",
+ "acento": "#A5461B",
+ "titulo": "A casa está fria? Comece por mostrar a caldeira.",
+ "sub": "Aquecimento, ar condicionado, solar e biomassa, em Viseu desde 2000.",
+ "t_serv": "De onde vem o calor",
+ "servicos": [
+  {
+   "nome": "Biomassa e pellets",
+   "desc": "Caldeiras, salamandras e recuperadores",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Aquecimento central",
+   "desc": "Radiadores e piso radiante",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Solar térmico",
+   "desc": "Água quente a partir do telhado",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Ar condicionado",
+   "desc": "Quente no inverno, fresco no verão",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2000",
+   "em Viseu"
+  ],
+  [
+   "Assistência 24 horas",
+   "Com número próprio"
+  ],
+  [
+   "Do solar aos pellets",
+   "Várias formas de aquecer a mesma casa"
+  ]
+ ],
+ "detalhe": [
+  "Como aquece hoje a casa?",
+  [
+   "Gás",
+   "Gasóleo",
+   "Lenha ou pellets",
+   "Eletricidade"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não aquece",
+   "Não há água quente",
+   "Dá erro no visor",
+   "Quero a revisão anual"
+  ]
+ ],
+ "dica": "Por exemplo: moradia de dois pisos, com radiadores",
+ "textos": {
+  "local": [
+   "Onde é a casa?",
+   "Localidade ou código postal",
+   "Local",
+   "Viseu"
+  ],
+  "l_pedir": "Experimente: fotografe a caldeira ou o visor, diga o que se passa e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não há água quente",
+   "Viseu · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Biomassa e pellets",
+   "São Pedro do Sul",
+   2
+  ]
+ ],
+ "morada": "Bairro dos Corvos, 6, 1.º, Cavernães, 3505-111 Viseu",
+ "telefone": "961 855 219",
+ "email": "geral@visaq-web.com",
+ "creditos": [
+  {
+   "autor": "D-Kuru",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wood_pellets-small_huddle_PNr%C2%B00108.jpg",
+   "licenca": "CC BY-SA 3.0 at",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/at/"
+  },
+  {
+   "autor": "FrankenBeer",
+   "foto": "https://commons.wikimedia.org/wiki/File:Radiator_with_thermostat_and_heat_cost_allocator.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Martinvl",
+   "foto": "https://commons.wikimedia.org/wiki/File:DomesticSolarHeater_SouthAfrica.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: D-Kuru, CC BY-SA 3.0 at; FrankenBeer, CC BY-SA 4.0; Martinvl, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

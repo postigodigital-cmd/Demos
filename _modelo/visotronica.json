@@ -1,0 +1,116 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Visotrónica",
+ "marca": "Visotrónica",
+ "sigla": "VT",
+ "local": "Viseu",
+ "etiqueta": "Videovigilância · Viseu",
+ "cor": "#1B2F4A",
+ "acento": "#A3431A",
+ "titulo": "Saber quem entra, por onde e a que horas.",
+ "sub": "Videovigilância, alarmes, controlo de acessos e de assiduidade, em Viseu há mais de 40 anos.",
+ "t_serv": "Ver, avisar e saber quem entra",
+ "servicos": [
+  {
+   "nome": "Videovigilância",
+   "desc": "Câmaras interiores e exteriores",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Alarmes",
+   "desc": "Para a casa e para a loja",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Controlo de acessos",
+   "desc": "Quem entra, onde e quando",
+   "ico": "pessoas"
+  },
+  {
+   "nome": "Assiduidade",
+   "desc": "O registo de horas da equipa",
+   "ico": "cal"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 40 anos",
+   "em Viseu"
+  ],
+  [
+   "Quatro áreas",
+   "Câmaras, alarmes, acessos e assiduidade"
+  ],
+  [
+   "Loja na cidade",
+   "Avenida Luís Martins"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Casa",
+   "Loja ou restaurante",
+   "Escritório",
+   "Armazém ou fábrica"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Uma câmara não grava",
+   "O alarme dispara sozinho",
+   "Não consigo ver no telemóvel",
+   "Outra avaria"
+  ]
+ ],
+ "dica": "Por exemplo: armazém com duas entradas e um pátio",
+ "textos": {
+  "para_que": "Para que sistema?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Viseu"
+  ],
+  "l_pedir": "Experimente: fotografe as entradas, diga que espaço é e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não consigo ver no telemóvel",
+   "Mangualde",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Videovigilância",
+   "Viseu · 4 fotografias",
+   2
+  ]
+ ],
+ "horario": [
+  "Dias úteis, 9h00 às 12h30 e 14h30 às 19h00"
+ ],
+ "morada": "Avenida Luís Martins, 347, 3500-719 Viseu",
+ "telefone": "232 412 298",
+ "email": "pt@visotronica.com",
+ "creditos": [
+  {
+   "autor": "Kent Madsen",
+   "foto": "https://commons.wikimedia.org/wiki/File:UC_Syd%2C_CCTV_camera.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "BrokenSphere",
+   "foto": "https://commons.wikimedia.org/wiki/File:Honeywell_home_alarm.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Kent Madsen, CC BY-SA 2.0; BrokenSphere, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

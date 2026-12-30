@@ -1,0 +1,113 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "RV Estofosdecor",
+ "marca": "RV Estofosdecor",
+ "sigla": "RV",
+ "local": "Gualtar, Braga",
+ "etiqueta": "Estofos · Braga",
+ "cor": "#4A2745",
+ "acento": "#8F4F1E",
+ "hero_pos": "88% 50%",
+ "titulo": "O sofá ainda tem conserto? Vamos ver.",
+ "sub": "Restauro de estofos e sofás, cadeirões e camas à medida, em Gualtar, Braga.",
+ "t_serv": "Restaurar ou fazer de novo",
+ "servicos": [
+  {
+   "nome": "Restauro de estofos",
+   "desc": "Cadeiras, cadeirões e sofás",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Sofás à medida",
+   "desc": "Do tamanho da sala",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Escolha do tecido",
+   "desc": "A cor, o toque e o uso",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Camas, pufs e almofadas",
+   "desc": "Para completar a casa",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Restauro e peça nova",
+   "Conforme o que compensa"
+  ],
+  [
+   "Feito à medida",
+   "Sofás, cadeirões e camas"
+  ],
+  [
+   "Em Gualtar",
+   "Junto a Braga"
+  ]
+ ],
+ "detalhe": [
+  "Que peça é?",
+  [
+   "Sofá",
+   "Cadeirão",
+   "Cadeiras",
+   "Outra"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: sofá de três lugares, a espuma cedeu",
+ "textos": {
+  "visita": "Visita",
+  "para_que": "O que quer fazer?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Braga"
+  ],
+  "l_pedir": "Experimente: fotografe a peça, diga o que se passa e veja como o pedido chega à oficina.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver a peça? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos na véspera da recolha."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Restauro de estofos",
+   "Guimarães · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Sofás à medida",
+   "Braga",
+   2
+  ]
+ ],
+ "morada": "Praceta Amândio Ferreira Pinto, 22A, Gualtar, 4710-074 Braga",
+ "telefone": "935 344 841",
+ "email": "geral@rvestofosdecor.pt",
+ "creditos": [
+  {
+   "autor": "Tangerineduel",
+   "foto": "https://commons.wikimedia.org/wiki/File:Pair_of_Reupholstered_FLER_Executive_TV_Chairs.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cozy_living_room_with_tropical_patterned_armchair_and_natural_light_from_large_windows.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Tangerineduel, CC BY-SA 4.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

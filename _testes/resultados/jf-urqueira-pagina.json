@@ -1,0 +1,63 @@
+{
+ "site": "https://www.jf-urqueira.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-urqueira.pt/",
+ "emails": [
+  "aguas.ourem@bewater.com.pt",
+  "ambiente@cm.ourem.pt",
+  "csfat@csfatima.srssantarem.min-saude.pt",
+  "ct.str.dtmr.pour@gnr.pt",
+  "geral@bvfatima.pt",
+  "geral@bvourem.pt",
+  "geral@mail.cm-ourem.pt",
+  "geral@tejoambiente.pt",
+  "gtf@mail.cm.ourem.pt",
+  "jfurqueira@gmail.com",
+  "ourem.santarem@psp.pt",
+  "secretaria@bombeiroscaxarias.pt",
+  "smpc@cm.ourem.pt",
+  "ucsp.ourem@arslvt.min-saude.pt"
+ ],
+ "telefones": [
+  "230 244 250",
+  "249 247 700",
+  "249 531 200",
+  "249 531 836",
+  "249 540 010",
+  "249 540 310"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100082416641970",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-urqueira.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-urqueira.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Urqueira",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-urqueira.pt/images/homepage/slider/slide_1633705178.png",
+  "https://www.jf-urqueira.pt/images/homepage/slider/slide_1671710978.jpg",
+  "https://www.jf-urqueira.pt/images/homepage/slider/slide_1671716457.jpg",
+  "https://www.jf-urqueira.pt/frontend/images/toponimia.jpg",
+  "https://www.jf-urqueira.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-urqueira.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-urqueira.pt/images/autarquia/documentos/75/imagem1793728672.jpg",
+  "https://www.jf-urqueira.pt/images/autarquia/documentos/76/imagem1793728749.jpg",
+  "https://www.jf-urqueira.pt/images/autarquia/documentos/71/imagem1785443553.jpg",
+  "https://www.jf-urqueira.pt/images/autarquia/documentos/72/imagem1785443706.jpg",
+  "https://www.jf-urqueira.pt/images/autarquia/documentos/73/imagem1785505032.jpg",
+  "https://www.jf-urqueira.pt/images/autarquia/documentos/74/imagem1789308792.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-calheta.pt/",
+ "data": "2026-12-30T23:30:27.676Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 99,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "6.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0.113",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

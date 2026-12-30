@@ -1,0 +1,126 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Tecnalbi",
+ "marca": "Tecnalbi",
+ "sigla": "TA",
+ "local": "Castelo Branco",
+ "etiqueta": "Energia · Castelo Branco",
+ "cor": "#143F4C",
+ "acento": "#0B6B55",
+ "titulo": "Quanta energia gasta a sua casa? Comece pela fatura.",
+ "sub": "Certificação energética, painéis solares e carregadores, a partir de Castelo Branco.",
+ "t_serv": "Do certificado ao carregador",
+ "servicos": [
+  {
+   "nome": "Painéis solares",
+   "desc": "Sistemas fotovoltaicos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Certificação energética",
+   "desc": "Para vender, arrendar ou renovar",
+   "ico": "doc"
+  },
+  {
+   "nome": "Eficiência energética",
+   "desc": "Onde se gasta e o que mudar",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Instalações elétricas",
+   "desc": "Do quadro ao carregador do carro",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "factos": [
+  [
+   "Projeto e assistência",
+   "Do estudo à manutenção"
+  ],
+  [
+   "Casa e indústria",
+   "Residencial, comercial e industrial"
+  ],
+  [
+   "Equipa técnica",
+   "Com engenheiros"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Moradia",
+   "Apartamento",
+   "Loja ou escritório",
+   "Indústria"
+  ]
+ ],
+ "assistencia": [
+  "De que precisa?",
+  [
+   "O sistema solar não produz",
+   "O carregador não liga",
+   "Um quadro elétrico dispara",
+   "Outro assunto"
+  ]
+ ],
+ "dica": "Por exemplo: moradia T3, quero o certificado para vender",
+ "textos": {
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Castelo Branco"
+  ],
+  "l_pedir": "Experimente: escolha o serviço, junte uma fotografia da fatura ou do quadro e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Certificação energética",
+   "Castelo Branco · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Painéis solares",
+   "Fundão",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Zaask",
+   "nota": "4,4",
+   "total": 10
+  }
+ ],
+ "morada": "Área de Localização Empresarial, Rua D, Lote 72, Piso 1, 6000-459 Castelo Branco",
+ "telefone": "968 392 681",
+ "email": "geral@tecnalbi.com",
+ "creditos": [
+  {
+   "autor": "Ivan Radic",
+   "foto": "https://commons.wikimedia.org/wiki/File:Close-up_of_an_electric_car_charging_station_with_a_car_plugged_in.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:A_modern_heat_pump_unit_is_installed_outside_a_house%2C_set_on_a_wooden_platform.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Electric_circuit_breaker_fuse_box_in_private_home.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Ivan Radic, CC BY 2.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

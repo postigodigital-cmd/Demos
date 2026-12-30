@@ -1,0 +1,51 @@
+{
+ "site": "https://jffundao.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jffundao.pt/",
+ "emails": [
+  "assembleia@jffundao.pt",
+  "geral@jffundao.pt"
+ ],
+ "telefones": [
+  "275 087 550",
+  "275 087 551",
+  "275 751 064",
+  "275 772 110",
+  "275 773 472",
+  "275 773 706"
+ ],
+ "instagram": [
+  "https://www.instagram.com/freguesiafundaouniao/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/freguesiafundaouniao/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Home - UF de Fundão, Valverde, Donas, Aldeia de Joanes, Aldeia Nova do Cabo",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://jffundao.pt/wp-content/uploads/2023/05/Versao-Principal-Cor-1-Com-slogan-1024x854.png",
+  "https://jffundao.pt/wp-content/uploads/2026/12/958205611_1158066427089121_4816160835525956984_n-200x300.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/12/933561496_2403856473750700_4947186490410350143_n-200x300.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/12/938188402_1110636802022306_3774008849676374189_n-300x280.jpeg",
+  "https://jffundao.pt/wp-content/uploads/2026/12/936622070_1465110415833113_5137179622907170389_n-212x300.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_1-image250x250.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_2-image250x250.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_3-image250x250.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_4-image250x250.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_5-image250x250.jpg",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_6-image250x250.png",
+  "https://jffundao.pt/wp-content/uploads/2026/04/link_util_7-image250x250.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade/"
+ ],
+ "viewport_telemovel": true
+}

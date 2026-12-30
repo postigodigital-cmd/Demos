@@ -1,0 +1,45 @@
+{
+ "site": "https://jf-coruche.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jf-coruche.pt/",
+ "emails": [
+  "evo-calendar@1.1.3",
+  "geral@jf-coruche.pt"
+ ],
+ "telefones": [
+  "243675622",
+  "273811105"
+ ],
+ "instagram": [
+  "https://www.instagram.com/jf_coruche?psln=Y3Z2eXk2ZHp0eGRi"
+ ],
+ "facebook": [
+  "https://www.facebook.com/share/1cnYt5Uij7/?mibextid=wwXIfr"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": null,
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://jf-coruche.pt/wp-content/uploads/slider/cache/5b5be227dc16450fe134faae2e9eb7ca/2-scaled.png",
+  "https://jf-coruche.pt/wp-content/uploads/slider/cache/676c46a0f74f91ad8a57fb1cee791747/IMG_5696-1-scaled.jpg",
+  "https://jf-coruche.pt/wp-content/uploads/2026/12/2-1024x379.png",
+  "https://jf-coruche.pt/wp-content/uploads/2026/06/post-2-819x1024.jpg",
+  "https://jf-coruche.pt/wp-content/uploads/2026/12/inf-819x1024.jpg",
+  "https://jf-coruche.pt/wp-content/uploads/2026/12/leitura-site-819x1024.jpg",
+  "https://jf-coruche.pt/wp-content/uploads/2026/08/Post-Reciclagem-819x1024.jpg",
+  "https://jf-coruche.pt/wp-content/uploads/2026/12/foto-site-1024x768.jpg",
+  "https://jf-coruche.pt/wp-content/uploads/2026/08/Captura-de-ecra-2026-08-07-120834-1.png",
+  "https://jf-coruche.pt/wp-content/uploads/2026/08/urna-de-voto-transparente-vazia-realistica-com-cedula-marcada-no-furo_1284-8565.avif",
+  "https://jf-coruche.pt/wp-content/uploads/2026/11/guia-senior-imagem-site-1.png",
+  "https://jf-coruche.pt/wp-content/uploads/2026/08/download-google-play.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

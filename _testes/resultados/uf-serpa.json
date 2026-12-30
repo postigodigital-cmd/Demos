@@ -1,0 +1,16 @@
+{
+ "site": "https://uni-freg-serpa.pt/",
+ "data": "2026-12-30T23:29:30.141Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 91,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "9.2 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

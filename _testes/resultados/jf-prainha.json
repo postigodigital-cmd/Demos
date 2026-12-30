@@ -1,0 +1,16 @@
+{
+ "site": "https://freguesiaprainha.com/",
+ "data": "2026-12-30T23:30:48.442Z",
+ "modo": "telemóvel",
+ "velocidade": 40,
+ "acessibilidade": 73,
+ "boas_praticas": 75,
+ "seo": 92,
+ "primeiro_conteudo": "4.1 s",
+ "maior_conteudo": "10.5 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.42",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

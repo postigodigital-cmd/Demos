@@ -1,0 +1,28 @@
+{
+ "site": "https://jfcalhetamadeira.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jfcalhetamadeira.pt/",
+ "emails": [
+  "geral@jfcalhetamadeira.pt"
+ ],
+ "telefones": [
+  "291 823 382"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Junta de Freguesia da Calheta | Portal oficial",
+ "feito_com": null,
+ "imagens": [
+  "https://jfcalhetamadeira.pt/marca/partilha.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-machico.pt/",
+ "data": "2026-12-30T23:29:32.582Z",
+ "modo": "telemóvel",
+ "velocidade": 73,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.2 s",
+ "maior_conteudo": "9.4 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

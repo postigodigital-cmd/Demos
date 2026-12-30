@@ -1,0 +1,46 @@
+{
+ "site": "https://www.jf-fridao.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-fridao.pt/",
+ "emails": [
+  "geral@jf-fridao.pt"
+ ],
+ "telefones": [
+  "238 240 236",
+  "255 422 030"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/freguesia.fridao",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-fridao.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-fridao.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Fridão",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-fridao.pt/images/homepage/slider/slide_1770739115.png",
+  "https://www.jf-fridao.pt/images/homepage/slider/slide_1633704684.png",
+  "https://www.jf-fridao.pt/images/homepage/slider/slide_1633705178.png",
+  "https://www.jf-fridao.pt/frontend/images/toponimia.jpg",
+  "https://www.jf-fridao.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-fridao.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-fridao.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jf-fridao.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jf-fridao.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jf-fridao.pt/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.jf-fridao.pt/images/website/1797964264_noticia_cov230.jpg",
+  "https://www.jf-fridao.pt/images/website/1797964524_noticia_cov232.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}
