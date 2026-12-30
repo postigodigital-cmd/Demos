@@ -1,0 +1,118 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia de Lamas",
+ "marca": "Freguesia de Lamas",
+ "placa": "Lamas",
+ "local": "Braga · Minho",
+ "cor": "#2E5B33",
+ "acento": "#96501A",
+ "anima": "folhas",
+ "urgente": [
+  "Chuva forte: risco de inundações",
+  "Afaste-se das linhas de água e não atravesse zonas inundadas. Em emergência, ligue 112."
+ ],
+ "ipma": [
+  "Chuva",
+  "reduzido"
+ ],
+ "titulo": "Lamas, da mamoa aos dias de hoje.",
+ "sub": "Atestados, licenças e avisos da junta, tratados a partir do telemóvel.",
+ "morada": "Rua da Mamoa, 4705-480 Lamas, Braga",
+ "telefone": "253 277 394",
+ "email": "secretaria@jf-lamas-braga.pt",
+ "servicos": [
+  {
+   "nome": "Pedir um atestado",
+   "desc": "Do telemóvel, a qualquer hora",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Licenças",
+   "desc": "O que é preciso e como pedir",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "A Mamoa de Lamas",
+   "desc": "História e como lá chegar",
+   "ico": "pin",
+   "para": "freguesia"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Cemitério: horário de visita",
+   "desc": "Horas de abertura e contacto"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Visita à Mamoa de Lamas",
+   "desc": "Domingo, com inscrição online"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Registo de canídeos",
+   "desc": "Documentos e prazos"
+  }
+ ],
+ "lugares": {
+  "titulo": "Uma terra com muitos séculos",
+  "menu": "A freguesia",
+  "itens": [
+   {
+    "nome": "Mamoa de Lamas",
+    "desc": "O monumento pré-histórico da freguesia, com história e fotografias.",
+    "img": "img/hero.jpg"
+   },
+   {
+    "nome": "Igreja Nova",
+    "desc": "Uma página para o património, antigo e recente.",
+    "img": "img/u1.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Mamoa_de_Lamas.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Igreja_Nova_de_Lamas_%281%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Mamoa_de_Lamas_2018_%281%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Foto: Joseolgon · CC BY-SA 3.0 · Wikimedia Commons",
+ "brasao": {
+  "de": "Wikimedia Commons",
+  "fonte": "https://commons.wikimedia.org/wiki/File:BRG-lamas.png",
+  "licenca": "CC BY-SA 3.0",
+  "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Pinturas Leiria",
+ "marca": "Pinturas Leiria",
+ "sigla": "PL",
+ "local": "Telheiro, Leiria",
+ "etiqueta": "Leiria",
+ "cor": "#1F4B6E",
+ "acento": "#A3431A",
+ "titulo": "Que cor vai ter a sua casa? Comece por uma parede.",
+ "sub": "Pinturas interiores e exteriores e remodelações, em Leiria.",
+ "t_serv": "Por dentro, por fora e a obra à volta",
+ "servicos": [
+  {
+   "nome": "Pintura interior",
+   "desc": "Paredes, tetos e portas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pintura exterior",
+   "desc": "Fachadas, muros e varandas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Escolha da tinta",
+   "desc": "Conforme a parede e o uso",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Remodelações",
+   "desc": "Quando a obra é mais do que pintar",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Marcas conhecidas",
+   "Robbialac, CIN, Arga e Ticoflex"
+  ],
+  [
+   "Pintura e obra",
+   "A mesma equipa para as duas coisas"
+  ],
+  [
+   "Em Leiria",
+   "A partir do Telheiro"
+  ]
+ ],
+ "detalhe": [
+  "Como está a parede?",
+  [
+   "Boa, só mudar a cor",
+   "Com fissuras",
+   "Com humidade",
+   "Não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: sala de 25 m², com uma mancha no teto",
+ "textos": {
+  "local": [
+   "Onde é o trabalho?",
+   "Localidade ou código postal",
+   "Local",
+   "Leiria"
+  ],
+  "l_pedir": "Experimente: fotografe a parede, diga as medidas que souber e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Pintura exterior",
+   "Marinha Grande · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Pintura interior",
+   "Leiria",
+   2
+  ]
+ ],
+ "morada": "Rua São João, 17, Telheiro, 2410-345 Leiria",
+ "telefone": "915 557 777",
+ "email": "geral@pinturasleiria.pt",
+ "creditos": [
+  {
+   "autor": "Lukeroberts",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern-Trade-Painter.jpg",
+   "licenca": "CC BY-SA 2.5",
+   "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  {
+   "autor": "United Soybean Board",
+   "foto": "https://commons.wikimedia.org/wiki/File:Open_Soy_Paint_Cans_%2810481728754%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Lukeroberts, CC BY-SA 2.5; United Soybean Board, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

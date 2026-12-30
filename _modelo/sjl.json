@@ -1,0 +1,123 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Serralharia José Luís",
+ "marca": "SJL",
+ "sigla": "SJL",
+ "local": "Câmara de Lobos, Madeira",
+ "etiqueta": "Serralharia · Madeira",
+ "cor": "#26323B",
+ "acento": "#A5461B",
+ "titulo": "Uma escada, uma guarda, um portão. Mande as medidas.",
+ "sub": "Aço, inox e corten trabalhados em oficina própria, em Câmara de Lobos, desde 1978.",
+ "t_serv": "Do desenho ao metal",
+ "servicos": [
+  {
+   "nome": "Guardas e corrimãos",
+   "desc": "Em inox e em aço",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Escadas",
+   "desc": "Interiores e exteriores",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Portas e portões",
+   "desc": "À medida da entrada",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Estruturas e letras",
+   "desc": "Para obras, hotéis e lojas",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1978",
+   "a trabalhar o metal"
+  ],
+  [
+   "Oficina de 1000 m²",
+   "No Parque Empresarial de Câmara de Lobos"
+  ],
+  [
+   "Equipa de 15",
+   "Fabrico e montagem"
+  ]
+ ],
+ "detalhe": [
+  "Que material prefere?",
+  [
+   "Aço",
+   "Inox",
+   "Corten",
+   "Ainda não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: guarda para varanda com 4,5 m",
+ "textos": {
+  "para_que": "Para que peça?",
+  "local": [
+   "Onde é a obra?",
+   "Localidade ou código postal",
+   "Local",
+   "Câmara de Lobos"
+  ],
+  "l_pedir": "Experimente: fotografe o espaço, junte as medidas ou o desenho e veja como o pedido chega à oficina.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para tirar as medidas certas? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos na véspera da montagem."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Guardas e corrimãos",
+   "Funchal · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Escadas",
+   "Ribeira Brava",
+   2
+  ]
+ ],
+ "morada": "Parque Empresarial de Câmara de Lobos, Estrada da Fonte Garcia, Lote 1, 9300-422 Câmara de Lobos",
+ "telefone": "291 942 642",
+ "email": "geral@sjl.pt",
+ "creditos": [
+  {
+   "autor": "Mark Hunter",
+   "foto": "https://commons.wikimedia.org/wiki/File:Let_the_Sparks_Fly_-_Makita_9557NB_Angle_Grinder_%284071724564%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Snatewittru",
+   "foto": "https://commons.wikimedia.org/wiki/File:HK_Central_Murray_Road_Hutchison_House_entrance_stairs_stainless_steel_fences_Nov-2012.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Metal_spiral_staircase_on_the_side_of_a_warehouse%2C_Segeltorp%2C_Stockholm%2C_Sweden_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Minja Klarić",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wrought-iron_courtyard_gate_in_Adema_Bu%C4%87a_Street%2C_Cernica%2C_Mostar_%282026%29-bs.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Mark Hunter, CC BY 2.0; Snatewittru, CC BY-SA 3.0; Jules Verne Times Two, CC BY-SA 4.0; Minja Klarić, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

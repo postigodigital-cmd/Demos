@@ -1,0 +1,134 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Nopest",
+ "marca": "Nopest",
+ "sigla": "NP",
+ "local": "Portimão",
+ "etiqueta": "Controlo de pragas · Algarve",
+ "cor": "#234B2B",
+ "acento": "#9A4B12",
+ "titulo": "Que bicho é este? Mande uma fotografia.",
+ "sub": "Controlo de pragas em casas, restaurantes, hotéis e jardins, no Algarve e no Baixo Alentejo.",
+ "t_serv": "Dentro de casa, na cozinha e no jardim",
+ "servicos": [
+  {
+   "nome": "Palmeiras",
+   "desc": "Tratamento do escaravelho",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Pinheiros",
+   "desc": "Processionária",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cozinhas e restaurantes",
+   "desc": "Prevenção e controlo",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Aves",
+   "desc": "Proteção de edifícios",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Mais de 20 anos",
+   "de experiência"
+  ],
+  [
+   "Resposta até 48 horas",
+   "Ao pedido de orçamento"
+  ],
+  [
+   "Fim de semana",
+   "Atendimento de emergências"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Casa ou apartamento",
+   "Restaurante ou café",
+   "Hotel ou alojamento",
+   "Jardim ou terreno"
+  ]
+ ],
+ "assistencia": [
+  "O que viu?",
+  [
+   "Baratas ou formigas",
+   "Ratos",
+   "Vespas",
+   "Não sei o que é"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: aparecem à noite, junto ao lava-loiça",
+ "textos": {
+  "cta": [
+   "Pedir ajuda",
+   "Pedir ajuda"
+  ],
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Portimão"
+  ],
+  "l_pedir": "Experimente: junte uma fotografia, diga onde apareceu e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para ver? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos na véspera do tratamento."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não sei o que é",
+   "Lagoa · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Palmeiras",
+   "Portimão",
+   2
+  ]
+ ],
+ "horario": [
+  "Segunda a sexta, 9h00 às 18h00",
+  "Fim de semana: emergências"
+ ],
+ "morada": "Rua Principal, Lote 32, Aldeia do Carrasco, Portimão",
+ "telefone": "934 811 114",
+ "email": "geral@nopest.pt",
+ "creditos": [
+  {
+   "autor": "Kolforn",
+   "foto": "https://commons.wikimedia.org/wiki/File:Palm_Trees%2C_Avenida_Infante_de_Sagres%2C_Quarteira%2C_03_May_2016_%281%29.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "W.carter",
+   "foto": "https://commons.wikimedia.org/wiki/File:Pollen_cone_on_a_Ponderosa_pine_in_Tuntorp%2C_Brastad%2C_Sweden.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "EahJoseph",
+   "foto": "https://commons.wikimedia.org/wiki/File:HK_Sai_Ying_Pun_Lin_Heung_Kui_restaurant_cleaning_lady_n_kitchen_Aug-2012.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Kolforn, CC BY-SA 4.0; W.carter, CC BY-SA 4.0; EahJoseph, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

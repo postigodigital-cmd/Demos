@@ -1,0 +1,132 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Cinterfor",
+ "marca": "Cinterfor",
+ "sigla": "CF",
+ "local": "Fermentelos, Águeda",
+ "etiqueta": "Reclamos luminosos",
+ "cor": "#241B4B",
+ "acento": "#A01F5C",
+ "hero_pos": "22% 50%",
+ "titulo": "O nome da sua loja, aceso até de madrugada.",
+ "sub": "Reclamos luminosos, letras e sinalética, do desenho à instalação.",
+ "t_serv": "Da montra ao telhado",
+ "servicos": [
+  {
+   "nome": "Letras e números",
+   "desc": "Inox, alumínio, acrílico e latão",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Néon",
+   "desc": "Para o interior e para a montra",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Viaturas",
+   "desc": "Decoração em vinil",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Sinalética e totens",
+   "desc": "Interior e exterior",
+   "ico": "pin"
+  }
+ ],
+ "factos": [
+  [
+   "Do desenho à montagem",
+   "Tudo na mesma empresa"
+  ],
+  [
+   "Todo o país",
+   "Fabrico e instalação"
+  ],
+  [
+   "Iluminação LED",
+   "Em letras e reclamos"
+  ]
+ ],
+ "detalhe": [
+  "Onde vai ficar?",
+  [
+   "Fachada",
+   "Montra",
+   "Interior",
+   "Viatura"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Uma letra apagou",
+   "Não acende",
+   "Caiu ou está solto",
+   "Outra avaria"
+  ]
+ ],
+ "dica": "Por exemplo: fachada com 6 m de largura, nome com 9 letras",
+ "textos": {
+  "para_que": "O que quer fazer?",
+  "local": [
+   "Onde é a loja?",
+   "Localidade ou código postal",
+   "Local",
+   "Águeda"
+  ],
+  "l_pedir": "Experimente: fotografe a fachada, diga o nome e a largura e veja como o pedido chega à empresa.",
+  "respostas": [
+   "recebemos o seu pedido n.º {n} ({t}). Podemos passar aí para tirar medidas? Diga-nos, por favor, dois dias que lhe deem jeito.",
+   "a visita ficou marcada{v}. Até lá, se quiser juntar mais fotografias, basta responder a esta mensagem.",
+   "enviámos o orçamento de {t}. Ficou com alguma dúvida? Respondemos por aqui.",
+   "obrigado pela confiança. Avisamos na véspera da montagem."
+  ]
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Uma letra apagou",
+   "Aveiro · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Letras e números",
+   "Coimbra",
+   2
+  ]
+ ],
+ "morada": "Fermentelos, Águeda",
+ "telefone": "234 197 600",
+ "email": "geral@cinterfor.pt",
+ "creditos": [
+  {
+   "autor": "PattayaPatrol",
+   "foto": "https://commons.wikimedia.org/wiki/File:DFC_2088_Large_illuminated_letters_spelling_WALK_stand_in_front_of_a_shopping_and_dining_complex_at_night_with_neatly_trimmed_shrubs_and_parked_cars_visible_behind_the_sign.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Helene.3160",
+   "foto": "https://commons.wikimedia.org/wiki/File:Black_address_sign_with_lighted_numbers.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Cory Doctorow",
+   "foto": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3%2C_Holographic_Iridescent_Chrome_Vinyl_Wrap%2C_Rainbow_Effect%2C_Dolby_Theatre_Parking_Garage_Level_P2%2C_Hollywood_%26_Highland_Center%2C_Los_Angeles%2C_California%2C_November_2025.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Andre Carrotflower",
+   "foto": "https://commons.wikimedia.org/wiki/File:Neon_sign_at_Moura%27s_NY_Deli%2C_Court_Street%2C_Buffalo%2C_New_York_-_20230204.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: PattayaPatrol, CC BY-SA 4.0; Helene.3160, CC BY-SA 4.0; Cory Doctorow, CC BY-SA 4.0; Andre Carrotflower, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

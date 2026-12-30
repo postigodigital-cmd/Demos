@@ -1,0 +1,139 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Junta de Freguesia da Lousã e Vilarinho",
+ "marca": "Freguesia da Lousã",
+ "prep": "Freguesia da",
+ "placa": "Lousã",
+ "local": "Lousã · Beira Litoral",
+ "etiqueta": "Serra da Lousã",
+ "cor": "#25523F",
+ "acento": "#9A4B16",
+ "anima": "folhas",
+ "urgente": [
+  "Perigo de incêndio rural muito elevado",
+  "Não faça queimas nem queimadas nestes dias. Se vir fumo ou fogo, ligue 112."
+ ],
+ "ipma": [
+  "Tempo quente",
+  "muito elevado"
+ ],
+ "titulo": "A Lousã, da vila às aldeias do xisto.",
+ "sub": "O pedido de atestado, a rua com problemas e o aviso de incêndio, à vista logo que se abre.",
+ "morada": "Largo Alexandre Herculano 20, 3200-220 Lousã",
+ "horario": [
+  "Dias úteis, 9h00–12h30 e 14h00–17h30",
+  "Presidente: segundas, 10h00–12h30"
+ ],
+ "horas": [
+  [
+   "1-5",
+   "09:00",
+   "12:30"
+  ],
+  [
+   "1-5",
+   "14:00",
+   "17:30"
+  ]
+ ],
+ "atende": [
+  "Secretaria",
+  "Presidente"
+ ],
+ "telefone": "239 991 232",
+ "email": "geral@freguesiadalousan.pt",
+ "servicos": [
+  {
+   "nome": "Pedir um atestado",
+   "desc": "Do telemóvel, a qualquer hora",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "A Minha Rua",
+   "desc": "Mostrar o problema numa fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Falar com o Presidente",
+   "desc": "Segundas de manhã",
+   "ico": "cal",
+   "pedido": "atendimento"
+  },
+  {
+   "nome": "A serra e as aldeias",
+   "desc": "Castelo, Talasnal e a vila",
+   "ico": "pin",
+   "para": "freguesia"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "aviso",
+   "titulo": "Limpeza de terrenos",
+   "desc": "Prazos e regras deste ano"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Caminhada na serra",
+   "desc": "Domingo, com inscrição online"
+  },
+  {
+   "tipo": "aviso",
+   "titulo": "Rua condicionada por obras",
+   "desc": "Quarta-feira, das 8h00 às 17h00"
+  }
+ ],
+ "lugares": {
+  "titulo": "Do castelo ao Talasnal",
+  "menu": "A freguesia",
+  "itens": [
+   {
+    "nome": "Castelo da Lousã",
+    "desc": "A história em poucas linhas e o caminho no mapa.",
+    "img": "img/hero.jpg"
+   },
+   {
+    "nome": "Talasnal",
+    "desc": "Uma página para as aldeias do xisto.",
+    "img": "img/u2.jpg"
+   },
+   {
+    "nome": "A vila",
+    "desc": "Serviços, comércio e contactos úteis.",
+    "img": "img/u1.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "Hugo Ferreira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Castelo_de_Lous%C3%A3_%282%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Gato Preto",
+   "foto": "https://commons.wikimedia.org/wiki/File:A_vila_da_Lous%C3%A3_desde_a_Serra_da_Lous%C3%A3.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Talasnal_-_Portugal_%2833770594542%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Foto: Hugo Ferreira · CC BY-SA 4.0 · Wikimedia Commons"
+}

@@ -1,0 +1,133 @@
+{
+ "tipo": "instituicoes",
+ "modelo": "freguesia",
+ "nome": "Freguesia de Silves",
+ "marca": "Freguesia de Silves",
+ "placa": "Silves",
+ "local": "Silves · Algarve",
+ "etiqueta": "Algarve",
+ "cor": "#8C2A1C",
+ "acento": "#1F5E55",
+ "anima": "aves",
+ "urgente": [
+  "Chuva forte: risco de inundações",
+  "Afaste-se das linhas de água e não atravesse zonas inundadas. Em emergência, ligue 112."
+ ],
+ "ipma": [
+  "Chuva",
+  "reduzido"
+ ],
+ "titulo": "Silves, do Arade ao castelo, sem perder um aviso.",
+ "sub": "Pedidos à junta, a agenda dos mercados e as bolsas de estudo, no telemóvel.",
+ "morada": "Rua João de Deus 21, 8300-161 Silves",
+ "horario": [
+  "Dias úteis, 9h00–15h00"
+ ],
+ "horas": [
+  [
+   "1-5",
+   "09:00",
+   "15:00"
+  ]
+ ],
+ "telefone": "282 442 642",
+ "email": "geral@jf-silves.pt",
+ "servicos": [
+  {
+   "nome": "Pedir um documento",
+   "desc": "Atestados e declarações",
+   "ico": "doc",
+   "pedido": "documento"
+  },
+  {
+   "nome": "Bolsas de estudo",
+   "desc": "Regulamento e candidatura",
+   "ico": "pessoas"
+  },
+  {
+   "nome": "Comunicar uma ocorrência",
+   "desc": "Com o local e uma fotografia",
+   "ico": "alerta",
+   "pedido": "ocorrencia"
+  },
+  {
+   "nome": "Mercados e mostras",
+   "desc": "O calendário do ano",
+   "ico": "cal",
+   "para": "freguesia"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "agenda",
+   "titulo": "Mostra de Papas de Milho",
+   "desc": "Data, local e inscrições"
+  },
+  {
+   "tipo": "agenda",
+   "titulo": "Mercado Fora D'Horas",
+   "desc": "Horário e expositores"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Bolsas de estudo",
+   "desc": "Regulamento e prazo de candidatura"
+  },
+  {
+   "tipo": "edital",
+   "titulo": "Reunião da Assembleia de Freguesia",
+   "desc": "Edital e ordem de trabalhos"
+  }
+ ],
+ "lugares": {
+  "titulo": "A cidade em três paragens",
+  "menu": "A freguesia",
+  "itens": [
+   {
+    "nome": "Castelo de Silves",
+    "desc": "A história em poucas linhas e o caminho no mapa.",
+    "img": "img/u1.jpg"
+   },
+   {
+    "nome": "Rio Arade",
+    "desc": "Um passeio pela margem.",
+    "img": "img/hero.jpg"
+   },
+   {
+    "nome": "A Sé",
+    "desc": "Uma página para o património, com fotografias.",
+    "img": "img/u2.jpg"
+   }
+  ]
+ },
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "abertura": "cheia",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rio_Arade_-_Silves_-_Portugal_%2852241540724%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Bextrel",
+   "foto": "https://commons.wikimedia.org/wiki/File:Castelo_de_Silves_-_Algarve%2C_Portugal_-_11.03.2023.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Romain D C",
+   "foto": "https://commons.wikimedia.org/wiki/File:Igreja_de_Silves_vista_do_rio_Arade.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Foto: Vitor Oliveira · CC BY-SA 2.0 · Wikimedia Commons",
+ "brasao": {
+  "de": "Wikimedia Commons",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Slv-freguesia_Silves_bras%C3%A3o.png",
+  "licenca": "CC0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ }
+}
