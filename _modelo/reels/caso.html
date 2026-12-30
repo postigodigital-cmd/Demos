@@ -1,0 +1,81 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Caso real · Postigo Digital</title>
+<style>
+@font-face{font-family:L;src:url(../kit/lora.woff2);font-weight:400 700}
+@font-face{font-family:L;src:url(../kit/lora-i.woff2);font-style:italic;font-weight:400 700}
+@font-face{font-family:D;src:url(../kit/dmsans.woff2);font-weight:100 1000}
+:root{--bg:#fff;--h:#1E3227;--p:#4E5D53;--a:#A87420;--l:#DDD9CE}
+.esc{--bg:#1E3227;--h:#F6F1E6;--p:#CFD6CC;--a:#E9B25A;--l:rgba(233,178,90,.35)}
+*{box-sizing:border-box;margin:0}body{width:1080px;overflow:hidden;font-family:D;background:#1E3227}
+.a{position:absolute;left:0;top:0;width:1080px;height:1350px;background:var(--bg);color:var(--p);overflow:hidden;display:none}.a.on{display:block}.alto{height:1920px}
+.k{font:600 27px D;letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+.t{font:700 76px/1.12 L;color:var(--h);letter-spacing:-.01em;margin-top:22px}.t i{color:var(--a);font-weight:500}
+.cab{position:absolute;left:90px;right:90px;top:84px}.alto .cab{top:220px}
+.tel{position:absolute;left:170px;top:388px;width:740px;height:790px;border-radius:62px 62px 0 0;background:#0d1410;padding:16px 16px 0}
+.e{width:708px;height:774px;border-radius:48px 48px 0 0;overflow:hidden;background:#fbf5ee}
+iframe{border:0;display:block;width:375px;height:410px;transform:scale(1.888);transform-origin:0 0}
+.alto .tel{top:500px;left:180px;width:720px;height:1110px;border-radius:62px;padding:15px}.alto .e{width:690px;height:1080px;border-radius:48px}.alto iframe{height:587px;transform:scale(1.84)}
+.pe{position:absolute;left:0;right:0;bottom:0;height:172px;padding:0 90px;background:var(--bg);border-top:2px solid var(--l);display:flex;justify-content:space-between;align-items:center;font-size:27px}
+.alto .pe{bottom:auto;top:1630px;height:90px;border:0;background:none}
+.lg{display:flex;align-items:center;gap:16px;font:700 38px/1 L;color:var(--h)}.lg img{width:54px}
+.foto{position:absolute;inset:0;background-size:cover}.foto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,32,24,.5) 0,rgba(18,32,24,.05) 28%,rgba(18,32,24,.5) 46%,rgba(18,32,24,.93) 80%,#1E3227 100%)}
+.bx{position:absolute;left:90px;right:90px;bottom:212px}.bx .t{font-size:108px}.bx p{font-size:42px;line-height:1.4;margin-top:30px}
+.alto .bx{bottom:330px}
+.gr{position:absolute;left:90px;right:90px;top:380px;display:grid;grid-template-columns:1fr 1fr;gap:28px}.alto .gr{top:540px;gap:32px}
+.gr div{position:relative;height:372px;border-radius:30px;overflow:hidden;background-size:cover;color:#fff}.alto .gr div{height:500px}
+.gr div:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,28,21,.42),rgba(15,28,21,.04) 34%,rgba(15,28,21,.82) 88%)}
+.gr b,.gr span{position:absolute;left:30px;right:26px}.gr b{top:26px;font:600 25px D;letter-spacing:.06em;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}.gr span{bottom:28px;font:600 37px/1.2 L}
+.m{position:absolute;left:90px;right:90px;top:0;height:1178px;display:flex;flex-direction:column;justify-content:center}.alto .m{height:1640px}
+.m .t{font-size:100px;margin-top:30px}.m p{font-size:42px;line-height:1.45;margin-top:40px}
+.f{font:600 42px/1.6 D;color:var(--h);margin-top:52px;padding-top:42px;border-top:2px solid var(--l)}
+.lado .cab{right:auto;width:450px;top:110px}.lado .t{font-size:72px}.lado p{font-size:33px;line-height:1.45;margin-top:34px;width:430px}
+.lado .tel{left:562px;top:118px;width:440px;height:1070px;padding:14px 14px 0;border-radius:54px 54px 0 0}.lado .e{width:412px;height:1056px;border-radius:42px 42px 0 0}.lado iframe{width:375px;height:961px;transform:scale(1.0987)}
+.lado ul{list-style:none;padding:0;margin-top:44px;width:430px}.lado li{font:600 34px/1.25 L;color:var(--h);padding:20px 0;border-top:2px solid var(--l)}.lado li:last-child{border-bottom:2px solid var(--l)}
+.dedo{position:absolute;width:84px;height:84px;margin:-42px;border-radius:50%;background:rgba(233,178,90,.5);border:4px solid #fff;opacity:0}
+</style></head><body>
+<script>
+const Q=s=>document.querySelector(s),B='/quinta-do-circo-site/',F=B+'img/';
+const pe=x=>'<div class="pe"><span class="lg"><img src="../kit/logo.svg">postigo digital</span><span>'+x+'</span></div>';
+const cab=(k,t)=>'<div class="cab"><div class="k">'+k+'</div><div class="t">'+t+'</div></div>';
+const tel='<div class="tel"><div class="e"><iframe></iframe></div></div>';
+const gr=()=>'<div class="gr">'+[['PORTUGUÊS','Uma casa de pedra no sopé da Serra.','piscina'],['ENGLISH','A stone house at the foot of the mountains.','inv-piscina-casa'],['FRANÇAIS','Une maison en pierre au pied de la Serra.','terraco'],['ESPAÑOL','Una casa de piedra al pie de la sierra.','sala']].map(x=>'<div style="background-image:url('+F+x[2]+'.jpg)"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('')+'</div>';
+const capa=(p,alt)=>'<div class="foto" style="background-image:url('+F+'casa.jpg);background-position:'+(alt?'38% 0':'45% 0')+';'+(alt?'bottom:600px':'bottom:330px')+'"></div><div class="bx"><div class="k">Caso real · Turismo rural</div><div class="t">Quinta<br>do Circo,<br><i>o site novo.</i></div><p>'+p+'</p></div>';
+const fim='<div class="m"><div class="k">Para alojamentos</div><div class="t">E a sua casa,<br><i>como ficava?</i></div><p>Esboço grátis em 48 horas, com o nome da sua casa. Só avança se gostar.</p><div class="f">postigodigital.pt<br>WhatsApp 923 225 607</div></div>';
+const P={
+ 'carrossel-1':{esc:1,h:()=>capa('Uma casa de pedra com piscina, na Serra da Estrela.')+pe('Deslize →')},
+ 'carrossel-2':{h:()=>cab('1 · Abrir','Primeiro,<br><i>ver a casa.</i>')+tel+pe('Caso real · 2/6'),em:0},
+ 'carrossel-3':{h:()=>cab('2 · Conhecer','O verão e a neve,<br><i>na mesma página.</i>')+tel+pe('Caso real · 3/6'),em:'#inverno',mais:190},
+ 'carrossel-4':{h:()=>cab('3 · Pedir','As datas escolhidas,<br><i>o pedido direto.</i>')+tel+pe('Caso real · 4/6'),em:'#pedido',pre:1,mais:122},
+ 'carrossel-5':{h:()=>cab('4 · Receber','Quem vem de fora<br><i>lê na sua língua.</i>')+gr()+pe('Caso real · 5/6')},
+ 'carrossel-6':{h:()=>fim+pe('postigodigital.pt')},
+ 'post':{esc:1,c:'lado',h:()=>'<div class="cab"><div class="k">Caso real</div><div class="t">Quinta<br>do Circo,<br><i>na Serra<br>da Estrela.</i></div><ul><li>Quatro línguas</li><li>Pedido direto</li><li>Pensado para o telemóvel</li></ul></div>'+tel+pe(''),em:0},
+ 'story':{esc:1,alto:1,h:()=>capa('Uma casa de pedra com piscina, na Serra da Estrela.',1)+pe('Caso real')},
+};
+async function carregar(f,pag,sel,pre){
+  await new Promise(k=>{f.onload=k;f.src=B+(pag||'')+'index.html'});const d=f.contentDocument,w=f.contentWindow,s=d.createElement('style');
+  /* fora das imagens: contactos e nome do anfitrião, preços, notas de avaliação */
+  s.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important;scrollbar-width:none}.ct,.topo-btns,.nota-hero,.est,footer{display:none!important}.rv{opacity:1!important;transform:none!important}.cartao>h3,.cartao>h3+p,.cartao>.ctas{display:none!important}.pedido{margin-top:0!important;border-top:0!important;padding-top:0!important}body{padding-bottom:500px}';
+  d.head.append(s);d.querySelectorAll('img').forEach(i=>i.loading='eager');
+  await Promise.all([...d.images].map(i=>i.complete?0:new Promise(k=>i.onload=i.onerror=k)));await d.fonts.ready;
+  if(pre)preencher(d,1);if(sel)w.scrollTo(0,ate(f,sel));return d}
+const ate=(f,s)=>f.contentDocument.querySelector(s).getBoundingClientRect().top+f.contentWindow.scrollY-(s=='#pedido'?84:56);
+function preencher(d,k){for(const n of ['chegada','saida']){const i=d.querySelector('[name='+n+']');if(i.type!='text')i.type='text'}
+  d.querySelector('[name=nome]').value='Ana Martins'.slice(0,Math.round(11*Math.min(1,k*3)));d.querySelector('[name=email]').value='ana@exemplo.pt'.slice(0,Math.round(14*Math.min(1,Math.max(0,k*3-1))));
+  d.querySelector('[name=chegada]').value=k>.72?'12/03/2027':'';d.querySelector('[name=saida]').value=k>.86?'14/03/2027':''}
+async function mostrar(n){const p=P[n];document.body.innerHTML='<div class="a on '+(p.esc?'esc ':'')+(p.alto?'alto ':'')+(p.c||'')+'">'+p.h()+'</div>';
+  if(p.em!=null){await carregar(Q('iframe'),'',p.em,p.pre);if(p.mais)Q('iframe').contentWindow.scrollBy(0,p.mais)}await pronto()}
+async function pronto(){await Promise.all(['700 40px L','italic 500 40px L','600 40px D','400 40px D'].map(f=>document.fonts.load(f)));
+  await Promise.all([...document.querySelectorAll('[style*=url]')].map(e=>{const i=new Image;i.src=/url\((.*?)\)/.exec(e.getAttribute('style'))[1];return i.decode()}));await Promise.all([...document.images].map(i=>i.decode()))}
+/* reel: em(t) dá sempre a mesma imagem para o mesmo instante */
+const DUR=17,su=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
+const C=[[0,2.9],[2.9,5.7],[5.7,8.4],[8.4,11.6],[11.6,14.1],[14.1,DUR]];let y={};
+async function reel(){const v=(h,c)=>'<div class="a on alto '+(c||'')+'">'+h+'</div>';
+  document.body.innerHTML=v(P.story.h(),'esc')+v(cab('Abrir','Primeiro,<br><i>ver a casa.</i>')+tel+pe('Caso real'))+v(cab('Conhecer','O verão e a neve,<br><i>na mesma página.</i>')+tel+pe('Caso real'))+v(cab('Pedir','As datas escolhidas,<br><i>o pedido direto.</i>')+tel+pe('Caso real'))+v(cab('Receber','Quem vem de fora<br><i>lê na sua língua.</i>')+gr()+pe('Caso real'))+v(fim+pe(''),'esc');
+  const f=document.querySelectorAll('iframe');for(const x of f)await carregar(x);preencher(f[2].contentDocument,0);
+  y={q:ate(f[0],'#quinta'),i:ate(f[1],'#inverno'),p:ate(f[2],'#pedido')};await pronto()}
+function em(t){const a=document.querySelectorAll('.a'),f=document.querySelectorAll('iframe');
+  C.forEach(([i,o],n)=>{const e=n?su((t-i)/.4):1;a[n].style.opacity=e;a[n].style.visibility=t>=i-.01&&t<=o+.5?'visible':'hidden';a[n].style.transform='translateY('+(n?40*(1-e):0)+'px)'});
+  Q('.foto').style.transform='scale('+(1.0+.05*t/3)+')';Q('.foto').style.transformOrigin='50% 100%';
+  f[0].contentWindow.scrollTo(0,y.q*.9*su((t-3.9)/1.7));f[1].contentWindow.scrollTo(0,y.i-60+330*su((t-6.5)/1.6));
+  f[2].contentWindow.scrollTo(0,y.p+120*su((t-10)/.8));preencher(f[2].contentDocument,Math.max(0,(t-8.9)/2));
+  a[4].querySelectorAll('.gr div').forEach((e,j)=>{const k=su((t-11.8-j*.22)/.4);e.style.opacity=k;e.style.transform='scale('+(.94+.06*k)+')'})}
+</script></body></html>
