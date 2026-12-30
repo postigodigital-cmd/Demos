@@ -54,7 +54,7 @@ const P={
 async function carregar(f,pag,sel,pre){
   await new Promise(k=>{f.onload=k;f.src=B+(pag||'')+'index.html'});const d=f.contentDocument,w=f.contentWindow,s=d.createElement('style');
   /* fora das imagens: contactos e nome do anfitrião, preços, notas de avaliação */
-  s.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important;scrollbar-width:none}.ct,.topo-btns,.nota-hero,.est,footer{display:none!important}.rv{opacity:1!important;transform:none!important}.cartao>h3,.cartao>h3+p,.cartao>.ctas{display:none!important}.pedido{margin-top:0!important;border-top:0!important;padding-top:0!important}body{padding-bottom:500px}';
+  s.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important;scrollbar-width:none}header{background:#fbf5ee!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.ct,.topo-btns,.nota-hero,.est,footer{display:none!important}.rv{opacity:1!important;transform:none!important}.cartao>h3,.cartao>h3+p,.cartao>.ctas{display:none!important}.pedido{margin-top:0!important;border-top:0!important;padding-top:0!important}body{padding-bottom:500px}';
   d.head.append(s);d.querySelectorAll('img').forEach(i=>i.loading='eager');
   await Promise.all([...d.images].map(i=>i.complete?0:new Promise(k=>i.onload=i.onerror=k)));await d.fonts.ready;
   if(pre)preencher(d,1);if(sel)w.scrollTo(0,ate(f,sel));return d}
