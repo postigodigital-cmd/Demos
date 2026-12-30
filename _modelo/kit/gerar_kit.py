@@ -16,7 +16,7 @@ txt = (f"Olá! Sou associado de {nome} (código {cod}, 10% de desconto). Gostava
        else f"Olá! Venho da parte de {nome} (código {cod}). Gostava de saber mais sobre um site / Instagram.")
 q = qrcode.QRCode(border=1, box_size=12); q.add_data("https://wa.me/351923225607?text=" + urllib.parse.quote(txt)); q.make()
 q.make_image(fill_color="#1E3227", back_color="#FFFFFF").save(os.path.join(tmp, "qr.png"))
-h = open(os.path.join(tmp, "kit.html"), encoding="utf-8").read().replace("@@NOME@@", html.escape(nome)).replace("@@CODIGO@@", html.escape(cod))
+h = open(os.path.join(tmp, "kit.html"), encoding="utf-8").read().replace("@@NOME@@", html.escape(nome)).replace("@@BARRA@@", open(os.path.join(aqui, "barra.svg"), encoding="utf-8").read()).replace("@@CODIGO@@", html.escape(cod))
 if assoc:
     h = (h.replace("Recomendado por <b>", "Parceria com <b>")
           .replace("<h2>Peça um esboço grátis do seu site</h2>", "<h2>10% de desconto para associados</h2>")

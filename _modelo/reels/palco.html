@@ -13,7 +13,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family
 .t i{color:var(--a);font-weight:500}
 .tel{position:absolute;left:262px;top:474px;width:556px;height:1136px;border-radius:70px;background:#0d1410;padding:13px;box-shadow:0 26px 60px rgba(8,16,12,.3)}
 .ecra{width:530px;height:1110px;border-radius:58px;overflow:hidden;position:relative;background:#F3EEE3}
-iframe{border:0;width:375px;height:786px;transform:scale(1.4133);transform-origin:0 0}
+.pag{position:relative;height:1042px;overflow:hidden}iframe{border:0;display:block;width:375px;height:738px;transform:scale(1.4133);transform-origin:0 0}
 .dedo{position:absolute;width:72px;height:72px;margin:-36px;border-radius:50%;background:rgba(233,178,90,.5);border:4px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.35);opacity:0}
 .pe{position:absolute;left:90px;right:90px;top:1640px;display:flex;justify-content:space-between;align-items:center;color:var(--p);font:400 27px D}
 .lg{display:flex;align-items:center;gap:16px;font:700 38px/1 L;color:var(--h)}.lg img{width:54px;height:54px}
@@ -24,10 +24,11 @@ iframe{border:0;width:375px;height:786px;transform:scale(1.4133);transform-origi
 .cheio .c{margin-top:56px;padding-top:42px;border-top:2px solid var(--l);font:600 42px/1.6 D;color:var(--h)}
 </style></head><body>
 <div id="cena"><div class="cab"><div class="k"></div><div class="t"></div></div>
-<div class="tel"><div class="ecra"><iframe id="p"></iframe><div class="dedo"></div></div></div>
+<div class="tel"><div class="ecra"><div class="barra"></div><div class="pag"><iframe id="p"></iframe><div class="dedo"></div></div></div></div>
 <div class="pe"><span class="lg"><img src="../kit/logo.svg">postigo digital</span><span>Exemplo fictício</span></div></div>
 <div class="cheio" id="ini"><div class="k"></div><div class="t"></div><p></p></div>
 <div class="cheio" id="fim"><div class="lg"><img src="../kit/logo.svg">postigo digital</div><div class="t"></div><p></p><div class="c">postigodigital.pt<br>WhatsApp 923 225 607</div></div>
+<script src="../moldura.js"></script>
 <script>
 /* O palco só muda quando lhe pedem o instante t (segundos): cada fotograma sai sempre igual. */
 const q=(s,c=document)=>c.querySelector(s),lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),su=x=>{x=lim(x);return x*x*(3-2*x)};
@@ -39,8 +40,9 @@ async function preparar(r){
 }
 async function abrir(u){
   const f=q('#p');await new Promise(k=>{f.onload=k;f.src=u});W=f.contentWindow;D=f.contentDocument;
-  const s=D.createElement('style');s.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important}.faixa,.voltar,.ola,.lang,footer{display:none!important}header{padding-top:34px!important}body{padding-bottom:40px}::-webkit-scrollbar{display:none}.nota{font-size:13px}';
+  const s=D.createElement('style');s.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important}.faixa,.voltar,.ola,.lang,footer{display:none!important}header{padding-top:22px!important}body{padding-bottom:40px}::-webkit-scrollbar{display:none}.nota{font-size:13px}';
   D.head.append(s);W.Element.prototype.scrollIntoView=function(){};await D.fonts.ready;
+  q('.barra').innerHTML=MOLDURA.barra(MOLDURA.corTopo(D));
   await Promise.all([...D.images].map(i=>{i.loading='eager';return i.complete?0:new Promise(k=>{i.onload=i.onerror=k})}));
 }
 const el=s=>typeof s=='string'?D.querySelector(s):s(D);

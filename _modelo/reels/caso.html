@@ -10,10 +10,10 @@
 .k{font:600 27px D;letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
 .t{font:700 76px/1.12 L;color:var(--h);letter-spacing:-.01em;margin-top:22px}.t i{color:var(--a);font-weight:500}
 .cab{position:absolute;left:90px;right:90px;top:84px}.alto .cab{top:200px}
-.tel{position:absolute;left:170px;top:388px;width:740px;height:790px;border-radius:62px 62px 0 0;background:#0d1410;padding:16px 16px 0}
-.e{width:708px;height:774px;border-radius:48px 48px 0 0;overflow:hidden;background:#fbf5ee}
-iframe{border:0;display:block;width:375px;height:410px;transform:scale(1.888);transform-origin:0 0}
-.alto .tel{top:474px;left:262px;width:556px;height:1136px;border-radius:70px;padding:13px}.alto .e{width:530px;height:1110px;border-radius:58px}.alto iframe{height:786px;transform:scale(1.4133)}
+.tel{position:absolute;left:262px;top:388px;width:556px;height:790px;border-radius:70px 70px 0 0;background:#0d1410;padding:13px 13px 0}
+.e{width:530px;height:777px;border-radius:58px 58px 0 0;overflow:hidden;background:#fbf5ee}
+iframe{border:0;display:block;width:375px;height:502px;transform:scale(1.4133);transform-origin:0 0}
+.alto .tel{top:474px;height:1136px;border-radius:70px;padding:13px}.alto .e{height:1110px;border-radius:58px}.alto iframe{height:738px}
 .pe{position:absolute;left:0;right:0;bottom:0;height:172px;padding:0 90px;background:var(--bg);border-top:2px solid var(--l);display:flex;justify-content:space-between;align-items:center;font-size:27px}
 .alto .pe{bottom:auto;top:1630px;height:90px;border:0;background:none}
 .lg{display:flex;align-items:center;gap:16px;font:700 38px/1 L;color:var(--h)}.lg img{width:54px}
@@ -28,23 +28,24 @@ iframe{border:0;display:block;width:375px;height:410px;transform:scale(1.888);tr
 .m .t{font-size:100px;margin-top:30px}.m p{font-size:42px;line-height:1.45;margin-top:40px}
 .f{font:600 42px/1.6 D;color:var(--h);margin-top:52px;padding-top:42px;border-top:2px solid var(--l)}
 .lado .cab{right:auto;width:450px;top:110px}.lado .t{font-size:72px}.lado p{font-size:33px;line-height:1.45;margin-top:34px;width:430px}
-.lado .tel{left:562px;top:118px;width:440px;height:1070px;padding:14px 14px 0;border-radius:54px 54px 0 0}.lado .e{width:412px;height:1056px;border-radius:42px 42px 0 0}.lado iframe{width:375px;height:961px;transform:scale(1.0987)}
+.lado .tel{left:562px;top:118px;width:440px;height:1070px;padding:14px 14px 0;border-radius:54px 54px 0 0}.lado .e{width:412px;height:1056px;border-radius:42px 42px 0 0}.lado iframe{width:375px;height:913px;transform:scale(1.0987)}
 .lado ul{list-style:none;padding:0;margin-top:44px;width:430px}.lado li{font:600 34px/1.25 L;color:var(--h);padding:20px 0;border-top:2px solid var(--l)}.lado li:last-child{border-bottom:2px solid var(--l)}
 .dedo{position:absolute;width:84px;height:84px;margin:-42px;border-radius:50%;background:rgba(233,178,90,.5);border:4px solid #fff;opacity:0}
 </style></head><body>
+<script src="../moldura.js"></script>
 <script>
 const Q=s=>document.querySelector(s),B='/quinta-do-circo-site/',F=B+'img/';
 const pe=x=>'<div class="pe"><span class="lg"><img src="../kit/logo.svg">postigo digital</span><span>'+x+'</span></div>';
 const cab=(k,t)=>'<div class="cab"><div class="k">'+k+'</div><div class="t">'+t+'</div></div>';
-const tel='<div class="tel"><div class="e"><iframe></iframe></div></div>';
+const tel='<div class="tel"><div class="e">'+MOLDURA.barra('#fbf5ee')+'<iframe></iframe></div></div>';
 const gr=()=>'<div class="gr">'+[['PORTUGUÊS','Uma casa de pedra no sopé da Serra.','piscina'],['ENGLISH','A stone house at the foot of the mountains.','inv-piscina-casa'],['FRANÇAIS','Une maison en pierre au pied de la Serra.','terraco'],['ESPAÑOL','Una casa de piedra al pie de la sierra.','sala']].map(x=>'<div style="background-image:url('+F+x[2]+'.jpg)"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('')+'</div>';
 const capa=(p,alt)=>'<div class="foto" style="background-image:url('+F+'casa.jpg);background-position:'+(alt?'38% 0':'45% 0')+';'+(alt?'bottom:600px':'bottom:330px')+'"></div><div class="bx"><div class="k">Caso real · Turismo rural</div><div class="t">Quinta<br>do Circo,<br><i>o site novo.</i></div><p>'+p+'</p></div>';
 const fim='<div class="m"><div class="k">Para alojamentos</div><div class="t">E a sua casa,<br><i>como ficava?</i></div><p>Esboço grátis em 48 horas, com o nome da sua casa. Só avança se gostar.</p><div class="f">postigodigital.pt<br>WhatsApp 923 225 607</div></div>';
 const P={
  'carrossel-1':{esc:1,h:()=>capa('Uma casa de pedra com piscina, na Serra da Estrela.')+pe('Deslize →')},
- 'carrossel-2':{h:()=>cab('1 · Abrir','Primeiro,<br><i>ver a casa.</i>')+tel+pe('Caso real · 2/6'),em:0},
- 'carrossel-3':{h:()=>cab('2 · Conhecer','O verão e a neve,<br><i>na mesma página.</i>')+tel+pe('Caso real · 3/6'),em:'#inverno',mais:190},
- 'carrossel-4':{h:()=>cab('3 · Pedir','As datas escolhidas,<br><i>o pedido direto.</i>')+tel+pe('Caso real · 4/6'),em:'#pedido',pre:1,mais:122},
+ 'carrossel-2':{h:()=>cab('1 · Abrir','Primeiro,<br><i>ver a casa.</i>')+tel+pe('Caso real · 2/6'),em:0,mais:185},
+ 'carrossel-3':{h:()=>cab('2 · Conhecer','O verão e a neve,<br><i>na mesma página.</i>')+tel+pe('Caso real · 3/6'),em:'#inverno',mais:38},
+ 'carrossel-4':{h:()=>cab('3 · Pedir','As datas escolhidas,<br><i>o pedido direto.</i>')+tel+pe('Caso real · 4/6'),em:'#pedido',pre:1,mais:74},
  'carrossel-5':{h:()=>cab('4 · Receber','Quem vem de fora<br><i>lê na sua língua.</i>')+gr()+pe('Caso real · 5/6')},
  'carrossel-6':{h:()=>fim+pe('postigodigital.pt')},
  'post':{esc:1,c:'lado',h:()=>'<div class="cab"><div class="k">Caso real</div><div class="t">Quinta<br>do Circo,<br><i>na Serra<br>da Estrela.</i></div><ul><li>Quatro línguas</li><li>Pedido direto</li><li>Pensado para o telemóvel</li></ul></div>'+tel+pe(''),em:0},

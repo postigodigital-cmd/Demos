@@ -9,9 +9,9 @@ body.claro{--bg:#fff;--h:#1E3227;--p:#4E5D53;--a:#B98327;--l:#DDD9CE}
 .k{font:600 26px D;letter-spacing:.17em;text-transform:uppercase;color:var(--a)}
 .t{font:700 76px/1.12 L;color:var(--h);letter-spacing:-.01em;margin-top:22px}.t i{color:var(--a);font-weight:500}
 .cab{position:absolute;left:90px;right:90px;top:84px}
-.tel{position:absolute;left:170px;top:388px;width:740px;height:790px;border-radius:62px 62px 0 0;background:#0d1410;padding:16px 16px 0}
+.tel{position:absolute;left:262px;top:388px;width:556px;height:790px;border-radius:70px 70px 0 0;background:#0d1410;padding:13px 13px 0}
 body:not(.claro) .tel{background:#0a100c;box-shadow:0 0 0 2px rgba(246,241,230,.16)}
-.e{width:708px;height:774px;border-radius:48px 48px 0 0;overflow:hidden;background:#F2EDE2}iframe{border:0;width:375px;height:410px;transform:scale(1.888);transform-origin:0 0}
+.e{width:530px;height:777px;border-radius:58px 58px 0 0;overflow:hidden;background:#F2EDE2}iframe{border:0;display:block;width:375px;height:502px;transform:scale(1.4133);transform-origin:0 0}
 .pe{position:absolute;left:0;right:0;bottom:0;height:172px;padding:0 90px;background:var(--bg);border-top:2px solid var(--l);display:flex;justify-content:space-between;align-items:center;font-size:27px}
 .lg{display:flex;align-items:center;gap:16px;font:700 38px/1 L;color:var(--h)}.lg img{width:54px}
 .m{position:absolute;left:90px;right:90px;top:0;height:1178px;display:flex;flex-direction:column;justify-content:center}
@@ -19,6 +19,7 @@ body:not(.claro) .tel{background:#0a100c;box-shadow:0 0 0 2px rgba(246,241,230,.
 ol{list-style:none;padding:0;margin-top:56px}li{font:600 42px/1.2 L;color:var(--h);padding:26px 0;border-top:2px solid var(--l)}li:last-child{border-bottom:2px solid var(--l)}li b{color:var(--a);font-weight:500;display:inline-block;width:62px}
 .f{font:600 42px/1.6 D;color:var(--h);margin-top:52px;padding-top:42px;border-top:2px solid var(--l)}
 </style></head><body><div id="s"></div><div class="pe"><span class="lg"><img src="../kit/logo.svg">postigo digital</span><span id="d"></span></div>
+<script src="../moldura.js"></script>
 <script>
 async function mostrar(c,i){
   const s=c.slides[i],q=x=>document.querySelector(x);document.body.className=c.claro?'claro':'';
@@ -26,11 +27,11 @@ async function mostrar(c,i){
   q('#d').textContent=s.pag?'Exemplo fictício · '+(i+1)+'/'+c.slides.length:i?'postigodigital.pt':'Deslize →';
   if(!s.pag){q('#s').innerHTML='<div class="m">'+cab+(s.p?'<p>'+s.p+'</p>':'')+(s.itens?'<ol>'+s.itens.map((x,n)=>'<li><b>'+(n+1)+'</b>'+x+'</li>').join('')+'</ol>':'')+(s.fim?'<div class="f">postigodigital.pt<br>WhatsApp 923 225 607</div>':'')+'</div>'}
   else{
-    q('#s').innerHTML='<div class="cab">'+cab+'</div><div class="tel"><div class="e"><iframe></iframe></div></div>';
+    q('#s').innerHTML='<div class="cab">'+cab+'</div><div class="tel"><div class="e">'+MOLDURA.barra('#F2EDE2')+'<iframe></iframe></div></div>';
     const f=q('iframe');await new Promise(k=>{f.onload=k;f.src='/exemplo-'+s.pag+'/?l=pt'});
     const d=f.contentDocument,st=d.createElement('style');
     st.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important}footer{display:none!important}body{padding-bottom:400px}';d.head.append(st);
-    if(s.faz)s.faz(d);await d.fonts.ready;
+    q('.barra-tel').outerHTML=MOLDURA.barra(d.defaultView.getComputedStyle(d.body).backgroundColor);if(s.faz)s.faz(d);await d.fonts.ready;
     const a=typeof s.alvo=='function'?s.alvo(d):d.querySelector(s.alvo);f.contentWindow.scrollTo(0,a.getBoundingClientRect().top+f.contentWindow.scrollY-(s.folga??14));
   }
   await document.fonts.ready;await Promise.all([...document.images].map(x=>x.decode()));

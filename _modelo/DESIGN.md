@@ -166,6 +166,9 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 - `node _modelo/reels/caso.js imagens` e `caso.js reel` gravam em `ig/caso-quinta-do-circo/`, sobre `quinta-do-circo-site/`. Autorizado pelo Francisco (29/12).
 - As imagens escondem o nome e os contactos do anfitrião, os preços da casa e as notas das avaliações. Os dados do formulário são inventados. Se o site mudar de aspeto, gerar outra vez.
 
-## Telemóvel nos vídeos (Francisco, 30/12)
-- Nos reels e stories, o telemóvel tem a proporção de um verdadeiro: altura cerca de 2 vezes a largura (556 × 1136 px no vídeo de 1080 × 1920). Nunca mais largo: 720 × 1110 ficava com ar de tablet.
-- Vale para `palco.html`, `caso.html` e qualquer reel novo com telemóvel. Se faltar espaço, encolhe-se a legenda, não se alarga o telemóvel.
+## Telemóvel em todas as peças (Francisco, 30/12)
+- Vale para tudo o que mostra um telemóvel: reels, stories, posts, carrosséis, vídeo do esboço, imagens de email, kit de parceiro e site.
+- Proporção de um verdadeiro: altura cerca de 2 vezes a largura (556 × 1136 px no vídeo de 1080 × 1920). Quando a peça corta o telemóvel em baixo, a largura continua a ser essa (556 px em 1080 × 1350), como se o resto existisse. Se faltar espaço, encolhe-se a legenda, não se alarga o telemóvel.
+- Leva sempre os símbolos do telemóvel: hora 9:41, câmara, rede, Wi-Fi e bateria. O desenho está num só sítio, `_modelo/moldura.js` (`MOLDURA.barra(cor)`), usado por `palco.html`, `carrosseis.html`, `imagens.html`, `caso.html`, `esboco.js` e `cenas/menu.html`. O kit usa a cópia `kit/barra.svg` e o site `img/barra-tel.svg` e `img/barra-tel-clara.svg`. `teaser2.py` já tinha a sua, aprovada a 3/12.
+- A barra tem a cor do topo da página (`MOLDURA.corTopo`), com símbolos claros ou escuros conforme o fundo.
+- Uma peça nova com telemóvel usa a mesma moldura. Antes de entregar, confirmar os dois pontos na imagem final: símbolos e proporção.
