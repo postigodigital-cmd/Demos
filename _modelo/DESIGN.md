@@ -161,3 +161,15 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 - "Ouvir a página" e "Parar o movimento" são dois ícones pequenos e meio transparentes, juntos em cima da fotografia, à esquerda, em todos os modelos (Francisco, 29/12: "gostei mais dessa opção"; antes havia uma etiqueta com texto). Círculos de 34 px com área de toque de 44 px. O nome aparece ao passar o rato e é lido pelos leitores de ecrã; o ícone muda enquanto lê ou quando está parado. Código único em `extras.py` (`DISCRETO`, `LBL`, `botoes`), usado também por `modelo_freguesia.py` e `modelo_empresa.py`. Os esboços feitos antes trocaram-se com `trocar_botoes.py`, sem os regenerar.
 - Calendário (Francisco, 27/12: não gostava da apresentação anterior): nos alojamentos escolhe-se a chegada e a saída e contam-se as noites; as noites ocupadas são inventadas. Nas marcações, os dias são quadrados com dia da semana, número e mês.
 - `modelos/index.html` mostra só os 10 modelos em uso. Depois de mudar as aberturas, correr `node _modelo/topos.js` para refazer as miniaturas.
+
+## Caso real Quinta do Circo (30/12)
+- `node _modelo/reels/caso.js imagens` e `caso.js reel` gravam em `ig/caso-quinta-do-circo/`, sobre `quinta-do-circo-site/`. Autorizado pelo Francisco (29/12).
+- As imagens escondem o nome e os contactos do anfitrião, os preços da casa e as notas das avaliações. Os dados do formulário são inventados. Se o site mudar de aspeto, gerar outra vez.
+
+## Telemóvel em todas as peças (Francisco, 30/12)
+- Vale para tudo o que mostra um telemóvel: reels, stories, posts, carrosséis, vídeo do esboço, imagens de email, kit de parceiro e site.
+- Proporção de um verdadeiro: altura cerca de 2 vezes a largura (556 × 1136 px no vídeo de 1080 × 1920). Quando a peça corta o telemóvel em baixo, a largura continua a ser essa (556 px em 1080 × 1350), como se o resto existisse. Se faltar espaço, encolhe-se a legenda, não se alarga o telemóvel.
+- Leva sempre os símbolos do telemóvel: hora 9:41, câmara, rede, Wi-Fi e bateria. O desenho está num só sítio, `_modelo/moldura.js` (`MOLDURA.barra(cor)`), usado por `palco.html`, `carrosseis.html`, `imagens.html`, `caso.html`, `esboco.js` e `cenas/menu.html`. O kit usa a cópia `kit/barra.svg` e o site `img/barra-tel.svg` e `img/barra-tel-clara.svg`. `teaser2.py` já tinha a sua, aprovada a 3/12.
+- Só em imagens, vídeos e publicações que mostram um telemóvel (Francisco, 30/12). As páginas dos esboços e dos sites nunca levam estes símbolos: quem as abre já tem os do próprio telemóvel.
+- A barra tem a cor do topo da página (`MOLDURA.corTopo`), com símbolos claros ou escuros conforme o fundo.
+- Uma peça nova com telemóvel usa a mesma moldura. Antes de entregar, confirmar os dois pontos na imagem final: símbolos e proporção.

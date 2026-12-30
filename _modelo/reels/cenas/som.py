@@ -82,6 +82,10 @@ elif cena=='menu':
     for i in range(8):por(efe,.55+i*.31,ruido(.12,1200,5200)*np.exp(-tt(.12)*30),.13)
     por(efe,3.1,marimba(64),.28);por(efe,3.3,marimba(59),.28);toque(6.8);aviso(6.9,.22,74,71)
     for i in range(3):lapis(9.7+i*.3,.35);por(efe,10+i*.3,marimba([78,81,86][i]),.2)
+elif cena=='caso':
+    musica(0,5.6,[D,G],.4,.13,.1);musica(5.7,11.4,[Bm,G,A],.38,.14,.09);musica(11.6,dur-.8,[up(D),up(G),up(A)],.32,.18,.1)
+    for t in (2.8,5.6,8.3,11.5,14):sopro(t,.6)
+    toque(10.35);toque(10.65);aviso(11,.24)
 else:
     musica(3.8,dur-.8,[up(D),up(Bm),up(G),up(A)],.3,.19,.09)
     for a,d in ((.25,.35),(.6,.5),(.9,.8),(1.7,.6),(2.35,.4),(2.75,.45),(3.2,.35)):lapis(max(0,a-.8),d)
