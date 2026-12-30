@@ -1,36 +1,43 @@
 {
+ "tipo": "comercio",
+ "modelo": "estudio",
  "nome": "Corpo & Alma",
+ "marca": "Corpo & Alma",
  "local": "Amadora",
- "cor": "#2F3B33",
- "acento": "#B98A5E",
+ "cor": "#34483C",
+ "acento": "#9A6470",
+ "etiqueta": "Massagens e terapias holísticas",
  "kicker": "Massagens e terapias · Amadora",
  "titulo": "Um momento só seu.",
- "sub": "Massagens e terapias holísticas, num espaço criado por duas irmãs. Nomeado nos Prémios NiT New in Amadora.",
- "k_serv": "Terapias",
+ "sub": "Massagens e terapias holísticas, num espaço criado por duas irmãs, na Amadora.",
+ "k_serv": "Cuidados",
  "t_serv": "Para o corpo e para a mente.",
  "servicos": [
   {
-   "nome": "Massagens",
-   "desc": "Relaxamento e alívio de tensões",
+   "nome": "Drenagem linfática",
+   "desc": "Para aliviar o corpo e reduzir a retenção",
    "img": "img/u1.jpg"
   },
   {
-   "nome": "Terapias holísticas",
-   "desc": "Equilíbrio e bem-estar",
+   "nome": "Massagem com pedras quentes",
+   "desc": "O calor das pedras ajuda a relaxar",
    "img": "img/u2.jpg"
   },
   {
-   "nome": "Vales-presente",
-   "desc": "Para oferecer neste Natal",
+   "nome": "Massagem de relaxamento",
+   "desc": "Para desligar e recuperar energia",
    "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Terapias holísticas",
+   "desc": "Equilíbrio entre corpo e mente"
   }
  ],
- "t_marcar": "Marque a sua sessão online",
- "t_dest": "Feito com cuidado, por duas irmãs.",
+ "t_dest": "Marque o seu momento online.",
  "destaques": [
   "💆 Massagens",
   "🌿 Terapias holísticas",
-  "🏆 Nomeado NiT 2026",
+  "🏆 Prémios NiT New in Amadora 2026",
   "📍 Amadora"
  ],
  "horario": [
@@ -39,7 +46,34 @@
  "morada": "Amadora",
  "linguas": "PT · EN",
  "cta1": "Marcar sessão",
- "marca": "Corpo & Alma",
+ "cta_curto": "Marcar",
  "hero": "img/hero.jpg",
- "fotos_ilustrativas": true
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Basile Morin",
+   "foto": "https://commons.wikimedia.org/wiki/File:Spa_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Kolobetsoo",
+   "foto": "https://commons.wikimedia.org/wiki/File:Back_Rub_massage_at_a_spa.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Alvinategyeka",
+   "foto": "https://commons.wikimedia.org/wiki/File:Massage_at_Emotions_Spa.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Basile Morin",
+   "foto": "https://commons.wikimedia.org/wiki/File:Spa_bathrobes_and_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografias: Basile Morin, Kolobetsoo, Alvinategyeka · CC BY-SA 4.0 · Wikimedia Commons"
 }
