@@ -165,3 +165,7 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 ## Caso real Quinta do Circo (30/12)
 - `node _modelo/reels/caso.js imagens` e `caso.js reel` gravam em `ig/caso-quinta-do-circo/`, sobre `quinta-do-circo-site/`. Autorizado pelo Francisco (29/12).
 - As imagens escondem o nome e os contactos do anfitrião, os preços da casa e as notas das avaliações. Os dados do formulário são inventados. Se o site mudar de aspeto, gerar outra vez.
+
+## Telemóvel nos vídeos (Francisco, 30/12)
+- Nos reels e stories, o telemóvel tem a proporção de um verdadeiro: altura cerca de 2 vezes a largura (556 × 1136 px no vídeo de 1080 × 1920). Nunca mais largo: 720 × 1110 ficava com ar de tablet.
+- Vale para `palco.html`, `caso.html` e qualquer reel novo com telemóvel. Se faltar espaço, encolhe-se a legenda, não se alarga o telemóvel.
