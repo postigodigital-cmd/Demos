@@ -1,0 +1,46 @@
+{
+ "site": "https://www.jf-oliveira-arcosdevaldevez.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-oliveira-arcosdevaldevez.pt/",
+ "emails": [
+  "executivo@jf-oliveira-arcosdevaldevez.pt"
+ ],
+ "telefones": [
+  "230 244 250",
+  "961 254 760"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-oliveira-arcosdevaldevez.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-oliveira-arcosdevaldevez.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-oliveira-arcosdevaldevez.pt%2Fautarquia%2Fnoticias%2Ffisco-prolonga-ate-2030-prazo-para-corrigir-faturas-e-regularizar-o-iva"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Oliveira (Arcos de Valdevez)",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/homepage/slider/slide_1763400303.jpg",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/homepage/slider/slide_1633704684.png",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/homepage/slider/slide_1633705178.png",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/frontend/images/toponimia.jpg",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/ficheiros/fic10_1790788442.jpg",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/autarquia/documentos/9/imagem1770910043.png",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/autarquia/documentos/10/imagem1770911177.jpg",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/autarquia/documentos/8/1770899393imagem1770899393.png",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/autarquia/documentos/7/imagem1770659114.png",
+  "https://www.jf-oliveira-arcosdevaldevez.pt/images/website/1798024752_noticia_cov234.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

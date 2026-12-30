@@ -1,0 +1,56 @@
+{
+ "site": "https://www.jf-calheta.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-calheta.pt/",
+ "emails": [
+  "bombeiroscalheta@gmail.com",
+  "ct.acr.dagh.pvls@gnr.pt",
+  "farmatristaocunha@gmail.com",
+  "juntafreguesiacalheta@hotmail.com",
+  "riac@riac.gov.pt",
+  "sras-csc@azores.gov.pt",
+  "utilizador@freguesia.pt"
+ ],
+ "telefones": [
+  "230 244 250",
+  "295 412 221",
+  "295 416 329",
+  "295 416 365",
+  "295 416 452",
+  "295 416 916"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/bombeiroscalheta",
+  "https://www.facebook.com/pages/category/Government-Organization/Freguesia-de-Calheta-451825751547771/",
+  "https://www.facebook.com/sharer.php?u=https://jf-calheta.pt/fb-sharer/edital/1"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Calheta",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-calheta.pt/images/homepage/slider/slide_1707033834.JPG",
+  "https://www.jf-calheta.pt/images/homepage/imagelink/imagelink_1644607117.jpg",
+  "https://www.jf-calheta.pt/images/homepage/imagelink/imagelink_1644606908.jpg",
+  "https://www.jf-calheta.pt/frontend/images/eda.jpg",
+  "https://www.jf-calheta.pt/images/homepage/imagelink/imagelink_1702568180.jpg",
+  "https://www.jf-calheta.pt/images/galerias/1/galeria_1_photo_3.jpg",
+  "https://www.jf-calheta.pt/images/homepage/links/link_util_2.jpg",
+  "https://www.jf-calheta.pt/images/homepage/links/link_util_3.jpg",
+  "https://www.jf-calheta.pt/images/homepage/links/link_util_5.jpg",
+  "https://www.jf-calheta.pt/images/homepage/links/link_util_6.jpg",
+  "https://www.jf-calheta.pt/images/homepage/links/link_util_7.jpg",
+  "https://www.jf-calheta.pt/images/homepage/links/link_util_8.png"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

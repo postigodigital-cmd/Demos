@@ -1,0 +1,44 @@
+{
+ "site": "https://freguesiadebranca.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://freguesiadebranca.pt/",
+ "emails": [
+  "exemplo@email.pt",
+  "junta.branca@sapo.pt"
+ ],
+ "telefones": [
+  "+351 243 606 116"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Freguesia de Branca - Coruche | Início",
+ "feito_com": null,
+ "imagens": [
+  "https://freguesiadebranca.pt/assets/img/defaults/share/share-image.jpg",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/cm-coruche.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/gov-pt.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/arte.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/presidencia-republica.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/assembleia-republica.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/anmp.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/anafre.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/seguranca-social.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/autoridade-tributaria.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/gnr.png",
+  "https://freguesiadebranca.pt/uploads/conteudos/img/anpc.png"
+ ],
+ "acessibilidade": [
+  "https://freguesiadebranca.pt/acessibilidade",
+  "https://freguesiadebranca.pt/conteudos/acessibilidades",
+  "https://freguesiadebranca.pt/conteudos/declaracao-acessibilidade"
+ ],
+ "viewport_telemovel": true
+}
