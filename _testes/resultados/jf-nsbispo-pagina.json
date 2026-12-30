@@ -1,0 +1,51 @@
+{
+ "site": "https://jfbispo.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jfbispo.pt/",
+ "emails": [
+  "bombeiros.novo@gmail.com",
+  "freguesiabispo@gmail.com"
+ ],
+ "telefones": [
+  "230 244 250",
+  "266 070 756",
+  "266 899 180",
+  "266 899 188"
+ ],
+ "instagram": [
+  "https://www.instagram.com/freguesiabispo/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/p/Junta-de-Freguesia-de-Nossa-Senhora-do-Bispo-61582970158570/",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fjfbispo.pt%2Fautarquia%2Fnoticias%2F10-de-dezembro-dia-internacional-dos-direitos-humanos",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fjfbispo.pt%2Fautarquia%2Fnoticias%2Fatividade-operacional-e-administrativa-de-30-de-novembro-a-4-de-dezembro-de-2026"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Nossa Senhora do Bispo",
+ "feito_com": null,
+ "imagens": [
+  "https://jfbispo.pt/images/homepage/slider/slide_1797692461.png",
+  "https://jfbispo.pt/images/homepage/slider/slide_1797692894.jpg",
+  "https://jfbispo.pt/images/homepage/slider/slide_1797693647.jpg",
+  "https://jfbispo.pt/images/homepage/slider/slide_1797693081.jpg",
+  "https://jfbispo.pt/frontend/images/toponimia.jpg",
+  "https://jfbispo.pt/frontend/images/incidentes.jpg",
+  "https://jfbispo.pt/images/homepage/imagelink/imagelink_1797690766.png",
+  "https://jfbispo.pt/images/autarquia/documentos/135/imagem1797614043.jpg",
+  "https://jfbispo.pt/images/autarquia/documentos/133/imagem1797590630.JPG",
+  "https://jfbispo.pt/images/autarquia/documentos/129/imagem1796397216.png",
+  "https://jfbispo.pt/images/autarquia/documentos/130/imagem1796398498.png",
+  "https://jfbispo.pt/images/autarquia/documentos/131/imagem1796398822.png"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

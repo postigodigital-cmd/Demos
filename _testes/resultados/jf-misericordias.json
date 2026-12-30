@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-misericordias.pt/",
+ "data": "2026-12-30T23:28:57.021Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 89,
+ "boas_praticas": 89,
+ "seo": 100,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "13.4 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

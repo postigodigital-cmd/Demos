@@ -1,0 +1,16 @@
+{
+ "site": "https://jfbispo.pt/",
+ "data": "2026-12-30T23:29:16.395Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.9 s",
+ "maior_conteudo": "18.9 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jfgradecarralcova.pt/",
+ "data": "2026-12-30T23:28:02.241Z",
+ "modo": "telemóvel",
+ "velocidade": 83,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "4.2 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
