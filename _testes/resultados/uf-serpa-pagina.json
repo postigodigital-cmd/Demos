@@ -1,0 +1,35 @@
+{
+ "site": "https://uni-freg-serpa.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://uni-freg-serpa.pt/",
+ "emails": [
+  "geral@uni-freg-serpa.pt"
+ ],
+ "telefones": [
+  "284 549 180"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "INÍCIO - União das Freguesias de Serpa (Salvador/Santa Maria)",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://uni-freg-serpa.pt/wp-content/uploads/2018/07/home-hero-img1.jpg",
+  "https://uni-freg-serpa.pt/wp-content/uploads/2018/04/brasoes-uniao-junta-freguesias@2x.png",
+  "https://uni-freg-serpa.pt/wp-content/uploads/2021/12/banner_sessoes-300x97.jpg",
+  "https://uni-freg-serpa.pt/wp-content/uploads/2021/12/sala_reuniao_assembleia2-300x110.jpg",
+  "https://uni-freg-serpa.pt/wp-content/uploads/elementor/thumbs/n1-pgz2zoiu4q08umcl93utlznfaiu3ml7a1ovq9g59bo.png",
+  "https://uni-freg-serpa.pt/wp-content/uploads/elementor/thumbs/n2-pgz2zoiu4q08umcl93utlznfaiu3ml7a1ovq9g59bo.png",
+  "https://uni-freg-serpa.pt/wp-content/uploads/elementor/thumbs/n3-pgz2zoiu4q08umcl93utlznfaiu3ml7a1ovq9g59bo.png",
+  "https://uni-freg-serpa.pt/wp-content/uploads/elementor/thumbs/random-file-black-pgz2zoiuj6zsp6ukb7frmliz45ig86is8e18er6qa8.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

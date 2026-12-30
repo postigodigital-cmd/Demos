@@ -1,0 +1,46 @@
+{
+ "site": "https://jf-saopedro-pdl.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-saopedro-pdl.pt/",
+ "emails": [
+  "jfspedro1@gmail.com"
+ ],
+ "telefones": [
+  "230 244 250",
+  "296 284 021"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/saopedropdl",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-saopedro-pdl.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-saopedro-pdl.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de São Pedro (Ponta Delgada)",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-saopedro-pdl.pt/images/homepage/slider/slide_1783719764.png",
+  "https://www.jf-saopedro-pdl.pt/images/homepage/slider/slide_1788635349.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/homepage/slider/slide_1788637591.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/homepage/slider/slide_1788691719.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/homepage/slider/slide_1789933235.jpg",
+  "https://www.jf-saopedro-pdl.pt/frontend/images/toponimia.jpg",
+  "https://www.jf-saopedro-pdl.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-saopedro-pdl.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jf-saopedro-pdl.pt/images/website/1797964703_noticia_cov233.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}
