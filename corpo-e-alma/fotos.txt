@@ -1,0 +1,4 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Spa_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1920px-Spa_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Back_Rub_massage_at_a_spa.jpg/1920px-Back_Rub_massage_at_a_spa.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Massage_at_Emotions_Spa.jpg/1920px-Massage_at_Emotions_Spa.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Spa_bathrobes_and_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1920px-Spa_bathrobes_and_massage_parlor_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg
