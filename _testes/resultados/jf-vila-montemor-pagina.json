@@ -1,0 +1,55 @@
+{
+ "site": "https://freguesiadavila.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.freguesiadavila.pt/",
+ "emails": [
+  "bombeiros.novo@gmail.com",
+  "cmmontemor@cm-montemornovo.pt",
+  "freguesia.avis@gmail.com",
+  "geral@freguesiadavila.pt",
+  "pauloxavier@notarios.pt",
+  "pauloxavier_notario@iol.pt"
+ ],
+ "telefones": [
+  "210 545 400",
+  "210 548 888",
+  "242368186",
+  "243727746",
+  "266 070 750",
+  "266 248 780"
+ ],
+ "instagram": [
+  "https://www.instagram.com/freguesia_da_vila/"
+ ],
+ "facebook": [
+  "/www.facebook.com/municipio.montemornovo",
+  "https://www.facebook.com/GuardaNacionalRepublicana/",
+  "https://www.facebook.com/bvmontemoronovo"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Início — JF Nossa Senhora da Vila",
+ "feito_com": "HELIX_ULTIMATE_GENERATOR_TEXT",
+ "imagens": [
+  "https://www.freguesiadavila.pt/images/template/search_lupa.png#joomlaImage://local-images/template/search_lupa.png",
+  "https://www.freguesiadavila.pt/images/thumbnails/lne/thumb_139_1818.jpg",
+  "https://www.freguesiadavila.pt/images/thumbnails/lne/thumb_139_1817.jpg",
+  "https://www.freguesiadavila.pt/images/thumbnails/lne/thumb_139_1816.jpg",
+  "https://www.freguesiadavila.pt/images/thumbnails/lne/thumb_139_1815.jpg",
+  "https://www.freguesiadavila.pt/images/thumbnails/lne/thumb_139_1814.jpg",
+  "https://www.freguesiadavila.pt/images/thumbnails/lne/thumb_139_1813.jpg",
+  "https://www.freguesiadavila.pt/images/phocagallery/galeria/2026/Carnaval/thumbs/phoca_thumb_l_637813147_122119515495088197_2511444716981034139_n.jpg",
+  "https://www.freguesiadavila.pt/images/phocagallery/galeria/2026/Carnaval/thumbs/phoca_thumb_l_637724195_122119515903088197_908638287352031840_n.jpg",
+  "https://www.freguesiadavila.pt/images/phocagallery/galeria/2026/Carnaval/thumbs/phoca_thumb_l_637246899_122119516281088197_4795047646308439793_n.jpg",
+  "https://www.freguesiadavila.pt/images/phocagallery/galeria/2026/Carnaval/thumbs/phoca_thumb_l_636765817_122119516263088197_3895620004079059685_n.jpg",
+  "https://www.freguesiadavila.pt/images/phocagallery/galeria/2026/Carnaval/thumbs/phoca_thumb_l_635282445_122119516593088197_6653529418967949144_n.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

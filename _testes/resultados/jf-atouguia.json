@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-atouguia.pt/",
+ "data": "2026-12-30T23:28:50.270Z",
+ "modo": "telemóvel",
+ "velocidade": 73,
+ "acessibilidade": 96,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "5.7 s",
+ "tempo_total_bloqueio": "80 ms",
+ "estabilidade_cls": "0.113",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

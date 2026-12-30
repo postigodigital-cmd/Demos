@@ -1,0 +1,47 @@
+{
+ "site": "https://www.jf-outeiro-montalegre.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.jf-outeiro-montalegre.pt/",
+ "emails": [
+  "fouteiro2@gmail.com"
+ ],
+ "telefones": [
+  "230 244 250",
+  "276 565 053",
+  "933 150 381"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-outeiro-montalegre.pt%2Fautarquia%2Fnoticias%2Fagricultores-tem-de-declarar-ovinos-e-caprinos-durante-janeiro",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-outeiro-montalegre.pt%2Fautarquia%2Fnoticias%2Fanimais-de-companhia-passam-a-ter-regras-mais-exigentes-de-vigilancia-e-contencao",
+  "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.jf-outeiro-montalegre.pt%2Fautarquia%2Fnoticias%2Ffisco-prolonga-ate-2030-prazo-para-corrigir-faturas-e-regularizar-o-iva"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Junta de Freguesia de Outeiro - Montalegre",
+ "feito_com": null,
+ "imagens": [
+  "https://www.jf-outeiro-montalegre.pt/images/homepage/slider/slide_1633704684.png",
+  "https://www.jf-outeiro-montalegre.pt/images/homepage/slider/slide_1633705178.png",
+  "https://www.jf-outeiro-montalegre.pt/images/homepage/slider/slide_1633705811.png",
+  "https://www.jf-outeiro-montalegre.pt/frontend/images/toponimia.jpg",
+  "https://www.jf-outeiro-montalegre.pt/frontend/images/incidentes.jpg",
+  "https://www.jf-outeiro-montalegre.pt/frontend/images/balcao_virtual.jpg",
+  "https://www.jf-outeiro-montalegre.pt/images/website/1798024752_noticia_cov234.jpg",
+  "https://www.jf-outeiro-montalegre.pt/images/website/1798024932_noticia_cov235.jpg",
+  "https://www.jf-outeiro-montalegre.pt/images/website/1797964406_noticia_cov231.jpg",
+  "https://www.jf-outeiro-montalegre.pt/images/website/1797964703_noticia_cov233.jpg",
+  "https://www.jf-outeiro-montalegre.pt/images/website/1797964264_noticia_cov230.jpg",
+  "https://www.jf-outeiro-montalegre.pt/images/website/1797964524_noticia_cov232.jpg"
+ ],
+ "acessibilidade": [
+  "/acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

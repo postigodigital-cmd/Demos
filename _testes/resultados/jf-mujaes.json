@@ -1,0 +1,16 @@
+{
+ "site": "https://www.jf-mujaes.pt/",
+ "data": "2026-12-30T23:28:24.055Z",
+ "modo": "telemóvel",
+ "velocidade": 73,
+ "acessibilidade": 92,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "35.3 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
