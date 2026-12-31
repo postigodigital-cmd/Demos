@@ -1,0 +1,48 @@
+{
+ "site": "https://www.quintadasbuganvilias.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadasbuganvilias.com/",
+ "emails": [
+  "info@quintadasbuganvilias.com"
+ ],
+ "telefones": [
+  "+351 918 197 755"
+ ],
+ "instagram": [
+  "https://www.instagram.com/valedoscocos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintadasbuganvilias"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2025,
+ "titulo": "Quinta das Buganvílias Faial – Alojamento Rural nos Açores",
+ "feito_com": "Elementor 3.33.4; features: e_font_icon_svg, additional_cust",
+ "imagens": [
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/cropped-Frame-1-5.png",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5242-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5245-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_4453-1-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5255-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5256-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5260-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5273-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5277-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5283-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_5285-scaled.jpg",
+  "https://quintadasbuganvilias.com/wp-content/uploads/2025/11/IMG_4533-scaled.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

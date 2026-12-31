@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casasdaestacao.com",
+ "data": "2026-12-31T00:11:55.163Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 68,
+ "boas_praticas": 96,
+ "seo": 83,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "6.6 s",
+ "tempo_total_bloqueio": "90 ms",
+ "estabilidade_cls": "0.003",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

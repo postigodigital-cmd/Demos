@@ -1,0 +1,7 @@
+{
+ "site": "https://www.casazul.com.pt",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.casazul.com.pt",
+ "erro": "<urlopen error [Errno -2] Name or service not known>"
+}

@@ -1,0 +1,36 @@
+{
+ "site": "https://www.casasdaestacao.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casasdaestacao.com",
+ "emails": [
+  "casasdaestacao@gmail.com"
+ ],
+ "telefones": [
+  "+351 918998808",
+  "214748364"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casasdaestacao/"
+ ],
+ "facebook": [
+  "https:///www.facebook.com/casas.da.estacao/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "CASAS DA ESTAÇÃO",
+ "feito_com": "Gatsby 5.6.1",
+ "imagens": [
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/d7df5f67-7479-438e-8948-cf800821f153_1920_1080.webp",
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/5534fde0-5dc4-4c32-88b6-d7a3b0dc4478_1920_1080.webp",
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/9119794f-2584-46c2-9190-a56b2f769442_1920_1080.webp",
+  "https://talkgueststatic.blob.core.windows.net/optimized-images/fa39eff8-ea9f-401e-b9ab-f43199496b57_1920_1080.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

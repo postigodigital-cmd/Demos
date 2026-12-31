@@ -1,0 +1,16 @@
+{
+ "site": "https://www.lajesbelavista.com",
+ "data": "2026-12-31T00:09:27.710Z",
+ "modo": "telemóvel",
+ "velocidade": 50,
+ "acessibilidade": 86,
+ "boas_praticas": 100,
+ "seo": 42,
+ "primeiro_conteudo": "19.3 s",
+ "maior_conteudo": "42.3 s",
+ "tempo_total_bloqueio": "250 ms",
+ "estabilidade_cls": "0.032",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
