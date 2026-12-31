@@ -1,0 +1,29 @@
+{
+ "site": "https://www.casadamadrinha.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadamadrinha.com",
+ "emails": [
+  "reservas@casadamadrinha.com"
+ ],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [
+  "https://www.airbnb.com/rooms/5903329",
+  "https://www.airbnb.pt/rooms/5883756"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa da Madrinha / Casa da Lareira",
+ "feito_com": null,
+ "imagens": [
+  "https:///casa-da-madrinha-card-web.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

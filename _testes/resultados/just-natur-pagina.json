@@ -1,0 +1,54 @@
+{
+ "site": "http://www.justnatur.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.justnatur.com/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8",
+  "sonia.nogueira@sapo.pt"
+ ],
+ "telefones": [
+  "+351 967 200 344",
+  "200000000",
+  "210771513",
+  "216071924",
+  "222222222",
+  "235202010"
+ ],
+ "instagram": [
+  "https://www.instagram.com/justnaturevents/"
+ ],
+ "facebook": [
+  "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.livroreclamacoes.pt%2F%3Ffbclid%3DIwAR0990V2Ln4eHbOf3qp6wDv2kNweCBz_jj86ACBgcZBhGHK0cJiJErSpfaQ&amp;h=AT1KJvu_42bUoBju1q8-FrEDivQ1mYCCfb9KFbTeU0H5sVT2ejQdqD3GyjDT5eJbe_HGQiG5EH1h0J46C1IGWlXNLaFfxhtssUcHOXwEErDKXEduRrBn_V4A48W8ZVUmaUsVmjYHKh7z6qECgueY",
+  "https://www.facebook.com/justnaturevents"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Alojamento Peneda-gerês | Just Natur | Viana Do Castelo",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/12dc1e_cf2d636688ff4a8d85dc9d0a6ffaee72~mv2.jpg/v1/fill/w_150,h_100,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/12dc1e_cf2d636688ff4a8d85dc9d0a6ffaee72~mv2.jpg",
+  "https://static.wixstatic.com/media/12dc1e_209ed194d7734f02907bed5dec9661e8~mv2.jpg/v1/fill/w_280,h_187,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_0019_JPG.jpg",
+  "https://static.wixstatic.com/media/12dc1e_170cb1d866a548fdade5726c9b70dbff~mv2.png/v1/fill/w_64,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/12dc1e_170cb1d866a548fdade5726c9b70dbff~mv2.png",
+  "https://static.wixstatic.com/media/12dc1e_88ed744e81ac4dc6a2044ac1340ee04e~mv2.jpg/v1/fill/w_130,h_130,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/12dc1e_88ed744e81ac4dc6a2044ac1340ee04e~mv2.jpg",
+  "https://static.wixstatic.com/media/12dc1e_dce52a856bd247b1956b08512726703c~mv2.jpg/v1/fill/w_130,h_141,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/12dc1e_dce52a856bd247b1956b08512726703c~mv2.jpg",
+  "https://static.wixstatic.com/media/12dc1e_c45bdd3ece18460f8cacbbb2845ded9c~mv2.png/v1/fill/w_150,h_150,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/12dc1e_c45bdd3ece18460f8cacbbb2845ded9c~mv2.png",
+  "https://static.wixstatic.com/media/12dc1e_14f11083112742e7a860db594b42fc5f~mv2.png/v1/fill/w_170,h_170,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/engaged-24.png",
+  "https://static.wixstatic.com/media/ff6bf6_6fcc8089b2894ff0a9008ee22de2e0ba.png/v1/fill/w_90,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ff6bf6_6fcc8089b2894ff0a9008ee22de2e0ba.png",
+  "https://static.wixstatic.com/media/ff6bf6_45d076dc4ef347a0985d0fb5dce61a2c.png/v1/fill/w_260,h_5,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ff6bf6_45d076dc4ef347a0985d0fb5dce61a2c.png",
+  "https://static.wixstatic.com/media/ff6bf6_89417762c9eb4fcfbfd871d51135d11b.png/v1/fill/w_278,h_29,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ff6bf6_89417762c9eb4fcfbfd871d51135d11b.png",
+  "https://static.wixstatic.com/media/12dc1e_e0e0e0fcb95d481892c265058e545c03~mv2.jpg/v1/fill/w_280,h_173,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/CIMG1608_JPG.jpg",
+  "https://static.wixstatic.com/media/ff6bf6_a32982465ed04595a87067d0565333a5.png/v1/fill/w_57,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ff6bf6_a32982465ed04595a87067d0565333a5.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

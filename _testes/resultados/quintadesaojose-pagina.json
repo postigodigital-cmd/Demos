@@ -1,0 +1,42 @@
+{
+ "site": "https://www.quintadesaojose.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadesaojose.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/quintadesaojoseacores/"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/quinta-de-sao-jose-sao-pedro.pt-pt.html?aid=304142&"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt-pt"
+ ],
+ "ano_rodape": 2015,
+ "titulo": "Quinta de São José | Alojamento Local",
+ "feito_com": "WordPress 6.2.16",
+ "imagens": [
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2743-1-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2689-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2690-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2696-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2697-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2701-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2705-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2706-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2711-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2713-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2717-400x284.jpg",
+  "https://quintadesaojose.pt/wp-content/uploads/2018/09/DRK_2720-400x284.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

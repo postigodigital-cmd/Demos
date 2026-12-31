@@ -1,0 +1,51 @@
+{
+ "site": "https://www.lajesbelavista.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://lajesbelavista.com/",
+ "emails": [
+  "alojamento_belavista@hotmail.com",
+  "reservas@lajesbelavista.com"
+ ],
+ "telefones": [
+  "292672000",
+  "962 413 409",
+  "962413409",
+  "964339887"
+ ],
+ "instagram": [
+  "https://www.instagram.com/alojamento_belavista/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/alojamento.bela"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Lajes Bela Vista - Alojamentos - Pico, Açores",
+ "feito_com": "WordPress 5.8.1",
+ "imagens": [
+  "https://lajesbelavista.com/wp-content/uploads/2022/02/p-50.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/hotel_rooms__05a-1-e1637240265556.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/111646077.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2022/02/fotos-pico-1.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/hotel_rooms__28a-3.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/hotel_rooms__11a-1.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/hotel_rooms__37a-3.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/33-4-1.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2022/02/560499_256631394457815_439442605_n.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2021/11/foto-pico-22.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2024/01/foto-pico-18.jpg",
+  "https://lajesbelavista.com/wp-content/uploads/2022/02/L25-scaled.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

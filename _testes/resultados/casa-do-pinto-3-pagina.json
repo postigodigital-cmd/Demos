@@ -1,0 +1,36 @@
+{
+ "site": "http://www.casadopinto.com/contactos.html",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadopinto.com/contactos.html",
+ "emails": [
+  "mail@casadopinto.com"
+ ],
+ "telefones": [
+  "202427802",
+  "208201062",
+  "212909087",
+  "213303794",
+  "213304249",
+  "253477363"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://pt-pt.facebook.com/casadopinto/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Casa do Pinto | Casa de Campo - Turismo Rural | Ponte 516 Arouca - Passadiços do Paiva - AroucaGeopark — Contactos",
+ "feito_com": "HELIX_ULTIMATE_GENERATOR_TEXT",
+ "imagens": [
+  "https://www.casadopinto.com/images/2021/07/03/trilobite.png",
+  "https://www.casadopinto.com/plugins/system/cookiehint/lib/assets/img/little_cookie.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

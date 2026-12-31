@@ -1,0 +1,16 @@
+{
+ "site": "https://www.ilhaape.com",
+ "data": "2026-12-31T00:09:15.302Z",
+ "modo": "telemóvel",
+ "velocidade": 95,
+ "acessibilidade": 100,
+ "boas_praticas": 96,
+ "seo": 82,
+ "primeiro_conteudo": "0.8 s",
+ "maior_conteudo": "0.9 s",
+ "tempo_total_bloqueio": "260 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

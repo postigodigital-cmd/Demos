@@ -1,0 +1,16 @@
+{
+ "site": "https://www.companhiadasculturas.com",
+ "data": "2026-12-31T00:12:08.251Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 86,
+ "boas_praticas": 75,
+ "seo": 67,
+ "primeiro_conteudo": "4.6 s",
+ "maior_conteudo": "5.1 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0.026",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

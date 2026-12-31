@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa do Pinto",
+ "local": "Canelas · Arouca",
+ "cor": "#2B3640",
+ "acento": "#3F6B80",
+ "etiqueta": "Casa de campo",
+ "kicker": "Turismo rural · Arouca Geopark",
+ "titulo": "Uma casa de 1764, perto do rio Paiva.",
+ "sub": "Seis quartos numa casa rústica de xisto e ardósia, com alpendre, jardim e estacionamento, para uma família ou um grupo.",
+ "k_unid": "Onde ficar",
+ "t_unid": "Um quarto ou a casa inteira?",
+ "morada": "Canelas de Cima, 4540-252 Arouca",
+ "telefone": "962 060 730",
+ "destaques": [
+  "🏡 Casa de 1764",
+  "👨‍👩‍👧‍👦 Até 14 pessoas",
+  "🌉 Ponte 516 perto",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Seis quartos",
+   "desc": "Todos com casa de banho",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "A casa inteira",
+   "desc": "Até 14 pessoas, com alpendre panorâmico",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Rio Paiva",
+   "desc": "Os Passadiços e a ponte 516 a cinco minutos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa do Pinto",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Luis Ascenso",
+   "foto": "https://commons.wikimedia.org/wiki/File:Passadi%C3%A7os_do_Paiva_-5_%2851234007174%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Joseolgon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Aerial_Paiva_2022_%281%29.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Luis Ascenso, CC BY 2.0 · Wikimedia Commons",
+ "avaliacoes": [
+  {
+   "nota": "4,6",
+   "fonte": "Google",
+   "total": 93
+  }
+ ]
+}

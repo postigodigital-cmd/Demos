@@ -1,0 +1,25 @@
+{
+ "site": "https://www.altodabonanca.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.altodabonanca.com",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Alto da Bonança",
+ "feito_com": null,
+ "imagens": [
+  "https:///clean and safe.png",
+  "https:///LO_CA2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

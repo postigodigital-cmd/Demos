@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadaabelheira.com",
+ "data": "2026-12-31T00:09:17.800Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 90,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "6.6 s",
+ "maior_conteudo": "8.8 s",
+ "tempo_total_bloqueio": "310 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

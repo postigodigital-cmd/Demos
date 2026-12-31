@@ -1,0 +1,44 @@
+{
+ "site": "https://www.quintadocanto.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadocanto.com/",
+ "emails": [
+  "geral@quintadocanto.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "285714286",
+  "292 948 002",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [
+  "https://www.booking.com/hotel/pt/quinta-do-canto.pt-pt.html?aid=318615&"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Quinta do Canto – My WordPress Blog",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://quintadocanto.com/wp-content/uploads/2022/07/chafariz-229x300.png",
+  "https://quintadocanto.com/wp-content/uploads/elementor/thumbs/A-montanha-do-Pico-espreita-por-cima-da-Ilha...-pse8l14lmws8vq8aprw7zryjcckeqsfznyuwhyd0kw.jpg",
+  "https://quintadocanto.com/wp-content/uploads/elementor/thumbs/fotos-267-pse86azmkcmiznmcpeqmxhqkb15e5hzdn2x1tw7228.jpg",
+  "https://quintadocanto.com/wp-content/uploads/elementor/thumbs/fotos-270-pseaebyyfk6dghdkei25psqd10pehsoob6g9qzjeb4.jpg",
+  "https://quintadocanto.com/wp-content/uploads/elementor/thumbs/fotos-585-pseaecwsme7ns3c790gsaahtmekrphsenb3r89i04w.jpg",
+  "https://quintadocanto.com/wp-content/uploads/elementor/thumbs/IFA4397-1-pseaedumt88y3pau3iveus9a7sg4x6w4zfr8pjglyo.jpg",
+  "https://quintadocanto.com/wp-content/uploads/2022/07/fotos-267-1.jpg",
+  "https://quintadocanto.com/wp-content/uploads/2022/07/moso.png",
+  "https://quintadocanto.com/wp-content/uploads/2022/07/admin-ajax.png",
+  "https://quintadocanto.com/wp-content/uploads/2022/07/gold-1.jpg",
+  "https://quintadocanto.com/wp-content/uploads/2022/07/turismo-1.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

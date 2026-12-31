@@ -1,0 +1,47 @@
+{
+ "site": "https://www.brancodecal.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.brancodecal.com",
+ "emails": [
+  "hello@brancodecal.com",
+  "user@domain.com."
+ ],
+ "telefones": [
+  "201025128",
+  "202400300",
+  "203400425",
+  "206739134",
+  "209450590",
+  "211401425"
+ ],
+ "instagram": [
+  "https://www.instagram.com/branco_de_cal?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Branco de Cal: Boutique houses and Grounded Hospitality — Milfontes",
+ "feito_com": null,
+ "imagens": [
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/cea755e5-1ca9-4985-b945-8c5aa3dd8a5d/branco-de-cal-watermelon-mariana-1.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/3441d5f9-ba38-4ac1-ae88-740598558478/branco-de-cal-casa-do-lado-5.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/b76d8d8f-fa95-4f3c-afdf-5e082e7a6407/branco-de-cal-sculpture-laura-1.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/2831fd37-fa10-4ac0-81df-6b4b11c0a14a/branco-de-cal-casa-da-vila-3.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/cf85739c-497f-4847-af6a-aee1c58c4ad4/branco-de-cal-mariana-cooking.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/42b5a862-ed08-4abf-a404-55d17f7f6512/branco-de-cal-region-camarinhas-mariana.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/b28e6bc4-dc65-4a93-b0f8-9cc331d2a329/branco-de-cal-region-choupana-milfontes.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/4019d256-29c4-4125-8569-b77ad295a54d/branco-de-cal-mariana.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/263ee2bf-cff9-4632-a9b3-9133cc0848b8/branco-de-cal-region-perpetua-das-areias.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/1ba033f3-c0a0-439e-9dbb-f410330d0826/branco-de-cal-casa-do-ti-antonio-6.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/67e32ee2-fca2-4fc6-9617-a13a712916c3/branco-de-cal-region-market-2.webp",
+  "https://images.squarespace-cdn.com/content/v1/6a1be96e727cce682e5eb865/0b233e87-de70-4a1d-959c-09b270393a9a/branco-de-cal-casa-do-lado-10.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

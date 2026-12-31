@@ -1,0 +1,16 @@
+{
+ "site": "https://www.montedogiestal.com",
+ "data": "2026-12-31T00:11:40.141Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 89,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "5.0 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

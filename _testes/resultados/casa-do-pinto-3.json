@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadopinto.com/contactos.html",
+ "data": "2026-12-31T00:22:20.929Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 100,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "3.3 s",
+ "maior_conteudo": "5.6 s",
+ "tempo_total_bloqueio": "710 ms",
+ "estabilidade_cls": "0.017",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

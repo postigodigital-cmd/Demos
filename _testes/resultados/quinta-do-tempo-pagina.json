@@ -1,0 +1,59 @@
+{
+ "site": "http://www.quintadotempo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.quintadotempo.com/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "quintadotempo20@gmail.com",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351282912590",
+  "+351967639775",
+  "206896551",
+  "210526315",
+  "222222222",
+  "230769230"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quinta_do_tempo/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintadotempo"
+ ],
+ "booking": [],
+ "airbnb": [
+  "https://www.airbnb.pt/rooms/8839850?source_impression_id=p3_1614350699_ojx6knfcI%2F6d447%2B&amp;guests=1&amp;adults=1"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta do Tempo | Turismo Rural | Monchique",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/22a30a_743add7ce38040868e9e397fe072bccf~mv2_d_3000_2000_s_2.jpg/v1/fill/w_150,h_100,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/22a30a_743add7ce38040868e9e397fe072bccf~mv2_d_3000_2000_s_2.jpg",
+  "https://static.wixstatic.com/media/0fc7d2_129e9d59ae0c4993a6f4e7b77b2f04ba~mv2_d_5184_3456_s_4_2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/0fc7d2_129e9d59ae0c4993a6f4e7b77b2f04ba~mv2_d_5184_3456_s_4_2.jpg",
+  "https://static.wixstatic.com/media/22a30a_01df4d165ff645d58ba606861755acab~mv2_d_2048_1536_s_2.jpg/v1/fill/w_150,h_119,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/66750900_2310885845661842_39203728799416.jpg",
+  "https://static.wixstatic.com/media/22a30a_38add06bf8e242bf8ef3580ab256a484~mv2_d_2048_1536_s_2.jpg/v1/fill/w_150,h_119,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/61158969_2049967505305603_58757895117697.jpg",
+  "https://static.wixstatic.com/media/22a30a_83456bc5b70045869d98ef860330f8a8~mv2.jpg/v1/crop/x_40,y_0,w_255,h_206/fill/w_54,h_45,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Capture_JPG.jpg",
+  "https://static.wixstatic.com/media/22a30a_899171b5f786472cbdd84d8d8309ed1b~mv2.jpg/v1/fill/w_105,h_84,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/22a30a_899171b5f786472cbdd84d8d8309ed1b~mv2.jpg",
+  "https://static.wixstatic.com/media/22a30a_7aedc75d72e1498abd163d1394422798~mv2.jpg/v1/crop/x_26,y_0,w_908,h_640/fill/w_210,h_150,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1.jpg",
+  "https://static.wixstatic.com/media/22a30a_e8911eb5c1b84c18b888e8390d174e95~mv2_d_4272_2856_s_4_2.jpg/v1/crop/x_131,y_0,w_4009,h_2856/fill/w_210,h_150,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2898.jpg",
+  "https://static.wixstatic.com/media/22a30a_60b1f381b1784b9a831213ff0210a875~mv2.png/v1/crop/x_71,y_8,w_160,h_153/fill/w_101,h_96,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61330533_456895958390141_200088143334159.png",
+  "https://static.wixstatic.com/media/22a30a_c7deec5c0a78420abf937d262336c6bd~mv2.jpg/v1/crop/x_0,y_68,w_796,h_252/fill/w_79,h_26,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/airbnb-796x357.jpg",
+  "https://static.wixstatic.com/media/22a30a_954f9034684f4c19bd91b7ea92546dfb~mv2.jpg/v1/crop/x_33,y_16,w_1999,h_311/fill/w_280,h_44,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/62517755_2440527856176276_47188714627845.jpg",
+  "https://static.wixstatic.com/media/22a30a_0bcdbb02486a42f8b873abd5c5bfbae6~mv2.png/v1/fill/w_130,h_26,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/visitportugal.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

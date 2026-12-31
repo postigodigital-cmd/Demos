@@ -1,0 +1,16 @@
+{
+ "site": "https://www.azulsingular.pt/home",
+ "data": "2026-12-31T00:09:53.444Z",
+ "modo": "telemóvel",
+ "velocidade": 45,
+ "acessibilidade": 82,
+ "boas_praticas": 75,
+ "seo": 77,
+ "primeiro_conteudo": "4.1 s",
+ "maior_conteudo": "8.2 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0.255",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

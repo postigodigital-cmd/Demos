@@ -1,0 +1,59 @@
+{
+ "site": "https://www.aromasalema.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.aromasalema.com",
+ "emails": [
+  "aromasalema@gmail.com",
+  "flopes@gwt.pt",
+  "info@atealua.pt",
+  "info@om-yoganature.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "nmontedacasteleja@gmail.com",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 282798408",
+  "+351 911 020 042",
+  "+351 926784939",
+  "+351 935 886 110",
+  "+351 966 590 404",
+  "200056695"
+ ],
+ "instagram": [
+  "https://www.instagram.com/aroma_di_casa_salema/?hl=it"
+ ],
+ "facebook": [
+  "https://www.facebook.com/aromadicasasalema"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/393403323329"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2017,
+ "titulo": "HOME  | Aroma di Casa",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/e265c7_362ff467645948a7913cb36c3e4ae4f0~mv2.jpg/v1/fill/w_1200,h_800,al_c/e265c7_362ff467645948a7913cb36c3e4ae4f0~mv2.jpg",
+  "https://static.wixstatic.com/media/9ae619772d1d45baab64f9c302b0b57a.jpg/v1/fill/w_80,h_25,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/9ae619772d1d45baab64f9c302b0b57a.jpg",
+  "https://static.wixstatic.com/media/e265c7_9b8812f0acdd429db2bea2ce38f81f7b~mv2.png/v1/fill/w_93,h_115,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/passport-stamp.png",
+  "https://static.wixstatic.com/media/e265c7_ada2032c486c49888807992b502c5970~mv2.jpg/v1/crop/x_111,y_0,w_665,h_600/fill/w_213,h_162,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1626612962569.jpg",
+  "https://static.wixstatic.com/media/e265c7_486fe4bff370495c833b06127d5feef7~mv2.png/v1/fill/w_60,h_134,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/bruckets-1.png",
+  "https://static.wixstatic.com/media/e265c7_ed7cfbc12da34525bf3eee39863eaf68~mv2.png/v1/fill/w_60,h_134,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/bruckets-2.png",
+  "https://static.wixstatic.com/media/e265c7_164067a063084649abd78e7a11ceb01f~mv2.jpg/v1/fill/w_80,h_53,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/e265c7_164067a063084649abd78e7a11ceb01f~mv2.jpg",
+  "https://static.wixstatic.com/media/e265c7_30c82f1d941844638804f26a64015427~mv2.png/v1/fill/w_143,h_189,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/key.png",
+  "https://static.wixstatic.com/media/e265c7_05852b809031429ba50d2dabdf6ca9de~mv2.jpg/v1/fill/w_148,h_99,q_90,enc_avif,quality_auto/e265c7_05852b809031429ba50d2dabdf6ca9de~mv2.jpg",
+  "https://static.wixstatic.com/media/e265c7_0df7b63663cb4eb8afffeac451e7dc4a~mv2.jpg/v1/fill/w_111,h_99,q_90,enc_avif,quality_auto/e265c7_0df7b63663cb4eb8afffeac451e7dc4a~mv2.jpg",
+  "https://static.wixstatic.com/media/e265c7_362ff467645948a7913cb36c3e4ae4f0~mv2.jpg/v1/fill/w_264,h_177,q_90,enc_avif,quality_auto/e265c7_362ff467645948a7913cb36c3e4ae4f0~mv2.jpg",
+  "https://static.wixstatic.com/media/e265c7_65fb166a050542ca828500ef48cb2739~mv2.jpg/v1/fill/w_207,h_138,q_90,enc_avif,quality_auto/e265c7_65fb166a050542ca828500ef48cb2739~mv2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

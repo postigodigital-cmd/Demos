@@ -1,0 +1,7 @@
+{
+ "site": "https://www.quintaatlantis.com",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.quintaatlantis.com",
+ "erro": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+}

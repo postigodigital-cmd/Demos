@@ -1,0 +1,59 @@
+{
+ "modelo": "luminosa",
+ "nome": "Quinta do Tempo",
+ "local": "Monchique · Algarve",
+ "cor": "#33421B",
+ "acento": "#66750F",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Serra de Monchique",
+ "titulo": "Si, Sá ou Lage: três estúdios na serra.",
+ "sub": "Uma quinta agrícola com mais de um século, recuperada pela Laura e pelo Jorge na encosta sul de Monchique.",
+ "k_unid": "Os estúdios",
+ "t_unid": "Qual escolhe?",
+ "morada": "Sítio Nave, 8550-319 Monchique",
+ "telefone": "967 639 775",
+ "destaques": [
+  "🏡 3 estúdios",
+  "⛰️ Encosta sul da serra",
+  "🥾 Trilhos por perto",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Estúdios Si e Sá",
+   "desc": "30 m² cada um, com kitchenette",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Estúdio Lage",
+   "desc": "A casa de pedra com história, 38 m²",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "A serra",
+   "desc": "Passeios a pé e produtos regionais",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Quinta do Tempo",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Girassolei",
+   "foto": "https://commons.wikimedia.org/wiki/File:Trilho_dos_Moinhos%2C_Serra_de_Monchique.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "avaliacoes": [
+  {
+   "nota": "4,7",
+   "fonte": "Google",
+   "total": 38
+  }
+ ]
+}

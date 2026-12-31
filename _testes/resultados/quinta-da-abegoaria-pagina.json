@@ -1,0 +1,45 @@
+{
+ "site": "https://www.quinta-da-abegoaria.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quinta-da-abegoaria.com/",
+ "emails": [
+  "info@quinta-da-abegoaria.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "285714286",
+  "292 949 819",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [
+  "http://www.booking.com/Share-hXxv4R"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Quinta da Abegoaria – Rodeada pela Natureza",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/images.png",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/transferir.png",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/79684330-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/79684334-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/79684339-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/79684344-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/79684347-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/80927345-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/80927349-1-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/80927353-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/80927448-768x576.jpg",
+  "https://quinta-da-abegoaria.com/wp-content/uploads/2022/08/80927454-768x576.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

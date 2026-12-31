@@ -1,0 +1,32 @@
+{
+ "site": "http://www.villavina.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.villavina.pt/",
+ "emails": [
+  "villavina.algarve@gmail.com"
+ ],
+ "telefones": [
+  "965753393",
+  "966765644"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Villa Vina",
+ "feito_com": null,
+ "imagens": [
+  "http://www.villavina.pt/images/pic01.jpg",
+  "http://www.villavina.pt/images/pic02.jpg",
+  "http://www.villavina.pt/images/pic03.jpg",
+  "http://www.villavina.pt/images/pic04.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

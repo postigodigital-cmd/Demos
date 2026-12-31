@@ -1,0 +1,52 @@
+{
+ "site": "https://www.casasdalapa.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casasdalapa.pt",
+ "emails": [
+  "booking@casasdalapa.pt"
+ ],
+ "telefones": [
+  "+351 911 851 895",
+  "+351 934 560 401",
+  "+351934560401"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casasdalapa/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casas.dalapa/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casas da Lapa Nature & Spa Hotel | Seia, Serra da Estrela | Site Oficial",
+ "feito_com": null,
+ "imagens": [
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/8ef8ec58ef198ae43051ed26b2707f52f337abb5.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/unnamed-file.png",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/0f63101357a59f3b435e354c87a9b74b2288ca0b.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/c5fb167afdd6c78d18c7ae8fe153c4b0b02d17d0.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/75ab0c2dd7017845e995728311a40f413c935050.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/c579dd9f4caca2e0a8c222eba7e9ac33770f1ef8-scaled.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/a49d907de2f0b54d089ffe57ec54699e25b583a5.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/02fe5915698392a97e0e1a52d3aab3f05e339178.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/gmiller-room-17-2-scaled.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/gmiller-pool-1.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/gmiller-library-2.webp",
+  "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1923/gmiller-details-2-scaled.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

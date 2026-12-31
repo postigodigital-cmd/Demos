@@ -1,0 +1,36 @@
+{
+ "site": "https://www.mcnalentejo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.mcnalentejo.com",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "nl",
+  "pt",
+  "x-default",
+  "zh"
+ ],
+ "ano_rodape": null,
+ "titulo": "Monte da Corça Nova | Rural accommodation in the Alentejo",
+ "feito_com": null,
+ "imagens": [
+  "https://www.mcnalentejo.com/social-preview.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

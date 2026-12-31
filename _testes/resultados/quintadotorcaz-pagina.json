@@ -1,0 +1,38 @@
+{
+ "site": "https://www.quintadotorcaz.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadotorcaz.com/",
+ "emails": [
+  "geral@quintadotorcaz.com"
+ ],
+ "telefones": [
+  "963 544 784"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadotorcaz/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintadotorcaz/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351963544784"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt"
+ ],
+ "ano_rodape": 2021,
+ "titulo": "Quinta do Torcaz | Alojamento local na ilha do Faial",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://quintadotorcaz.com/wp-content/webpc-passthru.php?src=https://quintadotorcaz.com/wp-content/uploads/2021/08/T1-TERRACO-13-1@2x.jpg&nocache=1"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

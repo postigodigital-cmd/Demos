@@ -1,0 +1,54 @@
+{
+ "site": "https://www.almadopico.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.almadopico.pt/",
+ "emails": [
+  "almadopico@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "204639688",
+  "214748364",
+  "216071924",
+  "222222222",
+  "234446826",
+  "235202010"
+ ],
+ "instagram": [
+  "https://www.instagram.com/almadopico/"
+ ],
+ "facebook": [
+  "http://www.facebook.com/WixPortugues",
+  "https://www.facebook.com/profile.php?id=61579413277564"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Alma do Pico_Nature Residences | Hotel Pico Aldeamento Turistico | Alma do Pico, Rua dos biscoitos, Madalena, Portugal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/3ee29b_25831aaf95824cc689111d5b705e2131~mv2.png/v1/fill/w_146,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3ee29b_25831aaf95824cc689111d5b705e2131~mv2.png",
+  "https://static.wixstatic.com/media/11062b_084cbbff6ae446c1b03dc3637193e77a~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_084cbbff6ae446c1b03dc3637193e77a~mv2.png",
+  "https://static.wixstatic.com/media/11062b_362ef89dec51403eb0ee59a21bde967c~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_362ef89dec51403eb0ee59a21bde967c~mv2.png",
+  "https://static.wixstatic.com/media/3ee29b_49f921f24a5f4d67a8224a7a8d4c99ff~mv2.jpg/v1/fill/w_300,h_200,q_90,enc_avif,quality_auto/3ee29b_49f921f24a5f4d67a8224a7a8d4c99ff~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_36c74c0be92e41c085c4613f65aee4fa~mv2.jpg/v1/fill/w_300,h_200,q_90,enc_avif,quality_auto/3ee29b_36c74c0be92e41c085c4613f65aee4fa~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_7c790364d5084a2088873b4d0465c276~mv2.jpg/v1/fill/w_300,h_300,q_90,enc_avif,quality_auto/3ee29b_7c790364d5084a2088873b4d0465c276~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_927d198ff0654822b462da4b9744eaa7~mv2.jpg/v1/fill/w_300,h_200,q_90,enc_avif,quality_auto/3ee29b_927d198ff0654822b462da4b9744eaa7~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_019f2b706ae34a7c98cd719e57d53674~mv2.jpg/v1/fill/w_300,h_200,q_90,enc_avif,quality_auto/3ee29b_019f2b706ae34a7c98cd719e57d53674~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_9b3310b4d55240388fca9b0f074a9a3f~mv2.jpg/v1/fill/w_300,h_450,q_90,enc_avif,quality_auto/3ee29b_9b3310b4d55240388fca9b0f074a9a3f~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_25831aaf95824cc689111d5b705e2131~mv2.png/v1/fill/w_100,h_29,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3ee29b_25831aaf95824cc689111d5b705e2131~mv2.png",
+  "https://static.wixstatic.com/media/3ee29b_d907b4b4affb4d7cb03bee94480831c6~mv2.jpg/v1/fill/w_282,h_306,q_90,enc_avif,quality_auto/3ee29b_d907b4b4affb4d7cb03bee94480831c6~mv2.jpg",
+  "https://static.wixstatic.com/media/3ee29b_6d394c15a14848e387440553d2f42cb4~mv2.jpg/v1/fill/w_282,h_306,q_90,enc_avif,quality_auto/3ee29b_6d394c15a14848e387440553d2f42cb4~mv2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

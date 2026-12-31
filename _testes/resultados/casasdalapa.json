@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casasdalapa.pt",
+ "data": "2026-12-31T00:11:35.489Z",
+ "modo": "telemóvel",
+ "velocidade": 40,
+ "acessibilidade": 87,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "6.2 s",
+ "maior_conteudo": "16.5 s",
+ "tempo_total_bloqueio": "790 ms",
+ "estabilidade_cls": "0.001",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

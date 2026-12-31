@@ -1,0 +1,60 @@
+{
+ "modelo": "refugio",
+ "nome": "Quinta das Ameixas",
+ "local": "Urrô · Arouca",
+ "cor": "#43203A",
+ "acento": "#8E2F63",
+ "etiqueta": "Agroturismo",
+ "kicker": "Agroturismo · Arouca",
+ "titulo": "Três casas entre 375 ameixoeiras.",
+ "sub": "Casa da Ribeira, Casinha à Porta e Loft, com piscina, horta, animais e a cascata mesmo ao lado.",
+ "k_unid": "As casas",
+ "t_unid": "Quantos são?",
+ "morada": "Rua Barroca dos Grilos 28, Nogueiró, 4540-651 Arouca",
+ "telefone": "964 042 650",
+ "destaques": [
+  "🏡 3 casas",
+  "🏊 Piscina",
+  "🐴 Animais e horta",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Casa da Ribeira",
+   "desc": "Três quartos, para 6 a 8 pessoas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Casinha à Porta",
+   "desc": "Dois quartos, para 4 a 5 pessoas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Loft",
+   "desc": "Um quarto, para um casal com filhos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Quinta das Ameixas",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Serra_da_Freita_-_Portugal_%2851992706575%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons",
+ "avaliacoes": [
+  {
+   "nota": "4,9",
+   "fonte": "Google",
+   "total": 41
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "site": "http://www.casadascortes.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadascortes.com/",
+ "emails": [
+  "alribeiro45@gmail.com"
+ ],
+ "telefones": [
+  "917 239 163"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/casadascortesmelgaco/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Casa das Cortes – Alojamento Rural em Melgaço – Viana do Castelo",
+ "feito_com": "WordPress 6.8.13",
+ "imagens": [
+  "https://casadascortes.com/wp-content/uploads/2023/12/no_bg-1024x525.png",
+  "https://casadascortes.com/wp-content/uploads/2023/12/no_bg-1-1024x250.png",
+  "https://casadascortes.com/wp-content/uploads/2024/01/casa_das_cortes.webp",
+  "https://casadascortes.com/wp-content/uploads/2015/01/flowers_top.png",
+  "https://avada.website/hotel/wp-content/uploads/sites/23/2015/01/flowers_top.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

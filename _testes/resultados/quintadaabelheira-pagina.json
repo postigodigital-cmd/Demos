@@ -1,0 +1,45 @@
+{
+ "site": "https://www.quintadaabelheira.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadaabelheira.com/en/homepage/",
+ "emails": [
+  "info@azoreanbliss.com"
+ ],
+ "telefones": [
+  "+351 296 383 903"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadabelheira.pt/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/people/Quinta-da-Abelheira-Country-House-Suites/61551775045956/"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/quinta-da-abelheira.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Feel at home | Rural Tourism | Quinta da Abelheira | Azores Natural Lodging | São Miguel Island : Rural Tourism | Quinta",
+ "feito_com": "Site Kit by Google 1.194.0",
+ "imagens": [
+  "https://quintadaabelheira.com/wp-content/uploads/2023/08/slider1_3.jpg",
+  "https://quintadaabelheira.com/wp-content/themes/accional_solution/images/pt.png",
+  "https://quintadaabelheira.com/wp-content/themes/accional_solution/images/en.png",
+  "https://quintadaabelheira.com/wp-content/uploads/2023/08/slider1_1.jpg",
+  "https://quintadaabelheira.com/wp-content/uploads/2023/08/slider1_2.jpg",
+  "https://quintadaabelheira.com/wp-content/uploads/2023/08/slider1_4.jpg",
+  "https://quintadaabelheira.com/wp-content/uploads/2023/08/slider1_5.jpg",
+  "https://quintadaabelheira.com/wp-content/themes/accional_solution/images/star.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

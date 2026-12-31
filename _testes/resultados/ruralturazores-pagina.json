@@ -1,0 +1,38 @@
+{
+ "site": "https://www.ruralturazores.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.ruralturazores.com",
+ "emails": [
+  "info@ruralturazores.com"
+ ],
+ "telefones": [
+  "+351 292 946 200",
+  "+351 962582794",
+  "+351 964 049 336"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [
+  "https://www.booking.com/hotel/pt/casa-d-arramada.pt-pt.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2013,
+ "titulo": "Casas D'Arramada",
+ "feito_com": null,
+ "imagens": [
+  "https:///assets/www.ruralturazores.com/fotos/fundos/big1421849883.jpg",
+  "https:///assets/www.ruralturazores.com/fotos/fundos/big1421849918.jpg",
+  "https:///assets/www.ruralturazores.com/fotos/fundos/big1593217973.jpg",
+  "https:///assets/www.ruralturazores.com/fotos/destaques/big1593217746.jpg",
+  "https://c4f20e.claudeassets.com/20220125012521im_/https://www.ruralturazores.com/fotos/destaques/big1445880276.jpg",
+  "https:///assets/www.ruralturazores.com/img/booking-button.png",
+  "https:///assets/www.ruralturazores.com/img/promo.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

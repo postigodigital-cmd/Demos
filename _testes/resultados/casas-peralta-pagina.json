@@ -1,0 +1,38 @@
+{
+ "site": "https://casasperalta.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casasperalta.pt/",
+ "emails": [],
+ "telefones": [
+  "214.307692",
+  "226784695",
+  "227199572",
+  "227352633",
+  "228042709",
+  "228057732"
+ ],
+ "instagram": [
+  "https://instagram.com/casas.peralta"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casasperalta.alojamento/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casas Peralta",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://casasperalta.pt/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://casasperalta.pt/wp-content/uploads/2022/06/facebook.png",
+  "https://casasperalta.pt/wp-content/uploads/2022/06/instagram.png",
+  "https://casasperalta.pt/wp-content/uploads/2022/01/RNT3-300x66-1.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

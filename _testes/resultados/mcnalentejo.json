@@ -1,0 +1,16 @@
+{
+ "site": "https://www.mcnalentejo.com",
+ "data": "2026-12-31T00:10:49.022Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "5.8 s",
+ "maior_conteudo": "46.2 s",
+ "tempo_total_bloqueio": "310 ms",
+ "estabilidade_cls": "0.03",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

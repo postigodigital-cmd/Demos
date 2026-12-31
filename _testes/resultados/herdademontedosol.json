@@ -1,0 +1,16 @@
+{
+ "site": "https://www.herdademontedosol.com",
+ "data": "2026-12-31T00:10:47.031Z",
+ "modo": "telemóvel",
+ "velocidade": 53,
+ "acessibilidade": 90,
+ "boas_praticas": 93,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "6.7 s",
+ "tempo_total_bloqueio": "90 ms",
+ "estabilidade_cls": "0.368",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

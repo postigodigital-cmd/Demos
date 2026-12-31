@@ -1,0 +1,16 @@
+{
+ "site": "http://www.miradourodocastelo.com",
+ "data": "2026-12-31T00:18:24.378Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 85,
+ "boas_praticas": 59,
+ "seo": 100,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "19.8 s",
+ "tempo_total_bloqueio": "150 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.cerrodafontinha.com",
+ "data": "2026-12-31T00:10:54.913Z",
+ "modo": "telemóvel",
+ "velocidade": 44,
+ "acessibilidade": 87,
+ "boas_praticas": 75,
+ "seo": 92,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "4.2 s",
+ "tempo_total_bloqueio": "1,320 ms",
+ "estabilidade_cls": "0.095",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,55 @@
+{
+ "site": "https://casadosoutinho.pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadosoutinho.pt/",
+ "emails": [
+  "geral@casadosoutinho.pt"
+ ],
+ "telefones": [
+  "+351 962 501 270",
+  "+351962501270",
+  "286737170",
+  "287004236",
+  "923510471"
+ ],
+ "instagram": [
+  "https://instagram.com/casadosoutinho_sn?igshid=YmMyMTA2M2Y=%20",
+  "https://www.instagram.com/casadosoutinho_sn/?igshid=YmMyMTA2M2Y%3D%20"
+ ],
+ "facebook": [
+  "https://www.facebook.com/people/Casa-do-Soutinho-Suites-Nature/100092351047192/",
+  "https://www.facebook.com/profile.php?id=100092351047192"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/?l=pt&apikey=PFpw1669ITfs40E8UdPIZXjIVwcNPOCd"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt"
+ ],
+ "ano_rodape": 2023,
+ "titulo": "Casa do Soutinho - Alojamento Local em Arouca",
+ "feito_com": "WordPress 6.2",
+ "imagens": [
+  "https://casadosoutinho.pt/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://casadosoutinho.pt/wp-content/uploads/2023/04/Suite-Junior-com-vista-montanha_4-720x470.jpg",
+  "https://casadosoutinho.pt/wp-content/uploads/2023/04/Suites-com-vista-piscina_1-720x470.jpg",
+  "https://casadosoutinho.pt/wp-content/uploads/2023/04/Suite-Junior-com-vista-piscina_2-720x470.jpg",
+  "https://casadosoutinho.pt/wp-content/uploads/2023/04/Estudio_1-720x470.jpg",
+  "https://casadosoutinho.pt/wp-content/uploads/2018/07/restaurant-2.png",
+  "http://casadosoutinho.pt/wp-content/uploads/2018/07/restaurant-2.png",
+  "https://casadosoutinho.pt/wp-content/uploads/2023/10/villa-deluxe-01-720x470.webp",
+  "https://xx.bstatic.com/xdata/images/xphoto/square64/245706329.jpg",
+  "https://casadosoutinho.pt/wp-content/uploads/2019/07/1.jpg",
+  "https://casadosoutinho.pt/wp-content/uploads/2021/02/pinguca-300x150.png",
+  "https://casadosoutinho.pt/wp-content/uploads/2021/02/arouca_geopark-300x226.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

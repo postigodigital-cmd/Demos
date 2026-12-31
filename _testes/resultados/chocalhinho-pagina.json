@@ -1,0 +1,48 @@
+{
+ "site": "https://www.chocalhinho.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.chocalhinho.pt",
+ "emails": [
+  "info@chocalhinho.pt"
+ ],
+ "telefones": [
+  "+351 927981788",
+  "202409037",
+  "202808759",
+  "218631016",
+  "221305759",
+  "228229081"
+ ],
+ "instagram": [
+  "https://instagram.com/quintadochocalhinho",
+  "https://instagram.com/quintadochocalhinho/"
+ ],
+ "facebook": [
+  "https://facebook.com/quintadochocalhinho/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Turismo Rural e Spa | Quinta Do Chocalhinho | Odemira",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/quinta-do-chocal-OG-1920w.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/Twin+Room+%284%29-640w.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/Double+Room+%281%29-640w.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/Double+Room+with+Terrace+%281%29-640w.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/Quinta+Do+Chocalhinho+%287%29-640h.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/Quinta+Do+Chocalhinho+%2871%29-640h.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/Quinta+Do+Chocalhinho+%2863%29-640h.jpg",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/trans-1191h.png",
+  "https://irp.cdn-website.com/4a8e5830/dms3rep/multi/opt/trans-1191h.webp"
+ ],
+ "acessibilidade": [
+  "/declaracao-de-acessibilidade"
+ ],
+ "viewport_telemovel": true
+}

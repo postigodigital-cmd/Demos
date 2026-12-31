@@ -1,0 +1,16 @@
+{
+ "site": "https://casasperalta.pt/",
+ "data": "2026-12-31T00:17:00.978Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 85,
+ "boas_praticas": 93,
+ "seo": 75,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "9.1 s",
+ "tempo_total_bloqueio": "290 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

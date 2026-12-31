@@ -1,0 +1,16 @@
+{
+ "site": "https://www.malasamontes.com/countryside",
+ "data": "2026-12-31T00:10:26.785Z",
+ "modo": "telemóvel",
+ "velocidade": 48,
+ "acessibilidade": 93,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "3.3 s",
+ "maior_conteudo": "6.0 s",
+ "tempo_total_bloqueio": "940 ms",
+ "estabilidade_cls": "0.001",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

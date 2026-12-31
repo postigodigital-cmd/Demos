@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadeseves.pt",
+ "data": "2026-12-31T00:11:44.052Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 80,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "3.9 s",
+ "maior_conteudo": "6.0 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

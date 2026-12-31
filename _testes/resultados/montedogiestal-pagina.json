@@ -1,0 +1,45 @@
+{
+ "site": "https://www.montedogiestal.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://montedogiestal.com/",
+ "emails": [
+  "geral@montedogiestal.com"
+ ],
+ "telefones": [
+  "+351 269 902 068",
+  "214.307692",
+  "219176784",
+  "230.461538",
+  "241768717",
+  "249176811"
+ ],
+ "instagram": [
+  "https://www.instagram.com/explore/tags/montedogiestal/",
+  "https://www.instagram.com/montedogiestal_casasdecampo/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/montegiestal",
+  "https://www.facebook.com/montegiestal/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Monte do Giestal",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://montedogiestal.com/wp-content/uploads/2021/09/monte_do_giestal_bedroom_01.jpeg",
+  "https://montedogiestal.com/wp-content/uploads/2021/06/monte-do-giestal-villa-T1-standard-living-room-min-570x420.jpg",
+  "https://montedogiestal.com/wp-content/uploads/2021/06/monte-do-giestal-villa-T1-superior-bedroom-1-min-570x420.jpg",
+  "https://montedogiestal.com/wp-content/uploads/2021/06/monte-do-giestal-villa-T2-standard-living-room-min-570x420.jpg",
+  "https://montedogiestal.com/wp-content/uploads/2021/06/monte-do-giestal-villa-T2-superior-bedroom-1-min-570x420.jpg",
+  "https://montedogiestal.com/wp-content/uploads/elementor/thumbs/Untitled-2-qlsafi388bgly3len2j565zul6fd7xhqxlocnm9tx4.jpg",
+  "https://montedogiestal.com/wp-content/uploads/2022/01/monte-do-giestal-contact-form-min.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

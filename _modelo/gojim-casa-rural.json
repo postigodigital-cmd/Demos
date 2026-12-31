@@ -1,0 +1,53 @@
+{
+ "modelo": "luminosa",
+ "nome": "Gojim Casa Rural",
+ "marca": "Gojim",
+ "local": "Gojim · Armamar",
+ "cor": "#451525",
+ "acento": "#8F1F3B",
+ "etiqueta": "Casa rural no Douro",
+ "kicker": "Turismo rural · Armamar",
+ "titulo": "Uma casa do século XVIII, a caminho do Douro.",
+ "sub": "Quartos para casais e famílias, piscina, quinta pedagógica e restaurante, a três quilómetros de Armamar.",
+ "k_unid": "Os quartos",
+ "t_unid": "Casal ou família?",
+ "morada": "Rua das Fontainhas, Gojim, São Martinho das Chãs, Armamar",
+ "telefone": "910 517 407",
+ "destaques": [
+  "🏊 Piscina",
+  "🐑 Quinta pedagógica",
+  "🍽️ Restaurante",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos",
+   "desc": "Standard e Deluxe, este com varanda",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Quarto Familiar",
+   "desc": "Para três pessoas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina e quinta",
+   "desc": "Quinta pedagógica para os mais novos",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rio_Douro_-_Portugal_%288496559610%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

@@ -1,0 +1,41 @@
+{
+ "site": "https://www.casadosbarcos.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadosbarcos.com",
+ "emails": [
+  "casadosbarcos.furnas@gmail.com"
+ ],
+ "telefones": [
+  "+351918779700"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadosbarcos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Casadosbarcosfurnas/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de",
+  "en",
+  "fr",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Casa dos Barcos - Lagoa das Furnas, Azores",
+ "feito_com": null,
+ "imagens": [
+  "https://www.casadosbarcos.com/images/Casa-dos-Barcos-1620x1080.jpg",
+  "https:///images/barcos_exterior_lagoa_3210.jpg",
+  "https:///images/IMG_20181112_123053.jpg",
+  "https:///images/casa-dos-barcos-setting.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

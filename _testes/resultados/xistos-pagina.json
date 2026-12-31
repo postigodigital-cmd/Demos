@@ -1,0 +1,42 @@
+{
+ "site": "https://www.xistos.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.xistos.pt",
+ "emails": [],
+ "telefones": [
+  "+351 964 814 928",
+  "+351964814928"
+ ],
+ "instagram": [
+  "https://www.instagram.com/agroturismoxistos/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351964814928"
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Agroturismo Xistos | Turismo Rural no Alentejo",
+ "feito_com": null,
+ "imagens": [
+  "https://www.xistos.pt/og-image.jpg",
+  "https:///assets/common-2-DpOAexw0.jpg",
+  "https:///assets/common-1-F2NjPRut.jpg",
+  "https:///assets/common-3-CHpRAzRD.jpg",
+  "https:///assets/common-4-DqLZrKNH.jpg",
+  "https:///assets/common-5-B9ueLf80.png",
+  "https:///assets/common-6-CXTnRmA5.jpg",
+  "https:///assets/room-2-CKPZjeuI.jpg",
+  "https:///assets/room-3-DPywf5Wq.jpg",
+  "https:///assets/room-4-vRHUbl76.jpg",
+  "https:///assets/room-5-DT9koDEJ.jpg",
+  "https:///assets/room-6-uGZjaI65.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

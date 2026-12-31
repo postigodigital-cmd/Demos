@@ -1,0 +1,43 @@
+{
+ "site": "https://www.cerrodafontinha.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.cerrodafontinha.com",
+ "emails": [
+  "info@cerrodafontinha.com"
+ ],
+ "telefones": [
+  "+351917802588"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cerroda.fontinha/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/hotelcerrodafontinha"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Cerro da Fontinha - Country House",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/galeria_bookings_8-r7sbibkmyemxou4o69l5qvtqehn0aohb76vfqf0rsc.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/IMG_3027-ravodkrvxktg9icx323vqf7oviebppx6l6nwgvf7os.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/1_2015-r8ujc1hwkn38nbg4e9degqcah9yb5n1b8jlk92t7zg.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/CERRO_exterior_6-r8uj4d5crckxtylj7xx33o2rtzseamk86jst5q6yss.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/13a-r8uj2flaplxpyteki3uoz5mnvhb8h0w38zivn923l8.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/17a-r8uj2dpmbxv5blhat31fu63qopki1momkq7wop4vxo.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/15a-r8uj2crs53tuzzinykmt9oca3bp4txkw8lkf7f6a3w.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/10a-r8uj1vuoq36p7078pdbj0slzee0izdpq69tokfvd7w.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/8a-r8uj1uwuj95eve8luuwwgauit055rolzu56735wre4.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/1a-r7sbp30u4hw77ub1ootj6oe49ab2oabsgnu712zt0s.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/galeria_bookings_20-r7sbilwv1l138jpnhw220b7sxq81ncmcwm1s0glfvw.jpg",
+  "https://www.cerrodafontinha.com/wp-content/uploads/elementor/thumbs/galeria_bookings_9-r7sbiee5iwqsno0kpst1gd446n93xrsi7ktw68wl9o.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

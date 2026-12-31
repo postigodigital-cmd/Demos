@@ -1,0 +1,50 @@
+{
+ "site": "https://www.baiadabarca.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.baiadabarca.com/pt/",
+ "emails": [
+  "reservas@baiadabarca.com"
+ ],
+ "telefones": [
+  "+351 292 242 840"
+ ],
+ "instagram": [
+  "https://www.instagram.com/baia_da_barca/"
+ ],
+ "facebook": [
+  "https://es-es.facebook.com/policies/cookies/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Baía da Barca Hotel | Madalena, Pico, Açores | Site oficial",
+ "feito_com": null,
+ "imagens": [
+  "https://www.baiadabarca.com/wp-content/uploads/sites/2363/nggallery/headers//header-home-mobile.jpg",
+  "https://www.baiadabarca.com/wp-content/uploads/sites/2363/nggallery/content//Piscina-vista-Faial.jpg",
+  "https://www.baiadabarca.com/wp-content/uploads/sites/2363/nggallery/gallery//PAN2.jpg",
+  "https://www.baiadabarca.com/wp-content/uploads/sites/2363/nggallery/gallery//pix3.jpg",
+  "https://www.baiadabarca.com/files/ltg_2017_small.png",
+  "https://www.baiadabarca.com/files/ltg_2018_small.png",
+  "https://www.baiadabarca.com/files/4_leaf_20191.png",
+  "https://www.baiadabarca.com/files/miosotis_2019.png",
+  "https://baiadabarca2021.webs3.mirai.es/files/Lux-life-winner-2022-1.jpg",
+  "https://baiadabarca2021.webs3.mirai.es/files/unnamed-1.png",
+  "https://baiadabarca2021.webs3.mirai.es/files/unnamed.png",
+  "https://baiadabarca2021.webs3.mirai.es/files/Eco-Friendly.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

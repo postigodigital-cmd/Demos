@@ -1,0 +1,41 @@
+{
+ "site": "https://www.luzhouses.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.luzhouses.pt",
+ "emails": [],
+ "telefones": [],
+ "instagram": [
+  "http://instagram.com/luzhouses",
+  "https://www.instagram.com/luzhouses/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/luzhouses.fatima/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=+351913761211"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Luz Charming Houses",
+ "feito_com": null,
+ "imagens": [
+  "https://www.luzhouses.pt/templates/layout_images/facebook.jpg",
+  "https:///img/popup/1915773482_02.jpg",
+  "https:///img/quartos/1603090195_Master_Suite_3.jpg",
+  "https:///img/quartos/261408759_cabecanabo_cor.jpg",
+  "https:///img/quartos/296178721_tttt.jpg",
+  "https:///img/quartos/1873900659_TRAVEL.jpg",
+  "https:///img/quartos/2553874633_gangdopepreto-luzhouses-61.jpg",
+  "https:///img/quartos/4119294613__fotolucx.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

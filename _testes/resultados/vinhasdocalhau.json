@@ -1,0 +1,16 @@
+{
+ "site": "https://www.vinhasdocalhau.eu",
+ "data": "2026-12-31T00:09:59.095Z",
+ "modo": "telemóvel",
+ "velocidade": 45,
+ "acessibilidade": 75,
+ "boas_praticas": 75,
+ "seo": 50,
+ "primeiro_conteudo": "18.2 s",
+ "maior_conteudo": "40.8 s",
+ "tempo_total_bloqueio": "390 ms",
+ "estabilidade_cls": "0.073",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

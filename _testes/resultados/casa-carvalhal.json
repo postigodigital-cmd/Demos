@@ -1,0 +1,16 @@
+{
+ "site": "https://casacarvalhal.com/pt-pt/",
+ "data": "2026-12-31T00:18:22.046Z",
+ "modo": "telemóvel",
+ "velocidade": 77,
+ "acessibilidade": 71,
+ "boas_praticas": 75,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "3.9 s",
+ "tempo_total_bloqueio": "150 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

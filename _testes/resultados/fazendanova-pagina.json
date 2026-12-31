@@ -1,0 +1,7 @@
+{
+ "site": "https://www.fazendanova.eu",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.fazendanova.eu",
+ "erro": "<urlopen error [Errno -2] Name or service not known>"
+}

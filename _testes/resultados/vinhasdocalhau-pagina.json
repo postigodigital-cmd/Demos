@@ -1,0 +1,59 @@
+{
+ "site": "https://www.vinhasdocalhau.eu",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vinhasdocalhau.eu/",
+ "emails": [
+  "info@vinhasdocalhau.eu",
+  "leaflet@1.7.1"
+ ],
+ "telefones": [
+  "225486937",
+  "238785855",
+  "239010775",
+  "239024931",
+  "239035934",
+  "292 241 280"
+ ],
+ "instagram": [
+  "https://www.instagram.com/vinhasdocalhau/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/vinhasdocalhau/about"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/booking/booking/?l=pt&"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://vinhasdocalhau.eu/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.4.7"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2025,
+ "titulo": "Vinhas do Calhau – Alojamentos turísticos",
+ "feito_com": "WordPress 6.1.17",
+ "imagens": [
+  "http://example.com/image.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/cabecalho-1.jpg",
+  "https://website.y9.pt/wp-content/uploads/2021/02/pure-black-background-f.jpeg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/cabel.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/IMG-20251230-WA0005-1.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/Hotel-vinhas-calhau-madalena-pico-island-azores-ap1-12-1.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/8c1a10c3377f-450x300.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/c0eea8fb3bee-450x300.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/de7ffc4fed71-450x300.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/a7f7ec29ed68-450x300.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/67ecaabea646-450x300.jpg",
+  "https://vinhasdocalhau.eu/wp-content/uploads/2026/01/fed6463fba33-450x300.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

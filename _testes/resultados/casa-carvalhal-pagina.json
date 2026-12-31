@@ -1,0 +1,50 @@
+{
+ "site": "https://casacarvalhal.com/pt-pt/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casacarvalhal.com/pt-pt/",
+ "emails": [
+  "hello@casacarvalhal.com",
+  "info@casacarvalhal.com"
+ ],
+ "telefones": [
+  "+351 968 029 901",
+  "+351 968029901"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casa_carvalhalgois/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CasaCarvalhal"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351968029901"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "en",
+  "fr",
+  "nl",
+  "pt"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Boutique B&B só para adultos (maiores de 16 anos) em Góis, Portugal Central",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://casacarvalhal.com/wp-content/uploads/2024/02/IMG_3553-1024x768.jpeg",
+  "https://casacarvalhal.com/wp-content/uploads/2026/01/Scherm­afbeelding-2026-01-09-om-15.35.58-1024x125.png",
+  "https://casacarvalhal.com/wp-content/uploads/2026/06/A7733CAE-7AFD-4FF7-9DFA-E1A47CCEA310-e1782561943387-768x480.jpeg",
+  "https://casacarvalhal.com/wp-content/uploads/2025/01/0281150f-e0d3-4a9c-8952-642df4a2caae-768x480.webp",
+  "https://casacarvalhal.com/wp-content/uploads/2023/02/phonto-1-768x480.jpeg",
+  "https://casacarvalhal.com/wp-content/uploads/2025/12/Scherm­afbeelding-2025-12-16-om-16.31.28.png",
+  "https://casacarvalhal.com/wp-content/uploads/2025/12/Scherm­afbeelding-2025-12-16-om-15.58.34.png",
+  "https://casacarvalhal.com/wp-content/uploads/2025/12/Scherm­afbeelding-2025-12-16-om-16.32.50.png",
+  "https://casacarvalhal.com/wp-content/uploads/2021/07/Powerpoint_geral1-300x60.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

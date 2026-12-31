@@ -1,0 +1,66 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa do Fasco",
+ "local": "Castro Laboreiro · Melgaço",
+ "cor": "#33294A",
+ "acento": "#74478A",
+ "etiqueta": "Casa na montanha",
+ "kicker": "Turismo rural · Peneda-Gerês",
+ "titulo": "Silêncio de montanha, em Castro Laboreiro.",
+ "sub": "Fasco é a palha do centeio, no falar de Castro Laboreiro. É também o nome desta casa T3 com lareira, recuperada pela família em 2022.",
+ "k_unid": "A casa",
+ "t_unid": "Uma casa só para vocês.",
+ "morada": "Ramisqueira, Castro Laboreiro, Melgaço",
+ "telefone": "969 697 797",
+ "linguas": "PT · EN · ES",
+ "destaques": [
+  "🏔️ Peneda-Gerês",
+  "🏡 Casa T3",
+  "🐝 Visita ao apiário",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Casa T3",
+   "desc": "Três quartos e três casas de banho",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Ao ar livre",
+   "desc": "Zona de churrasco e bicicletas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Trilhos e abelhas",
+   "desc": "Caminhadas e visita guiada ao apiário",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa do Fasco",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Harpagornis",
+   "foto": "https://commons.wikimedia.org/wiki/File:Castro_Laboreiro%2C_Portugal.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Krzysztof Golik",
+   "foto": "https://commons.wikimedia.org/wiki/File:Castle_of_Castro_Laboreiro_08.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Harpagornis, CC BY-SA 4.0 · Wikimedia Commons",
+ "avaliacoes": [
+  {
+   "nota": "10/10",
+   "fonte": "Booking",
+   "total": 22
+  }
+ ]
+}

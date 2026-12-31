@@ -1,0 +1,7 @@
+{
+ "site": "https://www.belocampo.pt",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "https://www.belocampo.pt",
+ "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>"
+}
