@@ -1,0 +1,59 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa do Norte",
+ "local": "Santa Bárbara · Santa Maria, Açores",
+ "cor": "#153E75",
+ "acento": "#1F5FAF",
+ "etiqueta": "Casa de férias",
+ "kicker": "Turismo rural · Ilha de Santa Maria",
+ "titulo": "Uma casa branca e azul, só para vocês.",
+ "sub": "Uma casa tradicional de Santa Maria, com jardim, vista para o mar e trilhos para caminhar logo ali.",
+ "k_unid": "A casa",
+ "t_unid": "O norte da ilha, com calma.",
+ "morada": "Lugar do Norte, Santa Bárbara, 9580-108 Vila do Porto",
+ "telefone": "910 649 407",
+ "linguas": "PT · EN · FR · IT",
+ "destaques": [
+  "🏡 Casa de férias",
+  "🌊 Vista para o mar",
+  "🥾 Trilhos por perto",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "A casa",
+   "desc": "Pequena, com cozinha e jardim à volta",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Mar e montanha",
+   "desc": "As duas vistas, a partir da casa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Baía de São Lourenço",
+   "desc": "A seis quilómetros da casa",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa do Norte",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Carlos Luis M C da Cruz",
+   "foto": "https://commons.wikimedia.org/wiki/File:SMA_VPO_baia_de_s_lourenco.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Jules Verne Times Two",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cows_grazing_on_seaside_pasture%2C_Santa_Maria%2C_Azores%2C_Portugal_julesvernex2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Carlos Luis M C da Cruz, CC BY-SA 4.0 · Wikimedia Commons"
+}

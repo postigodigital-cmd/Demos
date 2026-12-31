@@ -1,0 +1,53 @@
+{
+ "modelo": "luminosa",
+ "nome": "Casa das Cortes",
+ "local": "São Paio · Melgaço",
+ "cor": "#123C4A",
+ "acento": "#17707F",
+ "etiqueta": "Alojamento rural",
+ "kicker": "Alojamento rural · Melgaço",
+ "titulo": "Espaço para a família toda, em Melgaço.",
+ "sub": "Cinco quartos e suites, com piscina, jardim, sala de jogos e lareira, numa casa preparada para grupos.",
+ "k_unid": "A casa",
+ "t_unid": "Escolha o quarto pelo nome.",
+ "morada": "Rua de São Bento 793, São Paio, 4960-429 Melgaço",
+ "telefone": "917 239 163",
+ "destaques": [
+  "👨‍👩‍👧‍👦 Para grupos",
+  "🏊 Piscina",
+  "🎱 Sala de jogos",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos e suites",
+   "desc": "Ouro, Prata, Parisiense, Junior e Familiar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina e jardim",
+   "desc": "Com sala de jogos para os dias de chuva",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Para grupos",
+   "desc": "Lareira e zona de churrasco",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Casa das Cortes",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Halley Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Rio_Minho_em_Melga%C3%A7o_%2848704978421%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Halley Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}

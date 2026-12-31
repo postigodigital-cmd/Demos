@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Vale_Glaciar_do_Z%C3%AAzere_no_Parque_Natural_da_Serra_da_Estrela.jpg/1920px-Vale_Glaciar_do_Z%C3%AAzere_no_Parque_Natural_da_Serra_da_Estrela.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Atalaia_de_Candaira_02.jpg/1920px-Atalaia_de_Candaira_02.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vale_Glaciar_do_Rio_Z%C3%AAzere_-_Serra_da_Estrela.jpg/1920px-Vale_Glaciar_do_Rio_Z%C3%AAzere_-_Serra_da_Estrela.jpg

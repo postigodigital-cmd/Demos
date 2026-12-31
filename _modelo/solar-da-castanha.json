@@ -1,0 +1,65 @@
+{
+ "modelo": "refugio",
+ "nome": "Solar da Castanha",
+ "local": "Manteigas · Serra da Estrela",
+ "cor": "#22392B",
+ "acento": "#4B7A2B",
+ "etiqueta": "Forest house",
+ "kicker": "Casa na floresta · Manteigas",
+ "titulo": "Dormir na antiga casa do guarda-florestal.",
+ "sub": "Uma casa recuperada no meio do souto, com jardim, vista para a serra e pequeno-almoço de produtos da região.",
+ "k_unid": "A casa",
+ "t_unid": "A serra, logo à porta.",
+ "morada": "Souto do Concelho, 6260-043 Manteigas",
+ "telefone": "919 926 167",
+ "destaques": [
+  "🌳 No meio do souto",
+  "🧀 Produtos da região",
+  "⛰️ Vista para a serra",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Pequeno-almoço da serra",
+   "desc": "Queijos, mel, compotas e pão de centeio",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "O souto",
+   "desc": "Jardim e floresta à volta da casa",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Vale do Zêzere",
+   "desc": "Trilhos e miradouros por perto",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Solar da Castanha",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "MLR2022",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vale_Glaciar_do_Z%C3%AAzere_no_Parque_Natural_da_Serra_da_Estrela.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Reis Quarteu",
+   "foto": "https://commons.wikimedia.org/wiki/File:Atalaia_de_Candaira_02.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "António Ernesto Martins",
+   "foto": "https://commons.wikimedia.org/wiki/File:Vale_Glaciar_do_Rio_Z%C3%AAzere_-_Serra_da_Estrela.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: MLR2022, CC BY-SA 4.0 · Wikimedia Commons"
+}

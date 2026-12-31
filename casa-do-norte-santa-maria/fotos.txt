@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/SMA_VPO_baia_de_s_lourenco.jpg/1920px-SMA_VPO_baia_de_s_lourenco.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cows_grazing_on_seaside_pasture%2C_Santa_Maria%2C_Azores%2C_Portugal_julesvernex2.jpg/1920px-Cows_grazing_on_seaside_pasture%2C_Santa_Maria%2C_Azores%2C_Portugal_julesvernex2.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Baia_s_lourenco_s_barbara_1.JPG/1920px-Baia_s_lourenco_s_barbara_1.JPG

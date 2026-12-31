@@ -1,0 +1,59 @@
+{
+ "modelo": "luminosa",
+ "nome": "Vale dos Cocos",
+ "local": "Flamengos · Faial, Açores",
+ "cor": "#12463F",
+ "acento": "#0F766E",
+ "etiqueta": "Apartamentos no Faial",
+ "kicker": "Alojamento rural · Ilha do Faial",
+ "titulo": "Três apartamentos no vale dos Flamengos.",
+ "sub": "Apartamentos com cozinha, piscina coberta aquecida e jardim, a cinco minutos da cidade da Horta.",
+ "k_unid": "Os apartamentos",
+ "t_unid": "Três ou seis pessoas?",
+ "morada": "Rua de São Lourenço 12, Flamengos, 9900-401 Horta",
+ "telefone": "963 300 618",
+ "destaques": [
+  "🏊 Piscina coberta",
+  "🏡 3 apartamentos",
+  "🚗 Horta a 5 minutos",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Coco e Inhame",
+   "desc": "Apartamentos T2, até seis pessoas cada",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Inço",
+   "desc": "Apartamento para até três pessoas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Piscina coberta",
+   "desc": "Aquecida, com jardim e zona de churrasco",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "marca": "Vale dos Cocos",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "creditos": [
+  {
+   "autor": "Guillaume Baviere",
+   "foto": "https://commons.wikimedia.org/wiki/File:A%C3%A7ores_2010-07-23_%285154698413%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Franzfoto",
+   "foto": "https://commons.wikimedia.org/wiki/File:Caldeira_Faial_ca_580_m.%C3%BC.NN._Kesselboden.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Guillaume Baviere, CC BY 2.0 · Wikimedia Commons"
+}

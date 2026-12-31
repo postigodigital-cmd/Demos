@@ -1,0 +1,59 @@
+{
+ "modelo": "refugio",
+ "nome": "Casa da Ermida de Santa Catarina",
+ "marca": "Casa da Ermida",
+ "local": "Santa Eulália · Elvas",
+ "cor": "#17394F",
+ "acento": "#1F6A94",
+ "etiqueta": "Turismo rural",
+ "kicker": "Turismo rural · Albufeira do Caia",
+ "titulo": "Um monte numa península do Caia.",
+ "sub": "Seis quartos e uma suite junto à albufeira, com caiaques, lareira e pequeno-almoço até ao meio-dia.",
+ "k_unid": "A casa",
+ "t_unid": "Quarto ou suite?",
+ "morada": "Herdade da Rocha, Santa Eulália, Elvas",
+ "telefone": "917 214 380",
+ "linguas": "PT · EN · ES",
+ "destaques": [
+  "🌊 Albufeira do Caia",
+  "🛶 Caiaques",
+  "🔥 Sala com lareira",
+  "💬 Reserva direta"
+ ],
+ "tipo": "alojamentos",
+ "t_dest": "Reserve diretamente connosco.",
+ "unidades": [
+  {
+   "nome": "Quartos",
+   "desc": "Seis, no rés-do-chão, dois deles com mezanino",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Suite",
+   "desc": "No piso superior, com alpendre privativo",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "À beira de água",
+   "desc": "Caiaques e alpendre a poucos metros",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "creditos": [
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Albufeira_da_Barragem_do_Caia_-_Portugal_%2851888519915%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "autor": "Vitor Oliveira",
+   "foto": "https://commons.wikimedia.org/wiki/File:Albufeira_da_Barragem_do_Caia_-_Portugal_%2851887946093%29.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotografia: Vitor Oliveira, CC BY-SA 2.0 · Wikimedia Commons"
+}
