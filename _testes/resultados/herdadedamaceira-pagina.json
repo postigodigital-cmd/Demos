@@ -1,0 +1,50 @@
+{
+ "site": "https://www.herdadedamaceira.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.herdadedamaceira.com",
+ "emails": [
+  "herdadedamaceira@gmail.com",
+  "reservasdamaceira@gmail.com"
+ ],
+ "telefones": [
+  "264858164",
+  "264858252",
+  "967944039"
+ ],
+ "instagram": [
+  "https://www.instagram.com/herdade_da_maceira/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/@herdadedamaceira"
+ ],
+ "booking": [
+  "https://www.booking.com/reviews/pt/hotel/herdade-da-maceira.pt-pt.html?msockid=1f9e713f5cfd65ef127961585d6e64f5"
+ ],
+ "airbnb": [
+  "https://www.airbnb.pt/users/show/459517520"
+ ],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Herdade da Maceira",
+ "feito_com": null,
+ "imagens": [
+  "https://files.cdn-files-a.com/uploads/6735706/800_6776fa3c3f7d6_filter_6776fa3c3f7d7.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/400_filter_nobg_6819de691c08e.png",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a8573fc.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_681a04635561c.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_681a0462b4f61.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a87a81a.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a866ba8.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a934a3b.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a84e103.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a87c756.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_696147a857006.jpg",
+  "https://files.cdn-files-a.com/uploads/6735706/2000_681a046440f3a.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

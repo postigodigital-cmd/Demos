@@ -1,0 +1,16 @@
+{
+ "site": "https://www.xistos.pt",
+ "data": "2026-12-31T00:12:23.356Z",
+ "modo": "telemóvel",
+ "velocidade": 65,
+ "acessibilidade": 89,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "58.7 s",
+ "tempo_total_bloqueio": "240 ms",
+ "estabilidade_cls": "0.004",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

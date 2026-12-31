@@ -1,0 +1,29 @@
+{
+ "site": "https://www.alpenduradas.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.alpenduradas.com",
+ "emails": [
+  "info@alpenduradas.com",
+  "wght@200..800"
+ ],
+ "telefones": [
+  "+351913413091"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Monte das Alpenduradas",
+ "feito_com": null,
+ "imagens": [
+  "https://alpenduradas.com/share-default.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

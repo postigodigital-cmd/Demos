@@ -1,0 +1,40 @@
+{
+ "site": "https://www.casadaermidadesantacatarina.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadaermidadesantacatarina.com/",
+ "emails": [
+  "info@casadaermidadesantacatarina.com"
+ ],
+ "telefones": [
+  "+351 917214380",
+  "230696652",
+  "265725585",
+  "265954563",
+  "910187740",
+  "910189129"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadaermidadestacatarina/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/CasadaErmidadeStaCatarina/"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/casa-da-ermida-de-santa-catarina.pt-pt.html?aid=376389;label=Hoteis-dHPE1sykMRe%2Ax3Pll8k6awS267724756065%3Apl%3Ata%3Ap1%3Ap22.563.000%3Aac%3Aap%3Aneg%3Afi%3Atikwd-65526620%3Alp1011771%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfNeh-lbHkPZfvshG1kRNbU;sid=1e22e8dff6cfc2980021cfd571940730;dest_id=-2175367;dest_type=city;dist=0;group_adults=2;group_children=0;hapos=1;hpos=1;no_rooms=1;room1=A%2CA;sb_price_type=total;sr_order=popularity;srepoch=1591018704;srpvid=210c5fe7a5db0078;type=total;ucfs=1"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "A Casa da Ermida de Santa Catarina – A Herdade da Rocha, onde se situam a casa e a Ermida de Santa Catarina, ocupa grand",
+ "feito_com": "WordPress 6.6.12",
+ "imagens": [
+  "https://casadaermidadesantacatarina.com/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+  "https://casadaermidadesantacatarina.com/wp-content/uploads/2022/11/kayak_l.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

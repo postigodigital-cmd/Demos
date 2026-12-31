@@ -1,0 +1,29 @@
+{
+ "site": "https://www.casadasareias.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casadasareias.com/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Casa Areias do Mar — A Portuguese home in the heart of Setúbal",
+ "feito_com": null,
+ "imagens": [
+  "https://rtslfwfejksgnncebohh.supabase.co/storage/v1/object/public/site-images/slot-heroWindow-1780358924994.png",
+  "https://rtslfwfejksgnncebohh.supabase.co/storage/v1/object/public/site-images/slot-livingRoom-1780358820177.png",
+  "https://rtslfwfejksgnncebohh.supabase.co/storage/v1/object/public/site-images/slot-kitchen-1780358943822.png",
+  "https://rtslfwfejksgnncebohh.supabase.co/storage/v1/object/public/site-images/slot-bedroom-1780359098211.png",
+  "https://rtslfwfejksgnncebohh.supabase.co/storage/v1/object/public/site-images/slot-setubalBeach-1780360394275.jpg",
+  "https://casadasareias.com/assets/setubal-street-CVLihivf.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
