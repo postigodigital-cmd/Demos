@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casavicentina.com/pt/index.html",
+ "data": "2026-12-31T00:10:17.197Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 76,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "7.0 s",
+ "tempo_total_bloqueio": "230 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

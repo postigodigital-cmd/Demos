@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quinta-da-abegoaria.com",
+ "data": "2026-12-31T00:09:59.362Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 88,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "5.5 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

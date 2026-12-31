@@ -1,0 +1,16 @@
+{
+ "site": "https://www.almadopico.com",
+ "data": "2026-12-31T00:09:24.477Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 95,
+ "boas_praticas": 61,
+ "seo": 92,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "8.0 s",
+ "tempo_total_bloqueio": "610 ms",
+ "estabilidade_cls": "0.043",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

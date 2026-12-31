@@ -1,0 +1,16 @@
+{
+ "site": "https://www.imani.pt",
+ "data": "2026-12-31T00:12:04.250Z",
+ "modo": "telemóvel",
+ "velocidade": 38,
+ "acessibilidade": 90,
+ "boas_praticas": 75,
+ "seo": 85,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "10.5 s",
+ "tempo_total_bloqueio": "2,450 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

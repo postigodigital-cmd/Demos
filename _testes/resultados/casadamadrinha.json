@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casadamadrinha.com",
+ "data": "2026-12-31T00:09:10.619Z",
+ "modo": "telemóvel",
+ "velocidade": 86,
+ "acessibilidade": 100,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "0.9 s",
+ "maior_conteudo": "1.8 s",
+ "tempo_total_bloqueio": "220 ms",
+ "estabilidade_cls": "0.203",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

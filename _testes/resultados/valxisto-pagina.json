@@ -1,0 +1,49 @@
+{
+ "site": "https://www.valxisto.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.valxisto.pt",
+ "emails": [
+  "info.valxisto@valxisto.pt"
+ ],
+ "telefones": [
+  "+351 255 752 251",
+  "+351 936 473 986"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casavalxisto/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Valxisto"
+ ],
+ "booking": [
+  "http://www.booking.com/Share-HgcuwD"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351936473986&amp;text=Ol%C3%A1,%20Casa%20Valxisto."
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "es",
+  "es-ES",
+  "fr",
+  "fr-FR",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casa Valxisto",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://www.valxisto.pt/wp-content/uploads/2015/02/Casa-Valxisto-1-opt.jpg",
+  "https://www.valxisto.pt/wp-content/uploads/2015/02/Pera-opt.jpg",
+  "https://www.valxisto.pt/wp-content/uploads/2015/02/Casa-Valxisto-28-opt.jpg",
+  "https://www.valxisto.pt/wp-content/uploads/2022/04/barra-financiamento-500x36.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

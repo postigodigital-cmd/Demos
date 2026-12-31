@@ -1,0 +1,41 @@
+{
+ "site": "https://www.imani.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.imani.pt",
+ "emails": [
+  "info@imani.pt"
+ ],
+ "telefones": [
+  "+351 925 613 847",
+  "921206957"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Homepage - Imani Country House Refúgio de Charme em Évora, Alentejo",
+ "feito_com": "Guestcentric website builder",
+ "imagens": [
+  "https://www.imani.pt/media/imani-country-house-bannerexterior_2.webp",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-bannerexterior_2.webp",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinkquarto-c-1-2.webp",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinkpiscina-10-3.webp",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinkrestaurante-2.webp",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinkramonareckziegelphotography2017-4458-1.jpg",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinkcasamentosimani_noite-1.jpg",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinkpiscina-14-4.webp",
+  "https://static.guestcentric.net/bin/2eccb4b4765e0736/imani-country-house-imageLinksalamandras-1.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

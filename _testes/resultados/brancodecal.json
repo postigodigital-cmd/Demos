@@ -1,0 +1,16 @@
+{
+ "site": "https://www.brancodecal.com",
+ "data": "2026-12-31T00:10:32.899Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 94,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "5.5 s",
+ "tempo_total_bloqueio": "490 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

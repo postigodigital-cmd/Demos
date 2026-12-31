@@ -1,0 +1,16 @@
+{
+ "site": "https://www.acasadolado.com",
+ "data": "2026-12-31T00:09:42.781Z",
+ "modo": "telemóvel",
+ "velocidade": 99,
+ "acessibilidade": 51,
+ "boas_praticas": 61,
+ "seo": 91,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "1.8 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": false,
+ "erro": null
+}
