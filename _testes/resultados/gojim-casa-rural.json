@@ -1,0 +1,16 @@
+{
+ "site": "https://www.gojimcasarural.com/",
+ "data": "2026-12-31T00:17:46.462Z",
+ "modo": "telemóvel",
+ "velocidade": 52,
+ "acessibilidade": 95,
+ "boas_praticas": 79,
+ "seo": 77,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "6.8 s",
+ "tempo_total_bloqueio": "910 ms",
+ "estabilidade_cls": "0.005",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

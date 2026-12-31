@@ -1,0 +1,36 @@
+{
+ "site": "https://quintadasameixas.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadasameixas.com/",
+ "emails": [
+  "info@quintadasameixas.com"
+ ],
+ "telefones": [
+  "+351962308729",
+  "+351964042650",
+  "253418.090"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadasameixas/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/quintadasameixas"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en-US"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Quinta da Ameixas – Country & Nature",
+ "feito_com": "Develope by LotusDesign.pt",
+ "imagens": [
+  "https://quintadasameixas.com/uploads/site/backgrounds/quinta-das-ameixas-pagina-inicio625010746f7ec.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

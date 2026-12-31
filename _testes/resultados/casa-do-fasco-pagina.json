@@ -1,0 +1,41 @@
+{
+ "site": "http://www.casadofasco.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.casadofasco.com",
+ "emails": [
+  "bootstrap@5.2.3",
+  "casadofasco@gmail.com"
+ ],
+ "telefones": [
+  "936 151 506",
+  "969 697 797"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casa do Fasco - Turismo rural em Melgaço",
+ "feito_com": null,
+ "imagens": [
+  "https://www.casadofasco.com/upload/banners/desktop/-IMG5235.JPG",
+  "https://www.casadofasco.com/assets/images/pt.png",
+  "https://www.casadofasco.com/assets/images/en.png",
+  "https://www.casadofasco.com/assets/images/es.png",
+  "http:///assets/images/leaf-tl.png",
+  "https://www.casadofasco.com/upload/banners/desktop/-Panorama1.jpg",
+  "http:///assets/images/leaf-tr.png",
+  "http:///assets/images/Camada3.png",
+  "https://www.casadofasco.com/assets/images/pontenova.jpg",
+  "https://www.casadofasco.com/assets/images/leaf-bt.png",
+  "https://www.casadofasco.com/assets/images/leaf-bb.png",
+  "https://www.casadofasco.com/projeto.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

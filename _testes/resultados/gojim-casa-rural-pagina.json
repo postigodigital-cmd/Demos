@@ -1,0 +1,51 @@
+{
+ "site": "https://www.gojimcasarural.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.gojimcasarural.com/",
+ "emails": [
+  "gojimcasarural@gmail.com",
+  "gojomcasarural@gmail.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 910 517 407",
+  "205493631",
+  "216071924",
+  "222222222",
+  "223241526",
+  "235202010"
+ ],
+ "instagram": [
+  "https://instagram.com/stories/gojimcasarural"
+ ],
+ "facebook": [
+  "http://www.facebook.com/gojimcasarural2025",
+  "https://www.facebook.com/gojimcasarural2025"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Gojim Casa Rural | Alojamento Armamar, Turismo Ruaral com Piscina, Turismos Rural no douro",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/479c8a_e525066dcf834807b2f9dee9d2155e69~mv2.jpg/v1/fill/w_960,h_720,al_c/479c8a_e525066dcf834807b2f9dee9d2155e69~mv2.jpg",
+  "https://static.wixstatic.com/media/479c8a_f4fe03c286fb422cb43bcca8a9ca3785~mv2.jpg/v1/fill/w_120,h_66,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/479c8a_f4fe03c286fb422cb43bcca8a9ca3785~mv2.jpg",
+  "https://static.wixstatic.com/media/479c8a_6a4983e7cbc444a2ad8480686c942b15~mv2.jpg/v1/fill/w_260,h_170,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG-20240127-WA0015.jpg",
+  "https://static.wixstatic.com/media/479c8a_8aca3da766e14edbb426a0f3d9d22ac8~mv2.jpg/v1/fill/w_260,h_170,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20231210_160115.jpg",
+  "https://static.wixstatic.com/media/479c8a_c31ae583f0d04fc2831e28cc148ad6f2~mv2.jpg/v1/crop/x_0,y_30,w_400,h_164/fill/w_260,h_170,al_c,lg_1,q_80,enc_avif,quality_auto/479c8a_c31ae583f0d04fc2831e28cc148ad6f2~mv2.jpg",
+  "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+  "https://static.wixstatic.com/media/4057345bcf57474b96976284050c00df.png/v1/fill/w_32,h_32,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4057345bcf57474b96976284050c00df.png",
+  "https://static.wixstatic.com/media/479c8a_70f93fe2ab3e430d9e07142620128eb2~mv2.png/v1/fill/w_90,h_37,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/479c8a_70f93fe2ab3e430d9e07142620128eb2~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

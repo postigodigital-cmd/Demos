@@ -1,0 +1,16 @@
+{
+ "site": "https://quintadasameixas.com/",
+ "data": "2026-12-31T00:17:05.549Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "6.4 s",
+ "maior_conteudo": "13.6 s",
+ "tempo_total_bloqueio": "310 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

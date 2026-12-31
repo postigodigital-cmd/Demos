@@ -1,0 +1,7 @@
+{
+ "site": "http://www.quintadaidalina.pt/",
+ "abre": false,
+ "estado_http": null,
+ "url_final": "http://www.quintadaidalina.pt/",
+ "erro": "<urlopen error [Errno -2] Name or service not known>"
+}

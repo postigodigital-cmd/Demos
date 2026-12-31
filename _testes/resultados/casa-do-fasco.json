@@ -1,0 +1,16 @@
+{
+ "site": "http://www.casadofasco.com",
+ "data": "2026-12-31T00:17:31.450Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 91,
+ "boas_praticas": 79,
+ "seo": 82,
+ "primeiro_conteudo": "3.6 s",
+ "maior_conteudo": "52.5 s",
+ "tempo_total_bloqueio": "120 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
