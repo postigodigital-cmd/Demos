@@ -1,0 +1,50 @@
+{
+ "site": "https://www.tradicampo.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.tradicampo.pt/en/",
+ "emails": [
+  "cookieconsent@v3.0.0-rc.17",
+  "reservas@tradicampo.pt"
+ ],
+ "telefones": [
+  "+351 966 025 812"
+ ],
+ "instagram": [
+  "https://www.instagram.com/tradicampoecocountryhouses/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/TradiCampo"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de",
+  "en",
+  "es",
+  "fr",
+  "pt"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Tradicampo - \n      Tradicampo",
+ "feito_com": null,
+ "imagens": [
+  "https://www.tradicampo.pt/media/images/029.2e16d0ba.fill-1920x1080.jpg",
+  "https://www.tradicampo.pt/media/images/IMG20230729160828.2e16d0ba.fill-1920x1080.jpg",
+  "https://www.tradicampo.pt/media/images/85_3bZ5FFs.2e16d0ba.fill-1920x1080.jpg",
+  "https://www.tradicampo.pt/media/images/Quinta_das_Cycas_Ext._1.2e16d0ba.fill-1920x1080.jpg",
+  "https://www.tradicampo.pt/media/images/029.2e16d0ba.fill-270x162.jpg",
+  "https://www.tradicampo.pt/media/images/IMG20230729160828.2e16d0ba.fill-270x162.jpg",
+  "https://www.tradicampo.pt/media/images/85_3bZ5FFs.2e16d0ba.fill-270x162.jpg",
+  "https://www.tradicampo.pt/media/images/Quinta_das_Cycas_Ext._1.2e16d0ba.fill-270x162.jpg",
+  "https://www.tradicampo.pt/media/images/1_Cafuao_2.2e16d0ba.fill-400x400.png",
+  "https://www.tradicampo.pt/static/images/home/intro-guide.0c8732378bff.jpg",
+  "https://www.tradicampo.pt/static/images/home/intro-boxes/3.50a508dcf070.jpg",
+  "https://www.tradicampo.pt/media/images/Jardim_SantAna_3_SIARAM.2e16d0ba.fill-500x500.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

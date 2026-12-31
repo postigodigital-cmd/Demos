@@ -1,0 +1,16 @@
+{
+ "site": "https://www.tradicampo.pt",
+ "data": "2026-12-31T00:09:29.087Z",
+ "modo": "telemóvel",
+ "velocidade": 53,
+ "acessibilidade": 82,
+ "boas_praticas": 75,
+ "seo": 73,
+ "primeiro_conteudo": "9.0 s",
+ "maior_conteudo": "29.5 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.113",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

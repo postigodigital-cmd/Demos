@@ -1,0 +1,16 @@
+{
+ "site": "https://www.casadalevada.com/wp",
+ "data": "2026-12-31T00:11:25.635Z",
+ "modo": "telemóvel",
+ "velocidade": 99,
+ "acessibilidade": 100,
+ "boas_praticas": 100,
+ "seo": 50,
+ "primeiro_conteudo": "1.2 s",
+ "maior_conteudo": "1.9 s",
+ "tempo_total_bloqueio": "110 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

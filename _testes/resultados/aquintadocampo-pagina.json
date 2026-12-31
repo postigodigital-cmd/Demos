@@ -1,0 +1,48 @@
+{
+ "site": "https://www.aquintadocampo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.aquintadocampo.com",
+ "emails": [
+  "diogo.collarespereira@gmail.com",
+  "leaflet@1.3.1"
+ ],
+ "telefones": [
+  "+351 912 544 151"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quinta.do.campo/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/AQuintaDoCampo/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de",
+  "en",
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Home | Quinta do Campo",
+ "feito_com": null,
+ "imagens": [
+  "http://webbox.imgix.net/images/ifbiuonkpuaytohz/29b13e09-d3e1-4946-90b0-2c78bde9442a.png",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/29b13e09-d3e1-4946-90b0-2c78bde9442a.png",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/1a91a377-089c-4516-8690-d1697b8ac9c4.png",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/98b803f9-2276-46e2-bbc3-bfe57875d798.jpeg",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/ccca4a9e-31f2-4b93-b75b-8627f98b3795.png",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/c4859b05-2e09-465d-85dc-b95cf2c5f190.png",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/ed3b3df4-0576-4136-b0cc-090a0796f4ba.jpg",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/bf616a20-7cf0-48a7-b1bd-967b8e386a66.jpg",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/c9d9c875-7e52-41a7-9ec9-6e6c76b19f15.jpg",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/7d21214d-7cd2-4fd6-b28c-41ba54d95c84.jpg",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/102f0111-1a3f-4a21-b01f-ba2d04917a6e.png",
+  "https://webbox.imgix.net/images/ifbiuonkpuaytohz/3a1be126-e6ce-4cd4-a6c8-f32024385e83.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

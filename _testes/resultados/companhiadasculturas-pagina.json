@@ -1,0 +1,35 @@
+{
+ "site": "https://www.companhiadasculturas.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.companhiadasculturas.com",
+ "emails": [
+  "reservas@companhiadasculturas.com"
+ ],
+ "telefones": [
+  "960 362 927"
+ ],
+ "instagram": [
+  "https://www.instagram.com/companhiadasculturas/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/companhiadasculturas"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "pt"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Companhia das Culturas",
+ "feito_com": null,
+ "imagens": [
+  "https://www.companhiadasculturas.com/client/skins/images/livro-rec.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

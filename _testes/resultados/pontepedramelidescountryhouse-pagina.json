@@ -1,0 +1,39 @@
+{
+ "site": "https://www.pontepedramelidescountryhouse.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.pontepedramelidescountryhouse.com",
+ "emails": [
+  "leaflet@1.9.4",
+  "pontepedra.tr@gmail.com"
+ ],
+ "telefones": [
+  "+351 919690606"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "de",
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Ponte Pedra Melides -Nature Ocean- Adults Only",
+ "feito_com": null,
+ "imagens": [
+  "https://img.raccoonstatic.com/user/raccoon-site/blocks/mg0223-1776334626-1782932084.jpg",
+  "https://img.raccoonstatic.com/user/raccoon-site/blocks/mg0199-1776340526-1782932227.jpg",
+  "https://img.raccoonstatic.com/user/raccoon-site/blocks/bicicletas-1776421766-1782932205.jpg",
+  "https://img.raccoonstatic.com/user/raccoon-site/blocks/7ae4530212ef43d0a107c6a4ca8c37aa-1776423330-1782932206.jpg",
+  "https://img.raccoonstatic.com/user/raccoon-site/blocks/mg0199-1776423429-1782932207.jpg",
+  "https://img.raccoonstatic.com/user/raccoon-site/blocks/426850a155d64314ae5b32a4d669024b-1776424054-1782932208.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

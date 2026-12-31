@@ -1,0 +1,16 @@
+{
+ "site": "https://www.aquintadocampo.com",
+ "data": "2026-12-31T00:11:38.928Z",
+ "modo": "telemóvel",
+ "velocidade": 71,
+ "acessibilidade": 80,
+ "boas_praticas": 100,
+ "seo": 77,
+ "primeiro_conteudo": "2.7 s",
+ "maior_conteudo": "7.9 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
