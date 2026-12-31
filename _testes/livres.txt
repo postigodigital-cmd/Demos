@@ -412,3 +412,18 @@ jr30-salao game room
 jr30-aldeia portuguese village stone
 dh30-eletric electrician
 dh30-telhado roof tiles
+hs31-cabelo hair salon chair
+hs31-cor hair color
+hs31-corte haircut
+hs31-escova hair brush
+hs31-espelho salon mirror
+ci31-casa country house pool
+ci31-quarto bedroom white
+ci31-jardim garden lawn
+ci31-bicicleta bicycles
+ci31-serra mountain landscape portugal
+qs31-oliveiras olive grove
+qs31-burro donkey
+qs31-quinta farm house stone
+qs31-piscina pool garden summer
+qs31-suite rustic bedroom wood
