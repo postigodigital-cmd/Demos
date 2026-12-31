@@ -1,0 +1,58 @@
+{
+ "site": "https://www.malasamontes.com/countryside",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.malasamontes.com/countryside",
+ "emails": [
+  "hello@malasamontes.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 938 736 432",
+  "200000000",
+  "206896551",
+  "210526315",
+  "215198526",
+  "216071924"
+ ],
+ "instagram": [
+  "https://www.instagram.com/malasamontes/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/malasamontes"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351938736432"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Holiday Houses to Rent in the Alentejo | Malas a Montes",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/604b8a_ec59a5a58fe643c8ac53d3dc1eee96d6~mv2.jpg/v1/fill/w_1200,h_800,al_c/604b8a_ec59a5a58fe643c8ac53d3dc1eee96d6~mv2.jpg",
+  "https://static.wixstatic.com/media/f7c37e_2786821174624af19c15302ece0bbfc6~mv2.png/v1/fill/w_60,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f7c37e_2786821174624af19c15302ece0bbfc6~mv2.png",
+  "https://static.wixstatic.com/media/604b8a_be572c6860b34b49b141aaf1cdf07cfb~mv2.png/v1/crop/x_1357,y_232,w_2476,h_1794/fill/w_320,h_232,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Countryside.png",
+  "https://static.wixstatic.com/media/604b8a_a0ee3b56a3604fe09452477ca0a9fc24~mv2.jpg/v1/crop/x_0,y_274,w_1199,h_377/fill/w_300,h_377,al_c,q_80,enc_avif,quality_auto/ecaf22c7c6df1bcd11dc3627ba9a7375.jpg",
+  "https://static.wixstatic.com/media/f7c37e_901bb93335e34471b60e5e43c58df869~mv2.jpg/v1/crop/x_0,y_0,w_5184,h_3812/fill/w_320,h_216,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/pexels-garrett-37167851.jpg",
+  "https://static.wixstatic.com/media/f7c37e_778b881df919429b8f063942c3f3fe6b~mv2.jpg/v1/crop/x_1542,y_908,w_2810,h_2519/fill/w_320,h_286,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/pexels-lepta-studio-333887315-14822602.jpg",
+  "https://static.wixstatic.com/media/604b8a_fa960d4abaf44da89b77595af486242e~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/604b8a_fa960d4abaf44da89b77595af486242e~mv2.jpg",
+  "https://static.wixstatic.com/media/604b8a_ee574c57482c4319bdd33d834043392d~mv2.jpg/v1/fill/w_147,h_95,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/604b8a_ee574c57482c4319bdd33d834043392d~mv2.jpg",
+  "https://static.wixstatic.com/media/604b8a_d90076e0709640d4b06863ab71f9e10e~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/604b8a_d90076e0709640d4b06863ab71f9e10e~mv2.jpg",
+  "https://static.wixstatic.com/media/3861fc_c3f8d4e6d1ef4555bbe110e9326f2ff4~mv2.png/v1/crop/x_1,y_7,w_574,h_109/fill/w_212,h_40,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/rota-vicentina-parceiro-oficial.png",
+  "https://static.wixstatic.com/media/3861fc_c01c96c44a5c4c278d53f858673464ed~mv2.jpg/v1/crop/x_0,y_53,w_1288,h_775/fill/w_129,h_76,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/assinatura%20horizontal_azul_edited.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

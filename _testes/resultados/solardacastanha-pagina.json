@@ -1,0 +1,56 @@
+{
+ "site": "https://www.solardacastanha.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.solardacastanha.com",
+ "emails": [
+  "fo@solardacastanha.com",
+  "info@solardacastanha.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 919 926 167",
+  "200000000",
+  "216071924",
+  "219999999",
+  "221106757",
+  "240000000"
+ ],
+ "instagram": [
+  "https://www.instagram.com/solardacastanha/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Solar-da-Castanha-Forest-House-2211067579144081/?modal=admin_todo_tour"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351919926167"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2023,
+ "titulo": "Solar da Castanha - Forest House | Serra da Estrela | Manteigas, Portugal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/430726_67fac3fbb06540878a4ae67c5dfbee33~mv2_d_4928_3264_s_4_2.jpeg/v1/fill/w_302,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fullsizeoutput_f1.jpeg",
+  "https://static.wixstatic.com/media/430726_9f54bf0fab2043f8b41c6b74b099f5e8~mv2.jpeg/v1/fill/w_295,h_250,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fullsizeoutput_5bb.jpeg",
+  "https://static.wixstatic.com/media/430726_bd83d5c551894479a87bf96f9f740a92~mv2.png/v1/fill/w_210,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/430726_bd83d5c551894479a87bf96f9f740a92~mv2.png",
+  "https://static.wixstatic.com/media/e0678ef25486466ba65ef6ad47b559e1.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e0678ef25486466ba65ef6ad47b559e1.png",
+  "https://static.wixstatic.com/media/da7ef6dd1302486c9a67baebe4b364bc.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/da7ef6dd1302486c9a67baebe4b364bc.png",
+  "https://static.wixstatic.com/media/430726_f76beaff82c9429fbaf2b23e3c625beb~mv2_d_4272_2848_s_4_2.jpeg/v1/fill/w_280,h_187,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fullsizeoutput_99.jpeg",
+  "https://static.wixstatic.com/media/430726_8fc9fa2f46da4c84998ef503cca2c5b3~mv2.png/v1/crop/x_0,y_0,w_1096,h_861/fill/w_128,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Solar%20da%20Castanha.png",
+  "https://static.wixstatic.com/media/430726_a67ab788db0749eeab490b3826ce2c13~mv2.jpg/v1/fill/w_280,h_209,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/foto%203.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

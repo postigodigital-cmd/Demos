@@ -1,0 +1,16 @@
+{
+ "site": "https://www.montedavilarinha.com",
+ "data": "2026-12-31T00:10:03.930Z",
+ "modo": "telemóvel",
+ "velocidade": 51,
+ "acessibilidade": 70,
+ "boas_praticas": 96,
+ "seo": 85,
+ "primeiro_conteudo": "4.7 s",
+ "maior_conteudo": "14.5 s",
+ "tempo_total_bloqueio": "470 ms",
+ "estabilidade_cls": "0.003",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

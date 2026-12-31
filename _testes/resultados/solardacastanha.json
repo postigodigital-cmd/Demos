@@ -1,0 +1,16 @@
+{
+ "site": "https://www.solardacastanha.com",
+ "data": "2026-12-31T00:11:01.019Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 82,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "1.5 s",
+ "maior_conteudo": "7.3 s",
+ "tempo_total_bloqueio": "340 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

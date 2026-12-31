@@ -1,0 +1,41 @@
+{
+ "site": "https://www.herdademontedosol.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.herdademontedosol.com",
+ "emails": [
+  "info@herdademontedosol.com",
+  "sofia.costa.pereira@sapo.pt"
+ ],
+ "telefones": [
+  "234043212",
+  "282997358",
+  "293583792",
+  "965881525"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351965881525?text=Ol%C3%A1 gostaria de mais informa%C3%A7%C3%B5es",
+  "https://wa.me/351965881525?text=Olá gostaria de mais informações"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Herdade Monte do Sol - Herdade Monte Do Sol - Hotel Arrifana - Aljezur - Costa Vicentina - Algarve",
+ "feito_com": "Guestcentric website builder",
+ "imagens": [
+  "https://herdademontedosol.com/media/herdade-monte-do-sol-bannerherdade-monte-do-sol-piscina23.jpg",
+  "https://static.guestcentric.net/bin/924e3d4b52ee605d/herdade-monte-do-sol-bannerherdade-monte-do-sol-piscina23.jpg",
+  "https://static.guestcentric.net/bin/924e3d4b52ee605d/herdade-monte-do-sol-imageLinksala32.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

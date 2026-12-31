@@ -1,0 +1,45 @@
+{
+ "site": "https://www.montedavilarinha.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.montedavilarinha.com",
+ "emails": [
+  "booking@maarlab.com",
+  "info@montedavilarinha.com",
+  "select2@4.1.0-rc.0"
+ ],
+ "telefones": [
+  "+351 916 192 119",
+  "916 192 119",
+  "936605575"
+ ],
+ "instagram": [
+  "https://www.instagram.com/montedavilarinha",
+  "https://www.instagram.com/montedavilarinha/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/vilarinha"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "EN",
+  "ES",
+  "en",
+  "es",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Monte da Vilarinha",
+ "feito_com": null,
+ "imagens": [
+  "https://storage.googleapis.com/cdn.paraty.es/noa-boutique/files/angle-small-left-white.png.webp",
+  "https://storage.googleapis.com/cdn.paraty.es/noa-boutique/files/angle-small-right-white.png.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

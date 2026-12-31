@@ -1,0 +1,16 @@
+{
+ "site": "https://www.altodabonanca.com",
+ "data": "2026-12-31T00:09:20.785Z",
+ "modo": "telemóvel",
+ "velocidade": 92,
+ "acessibilidade": 75,
+ "boas_praticas": 86,
+ "seo": 91,
+ "primeiro_conteudo": "0.8 s",
+ "maior_conteudo": "3.4 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.05",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}
