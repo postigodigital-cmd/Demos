@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintasfarmhouses.com/",
+ "data": "2026-12-31T00:17:23.181Z",
+ "modo": "telemóvel",
+ "velocidade": 93,
+ "acessibilidade": 100,
+ "boas_praticas": 96,
+ "seo": 82,
+ "primeiro_conteudo": "1.0 s",
+ "maior_conteudo": "1.0 s",
+ "tempo_total_bloqueio": "310 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

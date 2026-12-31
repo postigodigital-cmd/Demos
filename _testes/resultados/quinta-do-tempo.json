@@ -1,0 +1,16 @@
+{
+ "site": "http://www.quintadotempo.com",
+ "data": "2026-12-31T00:17:35.743Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 89,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "2.0 s",
+ "maior_conteudo": "11.4 s",
+ "tempo_total_bloqueio": "320 ms",
+ "estabilidade_cls": "0.001",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

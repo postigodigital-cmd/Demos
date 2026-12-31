@@ -1,0 +1,33 @@
+{
+ "site": "https://cabanelascountryhouse.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cabanelascountryhouse.com/",
+ "emails": [
+  "reservas@cabanelascountryhouse.com"
+ ],
+ "telefones": [
+  "+351 915 400 717"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/cabanelascountryhouse"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Cabanelas Country House",
+ "feito_com": null,
+ "imagens": [
+  "http://cabanelascountryhouse.com/assets/img/photo-about.jpg",
+  "https://cabanelascountryhouse.com/assets/img/abe2.png",
+  "https://cabanelascountryhouse.com/assets/img/photo-about.jpg",
+  "https://cabanelascountryhouse.com/assets/img/abe.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
