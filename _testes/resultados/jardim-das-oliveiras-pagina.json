@@ -1,0 +1,45 @@
+{
+ "site": "http://jardimdasoliveiras.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://jardimdasoliveiras.com/",
+ "emails": [
+  "info@jardimdasoliveiras.com"
+ ],
+ "telefones": [
+  "282 912 874",
+  "913 081 349",
+  "966 249 070"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Restaurante-Jardim-das-Oliveiras-241010062588696/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Restaurante Jardim das Oliveiras | Monchique",
+ "feito_com": null,
+ "imagens": [
+  "https://jardimdasoliveiras.com/upload/banner/entrada_big.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_01.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_03.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_04.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_05.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_06.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_07.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_09.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_10.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_11.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_12.jpg",
+  "https://jardimdasoliveiras.com/upload/product/jardimdasoliveiras_13.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

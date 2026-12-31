@@ -1,0 +1,57 @@
+{
+ "site": "https://norteazores.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://norteazores.com/en/",
+ "emails": [
+  "casadonorte.santamaria@gmail.com",
+  "info@norteazores.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casadonorte.santamaria/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casadonorte.santamaria"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://norteazores.com/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.4.7"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "fr",
+  "fr-FR",
+  "it",
+  "it-IT",
+  "pt",
+  "pt-PT",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Casa do Norte - Norte Azores Vacations - Santa Maria - Azores",
+ "feito_com": null,
+ "imagens": [
+  "https://norteazores.com/wp-content/themes/tempera/images/socials/Facebook.png",
+  "https://norteazores.com/wp-content/themes/tempera/images/socials/Instagram.png",
+  "https://norteazores.com/wp-content/themes/tempera/images/socials/YouTube.png",
+  "https://norteazores.com/wp-content/themes/tempera/images/socials/Mail.png",
+  "https://norteazores.com/wp-content/themes/tempera/images/socials/Phone.png",
+  "https://www.norteazores.com/wp-content/uploads/cropped-casadonorte_05.jpg",
+  "https://norteazores.com/wp-content/uploads/externa_01.jpg",
+  "https://norteazores.com/wp-content/uploads/externa_02.jpg",
+  "https://norteazores.com/wp-content/uploads/externa_05.jpg",
+  "https://norteazores.com/wp-content/uploads/externa_08.jpg",
+  "https://norteazores.com/wp-content/uploads/externa_06.jpg",
+  "https://norteazores.com/wp-content/uploads/frente_01.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,60 @@
+{
+ "site": "https://casavieiralobo.com/",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://casavieiralobo.com/",
+ "emails": [
+  "casavieiraloboarouca@gmail.com",
+  "leaflet@1.7.1"
+ ],
+ "telefones": [
+  "225486937",
+  "235444151",
+  "235444275",
+  "235444389",
+  "235444481",
+  "910 241 070"
+ ],
+ "instagram": [
+  "https://www.instagram.com/casa_vieira_lobo/?fbclid=IwZXh0bgNhZW0CMTEAAR1eWUqZmLjVKFRR9Rb22G2KZa-vSuI6BDSZzRVX6uAo3agOaUXTJSKkBck_aem_tJJ9ZeNNzYjcjgRAQg4jpQ"
+ ],
+ "facebook": [
+  "https://www.facebook.com/casavieiralobo"
+ ],
+ "booking": [
+  "https://web.ynnovbooking.com/?l=pt&",
+  "https://www.ynnovbooking.com"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://casavieiralobo.com/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=5.0.17"
+ ],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2024,
+ "titulo": "Casa Vieira Lobo · Alojamento com piscina em Arouca – Casa de turismo rural em Arouca com 4 suítes e 1 estúdio, piscina,",
+ "feito_com": "WordPress 6.4.15",
+ "imagens": [
+  "http://example.com/image.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/Cabecalho-1.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2021/02/pure-black-background-f.jpeg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/Cabecalho-5-scaled.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/Cabecalho-4.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/Cabecalho-2-scaled.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/Cabecalho-3.jpeg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/f9d133359ac7-450x300.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/1a1dc2d4ecdf-450x300.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/c6b3a3e25637-450x300.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/5a3871f605a3-450x300.jpg",
+  "https://casavieiralobo.com/wp-content/uploads/2024/08/d7a57cce0b6a-450x300.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
