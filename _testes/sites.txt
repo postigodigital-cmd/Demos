@@ -387,3 +387,5 @@ casinha-pousafoles https://casinhapousafoles.pt/
 gojim-casa-rural https://www.gojimcasarural.com/
 cabanelas https://cabanelascountryhouse.com/
 norte-azores2 https://norteazores.com/
+casa-do-pinto-2 https://casadopinto.com/
+casa-do-pinto-3 http://www.casadopinto.com/contactos.html
