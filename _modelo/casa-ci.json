@@ -1,0 +1,51 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Casa Ci – Casa de Campo",
+ "marca": "Casa Ci",
+ "local": "Vila Franca da Beira · Oliveira do Hospital",
+ "cor": "#2E4A3F",
+ "acento": "#4E6E80",
+ "etiqueta": "Casa de campo com piscina",
+ "kicker": "Casa de campo · Oliveira do Hospital",
+ "titulo": "Uma casa de campo com piscina e jardim.",
+ "sub": "Em Vila Franca da Beira: seis quartos, piscina exterior e bicicletas para passear.",
+ "k_unid": "A casa",
+ "t_unid": "Tempo para descansar.",
+ "unidades": [
+  {
+   "nome": "Seis quartos",
+   "desc": "Todos com ar condicionado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Jardim",
+   "desc": "Espaço ao ar livre para os dias longos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Bicicletas gratuitas",
+   "desc": "Para conhecer a aldeia e os arredores",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Vila Franca da Beira, Oliveira do Hospital",
+ "telefone": "238 644 481",
+ "t_dest": "Reserve diretamente connosco.",
+ "destaques": [
+  "🛏️ 6 quartos com ar condicionado",
+  "🏊 Piscina exterior",
+  "🌳 Jardim",
+  "🚲 Bicicletas gratuitas"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Booking",
+   "nota": "9,8",
+   "total": "28"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "anima": "folhas"
+}

@@ -1,0 +1,51 @@
+{
+ "tipo": "alojamentos",
+ "nome": "Quintinha Silvestre",
+ "marca": "Quintinha Silvestre",
+ "local": "Couço, Mouraz · Tondela",
+ "cor": "#344A2C",
+ "acento": "#6F7F35",
+ "etiqueta": "Turismo rural em Tondela",
+ "kicker": "Turismo rural · Tondela",
+ "titulo": "Uma quinta entre oliveiras.",
+ "sub": "Hectare e meio com cerca de 200 oliveiras, piscina de água salgada e animais da quinta.",
+ "k_unid": "A quinta",
+ "t_unid": "Sete unidades, muito campo.",
+ "unidades": [
+  {
+   "nome": "4 suites e 3 quartos",
+   "desc": "Sete unidades na quinta",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Piscina de água salgada",
+   "desc": "Aberta na época de verão",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Animais da quinta",
+   "desc": "Burro, cabras e ovelhas",
+   "img": "img/u3.jpg"
+  }
+ ],
+ "morada": "Couço, Mouraz, Tondela",
+ "telefone": "933 674 835",
+ "t_dest": "Reserve diretamente com a Arlete e o João Paulo.",
+ "destaques": [
+  "🫒 Cerca de 200 oliveiras",
+  "🏊 Piscina de água salgada",
+  "🐐 Burro, cabras e ovelhas",
+  "🛏️ 4 suites e 3 quartos"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Booking",
+   "nota": "9,4",
+   "total": "584"
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN",
+ "anima": "folhas"
+}

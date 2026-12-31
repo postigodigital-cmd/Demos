@@ -1,0 +1,49 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Hair Studio by Bruno Pinheiro",
+ "marca": "Hair Studio",
+ "local": "Azeitão · Setúbal",
+ "cor": "#2F4038",
+ "acento": "#6E8B74",
+ "etiqueta": "Cabeleireiro em Azeitão",
+ "kicker": "Cabeleireiro · Azeitão",
+ "titulo": "Corte e cor, com marcação fácil.",
+ "sub": "Cortes, coloração e babylights em Azeitão, com o dia e a hora escolhidos por si.",
+ "k_serv": "Serviços",
+ "t_serv": "Do corte à coloração.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "desc": "Corte e acabamento",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Coloração",
+   "desc": "Cor à medida"
+  },
+  {
+   "nome": "Babylights",
+   "desc": "Madeixas finas e luminosas"
+  },
+  {
+   "nome": "Antes e depois",
+   "desc": "Veja os trabalhos no Instagram"
+  }
+ ],
+ "horario": [
+  "Telefone: 910 085 129"
+ ],
+ "telefone": "910 085 129",
+ "morada": "Azeitão, Setúbal",
+ "cta1": "Marcar",
+ "destaques": [
+  "✂️ Cortes",
+  "🎨 Coloração",
+  "✨ Babylights",
+  "📍 Azeitão"
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true,
+ "linguas": "PT · EN"
+}
