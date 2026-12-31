@@ -1,0 +1,46 @@
+{
+ "site": "https://www.herdadedofreixial.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.herdadedofreixial.com",
+ "emails": [
+  "info@herdadedofreixial.com"
+ ],
+ "telefones": [
+  "+351 963 697 680",
+  "+351 963697680"
+ ],
+ "instagram": [
+  "https://www.instagram.com/herdade_do_freixial/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/herdadedofreixial/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://www.herdadedofreixial.com/wp-content/plugins/wp-whatsapp-chat/assets/frontend/css/qlwapp.min.css?ver=4.6.5"
+ ],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Turismo Rural na Costa Vicentina a 3km de Vila Nova de Milfontes - Herdade do Freixial",
+ "feito_com": "All in One SEO (AIOSEO) 4.5.3.1",
+ "imagens": [
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s2-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s3-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s4-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s5-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s6-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s7-1-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s8-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s9-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s10-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s11-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s12-605x465.jpg",
+  "https://www.herdadedofreixial.com/wp-content/uploads/2019/12/s13-605x465.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

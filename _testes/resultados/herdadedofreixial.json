@@ -1,0 +1,16 @@
+{
+ "site": "https://www.herdadedofreixial.com",
+ "data": "2026-12-31T00:10:42.388Z",
+ "modo": "telemóvel",
+ "velocidade": 48,
+ "acessibilidade": 92,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "28.8 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0.212",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

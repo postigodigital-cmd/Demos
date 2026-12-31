@@ -1,0 +1,43 @@
+{
+ "site": "https://www.casadeportocovo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.casadeportocovo.com",
+ "emails": [
+  "casadeportocovo@gmail.com"
+ ],
+ "telefones": [
+  "+351 934 560 714",
+  "+351 965 880 280",
+  "+351934560714",
+  "+351965880280"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/casadeportocovo",
+  "https://www.facebook.com/municipiodesines/videos/833376141772365/",
+  "https://www.facebook.com/profile.php?id=100000748075793"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Casas Porto Covo | Alojamento na Costa Alentejana",
+ "feito_com": "All in One SEO (AIOSEO) 5.0.7",
+ "imagens": [
+  "https://www.casadeportocovo.com/wp-content/uploads/2024/06/cropped-casa-do-porto-covo.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/porto-covo-casa.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/actividades.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/20220818161518_adsdsadsad-1.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/Porto-Covo-o-melhor-deste-destino-de-eleicao-na-Costa-Alentejana-01.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/N24051.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/Porto-covo_temp01.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/Porto-Covo-o-melhor-deste-destino-de-eleicao-na-Costa-Alentejana-00.webp",
+  "https://www.casadeportocovo.com/wp-content/uploads/2025/09/video01.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://www.portugalnaturelodge.com/pt",
+ "data": "2026-12-31T00:11:41.153Z",
+ "modo": "telemóvel",
+ "velocidade": 63,
+ "acessibilidade": 81,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "12.0 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0.007",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

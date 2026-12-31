@@ -1,0 +1,38 @@
+{
+ "site": "https://www.belavistasilohousing.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://belavistasilohousing.pt/",
+ "emails": [
+  "geral@belavistasilohousing.pt"
+ ],
+ "telefones": [
+  "+351 279463280",
+  "+351279463280"
+ ],
+ "instagram": [
+  "https://www.instagram.com/silohousing/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/BelaVistaSiloHousing"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": null,
+ "titulo": "Bela Vista Silo Housing Alojamento em Silos",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://belavistasilohousing.pt/wp-content/uploads/2022/08/10-300x200.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

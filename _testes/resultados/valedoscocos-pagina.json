@@ -1,0 +1,39 @@
+{
+ "site": "https://www.valedoscocos.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://valedoscocos.com/",
+ "emails": [
+  "geral@valedoscocos.com"
+ ],
+ "telefones": [
+  "963 300 618",
+  "969 126 580"
+ ],
+ "instagram": [
+  "https://www.instagram.com/valedoscocos/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/valedoscocos"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "en-GB",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Home - Vale dos Cocos",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://valedoscocos.com/wp-content/uploads/2025/10/BARRA-WEBSITES-BLACK-1.png",
+  "https://valedoscocos.com/wp-content/uploads/2025/10/BARRA-WEBSITES-BLACK.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

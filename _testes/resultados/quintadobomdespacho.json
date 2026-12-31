@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadobomdespacho.com/pt",
+ "data": "2026-12-31T00:09:23.911Z",
+ "modo": "telemóvel",
+ "velocidade": 52,
+ "acessibilidade": 74,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "10.6 s",
+ "maior_conteudo": "15.4 s",
+ "tempo_total_bloqueio": "190 ms",
+ "estabilidade_cls": "0.008",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

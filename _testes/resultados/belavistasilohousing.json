@@ -1,0 +1,16 @@
+{
+ "site": "https://www.belavistasilohousing.pt",
+ "data": "2026-12-31T00:12:29.971Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 92,
+ "boas_praticas": 89,
+ "seo": 85,
+ "primeiro_conteudo": "6.0 s",
+ "maior_conteudo": "6.2 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

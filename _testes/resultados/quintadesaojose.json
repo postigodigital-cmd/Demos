@@ -1,0 +1,16 @@
+{
+ "site": "https://www.quintadesaojose.pt",
+ "data": "2026-12-31T00:09:03.464Z",
+ "modo": "telemóvel",
+ "velocidade": 46,
+ "acessibilidade": 52,
+ "boas_praticas": 79,
+ "seo": 85,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "8.2 s",
+ "tempo_total_bloqueio": "110 ms",
+ "estabilidade_cls": "0.371",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

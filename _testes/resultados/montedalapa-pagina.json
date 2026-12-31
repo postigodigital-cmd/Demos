@@ -1,0 +1,37 @@
+{
+ "site": "https://www.montedalapa.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.montedalapa.com",
+ "emails": [
+  "info@montedalapa.com"
+ ],
+ "telefones": [
+  "963 630 197"
+ ],
+ "instagram": [
+  "https://www.instagram.com/montedalapa/?igshid=1ematjsqky8o8"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "pt-PT"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "HOME PAGE - Monte da Lapa - \"An Authentic Countryside Experience\"",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.montedalapa.com/wp-content/uploads/2018/07/Cópia-de-G54A6348-1.jpg",
+  "https://www.montedalapa.com/wp-content/uploads/2018/07/Cópia-de-G54A6649-1.jpg",
+  "https://www.montedalapa.com/wp-content/uploads/2018/07/G54A6540-1.jpg",
+  "https://www.montedalapa.com/wp-content/uploads/2018/07/G54A6284-1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

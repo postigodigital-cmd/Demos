@@ -1,0 +1,16 @@
+{
+ "site": "https://www.ruralturazores.com",
+ "data": "2026-12-31T00:09:49.154Z",
+ "modo": "telemóvel",
+ "velocidade": 55,
+ "acessibilidade": 78,
+ "boas_praticas": 71,
+ "seo": 85,
+ "primeiro_conteudo": "6.8 s",
+ "maior_conteudo": "16.3 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

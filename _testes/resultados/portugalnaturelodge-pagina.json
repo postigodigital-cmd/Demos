@@ -1,0 +1,55 @@
+{
+ "site": "https://www.portugalnaturelodge.com/pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.portugalnaturelodge.com/pt/home-portugues/",
+ "emails": [
+  "info@portugalnaturelodge.com"
+ ],
+ "telefones": [
+  "+351 914199671",
+  "262129396",
+  "914199671"
+ ],
+ "instagram": [
+  "https://www.instagram.com/portugalnaturelodge/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/portugalnaturelodge",
+  "https://www.facebook.com/portugalnaturelodge/"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/portugal-nature-lodge-sao-luis.nl.html"
+ ],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de",
+  "de-DE",
+  "en",
+  "en-GB",
+  "nl",
+  "nl-NL",
+  "pt"
+ ],
+ "ano_rodape": 2015,
+ "titulo": "Férias na paz e na natureza do sudoeste de Portugal",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/01/PORTUGAL-NATURE-LODGE-3.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/02/Starry-night-over-lodgetent-website-format.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/06/DSC_2001-1.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/02/PNL-signs-1600x1250-1.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/06/DSC_2187.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/02/Lodgetent-1600x1200-1-1024x768.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/06/Foto-safaritent-op-maat-DSC_1966.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/06/Foto-yurt-1600x1200-DSC_2132.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/02/PeterJoke-1600x1200-1.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/02/World-vegan-travel-foto.jpg",
+  "https://www.portugalnaturelodge.com/wp-content/uploads/2025/02/Wijhonden.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

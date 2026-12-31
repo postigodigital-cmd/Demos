@@ -1,0 +1,56 @@
+{
+ "site": "https://www.quintadobomdespacho.com/pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://quintadobomdespacho.com/",
+ "emails": [
+  "reservas@quintadobomdespacho.com"
+ ],
+ "telefones": [
+  "257550508",
+  "965297129"
+ ],
+ "instagram": [
+  "https://www.instagram.com/quintadobomdespacho/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/QuintaDoBomDespacho"
+ ],
+ "booking": [
+  "https://www.booking.com/hotel/pt/quinta-do-bom-despacho.pt-pt.html"
+ ],
+ "airbnb": [
+  "https://www.airbnb.pt/rooms/4652621/reviews?source_impression_id=p3_1686056682_%2Bu2j3XZEv%2FyPU9z0"
+ ],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351965297129"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "es",
+  "fr",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Quinta do Bom Despacho | Alojamento Sustentável nos Açores",
+ "feito_com": "WordPress 6.9.4",
+ "imagens": [
+  "https://quintadobomdespacho.com/wp-content/uploads/2023/11/dsc09256-scaled.jpg",
+  "https://quintadobomdespacho.com/wp-content/themes/sandbox-acorespro-v3/images/bordas-gr-site.png",
+  "https://quintadobomdespacho.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+  "https://quintadobomdespacho.com/wp-content/uploads/2023/10/groups.png",
+  "https://quintadobomdespacho.com/wp-content/uploads/2024/08/ecoliving-02-1.png",
+  "https://quintadobomdespacho.com/wp-content/uploads/2024/08/retiros-02.png",
+  "https://quintadobomdespacho.com/wp-content/uploads/2024/08/community-weelbeing-02.png",
+  "https://quintadobomdespacho.com/wp-content/uploads/2024/08/visitas-02.png",
+  "https://quintadobomdespacho.com/wp-content/uploads/2024/08/eventos-02.png",
+  "https://quintadobomdespacho.com/wp-content/themes/sandbox-acorespro-v3/images/reviews/airbnb.png",
+  "https://quintadobomdespacho.com/wp-content/themes/sandbox-acorespro-v3/images/reviews/booking.png",
+  "https://quintadobomdespacho.com/wp-content/themes/sandbox-acorespro-v3/images/reviews/coliving.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
