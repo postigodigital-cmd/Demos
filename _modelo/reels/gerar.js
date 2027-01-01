@@ -2,7 +2,7 @@
 /* Vídeos 9:16 das funcionalidades, gravados sobre as páginas exemplo-*.
    node _modelo/reels/gerar.js <roteiro|todos|imagens> [--fotos 1,4.5,9]
    Precisa de playwright e ffmpeg. Saída: ig/dez3/<roteiro>.mp4, ou a pasta do roteiro (/tmp/reels com --fotos). */
-const http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process'),{chromium}=require('playwright');
+const http=require('http'),fs=require('fs'),path=require('path'),{spawn,execFileSync}=require('child_process'),{chromium}=require('playwright');
 const RAIZ=path.resolve(__dirname,'../..'),SAIDA=path.join(RAIZ,'ig/dez3'),FPS=30,R=require('./roteiros.js');
 const TIPOS={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.jpg':'image/jpeg','.png':'image/png','.woff2':'font/woff2'};
 const srv=http.createServer((q,r)=>{let p=path.join(RAIZ,decodeURIComponent(new URL(q.url,'http://x').pathname));
@@ -29,7 +29,10 @@ async function um(b,porta,nome,fotos){
     if(fotos){if(quais.has(i))await pg.screenshot({path:`/tmp/reels/${nome}-${String(i).padStart(4,'0')}.jpg`,type:'jpeg',quality:80});continue}
     const f=await pg.screenshot({type:'jpeg',quality:95});if(!ff.stdin.write(f))await new Promise(k=>ff.stdin.once('drain',k));
   }
-  if(ff){ff.stdin.end();await fim}
+  if(ff){ff.stdin.end();await fim;
+    if(r.som){const f=path.join(SAI,nome+'.mp4'),w=`/tmp/${nome}.wav`,m=`/tmp/${nome}.mp4`;
+      execFileSync('python3',[path.join(__dirname,'cenas/som.py'),'palco',String(r.dur),w,[r.tInicio,r.dur-r.tFim,...r.acoes.filter(a=>a.tocar).map(a=>a.t)].join()]);
+      execFileSync('ffmpeg',['-y','-v','error','-i',f,'-i',w,'-c:v','copy','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',m]);fs.copyFileSync(m,f);fs.unlinkSync(m)}}
   await cx.close();console.log(nome,'ok');
 }
 async function imagens(b,porta){

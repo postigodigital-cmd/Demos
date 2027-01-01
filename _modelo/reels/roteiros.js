@@ -6,7 +6,7 @@ const reserva=(o)=>[
  {t:o+.2,rolar:'#datas',folga:14,d:.9},
  {t:o+2.1,tocar:calDia('#cal',15)},{t:o+2.5,rolar:'#datas',folga:-48,d:.5},{t:o+3.5,tocar:calDia('#cal',18)}];
 
-module.exports={
+const TODOS={
 'story-alojamentos-reservas':{pagina:'/exemplo-reservas/?l=pt',data:'2027-05-03',dur:14.5,tInicio:1.9,tFim:2.6,
  inicio:{k:'Para alojamentos',t:'Reservas diretas,<br><i>sem comissões.</i>',p:'O hóspede reserva no seu site.'},fim:FIM,
  legendas:[{t:0,k:'Passo 1',x:'O hóspede escolhe<br><i>as datas livres</i>'},{t:6,k:'Passo 2',x:'Envia o pedido<br><i>num minuto</i>'},{t:9.4,k:'Passo 3',x:'E o pedido<br><i>chega até si</i>'}],
@@ -135,3 +135,21 @@ module.exports={
  {em:8.6,num:3,t:'Um pormenor<br><i>só seu</i>',p:'A lareira, a mesa posta, o pão da manhã.'},
  {em:11.8,fim:1,t:'Bastam<br><i>três boas.</i>',p:'Um telemóvel chega.'}]},
 };
+
+/* Republicações (Pendentes 117): o mesmo percurso, com abertura, cores e mês novos, já com som. */
+const rep=(n,o)=>({...TODOS[n],pasta:'ig/rep',som:1,...o});
+const semBoloRei=(w,d)=>{[...d.querySelectorAll('#prods li')].filter(l=>l.textContent.includes('Bolo-rei')).forEach(l=>l.style.display='none');
+ for(const e of d.querySelectorAll('.dono *'))for(const n of e.childNodes)if(n.nodeType==3)n.data=n.data.replace(/1 bolo-rei/g,'1 pão de forma')};
+Object.assign(TODOS,{
+'rep-story-alojamentos-reservas-claro':rep('story-alojamentos-reservas',{claro:true,
+ inicio:{k:'Para alojamentos',t:'Do calendário<br><i>ao pedido.</i>',p:'Três passos, no site da sua casa.'}}),
+'rep-story-negocios-marcacoes':rep('story-negocios-marcacoes-claro',{claro:false,data:'2027-04-05',
+ inicio:{k:'Para negócios locais',t:'Porta fechada,<br><i>agenda aberta.</i>',p:'O cliente marca quando se lembra.'}}),
+'rep-reel-alojamentos-calendario':rep('reel-alojamentos-calendario',{claro:false,data:'2027-07-01',
+ acoes:TODOS['reel-alojamentos-calendario'].acoes.map(a=>a.t==5.5?{...a,tocar:calDia('#cal',21)}:a.t==7?{...a,tocar:calDia('#cal',24)}:a),
+ inicio:{k:'Para alojamentos',t:'O verão começa<br><i>na primavera.</i>',p:'As datas livres da sua casa, à vista de quem procura.'}}),
+'rep-reel-negocios-marcacoes-claro':rep('reel-negocios-marcacoes',{claro:true,data:'2027-04-15',antes:semBoloRei,
+ inicio:{k:'Para negócios locais',t:'O balcão cheio.<br>O pedido<br><i>entra na mesma.</i>',p:'Encomendas e marcações no mesmo site.'}}),
+'rep-reel-instituicoes-inscricoes-claro':rep('reel-instituicoes-inscricoes',{claro:true,data:'2027-04-19',
+ inicio:{k:'Para juntas e associações',t:'Do buraco na rua<br><i>às inscrições.</i>',p:'Cada coisa no seu sítio, no telemóvel.'}})});
+module.exports=TODOS;

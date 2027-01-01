@@ -30,7 +30,10 @@ associacoes:{data:'2027-02-05',k:'Para associações',slides:[
   {k:'1 · Inscrever',t:'As inscrições,<br><i>com vagas à vista.</i>',pag:'inscricoes',alvo:d=>[...d.querySelectorAll('.card')].find(h=>h.innerText.includes('guitarra'))},
   {k:'2 · Organizar',t:'A lista pronta,<br><i>sem papéis soltos.</i>',pag:'inscricoes',alvo:d=>cartao(d,'Do lado da associação')},
   {k:'3 · Avisar',t:'O aviso certo<br><i>a quem o pediu.</i>',pag:'avisos',alvo:d=>cartao(d,'Do seu lado')},
-  fim('E na sua associação,<br><i>o que dá mais trabalho?</i>','da sua associação')]}
+  fim('E na sua associação,<br><i>o que dá mais trabalho?</i>','da sua associação')]},
+/* republicação (Pendentes 117): um post só, versão escura */
+'rep-post-empresas-orcamento':{data:'2027-03-22',unico:1,k:'Para empresas e ofícios',slides:[
+  {t:'Veja o trabalho<br><i>antes de lá ir.</i>',pag:'orcamento',alvo:'#tp',folga:60,faz:d=>{[...d.querySelectorAll('#tp button,#tp .chip')].find(b=>b.innerText.trim()=='Telhado').click();d.querySelector('#ds').value='Trocar o telhado de um anexo com cerca de 20 m².'}}]}
 };
 if(typeof window!='undefined')window.CARROSSEIS=C;else(async()=>{
   const http=require('http'),fs=require('fs'),path=require('path'),{chromium}=require('playwright'),RAIZ=path.resolve(__dirname,'../..'),SAI=path.join(RAIZ,'ig/setores');
@@ -38,11 +41,11 @@ if(typeof window!='undefined')window.CARROSSEIS=C;else(async()=>{
   const q=process.argv[2],nomes=q=='todos'?Object.keys(C):[q];if(!nomes.every(n=>C[n])){console.error('Carrosséis:',Object.keys(C).join(', '));process.exit(1)}
   const srv=http.createServer((r,w)=>{let p=path.join(RAIZ,decodeURIComponent(new URL(r.url,'http://x').pathname));if(!p.startsWith(RAIZ)){w.writeHead(403);return w.end()}
     if(p.endsWith('/'))p+='index.html';fs.readFile(p,(e,b)=>{w.writeHead(e?404:200,{'content-type':T[path.extname(p)]||'application/octet-stream'});w.end(e?'':b)})});
-  await new Promise(k=>srv.listen(0,'127.0.0.1',k));const b=await chromium.launch();fs.mkdirSync(SAI,{recursive:true});
+  await new Promise(k=>srv.listen(0,'127.0.0.1',k));const b=await chromium.launch();fs.mkdirSync(SAI,{recursive:true});fs.mkdirSync(path.join(RAIZ,'ig/rep'),{recursive:true});
   try{await Promise.all(nomes.map(async n=>{
     const pg=await b.newPage({viewport:{width:1080,height:1350},locale:'pt-PT',timezoneId:'Europe/Lisbon'});pg.on('pageerror',e=>console.error(n,'ERRO',e.message));
     await pg.route(u=>u.hostname!='127.0.0.1',x=>x.abort());await pg.clock.setFixedTime(new Date(C[n].data+'T10:00:00'));
     await pg.goto(`http://127.0.0.1:${srv.address().port}/_modelo/reels/carrosseis.html`);await pg.addScriptTag({path:__filename});
-    for(let i=0;i<C[n].slides.length;i++){await pg.evaluate(([n,i])=>mostrar(CARROSSEIS[n],i),[n,i]);await pg.waitForTimeout(350);await pg.screenshot({path:path.join(SAI,`${n}-${i+1}.jpg`),type:'jpeg',quality:92})}
+    for(let i=0;i<C[n].slides.length;i++){await pg.evaluate(([n,i])=>mostrar(CARROSSEIS[n],i),[n,i]);await pg.waitForTimeout(350);await pg.screenshot({path:path.join(RAIZ,C[n].unico?`ig/rep/${n}.jpg`:`ig/setores/${n}-${i+1}.jpg`),type:'jpeg',quality:92})}
     console.log(n,'ok')}))}finally{await b.close();srv.close()}
 })();
