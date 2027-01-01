@@ -1,0 +1,125 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Purilimp",
+ "marca": "Purilimp",
+ "sigla": "PU",
+ "local": "Funchal, Madeira",
+ "etiqueta": "Limpeza de estofos · Madeira",
+ "cor": "#16424F",
+ "acento": "#0B6F7A",
+ "titulo": "Caiu café no sofá? Mostre‑nos a mancha.",
+ "sub": "Limpeza de sofás, colchões, tapetes e cortinados ao domicílio, em toda a Madeira e no Porto Santo.",
+ "t_serv": "O que vamos tratar?",
+ "servicos": [
+  {
+   "nome": "Sofás e cadeirões",
+   "desc": "Tecido ou pele",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Tapetes e carpetes",
+   "desc": "Por metro quadrado",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Colchões",
+   "desc": "De solteiro ou de casal",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Hotéis e alojamento local",
+   "desc": "Para várias casas ou quartos",
+   "ico": "casa"
+  }
+ ],
+ "zonas": [
+  "Funchal",
+  "Santa Cruz",
+  "Câmara de Lobos",
+  "Ribeira Brava",
+  "Ponta do Sol",
+  "Calheta",
+  "Machico",
+  "Porto Moniz",
+  "São Vicente",
+  "Santana",
+  "Porto Santo"
+ ],
+ "factos": [
+  [
+   "Toda a ilha",
+   "E também o Porto Santo"
+  ],
+  [
+   "Casas e empresas",
+   "Do sofá da sala ao hotel"
+  ],
+  [
+   "Diagnóstico em sua casa",
+   "Antes de qualquer tratamento"
+  ]
+ ],
+ "detalhe": [
+  "De que é feito?",
+  [
+   "Tecido",
+   "Pele",
+   "Lã ou algodão",
+   "Não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: sofá de três lugares, com uma mancha no braço",
+ "textos": {
+  "para_que": "O que quer limpar?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Funchal"
+  ],
+  "l_pedir": "Experimente: fotografe a peça, diga de que é feita e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Sofás e cadeirões",
+   "Santa Cruz · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Colchões",
+   "Funchal",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": 150
+  }
+ ],
+ "morada": "Estrada Comandante Camacho de Freitas 529, Edifício Parkmade, Armazém 14, 9020-151 Funchal",
+ "telefone": "927 148 088",
+ "email": "info@purilimp.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cozy_living_room_setting_with_a_yellow_sofa_and_a_coffee_table_adorned_with_cups_and_a_flower_pot.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Ktr101",
+   "foto": "https://commons.wikimedia.org/wiki/File:Floor_cleaner_inside_Sullivan_Hall.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Ktr101, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

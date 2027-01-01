@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2026-01-25_People_surfing_at_Baleal_Beach_in_January.jpg/1920px-2026-01-25_People_surfing_at_Baleal_Beach_in_January.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Onda_com_surfista_na_costa_do_Seixal_em_2019_%2847219163462%29.jpg/1920px-Onda_com_surfista_na_costa_do_Seixal_em_2019_%2847219163462%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Surfboard_rental%2C_Waikiki.jpg/1920px-Surfboard_rental%2C_Waikiki.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Colour_Stones_%28121121177%29.jpeg/1920px-Colour_Stones_%28121121177%29.jpeg

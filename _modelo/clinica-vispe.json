@@ -1,0 +1,75 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Vispé",
+ "marca": "Vispé",
+ "local": "Viseu",
+ "cor": "#173F52",
+ "acento": "#0B6C7E",
+ "etiqueta": "Podologia e especialidades",
+ "kicker": "Clínica · Viseu",
+ "titulo": "Comece pelos pés. O resto do corpo agradece.",
+ "sub": "Podologia, fisioterapia, osteopatia e outras especialidades, em Viseu, de segunda a sexta.",
+ "k_serv": "Consultas",
+ "t_serv": "Que consulta procura?",
+ "servicos": [
+  {
+   "nome": "Fisioterapia e osteopatia",
+   "desc": "Para recuperar o movimento",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Podologia",
+   "desc": "A saúde dos pés",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Ortopedia e reumatologia",
+   "desc": "Ossos, músculos e articulações",
+   "img": "img/u0.jpg"
+  },
+  {
+   "nome": "Psicologia e nutrição",
+   "desc": "E outras especialidades",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Seg. a sex.: 9h00–12h00 e 14h30–19h30"
+ ],
+ "telefone": "232 181 195",
+ "morada": "Av. Eng. Engrácia Carrilho 14, r/c, 3510-721 Viseu",
+ "linguas": "PT",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🦶 Podologia",
+  "🩺 Mais de dez especialidades",
+  "🕢 Até às 19h30",
+  "📍 Viseu"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": 40
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Best For My Feet",
+   "foto": "https://commons.wikimedia.org/wiki/File:Using_a_percution_massage_gun_to_do_a_foot_massage.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Lubyanka",
+   "foto": "https://commons.wikimedia.org/wiki/File:Massage-foot.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Best For My Feet, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

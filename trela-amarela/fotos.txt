@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/English_Setter_running_through_grass.jpg/1920px-English_Setter_running_through_grass.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Feronia%2C_a_sleeping_British_Blue_cat.jpg/1920px-Feronia%2C_a_sleeping_British_Blue_cat.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Running_in_the_grass_yard%40Affectionate_Pet_Care.JPG/1920px-Running_in_the_grass_yard%40Affectionate_Pet_Care.JPG

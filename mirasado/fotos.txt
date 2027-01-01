@@ -1,4 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Moinho_de_mar%C3%A9_da_mourisca.jpg/1920px-Moinho_de_mar%C3%A9_da_mourisca.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flamingo%2C_Greater_Flamingo_%2852460545666%29.jpg/1920px-Flamingo%2C_Greater_Flamingo_%2852460545666%29.jpg
-u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dawn_In_Mourisca_%28191336487%29.jpeg/1920px-Dawn_In_Mourisca_%28191336487%29.jpeg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flamingos_no_Estu%C3%A1rio.jpg/1920px-Flamingos_no_Estu%C3%A1rio.jpg

@@ -1,0 +1,87 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "MiraSado",
+ "marca": "MiraSado",
+ "local": "Estuário do Sado · Setúbal",
+ "cor": "#12384A",
+ "acento": "#A3471B",
+ "etiqueta": "Passeios e aves",
+ "kicker": "Birdwatching e passeios de barco · Setúbal",
+ "titulo": "Flamingos, maré cheia e o Sado inteiro.",
+ "sub": "Passeios de barco e a pé com guia de natureza, a partir do Moinho de Maré da Mourisca.",
+ "k_serv": "Passeios",
+ "t_serv": "Nascer do sol ou fim de tarde?",
+ "servicos": [
+  {
+   "nome": "Observação de aves",
+   "desc": "Com guia e binóculos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Nascer e pôr do sol",
+   "desc": "De barco, com a maré cheia",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Paisagem, fauna e flora",
+   "desc": "Cerca de três horas, com passeio a pé",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Passeios privados",
+   "desc": "Só para o seu grupo",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Com marcação, conforme a maré"
+ ],
+ "telefone": "910 723 964",
+ "morada": "Moinho de Maré da Mourisca, Estuário do Sado, Setúbal",
+ "linguas": "PT · EN",
+ "cta1": "Pedir passeio",
+ "cta_curto": "Reservar",
+ "destaques": [
+  "🦩 Estuário do Sado",
+  "👥 Até 13 pessoas",
+  "🔭 Binóculos incluídos",
+  "📍 Mourisca"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": 107
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Hugo Miguel Marques",
+   "foto": "https://commons.wikimedia.org/wiki/File:Moinho_de_mar%C3%A9_da_mourisca.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Luiz Lapa",
+   "foto": "https://commons.wikimedia.org/wiki/File:Flamingo%2C_Greater_Flamingo_%2852460545666%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Luís Ascenso",
+   "foto": "https://commons.wikimedia.org/wiki/File:Dawn_In_Mourisca_%28191336487%29.jpeg",
+   "licenca": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "autor": "CristianaBPGomes",
+   "foto": "https://commons.wikimedia.org/wiki/File:Flamingos_no_Estu%C3%A1rio.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Hugo Miguel Marques, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

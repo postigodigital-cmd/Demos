@@ -1,0 +1,87 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Peniche On Surf",
+ "marca": "Peniche On Surf",
+ "local": "Ferrel · Peniche",
+ "cor": "#0F3A52",
+ "acento": "#A84A12",
+ "etiqueta": "Escola de surf",
+ "kicker": "Escola de surf · Peniche",
+ "titulo": "A primeira onda é em Peniche.",
+ "sub": "Aulas em grupo ou privadas, treino e aluguer de pranchas, com o Pedro, desde 2014.",
+ "k_serv": "Aulas e aluguer",
+ "t_serv": "É a primeira vez ou já surfa?",
+ "servicos": [
+  {
+   "nome": "Aulas em grupo e privadas",
+   "desc": "Na aula em grupo, o equipamento está incluído",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Aluguer de prancha e fato",
+   "desc": "De meio dia a cinco dias",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Treino",
+   "desc": "Para quem já apanha ondas",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Orientação de surf",
+   "desc": "O melhor sítio de cada dia",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Levantamento de pranchas: 9h–19h"
+ ],
+ "telefone": "914 790 478",
+ "morada": "Rua Francisco Silvestre, 2520-191 Ferrel, Peniche",
+ "linguas": "PT · EN",
+ "cta1": "Pedir aula",
+ "cta_curto": "Reservar",
+ "destaques": [
+  "🏄 Desde 2014",
+  "👥 Grupo ou privada",
+  "🛹 Aluguer de pranchas",
+  "📍 Peniche"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": 216
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Alexkom000",
+   "foto": "https://commons.wikimedia.org/wiki/File:2026-01-25_People_surfing_at_Baleal_Beach_in_January.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "michimaya",
+   "foto": "https://commons.wikimedia.org/wiki/File:Onda_com_surfista_na_costa_do_Seixal_em_2019_%2847219163462%29.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Holly Cheng",
+   "foto": "https://commons.wikimedia.org/wiki/File:Surfboard_rental%2C_Waikiki.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "Susana De La Llave",
+   "foto": "https://commons.wikimedia.org/wiki/File:Colour_Stones_%28121121177%29.jpeg",
+   "licenca": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Alexkom000, CC BY 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

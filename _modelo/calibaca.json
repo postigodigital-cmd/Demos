@@ -1,0 +1,118 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Calibaça",
+ "marca": "Calibaça",
+ "sigla": "CB",
+ "local": "Aljubarrota, Alcobaça",
+ "etiqueta": "Alumínio e PVC · Alcobaça",
+ "cor": "#233847",
+ "acento": "#9C4A18",
+ "titulo": "Mais luz em casa, com janelas à sua medida.",
+ "sub": "Portas, janelas, cortinas de vidro, estores e portões de garagem, em alumínio e PVC.",
+ "t_serv": "Abrir, fechar e deixar entrar a luz",
+ "servicos": [
+  {
+   "nome": "Portas e janelas",
+   "desc": "Em alumínio ou PVC",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portões de garagem",
+   "desc": "À medida do vão",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Varandas e cortinas de vidro",
+   "desc": "Para usar o ano inteiro",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Estores",
+   "desc": "Para as janelas que já tem",
+   "ico": "doc"
+  }
+ ],
+ "factos": [
+  [
+   "Alumínio e PVC",
+   "Os dois materiais"
+  ],
+  [
+   "Da janela ao portão",
+   "Tudo com a mesma empresa"
+  ],
+  [
+   "Em Aljubarrota",
+   "No concelho de Alcobaça"
+  ]
+ ],
+ "detalhe": [
+  "Que obra é?",
+  [
+   "Casa nova",
+   "Trocar as que tenho",
+   "Fechar uma varanda",
+   "Outra"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "A janela não fecha",
+   "O estore ficou preso",
+   "O portão não abre",
+   "Outro assunto"
+  ]
+ ],
+ "dica": "Por exemplo: quatro janelas de 1,20 m por 1 m",
+ "textos": {
+  "local": [
+   "Onde é o trabalho?",
+   "Localidade ou código postal",
+   "Local",
+   "Alcobaça"
+  ],
+  "l_pedir": "Experimente: fotografe as janelas, diga quantas são e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Portas e janelas",
+   "Nazaré · 4 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Portões de garagem",
+   "Alcobaça",
+   2
+  ]
+ ],
+ "morada": "Rua Principal 11, Casais de Santa Teresa, 2460-715 Aljubarrota",
+ "telefone": "262 508 188",
+ "email": "geral@calibaca.pt",
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Doordoctor",
+   "foto": "https://commons.wikimedia.org/wiki/File:Garage_Doors_Markham.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "H3kt0r",
+   "foto": "https://commons.wikimedia.org/wiki/File:Interiores_%28Villa_Lasso%29_008.JPG",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Doordoctor, CC BY-SA 4.0; H3kt0r, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

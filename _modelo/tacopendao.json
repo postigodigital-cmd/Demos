@@ -1,0 +1,104 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Tacopendão",
+ "marca": "Tacopendão",
+ "sigla": "TP",
+ "local": "Pedrouços, Maia",
+ "etiqueta": "Pavimentos de madeira · Maia",
+ "cor": "#4A2D1A",
+ "acento": "#96501B",
+ "titulo": "O seu chão antigo ainda tem muito para dar.",
+ "sub": "Tacos, parquet, soalhos, flutuantes e decks: colocação, raspagem e envernizamento.",
+ "t_serv": "Pôr de novo ou recuperar",
+ "servicos": [
+  {
+   "nome": "Raspagem e verniz",
+   "desc": "Para recuperar a madeira",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Tacos e parquet",
+   "desc": "Colocação e reparação",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Flutuantes e soalhos",
+   "desc": "Para mudar a divisão",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Decks",
+   "desc": "Madeira no exterior",
+   "ico": "sol"
+  }
+ ],
+ "factos": [
+  [
+   "Pôr e recuperar",
+   "Chão novo ou o que já tem"
+  ],
+  [
+   "Tacos e parquet",
+   "A nossa especialidade"
+  ],
+  [
+   "Por dentro e por fora",
+   "Do quarto ao deck"
+  ]
+ ],
+ "detalhe": [
+  "Que chão tem hoje?",
+  [
+   "Tacos",
+   "Soalho",
+   "Flutuante",
+   "Não sei"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: sala de 24 m², com tacos soltos junto à janela",
+ "textos": {
+  "local": [
+   "Onde é o trabalho?",
+   "Localidade ou código postal",
+   "Local",
+   "Maia"
+  ],
+  "l_pedir": "Experimente: fotografe o chão, diga a área aproximada e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Raspagem e verniz",
+   "Porto · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Tacos e parquet",
+   "Maia",
+   2
+  ]
+ ],
+ "morada": "Rua Nova de Teibas 62, 4425-674 Pedrouços",
+ "telefone": "919 130 573",
+ "email": "joseamericopendao@hotmail.com",
+ "creditos": [
+  {
+   "autor": "Sukkoria",
+   "foto": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_la_BnF_-_Richelieu_-_d%C3%A9tail_du_sol.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Stylish_living_room_features_a_comfortable_gray_sofa_and_wooden_paneling_under_a_high_ceiling.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Sukkoria, CC BY-SA 4.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

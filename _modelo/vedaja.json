@@ -1,0 +1,125 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Vedajá",
+ "marca": "Vedajá",
+ "sigla": "VJ",
+ "local": "Almoster, Santarém",
+ "etiqueta": "Vedações e portões · Santarém",
+ "cor": "#23412B",
+ "acento": "#8A4A14",
+ "titulo": "Quantos metros tem o seu terreno?",
+ "sub": "Vedações e portões para casas, empresas e propriedades agrícolas, com montagem e manutenção.",
+ "t_serv": "Para cada terreno",
+ "servicos": [
+  {
+   "nome": "Vedações para casas",
+   "desc": "Rede e painéis",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Portões",
+   "desc": "Para pessoas e viaturas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Propriedades agrícolas",
+   "desc": "Para gado e culturas",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Empresas",
+   "desc": "À volta das instalações",
+   "ico": "casa"
+  }
+ ],
+ "factos": [
+  [
+   "Orçamento gratuito",
+   "E sem compromisso"
+  ],
+  [
+   "Montagem incluída",
+   "Da escolha à instalação"
+  ],
+  [
+   "Depois da obra",
+   "Manutenção quando precisar"
+  ]
+ ],
+ "detalhe": [
+  "Que terreno é?",
+  [
+   "Jardim ou quintal",
+   "Terreno agrícola",
+   "Empresa",
+   "Outro"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "A rede está danificada",
+   "O portão não fecha",
+   "Quero manutenção",
+   "Outro assunto"
+  ]
+ ],
+ "dica": "Por exemplo: 120 metros, terreno inclinado, com um portão",
+ "textos": {
+  "local": [
+   "Onde é o terreno?",
+   "Localidade ou código postal",
+   "Local",
+   "Santarém"
+  ],
+  "l_pedir": "Experimente: diga os metros aproximados, junte uma fotografia do terreno e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Propriedades agrícolas",
+   "Cartaxo · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Portões",
+   "Santarém",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,7",
+   "total": 13
+  }
+ ],
+ "morada": "Rua das Várzeas, Atalaia de Almoster, Santarém",
+ "telefone": "243 491 212",
+ "email": "geral@vedaja.pt",
+ "creditos": [
+  {
+   "autor": "John Phelan",
+   "foto": "https://commons.wikimedia.org/wiki/File:Pasture_on_Old_Billerica_Road%2C_Bedford_Springs_MA.jpg",
+   "licenca": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Green_grass_and_flowers_grow_by_a_wire_fence_near_a_garden_in_springtime.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Richard Humphrey",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wooden_fence_and_sheep_pasture_east_of_Warkton_-_geograph.org.uk_-_5355535.jpg",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: John Phelan, CC BY 3.0; Shixart1985, CC BY 2.0; Richard Humphrey, CC BY-SA 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

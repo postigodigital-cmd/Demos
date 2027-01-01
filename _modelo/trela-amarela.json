@@ -1,0 +1,82 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Trela Amarela",
+ "marca": "Trela Amarela",
+ "hero_pos": "center 12%",
+ "local": "Moçarria · Santarém",
+ "cor": "#3A3212",
+ "acento": "#8A6400",
+ "etiqueta": "Hotel para cães e gatos",
+ "kicker": "Hotel para animais · Santarém",
+ "titulo": "Vai de férias? Ele também.",
+ "sub": "Hotel para cães e gatos, creche canina, banhos e pet sitting, recebidos pela Joana Vilela.",
+ "k_serv": "Serviços",
+ "t_serv": "Do que precisa o seu animal?",
+ "servicos": [
+  {
+   "nome": "Hotel para gatos",
+   "desc": "Com espaço só para eles",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Hotel e creche para cães",
+   "desc": "Com zona exterior vedada",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Banhos e tosquias",
+   "desc": "Antes de voltar para casa",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Pet sitting e transporte",
+   "desc": "Quando é melhor ficar em casa",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Com marcação: 938 503 142"
+ ],
+ "telefone": "938 503 142",
+ "morada": "Rua da Folha 35, Secorio, 2005-094 Moçarria, Santarém",
+ "linguas": "PT · EN · ES · FR",
+ "cta1": "Pedir estadia",
+ "cta_curto": "Reservar",
+ "destaques": [
+  "🐕 Cães e gatos",
+  "🌳 Espaço exterior",
+  "🛁 Banhos e tosquias",
+  "📍 Santarém"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,7",
+   "total": 28
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Rjgunn007",
+   "foto": "https://commons.wikimedia.org/wiki/File:English_Setter_running_through_grass.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "autor": "George E. Koronaios",
+   "foto": "https://commons.wikimedia.org/wiki/File:Feronia%2C_a_sleeping_British_Blue_cat.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Kd rome",
+   "foto": "https://commons.wikimedia.org/wiki/File:Running_in_the_grass_yard%40Affectionate_Pet_Care.JPG",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Rjgunn007, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

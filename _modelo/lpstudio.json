@@ -1,0 +1,75 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "LPstudio",
+ "marca": "LPstudio",
+ "local": "Aveiro",
+ "cor": "#2A2038",
+ "acento": "#8A3A78",
+ "etiqueta": "Estúdio de dança",
+ "kicker": "Estúdio de dança · Aveiro",
+ "titulo": "Cinco estúdios para começar a dançar.",
+ "sub": "Dança contemporânea, ballet, AcroFlex e Pilates, em Aveiro, desde 2007.",
+ "k_serv": "Aulas",
+ "t_serv": "Por onde quer começar?",
+ "servicos": [
+  {
+   "nome": "Dança contemporânea",
+   "desc": "Para começar ou continuar",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Ballet clássico",
+   "desc": "A partir dos 3 anos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "AcroFlex",
+   "desc": "Acrobacia e flexibilidade",
+   "img": "img/u0.jpg"
+  },
+  {
+   "nome": "Pilates",
+   "desc": "Num estúdio próprio",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Seg. a sex.: 15h30–21h30"
+ ],
+ "telefone": "234 338 394",
+ "morada": "Rua Nova de Vilar 78, 3810-196 Aveiro",
+ "linguas": "PT",
+ "cta1": "Marcar aula experimental",
+ "cta_curto": "Experimentar",
+ "destaques": [
+  "💃 Desde 2007",
+  "🩰 Ballet desde os 3 anos",
+  "🏛️ Cinco estúdios",
+  "📍 Aveiro"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,8",
+   "total": 26
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Governo de Moscovo",
+   "foto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C_%C2%AB%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%BD%D1%8B%D0%B5_%D0%BA%D0%B0%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%8B%C2%BB_01.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Keitei",
+   "foto": "https://commons.wikimedia.org/wiki/File:Pointe_shoes.jpg",
+   "licenca": "CC BY 2.5",
+   "url": "https://creativecommons.org/licenses/by/2.5/"
+  }
+ ],
+ "credito_imagem": "Fotos: Governo de Moscovo, CC BY 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

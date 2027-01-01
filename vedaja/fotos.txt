@@ -1,3 +1,0 @@
-hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Pasture_on_Old_Billerica_Road%2C_Bedford_Springs_MA.jpg/1920px-Pasture_on_Old_Billerica_Road%2C_Bedford_Springs_MA.jpg
-u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Green_grass_and_flowers_grow_by_a_wire_fence_near_a_garden_in_springtime.jpg/1920px-Green_grass_and_flowers_grow_by_a_wire_fence_near_a_garden_in_springtime.jpg
-u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Wooden_fence_and_sheep_pasture_east_of_Warkton_-_geograph.org.uk_-_5355535.jpg/1920px-Wooden_fence_and_sheep_pasture_east_of_Warkton_-_geograph.org.uk_-_5355535.jpg

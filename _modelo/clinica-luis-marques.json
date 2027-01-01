@@ -1,0 +1,70 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Dr. Luís Marques",
+ "marca": "Dr. Luís Marques",
+ "local": "Guarda",
+ "cor": "#1B3547",
+ "acento": "#1C6D8C",
+ "etiqueta": "Clínica dentária e médica",
+ "kicker": "Medicina dentária · Guarda",
+ "titulo": "Um sorriso cuidado, na Guarda.",
+ "sub": "Implantes, ortodontia, higiene oral e consultas para os mais novos, também ao sábado de manhã.",
+ "k_serv": "Consultas",
+ "t_serv": "Que consulta procura?",
+ "servicos": [
+  {
+   "nome": "Higiene oral e dentisteria",
+   "desc": "Para manter tudo em dia",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Ortodontia",
+   "desc": "Para alinhar os dentes",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Implantes e próteses",
+   "desc": "Para voltar a mastigar bem",
+   "img": "img/u0.jpg"
+  },
+  {
+   "nome": "Odontopediatria",
+   "desc": "As consultas dos mais novos",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Seg. a sex.: 9h00–19h30",
+  "Sábado: 9h00–13h00"
+ ],
+ "telefone": "271 223 676",
+ "morada": "Rua Mestre de Aviz 45, 6300-731 Guarda",
+ "linguas": "PT",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🦷 Implantes",
+  "😁 Ortodontia",
+  "🗓️ Sábado de manhã",
+  "📍 Guarda"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": 14
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Dentist_using_dental_equipment_on_patient_in_clinic_during_routine_check-up.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

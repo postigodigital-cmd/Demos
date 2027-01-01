@@ -1,0 +1,129 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Albigás",
+ "marca": "Albigás",
+ "hero_pos": "70% top",
+ "sigla": "AG",
+ "local": "Castelo Branco e Fundão",
+ "etiqueta": "Gás e assistência · Castelo Branco",
+ "cor": "#1B3350",
+ "acento": "#B0430F",
+ "titulo": "O esquentador não acende? Mostre‑nos.",
+ "sub": "Gás engarrafado, equipamentos e assistência, em Castelo Branco e no Fundão, desde 1992.",
+ "t_serv": "Gás, água quente e cozinha",
+ "servicos": [
+  {
+   "nome": "Fogões e cozinha",
+   "desc": "Equipamentos a gás e elétricos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Água quente",
+   "desc": "Instalação de equipamentos",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Gás engarrafado",
+   "desc": "Distribuição Repsol",
+   "ico": "tomada"
+  },
+  {
+   "nome": "Instalações de gás",
+   "desc": "Instalação e reparação",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1992",
+   "Mais de 30 anos de experiência"
+  ],
+  [
+   "Duas lojas",
+   "Castelo Branco e Fundão"
+  ],
+  [
+   "Piquete 24 horas",
+   "Com número próprio"
+  ]
+ ],
+ "detalhe": [
+  "Que espaço é?",
+  [
+   "Casa",
+   "Café ou restaurante",
+   "Empresa",
+   "Outro"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "O esquentador não acende",
+   "Não há água quente",
+   "Quero instalar um fogão",
+   "Quero rever a instalação"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: o esquentador acende e apaga logo a seguir",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Castelo Branco"
+  ],
+  "l_pedir": "Experimente: fotografe o equipamento, diga o que se passa e veja como o pedido chega à empresa. Se cheirar a gás, não use este pedido: ligue logo para o piquete."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Não há água quente",
+   "Castelo Branco · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Fogões e cozinha",
+   "Fundão",
+   2
+  ]
+ ],
+ "morada": "Rua Senhora de Mércules 92 A, 6000-280 Castelo Branco",
+ "telefone": "272 342 190",
+ "email": "albigas@net.sapo.pt",
+ "horario": [
+  "Seg. a sex.: 9h–13h e 15h–19h",
+  "Sábado: 9h–13h"
+ ],
+ "creditos": [
+  {
+   "autor": "Janne Hellsten",
+   "foto": "https://commons.wikimedia.org/wiki/File:Close-up_of_gas_stove.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:This_space_features_a_stylish_kitchen_with_a_wooden_countertop_and_shelves.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_bathroom_design_with_wooden_accents_and_glass_shower_enclosure.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Janne Hellsten, CC BY 2.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

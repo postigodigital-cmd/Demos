@@ -1,0 +1,60 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica do Rossio",
+ "marca": "Clínica do Rossio",
+ "local": "Évora",
+ "cor": "#3A2436",
+ "acento": "#9A3A4C",
+ "etiqueta": "Clínica e análises",
+ "kicker": "Clínica médica · Évora",
+ "titulo": "Consulta e exames, em Évora desde 1996.",
+ "sub": "Especialidades médicas, análises clínicas, ecografias e exames, na mesma clínica.",
+ "k_serv": "Consultas e exames",
+ "t_serv": "O que precisa de marcar?",
+ "servicos": [
+  {
+   "nome": "Análises clínicas",
+   "desc": "Para exames pedidos pelo seu médico",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Ecografias",
+   "desc": "E ecocardiogramas",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Especialidades",
+   "desc": "Da pediatria à cardiologia",
+   "img": "img/u0.jpg"
+  },
+  {
+   "nome": "Preparação para o parto",
+   "desc": "Para futuras mães e pais",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Atendimento: 8h30–12h30 e 14h30–18h30"
+ ],
+ "telefone": "266 741 819",
+ "morada": "Av. Dr. Francisco Barahona 6E, 7005-150 Évora",
+ "linguas": "PT",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🏥 Desde 1996",
+  "🧪 Análises clínicas",
+  "🩺 Ecografias",
+  "📍 Évora"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,8",
+   "total": 21
+  }
+ ],
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
