@@ -1,0 +1,4 @@
+hero.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Woman_sewing_a_face_mask_with_a_Singer_machine_05.jpg/1920px-Woman_sewing_a_face_mask_with_a_Singer_machine_05.jpg
+u1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Many_colorful_threads_are_arranged_on_a_table_for_sewing_and_crafting_activities.jpg/1920px-Many_colorful_threads_are_arranged_on_a_table_for_sewing_and_crafting_activities.jpg
+u2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Woman_sewing_a_face_mask_with_a_Singer_machine_09.jpg/1920px-Woman_sewing_a_face_mask_with_a_Singer_machine_09.jpg
+u3.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cloths_Tailoring.jpg/1920px-Cloths_Tailoring.jpg
