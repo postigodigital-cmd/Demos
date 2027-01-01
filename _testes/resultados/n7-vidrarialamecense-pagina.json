@@ -1,0 +1,40 @@
+{
+ "site": "https://vidrarialamecense.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vidrarialamecense.pt",
+ "emails": [
+  "vidraria.lamecense@gmail.com"
+ ],
+ "telefones": [
+  "254 698 775",
+  "254698775"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "VIDRARIA LAMECENSE",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/Grupo-115.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/Grupo-130.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0043.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0044.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0053.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0060.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0047.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0050.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0079.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0097.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/IMG-20230622-WA0095.png",
+  "https://vidrarialamecense.pt/wp-content/uploads/2023/07/Grupo-116.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,51 @@
+{
+ "site": "https://mcorredora.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://mcorredora.com",
+ "emails": [
+  "geral@mcorredora.com",
+  "wght@100..125"
+ ],
+ "telefones": [
+  "+351268999124",
+  "268 999 124",
+  "969 195 401",
+  "969195401"
+ ],
+ "instagram": [
+  "https://www.instagram.com/maqui.corredora/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/mcorredora"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351964987067?text=Ol%C3%A1!%20Gostava%20de%20aconselhamento%20sobre%20motosserras%20STIHL.",
+  "https://wa.me/351964987067?text=Ol%C3%A1!%20Procuro%20uma%20motosserra%20STIHL%20para%20a%20quinta%20e%20o%20olival.%20Podem%20aconselhar-me%3F",
+  "https://wa.me/351964987067?text=Ol%C3%A1!%20Procuro%20uma%20motosserra%20STIHL%20para%20lenha%20e%20jardim.%20Podem%20aconselhar-me%3F"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Tratores e máquinas agrícolas no Alentejo | MaquiCorredora",
+ "feito_com": null,
+ "imagens": [
+  "https://mcorredora.com/assets/partilha.jpg",
+  "https:///assets/topo/deutz-fundo-1700.webp",
+  "https:///assets/topo/deutz-trator-1704.webp",
+  "https:///assets/topo/deutz-terra-2392.webp",
+  "https:///assets/topo/same-fundo-1700.jpg",
+  "https:///assets/topo/same-trator-1625.webp",
+  "https:///assets/topo/same-terra-2392.webp",
+  "https:///assets/topo/lambo-fundo-1700.jpg",
+  "https:///assets/topo/lambo-trator-1713.webp",
+  "https:///assets/topo/lambo-terra-2392.webp",
+  "https:///assets/marcas/deutz-fahr.png",
+  "https:///assets/marcas/sdf.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

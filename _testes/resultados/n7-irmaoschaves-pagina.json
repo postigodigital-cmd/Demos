@@ -1,0 +1,40 @@
+{
+ "site": "http://irmaoschaves.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://irmaoschaves.com/",
+ "emails": [
+  "info@irmaoschaves.com",
+  "sales@irmaoschaves.com"
+ ],
+ "telefones": [
+  "+351 919 479 637"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Irmãos Chaves Group",
+ "feito_com": "Framer 72b52f5",
+ "imagens": [
+  "https://framerusercontent.com/images/VdAv4DQxDe2h4YL7Q3325GrLPE.png",
+  "https://framerusercontent.com/images/j4HNu5w6MfDKE0wF178hQKI8.png",
+  "https://framerusercontent.com/images/2xLG0apeoWcgNL8Rn9zNBAqmQk.png",
+  "https://framerusercontent.com/images/CbHtT6rDTOYawDIb9J7WkTD1xM.png",
+  "https://framerusercontent.com/images/tQfV8A5qgoQYMP3bwHJM9ul7o.jpg",
+  "https://framerusercontent.com/images/QQSDqkFzOVFzM66ISGitsj5wgQ.jpg",
+  "https://framerusercontent.com/images/HCSJgvmsnfdGRbQkK5uWf3HZ2DI.jpg",
+  "https://framerusercontent.com/images/cHLQuaWCmX0bZS2e8QV4eX7Qnk.png",
+  "https://framerusercontent.com/images/MGBLV1WtSBaO6ERjgy4IPBbVPQ.png",
+  "https://framerusercontent.com/images/t2lY3ub6DvdWFrcRIwQaoqltc.png",
+  "https://framerusercontent.com/images/betN1w2Bkl1J53F5CsVABLlmU.png",
+  "https://framerusercontent.com/images/oDT9dVFCxKEmx1FDifM3TDAr8I.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
