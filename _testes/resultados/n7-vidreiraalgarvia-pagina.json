@@ -1,0 +1,49 @@
+{
+ "site": "https://vidreira-algarvia.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vidreira-algarvia.pt",
+ "emails": [
+  "algarvialisboa@vidreira-algarvia.pt",
+  "geral@vidreira-algarvia.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "219 555 000",
+  "230.461538",
+  "282 410 970",
+  "282 410 975",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Vidreira Algarvia",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://vidreira-algarvia.pt/wp-content/uploads/sede-home-01-1024x540.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/sede-home-02-1024x540.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/VA_0003-scaled.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/VA_0022-scaled.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/Lust-in-Rio-scaled.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/hotel-alcazar.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/tagus-bay.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/Sheraton-Albufeira.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/praia-sal.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/AquaPortimao.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/Tivoli-Vilamoura.jpg",
+  "https://vidreira-algarvia.pt/wp-content/uploads/NAU-Morgado-scaled.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,45 @@
+{
+ "site": "http://bragancauto.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://bragancauto.com",
+ "emails": [
+  "mm@manuelmeles.com"
+ ],
+ "telefones": [
+  "273 329 995"
+ ],
+ "instagram": [
+  "https://www.instagram.com/manuelmeleslda/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/MMelesLda/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "pt-pt"
+ ],
+ "ano_rodape": null,
+ "titulo": "Home | Manuel Meles",
+ "feito_com": "Drupal 9 (https://www.drupal.org)",
+ "imagens": [
+  "http:///sites/default/files/2022-01/slide.jpg",
+  "http:///sites/default/files/styles/medium/public/2022-11/Frame%201_0.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/Untitled_1.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/elios-230-210.jpg",
+  "http:///sites/default/files/styles/medium/public/2022-11/tractores-agricolas-arion-0376756001640609152%20%281%29.jpg",
+  "http:///sites/default/files/styles/medium/public/2022-11/vts.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/vtl%20lateral.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/tclassic_1.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/v.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/Untitled_0.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/2095_web1.png",
+  "http:///sites/default/files/styles/medium/public/2022-11/CORVUS_TerrainDX_PRO_21_1_.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
