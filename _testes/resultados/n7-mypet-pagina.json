@@ -1,0 +1,41 @@
+{
+ "site": "http://mypet.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://mypet.pt/",
+ "emails": [],
+ "telefones": [
+  "+351 926 720 400",
+  "200000000",
+  "296 249 500"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/mypet.pt"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "My Pet",
+ "feito_com": null,
+ "imagens": [
+  "https://mypet.pt/static/img/foto_about.png",
+  "https://mypet.pt/media/cache/cc/da/ccda31dd45e00347533a504c9781f78f.jpg",
+  "https://mypet.pt/media/cache/fc/2e/fc2e6266c930a6066d4af4a62e2485b2.jpg",
+  "https://mypet.pt/media/cache/bc/6f/bc6fb7ca428bb681719ed0d42af055ea.jpg",
+  "https://mypet.pt/media/cache/91/fa/91fa6c5b49b04847313cf0ad0dfb13fd.jpg",
+  "https://mypet.pt/media/cache/40/ea/40eab01b56d3f595999e185bb15c7309.jpg",
+  "https://mypet.pt/media/cache/fa/16/fa168e9a7467072cd06d8d753fc97cfe.jpg",
+  "https://mypet.pt/media/cache/4e/10/4e1026d90b1c29f6e4e0e1b1008832dc.jpg",
+  "https://mypet.pt/media/cache/a8/14/a81458b0ec18224523a9c9fe9dc69150.jpg",
+  "https://mypet.pt/media/cache/55/db/55db478664c60fd9e3a7d8fe72ea6d32.jpg",
+  "https://mypet.pt/media/cache/5d/76/5d763fec00df0f11ea62111f7d88e539.jpg",
+  "https://mypet.pt/media/cache/fa/5c/fa5ce40b9d38817768f8299546451e53.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

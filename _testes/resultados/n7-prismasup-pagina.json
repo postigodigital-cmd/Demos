@@ -1,0 +1,44 @@
+{
+ "site": "https://prismasup.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://prismasup.com",
+ "emails": [
+  "alexandre.lameira@prismasup.com",
+  "email@exemplo.pt",
+  "prismasup@prismasup.com"
+ ],
+ "telefones": [
+  "+351939417657"
+ ],
+ "instagram": [
+  "https://www.instagram.com/prisma_topografia_2025"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351939417657"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Prisma | Topografia, Laser Scan 3D e Monitorização | Vila Real",
+ "feito_com": null,
+ "imagens": [
+  "https://prismasup.com/assets/img/og-image.jpg",
+  "https:///assets/img/blk-estrada.jpg",
+  "https:///assets/img/estacao-total.jpg",
+  "https:///assets/img/gnss-estacas.jpg",
+  "https:///assets/img/scan-quinta.jpg",
+  "https:///assets/img/douro.jpg",
+  "https:///assets/img/blk-talude.jpg",
+  "https:///assets/img/hero.jpg",
+  "https:///assets/img/scan-edificado.jpg",
+  "https:///assets/img/scan-talude.jpg",
+  "https:///assets/img/gnss-campo.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,44 @@
+{
+ "site": "http://hotelcaninocamposdarainha.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://hotelcaninocamposdarainha.pt",
+ "emails": [
+  "camposdarainha@gmail.com"
+ ],
+ "telefones": [
+  "+351969082138",
+  "969 082 138"
+ ],
+ "instagram": [
+  "https://www.instagram.com/hotelcaninocamposdarainha/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "pt-PT"
+ ],
+ "ano_rodape": 2025,
+ "titulo": "Hotel Canino dos Campos da Rainha — A casa longe de casa para o teu melhor amigo",
+ "feito_com": null,
+ "imagens": [
+  "https://hotelcaninocamposdarainha.pt/foto1.jpg",
+  "http:///img1.webp",
+  "http:///img2.jpg",
+  "http:///im1.jpg",
+  "http:///im3.jpg",
+  "http:///im5.jpg",
+  "http:///foto1.jpg",
+  "http:///foto2.jpg",
+  "http:///foto3.jpg",
+  "http:///foto4.jpg",
+  "http:///foto5.jpg",
+  "http:///foto6.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

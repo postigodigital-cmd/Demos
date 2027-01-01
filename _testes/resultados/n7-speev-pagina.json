@@ -1,0 +1,44 @@
+{
+ "site": "http://speevclinica.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.speevclinica.pt/",
+ "emails": [
+  "geral@speevclinica.pt"
+ ],
+ "telefones": [
+  "+351969208365",
+  "969 208 365"
+ ],
+ "instagram": [
+  "https://www.instagram.com/speevclinica/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/ClinicaFilipePatricioSPEEVClinica"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Clínica Médica e Especialidades em Évora | SPEEV",
+ "feito_com": null,
+ "imagens": [
+  "https://www.speevclinica.pt/media/entrada.webp",
+  "https://www.speevclinica.pt/media/pessoal/socio-filipe-patricio.webp",
+  "https://www.speevclinica.pt/media/pessoal/socio-gil-santos.webp",
+  "https://www.speevclinica.pt/media/pessoal/socio-rui-eleuterio.webp",
+  "https://www.speevclinica.pt/media/pessoal/socio-marta-galhardo.webp",
+  "https://www.speevclinica.pt/media/servicos/10_acompanhamento_pediatrico.webp",
+  "https://www.speevclinica.pt/media/servicos/19_medicina_fisica_reabilitacao.webp",
+  "https://www.speevclinica.pt/media/servicos/08_fisioterapia_geriatrica.webp",
+  "https://www.speevclinica.pt/media/servicos/07_fisioterapia_musculo_esqueletica.webp",
+  "https://www.speevclinica.pt/media/servicos/12_fisioterapia_nas_disfuncoes_da_atm.webp",
+  "https://www.speevclinica.pt/media/servicos/11_fisioterapia_neuro_muscular.webp",
+  "https://www.speevclinica.pt/media/servicos/09_fisioterapia_pelvica.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

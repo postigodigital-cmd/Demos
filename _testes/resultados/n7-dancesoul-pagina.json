@@ -1,0 +1,50 @@
+{
+ "site": "http://dancesoulacademy.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://dancesoulacademy.pt/",
+ "emails": [
+  "exemplo@email.com",
+  "info.geral@dancesoulacademy.pt"
+ ],
+ "telefones": [
+  "+351917346066",
+  "+351928037992",
+  "917 346 066",
+  "928 037 992"
+ ],
+ "instagram": [
+  "https://www.instagram.com/dancesoulacademy/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/dancesoulacademy/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351917346066",
+  "https://wa.me/351917346066?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20da%20Dance%20Soul%20Academy."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Dance Soul Academy — Dança e Fitness em Aveiro",
+ "feito_com": null,
+ "imagens": [
+  "https://dancesoulacademy.pt/assets/img/site/og-image.jpg",
+  "https://dancesoulacademy.pt/uploads/site/about_1790797688.jpg",
+  "https://dancesoulacademy.pt/uploads/rooms/room_1_a_1790797570.jpg",
+  "https://dancesoulacademy.pt/uploads/rooms/room_1_b_1790797842.jpg",
+  "https://dancesoulacademy.pt/uploads/rooms/room_2_a_1790797820.jpg",
+  "https://dancesoulacademy.pt/uploads/rooms/room_2_b_1790797820.jpg",
+  "https://dancesoulacademy.pt/uploads/modalities/modality_7_1788524133.png",
+  "https://dancesoulacademy.pt/uploads/modalities/modality_6_1789327664.png",
+  "https://dancesoulacademy.pt/uploads/modalities/modality_14_1789417491.png",
+  "https://dancesoulacademy.pt/uploads/modalities/modality_9_1788524649.png",
+  "https://dancesoulacademy.pt/uploads/modalities/modality_4_1788524687.png",
+  "https://dancesoulacademy.pt/uploads/modalities/modality_2_1788524702.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

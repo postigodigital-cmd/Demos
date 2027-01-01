@@ -1,0 +1,49 @@
+{
+ "site": "https://clinicadosorriso.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://clinicadosorriso.pt",
+ "emails": [
+  "geral@clinicadosorriso.pt"
+ ],
+ "telefones": [
+  "271 105 652",
+  "285283395",
+  "938 169 960"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinicadosorrisoguarda"
+ ],
+ "facebook": [
+  "https://www.facebook.com/clinicadosorrisoguarda",
+  "https://www.facebook.com/clinicadosorrisoguarda?mibextid=wwXIfr&"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/+351938169960",
+  "https://wa.me/938169960"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Home - Clínica do Sorriso",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/03/portrait-happy-woman-1-1-1024x683.jpg",
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/04/equipamentos-tecnologia-clinica-do-sorriso-04.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/04/equipamentos-tecnologia-clinica-do-sorriso-02.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/04/equipamentos-tecnologia-clinica-do-sorriso-03.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/04/equipamentos-tecnologia-clinica-do-sorriso-01.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/05/DSC04650-1.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/2026/05/DSC04667-1.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/elementor/thumbs/resultados-teste-04-rme9gbevokjwhab5vjbsjiym2rsmgurp2mlo5nrtec.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/elementor/thumbs/resultados-teste-03-rme9gbevokjwhab5vjbsjiym2rsmgurp2mlo5nrtec.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/elementor/thumbs/resultados-teste-02-rme9gbevokjwhab5vjbsjiym2rsmgurp2mlo5nrtec.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/elementor/thumbs/resultados-teste-01-rme9gbevokjwhab5vjbsjiym2rsmgurp2mlo5nrtec.webp",
+  "https://clinicadosorriso.pt/wp-content/uploads/elementor/thumbs/Francisco-Alinhamentos-invisiveis-rme9gbevokjwhab5vjbsjiym2rsmgurp2mlo5nrtec.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

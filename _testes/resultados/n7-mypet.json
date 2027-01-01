@@ -1,0 +1,16 @@
+{
+ "site": "http://mypet.pt",
+ "data": "2027-01-01T23:23:21.985Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 72,
+ "boas_praticas": 72,
+ "seo": 82,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "8.9 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
