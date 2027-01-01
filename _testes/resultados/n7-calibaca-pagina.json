@@ -1,0 +1,29 @@
+{
+ "site": "http://calibaca.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.calibaca.pt/",
+ "emails": [
+  "geral@calibaca.pt"
+ ],
+ "telefones": [
+  "262 508 188",
+  "914 940 403"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/calibaca.pt/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Calibaça – Caixilharia em Alumínio e PVC",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

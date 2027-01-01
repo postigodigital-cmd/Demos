@@ -1,0 +1,16 @@
+{
+ "site": "https://ambiarte.net",
+ "data": "2027-01-01T23:27:35.189Z",
+ "modo": "telemóvel",
+ "velocidade": 74,
+ "acessibilidade": 87,
+ "boas_praticas": 57,
+ "seo": 92,
+ "primeiro_conteudo": "1.7 s",
+ "maior_conteudo": "7.6 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

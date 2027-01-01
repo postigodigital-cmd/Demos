@@ -1,0 +1,16 @@
+{
+ "site": "https://afonsoirmaos.pt",
+ "data": "2027-01-01T23:26:31.695Z",
+ "modo": "telemóvel",
+ "velocidade": 46,
+ "acessibilidade": 85,
+ "boas_praticas": 96,
+ "seo": 85,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "8.3 s",
+ "tempo_total_bloqueio": "850 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

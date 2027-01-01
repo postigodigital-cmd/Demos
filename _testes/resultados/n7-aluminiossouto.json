@@ -1,0 +1,16 @@
+{
+ "site": "https://aluminiossouto.com",
+ "data": "2027-01-01T23:26:51.638Z",
+ "modo": "telemóvel",
+ "velocidade": 99,
+ "acessibilidade": 97,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "1.8 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

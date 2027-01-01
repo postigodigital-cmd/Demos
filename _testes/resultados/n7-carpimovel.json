@@ -1,0 +1,16 @@
+{
+ "site": "https://carpimovel.pt",
+ "data": "2027-01-01T23:26:11.729Z",
+ "modo": "telemóvel",
+ "velocidade": 76,
+ "acessibilidade": 87,
+ "boas_praticas": 100,
+ "seo": 85,
+ "primeiro_conteudo": "2.4 s",
+ "maior_conteudo": "4.9 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
