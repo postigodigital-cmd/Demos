@@ -1,0 +1,33 @@
+{
+ "site": "http://cvpopulo.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cvpopulo.com/",
+ "emails": [
+  "geral@cvpopulo.com"
+ ],
+ "telefones": [
+  "+351296642330",
+  "296 642 330"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cvpopulo"
+ ],
+ "facebook": [
+  "https://www.facebook.com/cvpopulo"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351966057024"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Clínica Veterinária do Pópulo · Veterinária em Ponta Delgada, São Miguel",
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

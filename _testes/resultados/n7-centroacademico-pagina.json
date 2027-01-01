@@ -1,0 +1,34 @@
+{
+ "site": "https://centroacademico.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://centroacademico.pt",
+ "emails": [
+  "info@centroacademico.pt",
+  "ninfo@centroacademico.pt"
+ ],
+ "telefones": [
+  "200141541",
+  "201.408473",
+  "202.243001",
+  "206.492813",
+  "206491043",
+  "209.489199"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Centro Académico da Solum | Explicações Coimbra",
+ "feito_com": null,
+ "imagens": [
+  "https://centroacademico.pt/_assets/images/4f41eeb837ab47edbe802bd9d69e7485.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

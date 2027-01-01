@@ -1,0 +1,16 @@
+{
+ "site": "https://centroacademico.pt",
+ "data": "2027-01-01T23:21:18.359Z",
+ "modo": "telemóvel",
+ "velocidade": 32,
+ "acessibilidade": 89,
+ "boas_praticas": 100,
+ "seo": 91,
+ "primeiro_conteudo": "7.0 s",
+ "maior_conteudo": "10.3 s",
+ "tempo_total_bloqueio": "1,710 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

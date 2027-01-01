@@ -1,0 +1,16 @@
+{
+ "site": "https://escolasandraleite.pt",
+ "data": "2027-01-01T23:23:04.255Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 91,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "5.2 s",
+ "maior_conteudo": "17.8 s",
+ "tempo_total_bloqueio": "100 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

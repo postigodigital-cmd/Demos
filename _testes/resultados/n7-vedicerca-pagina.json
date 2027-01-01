@@ -1,0 +1,45 @@
+{
+ "site": "http://vedicerca.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.vedicerca.pt/",
+ "emails": [
+  "comercial@vedicerca.pt",
+  "comercial@vedicerca.pt."
+ ],
+ "telefones": [
+  "+351219898700",
+  "219 898 700"
+ ],
+ "instagram": [
+  "https://www.instagram.com/vedicerca"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Vedicerca"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2005,
+ "titulo": "Vedicerca — Vedações Industriais, Residenciais e Agrícolas | Bekaert / Betafence",
+ "feito_com": null,
+ "imagens": [
+  "https://www.vedicerca.pt/img/slider/vedacoes-metalicas.jpg",
+  "https://www.vedicerca.pt/img/betafence-bekaert-new.png",
+  "https://www.vedicerca.pt/img/bekaert.jpg",
+  "https://www.vedicerca.pt/img/betafence-platinum-partner.png",
+  "https://www.vedicerca.pt/img/slider/vedacao-agricolas.jpg",
+  "https://www.vedicerca.pt/img/slider/aramacao-vinhas-pomares-olivais.jpg",
+  "https://www.vedicerca.pt/img/slider/controlo-acessos.jpg",
+  "https://www.vedicerca.pt/img/slider/vedacoes-eventos.jpg",
+  "https://www.vedicerca.pt/img/vedacoes-industriais-residenciais.jpg",
+  "https://www.vedicerca.pt/img/vedacoes-rurais.jpg",
+  "https://www.vedicerca.pt/img/aramacao-de-vinhas-pomares-olivais.jpg",
+  "https://www.vedicerca.pt/img/controlo-de-acessos.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

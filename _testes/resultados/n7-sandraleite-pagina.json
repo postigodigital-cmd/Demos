@@ -1,0 +1,50 @@
+{
+ "site": "https://escolasandraleite.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.escolasandraleite.pt/",
+ "emails": [
+  "aulas.edsl@gmail.com"
+ ],
+ "telefones": [
+  "201711011",
+  "201802132",
+  "201802242",
+  "201909111",
+  "202109190",
+  "202208161"
+ ],
+ "instagram": [
+  "https://www.instagram.com/esc.dancasandraleite/"
+ ],
+ "facebook": [
+  "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.escolasandraleite.pt%2F&amp;t=P%C3%A1gina+Inicial&amp;v=3",
+  "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.escolasandraleite.pt%2Fcontactos%2F&amp;t=Contactos&amp;v=3",
+  "https://www.facebook.com/dancaedsl/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Escola de Dança em Aveiro | Escola de Dança Sandra Leite",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/08/ballet-pax-de-deux.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/08/salto-de-ballet.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/09/Ballet-criancas.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/09/ballet-jette.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/09/Ballet-rosa.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/09/ballet-contemporaneo.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2017/11/Ballet-580x326.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2017/11/Ballet-Adulto-modalidade-580x326.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/02/contemporâneo-580x326.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2018/02/pilates-modalidade-580x326.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2017/11/Danca-com-bebes-modalidade-580x326.jpg",
+  "https://www.escolasandraleite.pt/wp-content/uploads/2019/09/HipHop-580x330.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
