@@ -1,0 +1,112 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Vidraria Lamecense",
+ "marca": "Vidraria Lamecense",
+ "sigla": "VL",
+ "local": "Lamego",
+ "etiqueta": "Vidro · Lamego",
+ "cor": "#173F4F",
+ "acento": "#0A6A86",
+ "titulo": "Vidro partido? Meça, fotografe e envie.",
+ "sub": "Vidro duplo, laminado e temperado para janelas, montras, portas e varandas, com fábrica em Lamego.",
+ "t_serv": "Um vidro para cada sítio",
+ "servicos": [
+  {
+   "nome": "Fachadas e montras",
+   "desc": "Para lojas e edifícios",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Janelas",
+   "desc": "Vidro duplo para a caixilharia",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Varandas",
+   "desc": "Vidro laminado ou temperado",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Portas de edifícios",
+   "desc": "Vidro temperado ou laminado",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Fábrica própria",
+   "Na Zona Industrial de Lamego"
+  ],
+  [
+   "Três tipos de vidro",
+   "Duplo, laminado e temperado"
+  ],
+  [
+   "Casas e empresas",
+   "Da janela à fachada"
+  ]
+ ],
+ "detalhe": [
+  "Que vidro procura?",
+  [
+   "Duplo",
+   "Laminado",
+   "Temperado",
+   "Não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que aconteceu?",
+  [
+   "O vidro partiu",
+   "Tem uma racha",
+   "Entra humidade no vidro duplo",
+   "Outro assunto"
+  ]
+ ],
+ "dica": "Por exemplo: vidro da montra, 1,20 m por 2 m",
+ "textos": {
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Lamego"
+  ],
+  "l_pedir": "Experimente: fotografe o vidro, escreva a largura e a altura e veja como o pedido chega à fábrica."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "O vidro partiu",
+   "Lamego · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Varandas",
+   "Tarouca",
+   2
+  ]
+ ],
+ "morada": "Zona Industrial de Lamego, Lugar da Baloita de Baixo, Cepões, 5100-444 Lamego",
+ "telefone": "254 698 775",
+ "email": "vidraria.lamecense@gmail.com",
+ "creditos": [
+  {
+   "autor": "Rics2",
+   "foto": "https://commons.wikimedia.org/wiki/File:Skyscrapers_glass.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Rics2, CC BY-SA 4.0; Shixart1985, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

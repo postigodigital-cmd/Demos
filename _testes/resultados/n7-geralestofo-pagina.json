@@ -1,0 +1,46 @@
+{
+ "site": "https://giftestofos.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://giftestofos.pt",
+ "emails": [
+  "contacto@giftestofos.pt",
+  "gsap@3.12.2"
+ ],
+ "telefones": [
+  "+351 917387036",
+  "214.307692",
+  "230.461538",
+  "917387036",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/giftestofos/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Estofadores | Móveis Por Medida | GIFT Estofos",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://giftestofos.pt/wp-content/uploads/2025/02/cama-estofada-laranja-1.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/02/cadeirao-estofado-hp-1.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/02/banco-capitone-2.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/02/estofador-pacos-de-ferreira.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/02/estofador-pacos-de-ferreira-capitone.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/02/restauro-estofos.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/02/restauro-de-cadeirao.png",
+  "https://giftestofos.pt/wp-content/uploads/2025/03/fabricante-de-camas-pacos-de-ferreira-scaled.jpg",
+  "https://giftestofos.pt/wp-content/uploads/2025/03/fabricante-de-camas-e-cabeceiras-scaled.jpg",
+  "https://giftestofos.pt/wp-content/uploads/2025/03/fabricante-de-moveis-scaled.jpg",
+  "https://giftestofos.pt/wp-content/uploads/2025/03/fabricante-de-camas.jpg",
+  "https://giftestofos.pt/wp-content/uploads/2025/03/camas-estofadas.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

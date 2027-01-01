@@ -1,0 +1,16 @@
+{
+ "site": "http://soesgotos.com",
+ "data": "2027-01-01T23:20:31.816Z",
+ "modo": "telemóvel",
+ "velocidade": 100,
+ "acessibilidade": 100,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "1.3 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

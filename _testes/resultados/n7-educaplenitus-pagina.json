@@ -1,0 +1,32 @@
+{
+ "site": "http://educaplenitus.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://educaplenitus.com/",
+ "emails": [
+  "info@educaplenitus.com"
+ ],
+ "telefones": [
+  "239 838 068",
+  "965 116 428",
+  "966 440 954"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/educaplenitus/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Bem-vindos - Educa.plenitus",
+ "feito_com": "WordPress 6.8.13",
+ "imagens": [
+  "https://educaplenitus.com/wp-content/uploads/2017/01/fun-facts-bg.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

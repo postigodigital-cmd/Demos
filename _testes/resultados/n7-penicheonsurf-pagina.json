@@ -1,0 +1,39 @@
+{
+ "site": "http://penicheonsurf.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://penicheonsurf.com/",
+ "emails": [
+  "penicheonsurf@gmail.com",
+  "penicheonsurf@gmail.com?subject=Custom%20surf%20pack%20enquiry&body=Hi%20Pedro%2C%0A%0AI%27m%20interested%20in%20a%20custom%20surf%20pack.%0A%0ALevel%3A%0ADates%3A%0AGoals%3A%0A",
+  "penicheonsurf@gmail.com?subject=Lesson%20enquiry%20%E2%80%94%20Peniche%20On%20Surf&body=Hi%20Pedro%2C%0A%0AI%20would%20like%20to%20enquire%20about%3A%0A-%20Lessons%20or%20service%3A%20%0A-%20Preferred%20dates%3A%20%0A-%20Level%20%28beginner%20/%20intermediate%20/%20advanced%29%3A%20%0A-%20Number%20of%20people%3A%20%0A%0AThank%20you%21"
+ ],
+ "telefones": [
+  "+351 914 790 478",
+  "+351914790478"
+ ],
+ "instagram": [
+  "https://www.instagram.com/penicheonsurf/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Peniche On Surf — Surf School & Rentals · Peniche / Supertubos",
+ "feito_com": null,
+ "imagens": [
+  "https://penicheonsurf.com/og-image.jpg",
+  "https://penicheonsurf.com/uploads/pedro.jpg",
+  "https://penicheonsurf.com/uploads/bala.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

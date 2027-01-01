@@ -1,0 +1,40 @@
+{
+ "site": "http://surfingsilvercoast.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://surfingsilvercoast.com/",
+ "emails": [
+  "info@surfingsilvercoast.com"
+ ],
+ "telefones": [
+  "+351 913 251 231"
+ ],
+ "instagram": [
+  "https://www.instagram.com/surfingsilvercoast",
+  "https://www.instagram.com/surfingsilvercoast/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/SurfingSilverCoast/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Silver Coast Surf School | Baleal | Peniche | Portugal",
+ "feito_com": null,
+ "imagens": [
+  "https://drive.google.com/uc?id=1kD9Bv97RsFXHKG0IbRHJ6PbuYZPv7z8f",
+  "https://surfingsilvercoast.com/img/fps.jpg.pagespeed.ce.Ab7j_nFysq.jpg",
+  "https://surfingsilvercoast.com/img/aesdp.jpg.pagespeed.ce.4VI0cTHij0.jpg",
+  "https://surfingsilvercoast.com/img/tportugal.jpg.pagespeed.ce._CgHK0Sn-N.jpg",
+  "https://surfingsilvercoast.com/img/silvercoast.jpg.pagespeed.ce.4FRO90qVcK.jpg",
+  "https://surfingsilvercoast.com/img/shelena.jpg.pagespeed.ce.aWc5FHmb6j.jpg",
+  "https://surfingsilvercoast.com/img/janga2.jpg.pagespeed.ce.rjbD3_zdK_.jpg",
+  "https://surfingsilvercoast.com/img/mapa_portugal.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

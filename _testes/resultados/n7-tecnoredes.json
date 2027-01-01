@@ -1,0 +1,16 @@
+{
+ "site": "http://tecnoredes.pt",
+ "data": "2027-01-01T23:20:07.521Z",
+ "modo": "telemóvel",
+ "velocidade": 58,
+ "acessibilidade": 81,
+ "boas_praticas": 76,
+ "seo": 92,
+ "primeiro_conteudo": "5.5 s",
+ "maior_conteudo": "9.9 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0.078",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

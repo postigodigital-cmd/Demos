@@ -1,0 +1,38 @@
+{
+ "site": "http://missaoconducao.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://missaoconducao.pt/",
+ "emails": [
+  "geral@missaoconducao.pt"
+ ],
+ "telefones": [
+  "289 092 950",
+  "915 382 007"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Formação CAM, TVDE e Instrutores em Faro | Missão Condução",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/truck-1-optimized.webp",
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/truck-1-1024x697-optimized.webp",
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/adorable-little-schoolboys-entering-school-bus-2022-12-16-18-14-17-utc-optimized.webp",
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/instructor-teaching-to-drive-a-car-on-the-training-2021-10-13-20-42-52-utc-optimized.webp",
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/truck-driver-behind-the-wheel-2022-12-16-11-47-02-utc-1-optimized.webp",
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/young-woman-testing-car-car-showroom-optimized.webp",
+  "https://missaoconducao.pt/wp-content/uploads/2026/05/ChatGPT-Image-25_05_2026-12_58_08-1024x576-optimized.png",
+  "https://missaoconducao.pt/wp-content/uploads/2023/07/Design-sem-nome-1-optimized.png",
+  "https://missaoconducao.pt/wp-content/uploads/2023/04/Design-sem-nome-1-1024x683-optimized.png",
+  "https://missaoconducao.pt/wp-content/uploads/2023/03/IMT_lg_cor-rtp-1024x341-optimized.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

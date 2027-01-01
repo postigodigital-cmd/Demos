@@ -1,0 +1,130 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Estores e Cia",
+ "marca": "Estores e Cia",
+ "sigla": "EC",
+ "local": "Coimbra",
+ "etiqueta": "Reparação de estores · Coimbra",
+ "cor": "#2B3E4F",
+ "acento": "#8F4A16",
+ "titulo": "O estore encravou? Uma fotografia ajuda.",
+ "sub": "Reparação e instalação de estores manuais e elétricos, no distrito de Coimbra.",
+ "t_serv": "Reparar ou trocar",
+ "servicos": [
+  {
+   "nome": "Estores elétricos",
+   "desc": "Motores e comandos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Fitas e lâminas",
+   "desc": "Substituição de peças",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Estores novos",
+   "desc": "Alumínio e PVC por medida",
+   "ico": "doc"
+  },
+  {
+   "nome": "Afinação",
+   "desc": "Para voltar a subir direito",
+   "ico": "chave"
+  }
+ ],
+ "factos": [
+  [
+   "Distrito de Coimbra",
+   "Com visita marcada"
+  ],
+  [
+   "Manuais e elétricos",
+   "Da fita ao motor"
+  ],
+  [
+   "Reparar primeiro",
+   "Ou trocar por medida"
+  ]
+ ],
+ "detalhe": [
+  "Como abre o estore?",
+  [
+   "Com fita",
+   "Com manivela",
+   "Com motor",
+   "Não sei"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "A fita partiu",
+   "Ficou preso",
+   "O motor não responde",
+   "Lâminas partidas"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: janela do quarto, o estore ficou a meio",
+ "textos": {
+  "cta": [
+   "Pedir reparação",
+   "Reparação"
+  ],
+  "local": [
+   "Onde é?",
+   "Localidade ou código postal",
+   "Local",
+   "Coimbra"
+  ],
+  "l_pedir": "Experimente: fotografe o estore, diga se é de fita ou elétrico e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "A fita partiu",
+   "Coimbra · 1 fotografia",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Estores novos",
+   "Condeixa-a-Nova",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,9",
+   "total": 65
+  }
+ ],
+ "morada": "Distrito de Coimbra",
+ "telefone": "910 413 230",
+ "email": "geral@estoreseciareparacoes.pt",
+ "creditos": [
+  {
+   "autor": "Im Fokus",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wuppertal%2C_Kaiserstr._125%2C_Fensterpaar_im_1._OG.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Modern_kitchen_with_red_cabinets_and_natural_light_in_a_bright_living_space.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Globetrotter19",
+   "foto": "https://commons.wikimedia.org/wiki/File:Shutters%2C_11_Kossuth_Square%2C_2017_Feh%C3%A9rgyarmat.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Im Fokus, CC BY-SA 4.0; Shixart1985, CC BY 2.0; Globetrotter19, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

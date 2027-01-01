@@ -1,0 +1,52 @@
+{
+ "site": "http://machrent.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://machrent.pt/",
+ "emails": [
+  "aos@2.3.1",
+  "bootstrap-icons@1.11.3",
+  "bootstrap@5.3.2",
+  "bundle@1.2.1",
+  "fuse.js@7.0.0",
+  "geral@machrent.pt",
+  "lazyframe@2.0.0",
+  "nome@exemplo.pt",
+  "select2@4.1.0-rc.0"
+ ],
+ "telefones": [
+  "258 843 330",
+  "910419084"
+ ],
+ "instagram": [
+  "https://www.instagram.com/machrent/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Machrent/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Machrent - Aluguer de Máquinas",
+ "feito_com": null,
+ "imagens": [
+  "https://machrent.pt/Portal/img/cover_why_rent_site5.webp",
+  "https://machrent.pt/Resources/Images/Categorias/MT.png",
+  "https://machrent.pt/Resources/Images/Categorias/C.png",
+  "https://machrent.pt/Resources/Images/Categorias/PE.png",
+  "https://machrent.pt/Resources/Images/Categorias/EM.png",
+  "https://machrent.pt/Resources/Images/Categorias/PL.png",
+  "https://machrent.pt/Resources/Images/Categorias/VA.png",
+  "https://machrent.pt/Resources/Images/Categorias/AG.png",
+  "https://machrent.pt/Resources/Images/Categorias/PA.png",
+  "https://machrent.pt/Resources/Images/Categorias/ML.png",
+  "https://machrent.pt/Resources/Images/banner_home.jpg",
+  "https://machrent.pt/MHC_Machrent1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

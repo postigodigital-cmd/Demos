@@ -1,0 +1,48 @@
+{
+ "site": "http://telafix.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://telafix.pt/",
+ "emails": [
+  "wght@300..800"
+ ],
+ "telefones": [
+  "+351914181309",
+  "914 181 309"
+ ],
+ "instagram": [
+  "https://www.instagram.com/tela.fix/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/share/1Jayk4hMU7/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351914181309",
+  "https://wa.me/351914181309?text=Ol%C3%A1%20TelaFix%21%20Gostava%20de%20pedir%20um%20or%C3%A7amento.",
+  "https://wa.me/351914181309?text=Ol%C3%A1%20TelaFix%21%20Vi%20a%20campanha%20de%20Natal%20no%20site%20e%20gostava%20de%20marcar%20o%20diagn%C3%B3stico%20gr%C3%A1tis."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "TelaFix · Impermeabilização em Braga e Portugal continental",
+ "feito_com": null,
+ "imagens": [
+  "https://telafix.pt/og-image.jpg",
+  "https://telafix.pt/img/m-video-2.webp",
+  "https://telafix.pt/img/m-terraco.webp",
+  "https://telafix.pt/img/m-platibanda.webp",
+  "https://telafix.pt/img/m-video-1.webp",
+  "https://telafix.pt/img/m-terraco-caixilharia.webp",
+  "https://telafix.pt/img/m-fundacoes-1.webp",
+  "https://telafix.pt/img/m-cobertura-capa.webp",
+  "https://telafix.pt/img/m-video-3.webp",
+  "https://telafix.pt/img/m-chamine-2.webp",
+  "https://telafix.pt/img/m-fundacoes-2.webp",
+  "https://telafix.pt/img/hero-chamine.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

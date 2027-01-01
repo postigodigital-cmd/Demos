@@ -1,0 +1,40 @@
+{
+ "site": "http://marquesepereira.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.marquesepereira.pt/",
+ "emails": [
+  "mp@marquesepereira.pt",
+  "mp@marquesepereira.pt."
+ ],
+ "telefones": [
+  "+351271211234",
+  "+351962141380",
+  "271 211 234",
+  "962 141 380"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61566950729238"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2023,
+ "titulo": "Marques e Pereira - Marques e Pereira",
+ "feito_com": null,
+ "imagens": [
+  "https://www.marquesepereira.pt/app/uploads/2024/09/hp.jpg",
+  "https://www.marquesepereira.pt/app/uploads/2023/02/digital.png",
+  "https://www.marquesepereira.pt/app/uploads/2023/02/offset.png",
+  "https://www.marquesepereira.pt/app/uploads/2023/02/pre_impressao1.png",
+  "https://www.marquesepereira.pt/app/uploads/2023/02/acabamentos1.png",
+  "https://www.marquesepereira.pt/app/uploads/2023/02/cta_home.jpg",
+  "https://www.marquesepereira.pt/app/uploads/2023/02/hero-contactos.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "http://clinicavispe.pt",
+ "data": "2027-01-01T23:22:24.948Z",
+ "modo": "telemóvel",
+ "velocidade": 52,
+ "acessibilidade": 86,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "14.7 s",
+ "tempo_total_bloqueio": "50 ms",
+ "estabilidade_cls": "0.178",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

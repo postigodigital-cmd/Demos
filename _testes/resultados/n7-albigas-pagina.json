@@ -1,0 +1,44 @@
+{
+ "site": "http://albigas.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://albigas.pt/",
+ "emails": [
+  "albigas@net.sapo.pt"
+ ],
+ "telefones": [
+  "272 342 190",
+  "918 209 490",
+  "918209490",
+  "919718556"
+ ],
+ "instagram": [
+  "https://www.instagram.com/albigas.repsol/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/p/Albig%C3%A1s-Repsol-G%C3%A1s-100057460479743/?locale=pt_PT"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Início - Albigás",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://albigas.pt/wp-content/plugins/albigas-site/assets/gas-tank.svg",
+  "https://albigas.pt/wp-content/uploads/2026/11/figma-k11-card.png",
+  "https://albigas.pt/wp-content/uploads/2026/12/SOLTHERMIC-300x300.jpeg",
+  "https://albigas.pt/wp-content/uploads/2026/12/FOGAO-ORIMA-OR-446-W-300x300.jpeg",
+  "https://albigas.pt/wp-content/uploads/2026/12/fogao-orima-or-649-xe-300x300.webp",
+  "https://albigas.pt/wp-content/uploads/2026/12/1507-1-300x300.jpg",
+  "https://albigas.pt/wp-content/uploads/2026/12/figma-home-assistencia.jpg",
+  "https://albigas.pt/wp-content/uploads/2026/11/servico-reparacao-gas.jpeg",
+  "https://albigas.pt/wp-content/uploads/2026/10/figma8.jpeg",
+  "https://albigas.pt/wp-content/uploads/2026/10/figma13.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

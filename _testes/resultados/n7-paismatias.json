@@ -1,0 +1,16 @@
+{
+ "site": "http://paismatias.com",
+ "data": "2027-01-01T23:20:05.176Z",
+ "modo": "telemóvel",
+ "velocidade": 79,
+ "acessibilidade": 100,
+ "boas_praticas": 79,
+ "seo": 82,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "1.1 s",
+ "tempo_total_bloqueio": "940 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,47 @@
+{
+ "site": "http://penichesurfcamp.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.penichesurfcamp.com/",
+ "emails": [
+  "bookings@penichesurfcamp.com",
+  "bootstrap-select@1.14.0-beta2",
+  "info@penichesurfcamp.com",
+  "leaflet@1.7.1"
+ ],
+ "telefones": [
+  "+351 962 336 295",
+  "256653704"
+ ],
+ "instagram": [
+  "https://www.instagram.com/penichesurfcamp"
+ ],
+ "facebook": [
+  "https://www.facebook.com/PenicheSurfCamp"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Homepage - Peniche Surf Camp",
+ "feito_com": "WordPress 7.1.3",
+ "imagens": [
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/03/penichesurfcamp.com-your_smile_is_our_goal-mobile.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/02/penichesurfcamp.com-Oceanfront_Location_Just_Steps_from_the_Best_Surf-mobile-1.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/02/penichesurfcamp.com-All_you_need_for_surfing-mobile.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/03/penichesurfcamp.com-Surf_School-mobile.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/02/penichesurfcamp.com-Precision_Surfboard_Repair_and_Custom_Shapes-mobile.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/02/penichesurfcamp.com-Peniche_Surf_Camp_is_Powered_by_Rip_Curl-mobile.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/04/NEW_1DJI_0061-scaled.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/04/IMG_9290-copia-scaled.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/04/IMG_2386-scaled.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2026/04/IMG_7042-copia-scaled.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2021/11/IMG_8989.jpg",
+  "https://www.penichesurfcamp.com/wp-content/uploads/2021/11/IMG_8200-1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

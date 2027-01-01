@@ -1,0 +1,16 @@
+{
+ "site": "https://vidrosegur.pt",
+ "data": "2027-01-01T23:27:04.356Z",
+ "modo": "telemóvel",
+ "velocidade": 98,
+ "acessibilidade": 88,
+ "boas_praticas": 82,
+ "seo": 92,
+ "primeiro_conteudo": "1.6 s",
+ "maior_conteudo": "2.2 s",
+ "tempo_total_bloqueio": "80 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": false,
+ "erro": null
+}

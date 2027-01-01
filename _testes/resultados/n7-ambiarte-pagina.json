@@ -1,0 +1,38 @@
+{
+ "site": "https://ambiarte.net",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://ambiarte.net",
+ "emails": [
+  "estoresambiarte@gmail.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/estores.ambiarte/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Ambiarte-1473790752925141/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2015,
+ "titulo": "Ambiarte – Soluções em alumínio e aço, Estores de Rolo, Estore Japonês, Estores de Pregas, Estores Hidesun, Estores Lami",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://ambiarte.net/wp-content/uploads/2015/10/img-gato.jpg",
+  "https://ambiarte.net/wp-content/uploads/2015/10/img-main-slider.jpg",
+  "https://ambiarte.net/wp-content/uploads/2015/10/img-main-slider-ESTORES-DE-PREGAS.jpg",
+  "https://ambiarte.net/wp-content/uploads/2015/10/img-main-slider-estores-hidesun.jpg",
+  "https://ambiarte.net/wp-content/uploads/2015/10/img-main-slider-ESTORE-VERTICAL.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://davidalmeida.pt",
+ "data": "2027-01-01T23:27:22.037Z",
+ "modo": "telemóvel",
+ "velocidade": 67,
+ "acessibilidade": 92,
+ "boas_praticas": 71,
+ "seo": 100,
+ "primeiro_conteudo": "2.1 s",
+ "maior_conteudo": "3.7 s",
+ "tempo_total_bloqueio": "790 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

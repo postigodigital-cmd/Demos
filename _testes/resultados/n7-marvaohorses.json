@@ -1,0 +1,16 @@
+{
+ "site": "https://caballosmarvao.com",
+ "data": "2027-01-01T23:27:35.123Z",
+ "modo": "telemóvel",
+ "velocidade": 58,
+ "acessibilidade": 77,
+ "boas_praticas": 57,
+ "seo": 100,
+ "primeiro_conteudo": "5.2 s",
+ "maior_conteudo": "5.7 s",
+ "tempo_total_bloqueio": "250 ms",
+ "estabilidade_cls": "0.018",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

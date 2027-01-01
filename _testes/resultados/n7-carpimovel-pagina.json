@@ -1,0 +1,44 @@
+{
+ "site": "https://carpimovel.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.carpimovel.pt/",
+ "emails": [
+  "geral@carpimovel.pt"
+ ],
+ "telefones": [
+  "216102285",
+  "285714285",
+  "964 123 308",
+  "966 625 212",
+  "966625212"
+ ],
+ "instagram": [
+  "https://www.instagram.com/carpimovel_empresa/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Carpimóvel – Soluções de carpintaria – Empresa de carpintaria na ilha Terceira, Açores.",
+ "feito_com": "WordPress 7.1.2",
+ "imagens": [
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Screenshot-2026-08-22-at-22-48-26-Carpimovel-Carpintaria-e-Marcenaria.png",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Screenshot-2026-08-22-at-22-47-34-Carpimovel-Carpintaria-e-Marcenaria.png",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Screenshot-2026-08-22-at-22-02-24-Carpimovel-Carpintaria-e-Marcenaria.png",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Screenshot-2026-08-22-at-22-52-19-Carpimovel-Carpintaria-e-Marcenaria.png",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Screenshot-2026-08-22-at-22-50-11-Carpimovel-Carpintaria-e-Marcenaria.png",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Foto-de-Capa-Carpimovel-02.jpg",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/4371CB47-492B-49BD-97DA-651AA50BD040-1.jpg",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Foto-de-Capa-Carpimovel-13.jpeg",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Foto-de-Capa-Carpimovel-07.jpg",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Foto-de-Capa-Carpimovel-10.jpg",
+  "https://www.carpimovel.pt/wp-content/uploads/2026/08/Foto-de-Capa-Carpimovel-12.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

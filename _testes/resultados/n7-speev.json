@@ -1,0 +1,16 @@
+{
+ "site": "http://speevclinica.pt",
+ "data": "2027-01-01T23:20:56.265Z",
+ "modo": "telemóvel",
+ "velocidade": 91,
+ "acessibilidade": 100,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "2.5 s",
+ "maior_conteudo": "3.0 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

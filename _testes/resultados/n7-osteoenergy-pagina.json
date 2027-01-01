@@ -1,0 +1,49 @@
+{
+ "site": "http://osteoenergy.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://osteoenergy.pt/",
+ "emails": [
+  "osteoenergy.clinica.ginasio@gmail.com"
+ ],
+ "telefones": [
+  "+351924358082",
+  "291534869",
+  "924 358 082"
+ ],
+ "instagram": [
+  "https://www.instagram.com/osteoenergy_exercicio_e_saude/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/OSTEOENERGY-Exerccio-e-Sade-108755291534869/",
+  "https://www.facebook.com/sharer/sharer.php?u="
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351960401152",
+  "https://wa.me/?text="
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "OSTEOENERGY | Clínica multidisciplinar e rede de ginásios em Évora",
+ "feito_com": null,
+ "imagens": [
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/oe-partilha.jpg",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/clinica-especialidades-capa.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/oe-esp-osteopatia-v2.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/e-3-fisioterapia.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/oe-esp-acupuntura-clara.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/pilates-clinico-pagina.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/clinica-especialidades-capa-1024x576.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/osteo1-circular-poente-03-gabinete-tratamento.jpg",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/osteo1-circular-poente-02-rececao-wordmark-parede-1024x577.jpg",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/osteo1-circular-poente-04-sala-yoga-colchoes.jpg",
+  "https://osteoenergy.pt/wp-content/uploads/2026/08/osteo2-bacelo-lonas-osteoenergy-evora-1024x768.webp",
+  "https://osteoenergy.pt/wp-content/uploads/2026/07/osteo3-pilates-premium-03-interior-cadillac-az-pilates-768x1024.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

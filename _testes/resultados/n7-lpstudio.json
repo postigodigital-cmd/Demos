@@ -1,0 +1,16 @@
+{
+ "site": "http://lpstudio.pt",
+ "data": "2027-01-01T23:22:57.314Z",
+ "modo": "telemóvel",
+ "velocidade": 44,
+ "acessibilidade": 82,
+ "boas_praticas": 62,
+ "seo": 92,
+ "primeiro_conteudo": "4.9 s",
+ "maior_conteudo": "5.0 s",
+ "tempo_total_bloqueio": "80 ms",
+ "estabilidade_cls": "0.431",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

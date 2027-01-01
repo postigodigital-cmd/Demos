@@ -1,0 +1,51 @@
+{
+ "site": "http://refugiodacalada.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.refugiodacalada.com/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "refugiodacalada@gmail.com",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 918447473",
+  "+351918447473",
+  "200000000",
+  "216071924",
+  "235202010",
+  "254535241"
+ ],
+ "instagram": [
+  "https://www.instagram.com/refugiodacalada/?igshid=MzRlODBiNWFlZA%3D%3D"
+ ],
+ "facebook": [
+  "https://www.facebook.com/refugiodacalada",
+  "https://www.facebook.com/wix"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de-de",
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": 2023,
+ "titulo": "Página inicial | Ref Gio Da Calada",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/2ea50a_4300bdd36d5445bf9263e7b89e935e72~mv2.png/v1/fill/w_200,h_89,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image.png",
+  "https://static.wixstatic.com/media/2ea50a_4be4d41dabac43288608e86fd673eabf~mv2.jpeg/v1/fill/w_80,h_55,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2ea50a_4be4d41dabac43288608e86fd673eabf~mv2.jpeg",
+  "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+  "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_39,h_39,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

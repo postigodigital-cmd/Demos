@@ -1,0 +1,129 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Manuel Meles",
+ "marca": "Manuel Meles",
+ "hero_pos": "74% center",
+ "sigla": "MM",
+ "local": "Bragança",
+ "etiqueta": "Máquinas · Bragança",
+ "cor": "#2C3A1C",
+ "acento": "#9A4312",
+ "titulo": "O trator parou? Diga‑nos onde está.",
+ "sub": "Venda e reparação de máquinas agrícolas e de obras públicas, em Bragança, desde 1972.",
+ "t_serv": "Da oficina ao campo",
+ "servicos": [
+  {
+   "nome": "Reparação na oficina",
+   "desc": "Máquinas novas e usadas",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Tubos hidráulicos",
+   "desc": "Fabrico e testes",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Tratores e alfaias",
+   "desc": "Claas, Kioti e outras marcas",
+   "ico": "loja"
+  },
+  {
+   "nome": "Ar condicionado",
+   "desc": "Carregamento para máquinas",
+   "ico": "neve"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1972",
+   "Em Bragança"
+  ],
+  [
+   "Claas e Kioti",
+   "Representante oficial no distrito"
+  ],
+  [
+   "Serralharia própria",
+   "Torno, fresadora e retificação"
+  ]
+ ],
+ "detalhe": [
+  "Que máquina é?",
+  [
+   "Trator",
+   "Alfaia",
+   "Máquina de obras",
+   "Outra"
+  ]
+ ],
+ "assistencia": [
+  "O que se passa?",
+  [
+   "Não arranca",
+   "Perde óleo",
+   "Um tubo rebentou",
+   "Quero a revisão"
+  ]
+ ],
+ "abre": "assistencia",
+ "dica": "Por exemplo: trator parado num lameiro, com fuga de óleo atrás",
+ "textos": {
+  "cta": [
+   "Pedir assistência",
+   "Assistência"
+  ],
+  "para_que": "Para que serviço?",
+  "local": [
+   "Onde está a máquina?",
+   "Localidade ou código postal",
+   "Local",
+   "Bragança"
+  ],
+  "l_pedir": "Experimente: fotografe a avaria ou a placa da máquina, diga onde está e veja como o pedido chega à oficina."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Um tubo rebentou",
+   "Vinhais · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Tratores e alfaias",
+   "Bragança",
+   2
+  ]
+ ],
+ "morada": "Rua Coronel Teófilo Morais 36, Zona Industrial das Cantarias, 5300-427 Bragança",
+ "telefone": "273 329 995",
+ "email": "mm@manuelmeles.com",
+ "horario": [
+  "Seg. a sex.: 9h–17h",
+  "Sábado: 10h–14h"
+ ],
+ "creditos": [
+  {
+   "autor": "Alvesgaspar",
+   "foto": "https://commons.wikimedia.org/wiki/File:Tractor_Vale_Pereiro_january_2022-2.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Martin Vorel",
+   "foto": "https://commons.wikimedia.org/wiki/File:Car_repair_shop.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Vyacheslav Argenberg",
+   "foto": "https://commons.wikimedia.org/wiki/File:Wooden_objects_and_tools_2%2C_Rostov-on-Don%2C_Russia.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Alvesgaspar, CC BY-SA 4.0; Martin Vorel, CC BY-SA 4.0; Vyacheslav Argenberg, CC BY 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

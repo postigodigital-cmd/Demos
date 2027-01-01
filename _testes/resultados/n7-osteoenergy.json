@@ -1,0 +1,16 @@
+{
+ "site": "http://osteoenergy.pt",
+ "data": "2027-01-01T23:21:03.496Z",
+ "modo": "telemóvel",
+ "velocidade": 90,
+ "acessibilidade": 97,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "2.4 s",
+ "maior_conteudo": "3.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

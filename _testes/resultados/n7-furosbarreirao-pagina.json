@@ -1,0 +1,40 @@
+{
+ "site": "https://furosbarreirao.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.furosbarreirao.pt/",
+ "emails": [
+  "sondagensbarreirao@gmail.com"
+ ],
+ "telefones": [
+  "205940141",
+  "219 610 571",
+  "219610571",
+  "244635108",
+  "261232876",
+  "280398143"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Captação de Água - Furos | Manuel Lourenço Barreirão",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/image1-1920w.jpg",
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/download+%282%29-188w.png",
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/image1-8faeb088-396w.jpg",
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/image-64e585e4-208w.jpg",
+  "https://le-de.cdn-website.com/md/dmtmpl/8cd40339-fc4d-4ef8-9d23-1f49a6ccabcf/dms3rep/multi/opt/empty_02-640w.png",
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/image1-640w.jpg",
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/image-640w.jpg",
+  "https://le-de.cdn-website.com/f745fe56b88b4c7f8e4112e14b63be20/dms3rep/multi/opt/download+%282%29-640w.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

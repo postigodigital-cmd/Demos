@@ -1,0 +1,24 @@
+{
+ "site": "https://nobelcannis.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.nobelcannis.com/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Nobel Cannis — Hotel & PetShop",
+ "feito_com": null,
+ "imagens": [
+  "https://storage.googleapis.com/gpt-engineer-file-uploads/VPPvGlB2cIPy2fCGDrRzgp9OEtj2/social-images/social-1779890505323-323627151_1348924679188097_737979658009899259_n.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

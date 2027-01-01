@@ -1,0 +1,42 @@
+{
+ "site": "https://caballosmarvao.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.caballosmarvao.com/",
+ "emails": [
+  "info@caballosmarvao.com"
+ ],
+ "telefones": [
+  "208727654",
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": true,
+ "linguas": [],
+ "ano_rodape": 2018,
+ "titulo": "Inicio - Caballos Marvao",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_trip-advisor.jpeg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao-2.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao-5.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao-3.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2022/07/LYR_CABALLOS_MARVAO_09_07_21_MG_2586-scaled.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao-4.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_1.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_3.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_2.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_4.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_5.jpg",
+  "https://www.caballosmarvao.com/wp-content/uploads/2018/06/caballos-marvao_8.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

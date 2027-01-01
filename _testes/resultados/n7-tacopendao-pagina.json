@@ -1,0 +1,48 @@
+{
+ "site": "https://tacopendao.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://tacopendao.pt",
+ "emails": [
+  "joseamericopendao@hotmail.com"
+ ],
+ "telefones": [
+  "+351915163062",
+  "+351919130573",
+  "255 255 255",
+  "915 163 062",
+  "919 130 573"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://facebook.com/tacopendao",
+  "https://www.facebook.com/tacopendao/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351919130573"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2022,
+ "titulo": "Tacopendão © Pavimentos em Madeira - Tacopendão",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/parquet-piscina.jpg",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-1.webp",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-2.jpg",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-3.webp",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-4.webp",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-5.webp",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-6.jpg",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-7.webp",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2023/11/servico-8.jpg",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2022/10/galeria-1-640x480.jpg",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2022/10/galeria-44-640x480.jpg",
+  "https://tacopendao.b-cdn.net/wp-content/uploads/2022/10/galeria-43-640x480.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

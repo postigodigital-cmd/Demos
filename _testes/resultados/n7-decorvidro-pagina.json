@@ -1,0 +1,44 @@
+{
+ "site": "https://decorvidro.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://decorvidro.pt/pt/",
+ "emails": [
+  "bootstrap-icons@1.11.3",
+  "bootstrap@5.3.3",
+  "info@decorvidro.pt"
+ ],
+ "telefones": [
+  "+351 289 571 072"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt"
+ ],
+ "ano_rodape": 2027,
+ "titulo": "Decorvidro — Indústria e Transformação de Vidro | Albufeira, Algarve",
+ "feito_com": null,
+ "imagens": [
+  "https://decorvidro.pt/assets/img/log2007.webp",
+  "https://decorvidro.pt/assets/img/bg.webp",
+  "https://decorvidro.pt/assets/img/30anos_Verde2.webp",
+  "https://decorvidro.pt/assets/img/produtos/62.webp",
+  "https://decorvidro.pt/assets/img/produtos/63.webp",
+  "https://decorvidro.pt/assets/img/produtos/64.webp",
+  "https://decorvidro.pt/assets/img/produtos/65.webp",
+  "https://decorvidro.pt/assets/img/produtos/66.webp",
+  "https://decorvidro.pt/assets/img/produtos/36-tb.webp",
+  "https://decorvidro.pt/assets/img/produtos/83-tb.webp",
+  "https://decorvidro.pt/assets/img/produtos/48-tb.webp",
+  "https://decorvidro.pt/assets/img/produtos/87-tb.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

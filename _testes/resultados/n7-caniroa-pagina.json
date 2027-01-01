@@ -1,0 +1,50 @@
+{
+ "site": "https://caniroa.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://caniroa.com",
+ "emails": [
+  "caniroadogcenter@gmail.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "923076923",
+  "966513223"
+ ],
+ "instagram": [
+  "https://www.instagram.com/caniroahoteletreinodecaes/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Caniroa.Hotelparacaes.e.Treinodecaes",
+  "https://www.facebook.com/Caniroa.Hotelparacaes.e.Treinodecaes/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351966513223&amp;text=Ol%C3%A1%20%20Caniroa.%20Gostaria%20de%20fazer%20uma%20reserva%20para%20o%20meu%20c%C3%A3o.%20",
+  "https://api.whatsapp.com/send?phone=351966513223&amp;text=Ol%C3%A1%20Caniroa%20gostaria%20de%20fazer%20uma%20reserva%20para%20o%20meu%20c%C3%A3o."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Caniroa Hotel e Treino de Cães, Lda. Lisboa, Oeiras, Cartaxo, Santarém",
+ "feito_com": null,
+ "imagens": [
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-10.jpg?fit=1200%2C675&ssl=1",
+  "https://caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-10.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/12/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-20.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-11.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/12/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-21.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Treino-de-Caes-Caniroa-Trabalho-Exercicio-e-Diversao-do-Cao-Labrador-Retriever.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-12.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-13.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-14.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-15.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/10/Treino-de-Caes-Caniroa-Trabalho-Exercicio-e-Diversao-7.jpg",
+  "https://i0.wp.com/caniroa.com/wp-content/uploads/2026/05/Caniroa-Hotel-para-Caes-e-Treino-de-Caes-16.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

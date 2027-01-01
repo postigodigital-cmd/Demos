@@ -1,0 +1,31 @@
+{
+ "site": "http://www.pereiraefilhos.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://pereiraefilhos.com/",
+ "emails": [
+  "geral@pereiraefilhos.com"
+ ],
+ "telefones": [
+  "+351 273 313 133",
+  "967345317"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/PereiraeFilhos/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2011,
+ "titulo": "Pereira & Filhos, Lda. – Alumínios e PVC (Sistema KOMMERLING)",
+ "feito_com": "WordPress 5.4.2",
+ "imagens": [
+  "https://pereiraefilhos.com/wp-content/plugins/revslider/public/assets/assets/transparent.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

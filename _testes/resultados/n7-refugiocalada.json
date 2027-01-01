@@ -1,0 +1,16 @@
+{
+ "site": "http://refugiodacalada.com",
+ "data": "2027-01-01T23:21:41.339Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 93,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "9.5 s",
+ "tempo_total_bloqueio": "170 ms",
+ "estabilidade_cls": "0.024",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

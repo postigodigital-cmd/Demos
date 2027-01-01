@@ -1,0 +1,43 @@
+{
+ "site": "https://aluminiossouto.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://aluminiossouto.com",
+ "emails": [
+  "atsouto@gmail.com",
+  "nome@exemplo.pt"
+ ],
+ "telefones": [
+  "+351910539930",
+  "910 539 930"
+ ],
+ "instagram": [
+  "https://www.instagram.com/aluminios_souto/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Caixilharia em Alumínio, PVC, Estores, Portões e Automatismos - Alumínios Souto",
+ "feito_com": null,
+ "imagens": [
+  "https://aluminiossouto.com/assets/imagens/solucoes/janelas.jpg",
+  "https:///assets/imagens/paginas/winbel-w76-plus.webp",
+  "https:///assets/imagens/paginas/porta-bramolde.jpg",
+  "https:///assets/imagens/paginas/estores.jpg",
+  "https:///assets/imagens/paginas/portao-seccionado-lm-perfis.jpg",
+  "https:///assets/imagens/paginas/portadas-souto-fachada.jpg",
+  "https:///assets/imagens/paginas/automatismos.jpg",
+  "https:///assets/imagens/oficina-aluminios-souto.webp",
+  "https:///assets/imagens/marcas-parceiros/Lingote.png",
+  "https:///assets/imagens/marcas-parceiros/Alualpha.png",
+  "https:///assets/imagens/marcas-parceiros/GNS.png",
+  "https:///assets/imagens/marcas-parceiros/Wurth.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://bordafeira.com",
+ "data": "2027-01-01T23:26:24.795Z",
+ "modo": "telemóvel",
+ "velocidade": 92,
+ "acessibilidade": 96,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "1.8 s",
+ "maior_conteudo": "3.3 s",
+ "tempo_total_bloqueio": "60 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,48 @@
+{
+ "site": "https://sondaloulefurosdeagua.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.sondaloulefurosdeagua.pt/",
+ "emails": [
+  "geral@sondaloule.com"
+ ],
+ "telefones": [
+  "216424558",
+  "220953021",
+  "230188837",
+  "255342065",
+  "280525824",
+  "289 415 712"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://facebook.com/SondaLoul%C3%A9-Lda-303047143044194",
+  "https://www.facebook.com/profile.php?id=100042894747286"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "pt",
+  "x-default"
+ ],
+ "ano_rodape": 2027,
+ "titulo": "Sondagens e Furos Artesianos - Captações de Água | SondaLoulé",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/752-228w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/516-30w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/519-30w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/358-640w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/878-1920w-144w.webp",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/752-640w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/516-640w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/519-640w.png",
+  "https://le-de.cdn-website.com/4174d7bfbf9e45b9867d85d238e0b50e/dms3rep/multi/opt/878-1920w-640w.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

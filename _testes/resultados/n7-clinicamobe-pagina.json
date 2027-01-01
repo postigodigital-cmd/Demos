@@ -1,0 +1,39 @@
+{
+ "site": "https://clinicamobe.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://clinicamobe.pt",
+ "emails": [
+  "geral@clinicamobe.pt"
+ ],
+ "telefones": [
+  "925 743 402"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinicamobe_evora/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/p/Cl%C3%ADnica-MOBE-Movimento-e-Bem-estar-61561394957366/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "MOBE – Movimento & Bem-Estar",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://clinicamobe.pt/wp-content/plugins/elementor/assets/images/placeholder.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/04/Artboard-30-copy-5.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/04/Artboard-30-copy-2.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/04/Artboard-30-copy.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/04/Artboard-30-copy-3.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/04/Artboard-30-copy-4.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/04/Artboard-30.png",
+  "https://clinicamobe.pt/wp-content/uploads/2024/02/parcerias-e-protocolos23-e1712832509606-1024x246.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

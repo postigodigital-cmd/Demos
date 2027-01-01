@@ -1,0 +1,16 @@
+{
+ "site": "https://cvcapelas.pt",
+ "data": "2027-01-01T23:22:43.917Z",
+ "modo": "telemóvel",
+ "velocidade": 74,
+ "acessibilidade": 47,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "1.5 s",
+ "maior_conteudo": "8.3 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

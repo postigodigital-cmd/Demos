@@ -1,0 +1,16 @@
+{
+ "site": "http://educaplenitus.com",
+ "data": "2027-01-01T23:21:13.791Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 88,
+ "boas_praticas": 76,
+ "seo": 92,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "4.6 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

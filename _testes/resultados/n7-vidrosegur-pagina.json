@@ -1,0 +1,36 @@
+{
+ "site": "https://vidrosegur.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vidrosegur.pt",
+ "emails": [],
+ "telefones": [
+  "289 411 707",
+  "289 415 327"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "VidroSegur » Vidreira do Algarve » Vanguarda da Indústria do Vidro »",
+ "feito_com": null,
+ "imagens": [
+  "https:///images/vidro1/vidros_laminados18.jpg",
+  "https:///images/vidro2/fachadas_vidro3.jpg",
+  "https:///images/vidro3/guarda_escadas_vidro18.jpg",
+  "https:///images/vidro4/coberturas_claraboias_vidro7.jpg",
+  "https:///images/vidro5/espelhos2.jpg",
+  "https:///images/vidro6/resguardos_vidro_duche2.jpg",
+  "https:///images/vidro7/balcoes_vidro7.jpg",
+  "https:///images/vidro8/degraus_vidro5.jpg",
+  "https:///images/vidro9/oculos_piscina8.jpg",
+  "https:///images/vidro10/acessorios_vidro1.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

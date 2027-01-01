@@ -1,0 +1,16 @@
+{
+ "site": "https://norbertovidros.pt",
+ "data": "2027-01-01T23:28:04.047Z",
+ "modo": "telemóvel",
+ "velocidade": 67,
+ "acessibilidade": 93,
+ "boas_praticas": 96,
+ "seo": 36,
+ "primeiro_conteudo": "1.0 s",
+ "maior_conteudo": "2.9 s",
+ "tempo_total_bloqueio": "2,680 ms",
+ "estabilidade_cls": "0.008",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "http://penicheonsurf.com",
+ "data": "2027-01-01T23:22:19.331Z",
+ "modo": "telemóvel",
+ "velocidade": 64,
+ "acessibilidade": 93,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "5.0 s",
+ "maior_conteudo": "6.9 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,69 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Centro Académico da Solum",
+ "marca": "CAS",
+ "local": "Coimbra",
+ "cor": "#1D3557",
+ "acento": "#A1431B",
+ "etiqueta": "Explicações",
+ "kicker": "Explicações e sala de estudo · Coimbra",
+ "titulo": "Teste à vista? Marque já a explicação.",
+ "sub": "Explicações do básico ao superior, sala de estudo e aulas ao domicílio ou online.",
+ "k_serv": "Apoio ao estudo",
+ "t_serv": "De que precisa o aluno?",
+ "servicos": [
+  {
+   "nome": "Explicações",
+   "desc": "Aulas particulares ou em pequenos grupos",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Sala de estudo",
+   "desc": "Até ao 7.º ano",
+   "img": "img/u0.jpg"
+  },
+  {
+   "nome": "Ao domicílio",
+   "desc": "O explicador vai até si",
+   "img": "img/u0.jpg"
+  },
+  {
+   "nome": "Línguas e formações",
+   "desc": "Inglês, francês, alemão e português para Erasmus",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Informações: 913 735 991"
+ ],
+ "telefone": "913 735 991",
+ "morada": "Centro Comercial Gira Solum, lojas 324 e 325, piso 3, Coimbra",
+ "linguas": "PT · EN",
+ "cta1": "Pedir explicação",
+ "cta_curto": "Pedir",
+ "destaques": [
+  "📚 Do básico ao superior",
+  "💻 Presencial ou online",
+  "🏠 Ao domicílio",
+  "📍 Solum, Coimbra"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "5,0",
+   "total": 16
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Muhamad Izzul Fiqih",
+   "foto": "https://commons.wikimedia.org/wiki/File:Taklim_di_Pesantren_01.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Muhamad Izzul Fiqih, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

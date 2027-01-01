@@ -1,0 +1,82 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Self Made Couture",
+ "marca": "Self Made",
+ "local": "Braga",
+ "cor": "#3B1F33",
+ "acento": "#A23A5E",
+ "etiqueta": "Escola de costura",
+ "kicker": "Aulas de costura · Braga",
+ "titulo": "“Fui eu que fiz.” Aprenda a costurar em Braga.",
+ "sub": "Aulas de costura para adultos e crianças, workshops de três horas e atelier, em Braga.",
+ "k_serv": "Aulas e atelier",
+ "t_serv": "O que quer fazer com as suas mãos?",
+ "servicos": [
+  {
+   "nome": "Workshops de 3 horas",
+   "desc": "Leva para casa o que fez",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Aulas para adultos",
+   "desc": "Do primeiro ponto ao molde",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Atelier",
+   "desc": "Peças por medida e roupa com nova vida",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Aulas para crianças",
+   "desc": "Dos 7 aos 12 anos",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Segunda: 15h–19h",
+  "Ter. a sex.: 10h–13h e 15h–19h",
+  "Sábado: 10h–13h"
+ ],
+ "telefone": "910 207 740",
+ "morada": "Braga",
+ "linguas": "PT",
+ "cta1": "Pedir vaga",
+ "cta_curto": "Inscrever",
+ "destaques": [
+  "🧵 Uma máquina por aluno",
+  "🧒 Dos 7 aos 12 anos",
+  "✂️ Workshops de 3 horas",
+  "📍 Braga"
+ ],
+ "creditos": [
+  {
+   "autor": "Tadeáš Bednarz",
+   "foto": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_05.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Many_colorful_threads_are_arranged_on_a_table_for_sewing_and_crafting_activities.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Tadeáš Bednarz",
+   "foto": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_09.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Yemi festus",
+   "foto": "https://commons.wikimedia.org/wiki/File:Cloths_Tailoring.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Tadeáš Bednarz, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

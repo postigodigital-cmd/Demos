@@ -1,0 +1,16 @@
+{
+ "site": "http://nunesenunes.pt",
+ "data": "2027-01-01T23:20:46.982Z",
+ "modo": "telemóvel",
+ "velocidade": 69,
+ "acessibilidade": 57,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "6.9 s",
+ "tempo_total_bloqueio": "140 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

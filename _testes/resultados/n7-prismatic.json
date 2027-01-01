@@ -1,0 +1,16 @@
+{
+ "site": "https://prismatic.pt",
+ "data": "2027-01-01T23:21:08.922Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 77,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "4.7 s",
+ "maior_conteudo": "4.8 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

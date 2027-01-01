@@ -1,0 +1,62 @@
+{
+ "site": "http://naturexperience.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.naturexperience.pt/",
+ "emails": [
+  "info@meusite.com",
+  "info@naturexperience.pt",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351913959659",
+  "216071924",
+  "235202010",
+  "240000000",
+  "246737328",
+  "254535241"
+ ],
+ "instagram": [
+  "http://instagram.com/naturexperience",
+  "http://www.instagram.com/naturexperience"
+ ],
+ "facebook": [
+  "http://facebook.com/naturexperience",
+  "https://www.facebook.com/naturexperience"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351913959659"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en-us",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Naturexperience - Surf | Escalada | Team Building |  Portugal",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/55fcdc_117382f78569495b803c9c2bd715fea9~mv2.png/v1/fill/w_113,h_80,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/NE%20PNG2.png",
+  "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Facebook.png",
+  "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Instagram.png",
+  "https://static.wixstatic.com/media/a8d7a47b82bc4083afc6fbc2275498c7.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tripadvisor.png",
+  "https://static.wixstatic.com/media/55fcdc_bbbbf4aab19d4b999f063993f3f8ffd9~mv2.jpg/v1/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Surf_edited.jpg",
+  "https://static.wixstatic.com/media/55fcdc_9a42d181f17d476d83f1f26aef4a2fc7~mv2.jpg/v1/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Escalada%202_edited.jpg",
+  "https://static.wixstatic.com/media/55fcdc_01632e048b6e4b6fbe4afa5cb6c87408~mv2.jpg/v1/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bruno%20David%2003.jpg",
+  "https://static.wixstatic.com/media/55fcdc_9178ecdfc1f94e489dc1679ac85681b8~mv2.jpg/v1/crop/x_0,y_7,w_455,h_414/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/kite2.jpg",
+  "https://static.wixstatic.com/media/55fcdc_f2b8090224f84e48b022f80510b0c92a~mv2.jpg/v1/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/nazare.jpg",
+  "https://static.wixstatic.com/media/55fcdc_0fad3ef0c5554718bf8f593eeedfcdde~mv2.jpg/v1/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_4622_edited_edited.jpg",
+  "https://static.wixstatic.com/media/55fcdc_8fe5b24c1f6e4005aff01fb4350b70d1~mv2.jpg/v1/fill/w_320,h_200,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/thumbnail_IMG_0777_edited_edited.jpg",
+  "https://static.wixstatic.com/media/55fcdc_855b96f3c6a64bfeaa01dce5b04d7280~mv2.png/v1/fill/w_210,h_149,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/55fcdc_855b96f3c6a64bfeaa01dce5b04d7280~mv2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

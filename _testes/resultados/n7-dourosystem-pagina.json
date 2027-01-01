@@ -1,0 +1,42 @@
+{
+ "site": "http://www.dourosystem.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.dourosystem.com/",
+ "emails": [
+  "dourosystem@gmail.com"
+ ],
+ "telefones": [
+  "259 346 519",
+  "935 456 487"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/groups/130624217088613/?fref=ts",
+  "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.dourosystem.com%2Findex"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2025,
+ "titulo": "Douro System - Caixilharias",
+ "feito_com": null,
+ "imagens": [
+  "https://www.dourosystem.com/themes/shop/images/default.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/brisas-solares25813_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/estores-interiores-e-exteriores11378_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/janelas-em-aluminio16446_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/janelas-em-pvc6436_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/novas-coleccoes-de-portas28010_w-1200-h-500-a-c-zc-1.png",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/portadas-em-aluminio33764_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/portas-de-entrada29216_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/portoes-exteriores586_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/tim.phpuploads/slides/2017/10/portoes-seccionados8809_w-1200-h-500-a-c-zc-1.jpg",
+  "https://www.dourosystem.com/uploads/paginas/2017/10/secimg259638612902.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

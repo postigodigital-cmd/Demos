@@ -1,0 +1,34 @@
+{
+ "site": "https://bordafeira.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.bordafeira.com/",
+ "emails": [
+  "bordafeira@hotmail.com",
+  "email@empresa.pt"
+ ],
+ "telefones": [
+  "+351256802927",
+  "+351913260711",
+  "+351916673781",
+  "256 802 927",
+  "913 260 711",
+  "916 673 781"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Bordados Personalizados | Fábrica em Santa Maria da Feira | Bordafeira",
+ "feito_com": null,
+ "imagens": [
+  "https://www.bordafeira.pt/opengraph-image?52e5f79a9c4b94d2"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

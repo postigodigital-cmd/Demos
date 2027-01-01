@@ -1,0 +1,16 @@
+{
+ "site": "http://clinicavetdopaim.pt",
+ "data": "2027-01-01T23:22:29.845Z",
+ "modo": "telemóvel",
+ "velocidade": 79,
+ "acessibilidade": 85,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "3.6 s",
+ "maior_conteudo": "3.8 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

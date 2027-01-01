@@ -1,0 +1,30 @@
+{
+ "site": "http://soesgotos.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://soesgotos.com/",
+ "emails": [],
+ "telefones": [
+  "968 994 337"
+ ],
+ "instagram": [
+  "https://www.instagram.com/soesgotos/"
+ ],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351968994337?text=Ol%C3%A1%2C%20preciso%20de%20um%20canalizador%20em%20Lisboa."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Canalizador em Lisboa 24h | Só Esgotos | 968 994 337",
+ "feito_com": null,
+ "imagens": [
+  "https://soesgotos.com/so-esgotos.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

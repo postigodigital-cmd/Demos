@@ -1,0 +1,16 @@
+{
+ "site": "https://clinicadosorriso.pt",
+ "data": "2027-01-01T23:22:14.507Z",
+ "modo": "telemóvel",
+ "velocidade": 45,
+ "acessibilidade": 88,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "3.9 s",
+ "maior_conteudo": "5.5 s",
+ "tempo_total_bloqueio": "800 ms",
+ "estabilidade_cls": "0.065",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

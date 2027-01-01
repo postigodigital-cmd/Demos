@@ -1,0 +1,16 @@
+{
+ "site": "https://vidreira-algarvia.pt",
+ "data": "2027-01-01T23:27:22.396Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 78,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "2.8 s",
+ "maior_conteudo": "14.2 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0.145",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

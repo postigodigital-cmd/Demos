@@ -1,0 +1,47 @@
+{
+ "site": "https://prismatic.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://prismatic.pt",
+ "emails": [
+  "geral@prismatic.pt"
+ ],
+ "telefones": [
+  "+351 925 307 144",
+  "+351925307144",
+  "925 307 144"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/people/Prismatic-Impermabiliza%C3%A7%C3%B5es-e-Pavimentos/61580670719074/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.28.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.29.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.31-1.jpeg"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Prismatic | Impermeabilização e soluções de infiltração",
+ "feito_com": "Site Kit by Google 1.193.0",
+ "imagens": [
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.32-10.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2025/06/impermeabilizando-768x628.webp",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.32-4-484x460.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.33-1-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.32-10-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.35-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/prismatic-impermabilizacoes-1-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.28-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.29-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.31-1-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.31-300x300.jpeg",
+  "https://prismatic.pt/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-05-at-19.42.32-1-300x300.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

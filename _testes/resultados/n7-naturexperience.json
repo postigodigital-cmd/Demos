@@ -1,0 +1,16 @@
+{
+ "site": "http://naturexperience.pt",
+ "data": "2027-01-01T23:21:44.948Z",
+ "modo": "telemóvel",
+ "velocidade": 75,
+ "acessibilidade": 94,
+ "boas_praticas": 62,
+ "seo": 92,
+ "primeiro_conteudo": "3.0 s",
+ "maior_conteudo": "5.1 s",
+ "tempo_total_bloqueio": "90 ms",
+ "estabilidade_cls": "0.041",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

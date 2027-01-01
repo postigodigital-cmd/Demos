@@ -1,0 +1,44 @@
+{
+ "site": "https://vidrossonoba.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.vidrossonoba.pt/",
+ "emails": [
+  "geral@vidrossonoba.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "289 095 247",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Vidrossonoba-LDA-556464747753915/",
+  "https://www.facebook.com/profile.php?id=100054484599882"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Vidrossonoba - soluções completas em vidro e alumínio",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://www.vidrossonoba.pt/wp-content/uploads/2015/10/vidrossonoba_home_01.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2017/01/vidrossonoba_vidros_home-1500x630.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/slide-wc-protection-1500x630.jpg.webp",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/espelhos-wc-1400x630.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2015/10/cropped-hand-of-a-carpenter-845x321.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/resguardos-wc-1400x630.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/pool-protection-glass-1400x630.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/tampos-vidro-1500x630.jpg.webp",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/sistemas-de-correr-1500x630.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2018/02/portas-proteccao-1500x630.jpg",
+  "https://www.vidrossonoba.pt/wp-content/uploads/2022/12/vidrossonoba_faro_H_white-footer.png.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

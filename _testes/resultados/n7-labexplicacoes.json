@@ -1,0 +1,16 @@
+{
+ "site": "http://laboratoriodeexplicacoes.pt",
+ "data": "2027-01-01T23:21:36.665Z",
+ "modo": "telemóvel",
+ "velocidade": 79,
+ "acessibilidade": 86,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "2.5 s",
+ "maior_conteudo": "4.4 s",
+ "tempo_total_bloqueio": "40 ms",
+ "estabilidade_cls": "0.005",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

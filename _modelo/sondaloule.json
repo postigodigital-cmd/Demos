@@ -1,0 +1,125 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "SondaLoulé",
+ "marca": "SondaLoulé",
+ "sigla": "SL",
+ "local": "Loulé",
+ "etiqueta": "Furos de água · Algarve",
+ "cor": "#1E3D4D",
+ "acento": "#9A4A12",
+ "titulo": "Água no seu terreno: comece pelo mapa.",
+ "sub": "Furos, captações de água e apoio no licenciamento, no Algarve e no Baixo Alentejo, desde 1999.",
+ "t_serv": "Do estudo à água",
+ "servicos": [
+  {
+   "nome": "Captação de água",
+   "desc": "Para casa, rega ou gado",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Furos para agricultura",
+   "desc": "Água para quem cultiva",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Sondagens e fundações",
+   "desc": "Para obra e terreno",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Licenciamento",
+   "desc": "Apoio com os papéis do furo",
+   "ico": "doc"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 1999",
+   "Com sede em Loulé"
+  ],
+  [
+   "Engenheira geóloga",
+   "A tempo inteiro na equipa"
+  ],
+  [
+   "Orçamento gratuito",
+   "Com apoio no licenciamento"
+  ]
+ ],
+ "detalhe": [
+  "Para que é a água?",
+  [
+   "Casa",
+   "Rega",
+   "Animais",
+   "Piscina ou jardim"
+  ]
+ ],
+ "assistencia": [
+  "De que precisa?",
+  [
+   "Legalizar um furo",
+   "Pedir a licença",
+   "Dúvida sobre o terreno",
+   "Outro assunto"
+  ]
+ ],
+ "dica": "Por exemplo: terreno de 5.000 m², sem furo, perto da estrada",
+ "textos": {
+  "local": [
+   "Onde é o terreno?",
+   "Localidade ou código postal",
+   "Local",
+   "Loulé"
+  ],
+  "l_pedir": "Experimente: junte uma fotografia do terreno ou da planta, diga para que é a água e veja como o pedido chega à empresa."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Captação de água",
+   "São Brás de Alportel · 2 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Licenciamento",
+   "Almodôvar",
+   2
+  ]
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,6",
+   "total": 13
+  }
+ ],
+ "morada": "Vale da Rosa, CX. P. 198-A, São Clemente, 8100-331 Loulé",
+ "telefone": "917 268 792",
+ "email": "geral@sondaloule.com",
+ "creditos": [
+  {
+   "autor": "Flocci Nivis",
+   "foto": "https://commons.wikimedia.org/wiki/File:20220709_Irrigation_pump.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "NRCS Oregon",
+   "foto": "https://commons.wikimedia.org/wiki/File:Agency_Plains_Irrigation_Improvements_for_Water_Quality_-_52063743097.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Szemes Elek",
+   "foto": "https://commons.wikimedia.org/wiki/File:Baktal%C3%B3r%C3%A1nth%C3%A1za%2C_Hungary_-_panoramio_%2841%29.jpg",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Flocci Nivis, CC BY 4.0; NRCS Oregon, CC BY 2.0; Szemes Elek, CC BY-SA 3.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

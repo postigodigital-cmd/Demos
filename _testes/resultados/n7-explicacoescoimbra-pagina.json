@@ -1,0 +1,44 @@
+{
+ "site": "http://explicacoes-coimbra.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.explicacoes-coimbra.pt/",
+ "emails": [
+  "contato@exemplo.pt"
+ ],
+ "telefones": [
+  "200000036",
+  "200000271",
+  "200000286",
+  "201541659",
+  "201781688",
+  "209.198.140"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "www.explicacoes-coimbra.pt",
+ "feito_com": "Webnode 2",
+ "imagens": [
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000076-95f6295f67/700/H.jpeg?ph=7789daeaa1",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000214-b4dd2b4ddf/CE1.png",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000056-1ae231ae24/a.png",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000076-95f6295f67/H.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000160-c8113c8115/a-9.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000170-5abfe5ac0b/A-7.png",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000162-eb5cbeb5cd/a-66.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000136-d6eb2d6eb4/d.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000126-e19efe19f1/Isabel.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000124-07c0307c05/Andreia.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000128-65c4a65c4c/Joana.jpeg",
+  "https://7789daeaa1.clvaw-cdnwnd.com/07c08443b260c0069d5521041b6bad30/200000210-217b2217b5/A-31.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://mcorredora.com",
+ "data": "2027-01-01T23:26:25.199Z",
+ "modo": "telemóvel",
+ "velocidade": 76,
+ "acessibilidade": 99,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "2.4 s",
+ "maior_conteudo": "5.5 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0.016",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

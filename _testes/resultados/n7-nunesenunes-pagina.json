@@ -1,0 +1,38 @@
+{
+ "site": "http://nunesenunes.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://nunesenunes.pt/",
+ "emails": [
+  "gasnunes@nunesenunes.pt",
+  "geral@nunesenunes.pt",
+  "pedidosdegas@nunesenunes.pt",
+  "select2@4.1.0-rc.0"
+ ],
+ "telefones": [
+  "272 326 128",
+  "274 602 002"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/nunesenuneslda"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Instalação redes Gás, instalações elétricas, climatização, energias renováveis",
+ "feito_com": null,
+ "imagens": [
+  "https://nunesenunes.pt/showthumb.aspx?maxsize=540&img=default.jpg",
+  "https://nunesenunes.pt/images/nunesenunes_pagamento.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

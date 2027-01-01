@@ -1,0 +1,48 @@
+{
+ "site": "https://trelaamarela.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://trelaamarela.pt",
+ "emails": [
+  "joanavilela@trelaamarela.pt"
+ ],
+ "telefones": [
+  "+351938503142",
+  "204489775",
+  "255234741",
+  "938503142"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://trelaamarela.pt/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css?ver=4.47"
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "en",
+  "es",
+  "fr"
+ ],
+ "ano_rodape": null,
+ "titulo": "Trela Amarela | Hotel e Cuidados para Animais em Santarém",
+ "feito_com": "WordPress 7.0.9",
+ "imagens": [
+  "https://trelaamarela.pt/wp-content/uploads/2026/02/particles_2.png",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/Osso-de-brincar-para-cao.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/Linha-pontilhada-decorativa.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/particles_6-1-1.png",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/Design-sem-nome-2-1.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/04/Ilustracao-de-hotel-para-animais-de-estimacao.png",
+  "https://trelaamarela.pt/wp-content/uploads/2026/04/Pessoa-a-cumprimentar-com-cao-ao-colo.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/04/Pessoa-a-dar-banho-a-cao-com-espuma.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/04/Casota-de-cao-com-placa.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/Dois-caes-deitados-ao-sol-em-espaco-exterior-com-terra-e-relva-1024x683.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/Cao-castanho-a-brincar-com-bola-em-espaco-exterior-1024x683.webp",
+  "https://trelaamarela.pt/wp-content/uploads/2026/03/Espaco-exterior-de-recreio-com-zonas-de-terra-e-relva-vedadas-1024x683.webp"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

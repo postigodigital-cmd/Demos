@@ -1,0 +1,16 @@
+{
+ "site": "https://nobelcannis.com",
+ "data": "2027-01-01T23:21:26.750Z",
+ "modo": "telemóvel",
+ "velocidade": 60,
+ "acessibilidade": 94,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "5.4 s",
+ "maior_conteudo": "15.3 s",
+ "tempo_total_bloqueio": "110 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

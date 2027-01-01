@@ -1,0 +1,16 @@
+{
+ "site": "http://cvpopulo.com",
+ "data": "2027-01-01T23:22:49.451Z",
+ "modo": "telemóvel",
+ "velocidade": 96,
+ "acessibilidade": 96,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "1.3 s",
+ "maior_conteudo": "2.8 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

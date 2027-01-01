@@ -1,0 +1,16 @@
+{
+ "site": "http://clinicadorossio.pt",
+ "data": "2027-01-01T23:21:12.501Z",
+ "modo": "telemóvel",
+ "velocidade": 50,
+ "acessibilidade": 86,
+ "boas_praticas": 83,
+ "seo": 61,
+ "primeiro_conteudo": "7.1 s",
+ "maior_conteudo": "14.1 s",
+ "tempo_total_bloqueio": "300 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

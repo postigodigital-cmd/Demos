@@ -1,0 +1,35 @@
+{
+ "site": "https://carpintarialousado.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://carpintarialousado.com",
+ "emails": [
+  "carpintarialousado@hotmail.com"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "231 504 170",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Carpintaria Lousado – Soluções em Madeira",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://carpintarialousado.com/wp-content/uploads/2022/02/5sl.jpg",
+  "https://carpintarialousado.com/wp-content/uploads/2022/02/sl03.jpg",
+  "https://carpintarialousado.com/wp-content/uploads/2022/02/sl04.jpg",
+  "https://carpintarialousado.com/wp-content/uploads/2022/02/sl05.jpg",
+  "https://carpintarialousado.com/wp-content/uploads/2022/02/sl06.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

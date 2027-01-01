@@ -1,0 +1,44 @@
+{
+ "site": "https://estoreseciareparacoes.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://estoreseciareparacoes.pt",
+ "emails": [
+  "geral@estoreseciareparacoes.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "910 413 230",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351910413230?text=Ol%C3%A1%2C%20pretendo%20assist%C3%AAncia%20para%20um%20estore.%0ALocalidade%3A%20%0ATipo%20(manual%20ou%20el%C3%A9trico)%3A%20%0AProblema%3A%20%0AVou%20enviar%20uma%20fotografia%20do%20estore."
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Estores e Cia Reparações",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/09/1000025116-scaled.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/09/1000025115-scaled.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/09/1000025117-scaled.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/09/1000023552.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/09/1000024273.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/3207.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/3208.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/3209.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/estores-trabalho-estrutura.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/estores-trabalho-janela.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/78.jpg",
+  "https://estoreseciareparacoes.pt/wp-content/uploads/2026/10/84.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

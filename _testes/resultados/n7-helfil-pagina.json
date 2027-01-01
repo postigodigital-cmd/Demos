@@ -1,0 +1,44 @@
+{
+ "site": "http://helfil.eu",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://helfil.eu/",
+ "emails": [
+  "helfil.casa@gmail.com",
+  "wght@100..900",
+  "wght@200..700"
+ ],
+ "telefones": [
+  "209320450",
+  "216008156",
+  "220444020",
+  "236734828",
+  "237234522",
+  "245548025"
+ ],
+ "instagram": [
+  "https://instagram.com/helfil.casa/",
+  "https://www.instagram.com/helfil.casa/?hl=pt"
+ ],
+ "facebook": [
+  "https://facebook.com/",
+  "https://facebook.com/helfil.tudoparaacasa/",
+  "https://www.facebook.com/helfil.tudoparaacasa/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Home",
+ "feito_com": null,
+ "imagens": [
+  "https://irp.cdn-website.com//7def84f6/dms3rep/multi/opt/Sem+t%C3%ADtulo%C3%A7-120w.png",
+  "https://irp.cdn-website.com//7def84f6/dms3rep/multi/opt/Sem+t%C3%ADtulo%C3%A7-277w.png",
+  "https://irp.cdn-website.com/7def84f6/dms3rep/multi/opt/IMG_20251223_174732-575h.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

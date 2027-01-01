@@ -1,0 +1,48 @@
+{
+ "site": "https://afonsoirmaos.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://afonsoirmaos.pt",
+ "emails": [
+  "geral@afonsoirmaos.pt"
+ ],
+ "telefones": [
+  "+351273381217",
+  "273 381 217",
+  "276 328 666",
+  "278 265 380",
+  "285714286",
+  "966 272 665"
+ ],
+ "instagram": [
+  "https://www.instagram.com/afonso__irmaos_lda/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/afonsoirmaos/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Afonso & Irmãos, Lda. - John Deere Trás-os-Montes",
+ "feito_com": "All in One SEO (AIOSEO) 4.9.3",
+ "imagens": [
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/05/yamaha-10-scaled.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/01/tratores-premium-banner.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2022/04/r2g034353_lsc_large_large_98a2ad9e91ac21029550ee1c4701284f9fdfd9d7.webp",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/04/t5-95-7-576x1024.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/01/fotos-brevemente-1024x576.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/04/jd6110m-5-1024x819.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/04/jd6230-4-768x1024.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/04/cronos80-3-768x1024.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/01/NWTN55-2-768x1024.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2026/01/McCormickCX1051-768x1024.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2022/04/273176480_4804619952959368_5832285455085841510_n-1024x767.jpg",
+  "https://afonsoirmaos.pt/wp-content/uploads/2025/05/versao-thumbnail.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

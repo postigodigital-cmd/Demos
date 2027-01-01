@@ -1,0 +1,16 @@
+{
+ "site": "https://decorvidro.pt",
+ "data": "2027-01-01T23:27:51.388Z",
+ "modo": "telemóvel",
+ "velocidade": 81,
+ "acessibilidade": 89,
+ "boas_praticas": 100,
+ "seo": 91,
+ "primeiro_conteudo": "3.7 s",
+ "maior_conteudo": "3.7 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

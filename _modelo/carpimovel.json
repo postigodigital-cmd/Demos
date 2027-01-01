@@ -1,0 +1,119 @@
+{
+ "tipo": "empresas",
+ "modelo": "empresa",
+ "nome": "Carpimóvel",
+ "marca": "Carpimóvel",
+ "sigla": "CM",
+ "local": "São Brás, Praia da Vitória",
+ "etiqueta": "Carpintaria · Terceira",
+ "cor": "#3E2A1C",
+ "acento": "#8A4B1E",
+ "titulo": "A sua cozinha começa com uma fita métrica.",
+ "sub": "Cozinhas, roupeiros, portas e soalhos à medida, na Ilha Terceira, desde 2002.",
+ "t_serv": "Da cozinha ao chão",
+ "servicos": [
+  {
+   "nome": "Roupeiros e armários",
+   "desc": "Feitos para o espaço que tem",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Soalhos e decks",
+   "desc": "Por dentro e por fora",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Cozinhas e mobiliário",
+   "desc": "Desenhados à medida",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Tampos Corian®",
+   "desc": "Representantes oficiais",
+   "ico": "doc"
+  }
+ ],
+ "factos": [
+  [
+   "Desde 2002",
+   "Fundada por Libério Goulart"
+  ],
+  [
+   "Na Terceira",
+   "Oficina em São Brás"
+  ],
+  [
+   "Corian®",
+   "Representantes oficiais"
+  ]
+ ],
+ "detalhe": [
+  "Que medidas já tem?",
+  [
+   "Tenho projeto",
+   "Tenho medidas",
+   "Só fotografias",
+   "Preciso de visita"
+  ]
+ ],
+ "assistencia": false,
+ "dica": "Por exemplo: parede de 3,20 m, com a janela ao centro",
+ "textos": {
+  "local": [
+   "Onde é o trabalho?",
+   "Localidade ou código postal",
+   "Local",
+   "Praia da Vitória"
+  ],
+  "l_pedir": "Experimente: fotografe o espaço, escreva as medidas que souber e veja como o pedido chega à oficina."
+ },
+ "exemplos": [
+  [
+   "Rui Matos",
+   "Cozinhas e mobiliário",
+   "Angra do Heroísmo · 3 fotografias",
+   0
+  ],
+  [
+   "Helena Costa",
+   "Soalhos e decks",
+   "Praia da Vitória",
+   2
+  ]
+ ],
+ "morada": "Rua das Covas, São Brás, 9760-655 Praia da Vitória",
+ "telefone": "964 123 308",
+ "email": "geral@carpimovel.pt",
+ "horario": [
+  "Seg. a sex.: 8h–12h e 13h–17h"
+ ],
+ "creditos": [
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:This_cozy_kitchen_showcases_modern_design_elements.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "autor": "Oolibka",
+   "foto": "https://commons.wikimedia.org/wiki/File:Sliding_door_wardrobe%2C_bedroom%2C_interior_design%2C_furniture.jpg",
+   "licenca": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "autor": "Sukkoria",
+   "foto": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_la_BnF_-_Richelieu_-_d%C3%A9tail_du_sol.jpg",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "autor": "Shixart1985",
+   "foto": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_carpenters_hand_sandpapering_the_wood.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Shixart1985, CC BY 2.0; Oolibka, CC BY 4.0; Sukkoria, CC BY-SA 4.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}

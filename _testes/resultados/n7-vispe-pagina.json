@@ -1,0 +1,52 @@
+{
+ "site": "http://clinicavispe.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.clinicavispe.pt/",
+ "emails": [
+  "clinicavispe@gmail.com"
+ ],
+ "telefones": [
+  "202508172",
+  "214.307692",
+  "230.461538",
+  "232 181 195",
+  "914 945 442",
+  "923076923"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinicavispe/"
+ ],
+ "facebook": [
+  "https://pt-pt.facebook.com/viriathvsrunners",
+  "https://www.facebook.com/Clinica-Vispé-117371718697942/",
+  "https://www.facebook.com/clinicaao"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=+351914945442"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2021,
+ "titulo": "Clinica Vispé - A clínica de referência em Podologia",
+ "feito_com": "Powered by Slider Revolution 6.5.19 - responsive, Mobile-Fri",
+ "imagens": [
+  "https://www.clinicavispe.pt/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-29-at-15.48.17.jpeg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem_pe-3.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem-fisioterapia-1.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem_ortopedia-1.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/04/especialidades-osteopatia_2.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem_reumatologia.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem-pneumologia-1.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem-psicologia-2.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/05/imagem-medicina-geral.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/03/imagem-cirurgiageral.jpg",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/06/ClinicaDentariaArmandoOliveira3.png",
+  "https://www.clinicavispe.pt/wp-content/uploads/2021/04/dimag2.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

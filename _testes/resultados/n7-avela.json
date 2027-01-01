@@ -1,0 +1,16 @@
+{
+ "site": "http://avelapasseios.com",
+ "data": "2027-01-01T23:22:35.044Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 96,
+ "boas_praticas": 79,
+ "seo": 82,
+ "primeiro_conteudo": "4.0 s",
+ "maior_conteudo": "8.8 s",
+ "tempo_total_bloqueio": "30 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

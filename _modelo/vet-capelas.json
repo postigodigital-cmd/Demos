@@ -1,0 +1,70 @@
+{
+ "tipo": "comercio",
+ "modelo": "estudio",
+ "nome": "Clínica Veterinária das Capelas",
+ "marca": "Veterinária das Capelas",
+ "local": "Capelas · São Miguel, Açores",
+ "cor": "#173D3A",
+ "acento": "#1B7566",
+ "etiqueta": "Clínica veterinária",
+ "kicker": "Clínica veterinária · São Miguel",
+ "titulo": "Da vacina à cirurgia, nas Capelas.",
+ "sub": "Consultas, cirurgia, internamento, banhos e visitas a casa, na costa norte de São Miguel, desde 2010.",
+ "k_serv": "Serviços",
+ "t_serv": "O que precisa o seu animal?",
+ "servicos": [
+  {
+   "nome": "Consultas e vacinas",
+   "desc": "Com marcação",
+   "img": "img/u1.jpg"
+  },
+  {
+   "nome": "Exames e cirurgia",
+   "desc": "Com bloco operatório",
+   "img": "img/u2.jpg"
+  },
+  {
+   "nome": "Internamento e hotel",
+   "desc": "Com espaço verde",
+   "img": "img/u3.jpg"
+  },
+  {
+   "nome": "Ao domicílio",
+   "desc": "Vacinas, microchip e transporte",
+   "img": "img/u0.jpg"
+  }
+ ],
+ "horario": [
+  "Seg. a sex.: 10h00–19h30",
+  "Sábado: 10h00–12h30"
+ ],
+ "telefone": "296 701 780",
+ "morada": "Rua Padre Inácio 25, 9545-165 Capelas",
+ "linguas": "PT · EN",
+ "cta1": "Marcar consulta",
+ "cta_curto": "Marcar",
+ "destaques": [
+  "🐾 Desde 2010",
+  "🏠 Domicílios",
+  "🌿 Hotel com espaço verde",
+  "📍 Capelas"
+ ],
+ "avaliacoes": [
+  {
+   "fonte": "Google",
+   "nota": "4,8",
+   "total": 205
+  }
+ ],
+ "creditos": [
+  {
+   "autor": "Nenad Stojkovic",
+   "foto": "https://commons.wikimedia.org/wiki/File:Dog_portrait_with_a_veterinarian_in_blue_uniform_holding_a_stethoscope_-_51647083727.jpg",
+   "licenca": "CC BY 2.0",
+   "url": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ],
+ "credito_imagem": "Fotos: Nenad Stojkovic, CC BY 2.0",
+ "hero": "img/hero.jpg",
+ "fotos_ilustrativas": true
+}
