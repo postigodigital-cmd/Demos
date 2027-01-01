@@ -1,5 +1,6 @@
 # Recolhe as visitas da última semana (Cloudflare Web Analytics) para todos os sites da conta.
 import os, json, urllib.request, datetime
+from esbocos import resumir
 T=os.environ["CF_API_TOKEN"]
 def req(url, data=None):
     r=urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
@@ -27,6 +28,7 @@ for r in rows:
     s["por_pagina"][dm["requestPath"]]=s["por_pagina"].get(dm["requestPath"],0)+r["count"]
     o=dm["refererHost"] or "direto"; s["origens"][o]=s["origens"].get(o,0)+r["sum"]["visits"]
     s["por_dia"][dm["date"]]=s["por_dia"].get(dm["date"],0)+r["sum"]["visits"]
+out["esbocos"],out["mais_abertos"]=resumir(rows)
 os.makedirs("_estatisticas",exist_ok=True)
 json.dump(out,open("_estatisticas/ultima-semana.json","w"),ensure_ascii=False,indent=1)
 json.dump(out,open(f"_estatisticas/semana-{fim}.json","w"),ensure_ascii=False,indent=1)
