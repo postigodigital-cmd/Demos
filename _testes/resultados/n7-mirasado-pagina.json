@@ -1,0 +1,52 @@
+{
+ "site": "http://mirasado.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.mirasado.com/",
+ "emails": [
+  "info@mirasado.com",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 910723964",
+  "+351 968133842",
+  "200000000",
+  "211538621",
+  "216071924",
+  "235202010"
+ ],
+ "instagram": [
+  "https://www.instagram.com/passeios_mirasado/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/passeiosmirasado/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "en-gb",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "MiraSado- Birdwatching&Boat Tours  | Birding near Lisbon and Setúbal by boat or walk tours | Moinho de Maré da Mourisca,",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/a9a354_9b709afcde1b478682ba2a8cd181881f%7Emv2_d_1276_1276_s_2.png/v1/fit/w_2500,h_1330,al_c/a9a354_9b709afcde1b478682ba2a8cd181881f%7Emv2_d_1276_1276_s_2.png",
+  "https://static.wixstatic.com/media/a9a354_9b709afcde1b478682ba2a8cd181881f~mv2_d_1276_1276_s_2.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9a354_9b709afcde1b478682ba2a8cd181881f~mv2_d_1276_1276_s_2.png",
+  "https://static.wixstatic.com/media/a9a354_c656cf3787ca4803b536330c11e55154~mv2.jpg/v1/fill/w_80,h_51,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/a9a354_c656cf3787ca4803b536330c11e55154~mv2.jpg",
+  "https://static.wixstatic.com/media/a9a354_2a4c515ce29c40018b0500af6257519a~mv2.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a9a354_2a4c515ce29c40018b0500af6257519a~mv2.png",
+  "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
+  "https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d6893330740455c96d218258a458aa4.png",
+  "https://static.wixstatic.com/media/a9a354_88627e77430341f9ac0cdf2313a314ef~mv2.jpg/v1/fill/w_150,h_106,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/a9a354_88627e77430341f9ac0cdf2313a314ef~mv2.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

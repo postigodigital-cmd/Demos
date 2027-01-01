@@ -1,0 +1,42 @@
+{
+ "site": "https://cvcapelas.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cvcapelas.pt",
+ "emails": [
+  "geral@cvcapelas.pt"
+ ],
+ "telefones": [
+  "296 701 780",
+  "968297174"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/Cl%C3%ADnica-Veterin%C3%A1ria-das-Capelas-143670729003942/?fref=ts"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Clínica Veterinária Capelas - São Miguel Açores",
+ "feito_com": null,
+ "imagens": [
+  "https:///images/sandra-01-01-01.png",
+  "https:///images/joao-02-02.png",
+  "https:///images/julia-04.png",
+  "https:///images/alexandra.png",
+  "https:///images/rafaela-01-01-01.png",
+  "https:///images/ana_teles.png",
+  "https:///images/puppies_final.jpg",
+  "https:///images/advance.jpg",
+  "https:///images/purina.jpg",
+  "https:///images/always.jpg",
+  "https:///images/avenal.jpg",
+  "https:///images/triple-crown.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

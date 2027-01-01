@@ -1,0 +1,16 @@
+{
+ "site": "http://atelierddx.com",
+ "data": "2027-01-01T23:23:00.240Z",
+ "modo": "telemóvel",
+ "velocidade": 100,
+ "acessibilidade": 100,
+ "boas_praticas": 79,
+ "seo": 82,
+ "primeiro_conteudo": "1.1 s",
+ "maior_conteudo": "1.1 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
