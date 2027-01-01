@@ -1,0 +1,45 @@
+{
+ "site": "http://avelapasseios.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.avelapasseios.com/",
+ "emails": [
+  "avelapasseios@gmail.com"
+ ],
+ "telefones": [
+  "+351 966 178 529"
+ ],
+ "instagram": [
+  "https://www.instagram.com/avelapasseios/?hl=pt"
+ ],
+ "facebook": [
+  "https://www.facebook.com/AVelaPasseios?fref=ts"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send?phone=351966178529"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "À Vela Passeios",
+ "feito_com": null,
+ "imagens": [
+  "https://www.avelapasseios.com/frontend/images/pagamento.png",
+  "https://www.avelapasseios.com/frontend/images/fundo2.jpg",
+  "https://www.avelapasseios.com/frontend/images/vela.png",
+  "https://www.avelapasseios.com/frontend/images/quem-somos.jpg",
+  "https://www.avelapasseios.com/frontend/images/turismoLisboa.png",
+  "https://www.avelapasseios.com/frontend/images/turismoVerde.png",
+  "https://www.avelapasseios.com/frontend/images/turismoNatureza.png",
+  "https://www.avelapasseios.com/frontend/images/veleiro-video.jpg",
+  "https://www.avelapasseios.com/frontend/images/catamara-video.jpg",
+  "https://www.avelapasseios.com/frontend/images/servicos1.jpg",
+  "https://www.avelapasseios.com/frontend/images/servicos2.jpg",
+  "https://www.avelapasseios.com/frontend/images/servicos5.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

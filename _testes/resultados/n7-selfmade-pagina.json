@@ -1,0 +1,34 @@
+{
+ "site": "http://selfmade-couture.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://selfmade-couture.com/",
+ "emails": [
+  "geral@selfmade-couture.com"
+ ],
+ "telefones": [
+  "+351 910 207 740",
+  "910 207 740"
+ ],
+ "instagram": [
+  "https://www.instagram.com/self.made.braga/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100066433355418"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2019,
+ "titulo": "Self Made Couture",
+ "feito_com": null,
+ "imagens": [
+  "https://selfmade-couture.com/assets/img/gallery/Homepage_testi.png",
+  "https://maps.gstatic.com/mapfiles/api-3/images/google_white5.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

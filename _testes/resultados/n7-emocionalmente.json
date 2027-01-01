@@ -1,0 +1,16 @@
+{
+ "site": "https://clinicaemocionalmente.pt",
+ "data": "2027-01-01T23:22:56.300Z",
+ "modo": "telemóvel",
+ "velocidade": 70,
+ "acessibilidade": 77,
+ "boas_praticas": 100,
+ "seo": 100,
+ "primeiro_conteudo": "3.2 s",
+ "maior_conteudo": "6.0 s",
+ "tempo_total_bloqueio": "90 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

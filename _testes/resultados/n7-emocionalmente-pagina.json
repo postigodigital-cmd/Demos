@@ -1,0 +1,49 @@
+{
+ "site": "https://clinicaemocionalmente.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.clinicaemocionalmente.pt/",
+ "emails": [
+  "atendimento@clinicaemocionalmente.pt",
+  "atendimento@emocionalmenteclinica.pt",
+  "geral@clinicaemocionalmente.pt"
+ ],
+ "telefones": [
+  "+351 928 025 011"
+ ],
+ "instagram": [
+  "https://www.instagram.com/emocionalmentepsicologia/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/SusanaRodrigues.PsicologiaClinica/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351928025011?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20consulta."
+ ],
+ "botao_reserva": false,
+ "linguas": [
+  "x-default"
+ ],
+ "ano_rodape": 2026,
+ "titulo": "Emocionalmente - Psicologia | Clínica Emocionalmente",
+ "feito_com": "Hostinger AI Builder",
+ "imagens": [
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/DR70sFJPL8iEAgqe/whatsapp-image-2026-05-07-at-13.01.12-f0ZETOHiBxUzdhFk.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/DR70sFJPL8iEAgqe/whatsapp-image-2026-04-29-at-10.26.57-2-JoqNPqeEilpR2JR7.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/DR70sFJPL8iEAgqe/whatsapp-image-2026-04-29-at-10.26.59-7Pw3Z7mSzNYfeiwo.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/DR70sFJPL8iEAgqe/whatsapp-image-2026-04-29-at-11.29.15-joVpaoAyAhVxzgc6.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/DR70sFJPL8iEAgqe/20250627_171615-Jx2FAyHaVUkL2B2e.jpg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/DR70sFJPL8iEAgqe/20250627_171615-Jx2FAyHaVUkL2B2e.jpg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,h=1278,fit=crop/DR70sFJPL8iEAgqe/susana-4DSA02m3ekRFflho.jpg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1078,fit=crop/DR70sFJPL8iEAgqe/susana-4DSA02m3ekRFflho.jpg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1818,fit=crop/DR70sFJPL8iEAgqe/consultorio-iW8bVLZrCRQG5sFm.jpg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=465,fit=crop/DR70sFJPL8iEAgqe/consultorio-iW8bVLZrCRQG5sFm.jpg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1079,fit=crop/DR70sFJPL8iEAgqe/psicologia02-ZzFTDt7oYfRjJjDq.jpeg",
+  "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=525,fit=crop/DR70sFJPL8iEAgqe/psicologia02-ZzFTDt7oYfRjJjDq.jpeg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

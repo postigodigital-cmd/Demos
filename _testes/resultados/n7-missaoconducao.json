@@ -1,0 +1,16 @@
+{
+ "site": "http://missaoconducao.pt",
+ "data": "2027-01-01T23:21:33.335Z",
+ "modo": "telemóvel",
+ "velocidade": 88,
+ "acessibilidade": 86,
+ "boas_praticas": 83,
+ "seo": 92,
+ "primeiro_conteudo": "2.3 s",
+ "maior_conteudo": "3.4 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

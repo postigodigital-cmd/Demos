@@ -1,0 +1,16 @@
+{
+ "site": "http://selfmade-couture.com",
+ "data": "2027-01-01T23:23:13.653Z",
+ "modo": "telemóvel",
+ "velocidade": 72,
+ "acessibilidade": 90,
+ "boas_praticas": 72,
+ "seo": 91,
+ "primeiro_conteudo": "1.7 s",
+ "maior_conteudo": "11.6 s",
+ "tempo_total_bloqueio": "20 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
