@@ -1,0 +1,16 @@
+{
+ "site": "https://cantinhosdosado.pt",
+ "data": "2027-01-01T23:22:02.883Z",
+ "modo": "telemóvel",
+ "velocidade": 67,
+ "acessibilidade": 88,
+ "boas_praticas": 61,
+ "seo": 100,
+ "primeiro_conteudo": "2.6 s",
+ "maior_conteudo": "12.2 s",
+ "tempo_total_bloqueio": "130 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

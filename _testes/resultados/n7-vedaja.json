@@ -1,0 +1,16 @@
+{
+ "site": "http://vedaja.pt",
+ "data": "2027-01-01T23:20:15.278Z",
+ "modo": "telemóvel",
+ "velocidade": 58,
+ "acessibilidade": 84,
+ "boas_praticas": 83,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "6.7 s",
+ "tempo_total_bloqueio": "400 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

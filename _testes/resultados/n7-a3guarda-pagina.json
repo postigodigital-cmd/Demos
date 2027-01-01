@@ -1,0 +1,22 @@
+{
+ "site": "https://a3guarda.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://a3guarda.com",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": null,
+ "feito_com": null,
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": false
+}

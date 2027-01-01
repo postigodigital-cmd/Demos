@@ -1,0 +1,16 @@
+{
+ "site": "http://explicacoes-coimbra.pt",
+ "data": "2027-01-01T23:21:11.215Z",
+ "modo": "telemóvel",
+ "velocidade": 61,
+ "acessibilidade": 84,
+ "boas_praticas": 79,
+ "seo": 100,
+ "primeiro_conteudo": "5.8 s",
+ "maior_conteudo": "7.5 s",
+ "tempo_total_bloqueio": "80 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

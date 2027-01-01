@@ -1,0 +1,33 @@
+{
+ "site": "http://vedaja.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://vedaja.pt/",
+ "emails": [
+  "geral@vedaja.pt"
+ ],
+ "telefones": [
+  "+351 243 491 212",
+  "+351 912 967 617",
+  "+351912967617",
+  "214.307692",
+  "230.461538",
+  "923076923"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/JaimeVafonso/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Vedajá | Vedações e Portões Sob Medida - Vedajá",
+ "feito_com": "All in One SEO (AIOSEO) 4.7.8",
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

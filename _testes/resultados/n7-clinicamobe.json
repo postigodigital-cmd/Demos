@@ -1,0 +1,16 @@
+{
+ "site": "https://clinicamobe.pt",
+ "data": "2027-01-01T23:20:54.893Z",
+ "modo": "telemóvel",
+ "velocidade": 98,
+ "acessibilidade": 91,
+ "boas_praticas": 96,
+ "seo": 92,
+ "primeiro_conteudo": "1.9 s",
+ "maior_conteudo": "2.0 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

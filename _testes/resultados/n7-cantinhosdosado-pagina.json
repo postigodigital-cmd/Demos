@@ -1,0 +1,39 @@
+{
+ "site": "https://cantinhosdosado.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cantinhosdosado.pt",
+ "emails": [
+  "cantinhosdosado24@gmail.com"
+ ],
+ "telefones": [
+  "963 715 136",
+  "963715136"
+ ],
+ "instagram": [
+  "https://www.instagram.com/cantinhosdosado"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61578010049734"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351963715136?text=Olá!%20Gostaria%20de%20informações%20sobre%20os%20passeios%20de%20barco"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Cantinhos do Sado | Passeios de Barco no Sado – Passeios de barco no rio Sado em Setúbal. Descubra a beleza natural, viv",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://cantinhosdosado.pt/wp-content/uploads/2025/06/Frame-33844.png",
+  "https://cantinhosdosado.pt/wp-content/uploads/elementor/thumbs/unnamed-3-r8nagkoy7h7ngs02ul3gasha8vips8sjxhho1ngnq8.png",
+  "https://cantinhosdosado.pt/wp-content/uploads/elementor/thumbs/unnamed-r8na96omhd3i74qgzw4175lu4txu9wgikwv98cf2n4.png",
+  "https://cantinhosdosado.pt/wp-content/uploads/elementor/thumbs/unnamed-1-r8nac22vd511o8ka84sztfijh7s7sluzn4mo0s5rmo.png",
+  "https://cantinhosdosado.pt/wp-content/uploads/elementor/thumbs/unnamed-2-r8nae83h4dzufveykkj12dtss73ojhgpluryuqy3a8.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

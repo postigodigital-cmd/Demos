@@ -1,0 +1,64 @@
+{
+ "site": "http://noivaimperial.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.noivaimperial.com/",
+ "emails": [
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "noivaimperial@hotmail.com",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "212801143",
+  "214748364",
+  "216071924",
+  "235202010",
+  "246512151",
+  "250000000"
+ ],
+ "instagram": [
+  "https://www.instagram.com/noivaimperial",
+  "https://www.instagram.com/noivaimperial/?hl=pt"
+ ],
+ "facebook": [
+  "https://www.facebook.com/groups/261120564418715",
+  "https://www.facebook.com/noiva.imperial",
+  "https://www.facebook.com/vestidosnoiva.imperial"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [
+  "de-de",
+  "en-gb",
+  "es-es",
+  "fr-fr",
+  "it-it",
+  "pt-pt",
+  "x-default"
+ ],
+ "ano_rodape": null,
+ "titulo": "Noiva Imperial | Portugal Braga",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/0d2655_7b5a3ca0e94848fda74a114541541661~mv2.jpg/v1/fill/w_937,h_488,al_c/0d2655_7b5a3ca0e94848fda74a114541541661~mv2.jpg",
+  "https://static.wixstatic.com/media/0d2655_2c2a19a0e33c47518dae87d5f3ab2896~mv2.png/v1/crop/x_120,y_63,w_65,h_41/fill/w_39,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/UA1.png",
+  "https://static.wixstatic.com/media/0d2655_f162fa546279474fa9ab012effc7943e~mv2.jpg/v1/fill/w_142,h_85,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/49656281_1295965157208487_161221205297201152_n_edited.jpg",
+  "https://static.wixstatic.com/media/0d2655_4b2e8066b9204d78bf71bc491a921095f000.jpg/v1/fill/w_280,h_157,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/0d2655_4b2e8066b9204d78bf71bc491a921095f000.jpg",
+  "https://static.wixstatic.com/media/0d2655_41cdd7f311dc413d9fabd10202de2867~mv2.png/v1/fill/w_90,h_31,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mb.png",
+  "https://static.wixstatic.com/media/0d2655_d43887b3f2274855996a736b113b3dc0~mv2.jpg/v1/fill/w_80,h_37,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Refer_Multibanco.jpg",
+  "https://static.wixstatic.com/media/aebe5b6fd55f471a936c72ff2c8289d7.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aebe5b6fd55f471a936c72ff2c8289d7.png",
+  "https://static.wixstatic.com/media/9829b3f85ef647adb29e05b1a70208ba.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9829b3f85ef647adb29e05b1a70208ba.png",
+  "https://static.wixstatic.com/media/40898a93cfff4578b1779073137eb1b4.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/40898a93cfff4578b1779073137eb1b4.png",
+  "https://static.wixstatic.com/media/0d2655_ed7657d79c874282b95f3d3afc249ead~mv2.jpg/v1/fill/w_130,h_62,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/34837446_1122946557843682_17473230096155.jpg",
+  "https://static.wixstatic.com/media/0d2655_29e88dffbb67474dabef836e547a2dee~mv2.png/v1/fill/w_150,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Noivas-de-Portugal.png",
+  "https://static.wixstatic.com/media/0d2655_4a7fc5a4b9a74c9b9f144a68b47ffc7c~mv2.png/v1/fill/w_90,h_90,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/100.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
