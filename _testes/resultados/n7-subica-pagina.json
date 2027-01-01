@@ -1,0 +1,45 @@
+{
+ "site": "https://carpintariasubicas.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.carpintariasubicas.pt/",
+ "emails": [
+  "555-555-5555mymail@mailservice.com",
+  "irmaosubica@sapo.pt"
+ ],
+ "telefones": [
+  "205948611",
+  "206755225",
+  "208448668",
+  "209122821",
+  "211060716",
+  "213179918"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Carpintaria Irmãos Subica  | Carpinteiros | São Miguel,Açores",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/calculations-60w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/carpenter+%284%29-60w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/kitchen-60w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/design-60w.png",
+  "https://le-de.cdn-website.com/md/dmtmpl/1f2e077c-1f1a-4c6f-a654-410702fae5da/dms3rep/multi/opt/bathroom_about-640w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/IMG_20171110_114613-640w.jpg",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/439-640w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/523-640w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/585-640w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/354-640w.png",
+  "https://le-de.cdn-website.com/1051cd7ab5364268a90ee5328d2c0deb/dms3rep/multi/opt/596-640w.png",
+  "https://le-de.cdn-website.com/md/dmtmpl/1f2e077c-1f1a-4c6f-a654-410702fae5da/dms3rep/multi/opt/Man_works_on_kitchen_renovation-640w.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

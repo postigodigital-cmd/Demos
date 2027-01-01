@@ -1,0 +1,22 @@
+{
+ "site": "https://cavalosdavinha.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://cavalosdavinha.pt/home",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "",
+ "feito_com": "Fluxio",
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
