@@ -1,0 +1,16 @@
+{
+ "site": "https://furosbarreirao.pt",
+ "data": "2027-01-01T23:26:12.049Z",
+ "modo": "telemóvel",
+ "velocidade": 66,
+ "acessibilidade": 84,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "2.2 s",
+ "maior_conteudo": "9.1 s",
+ "tempo_total_bloqueio": "290 ms",
+ "estabilidade_cls": "0.001",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

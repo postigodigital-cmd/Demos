@@ -1,0 +1,51 @@
+{
+ "site": "https://crispalmovel.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://crispalmovel.com",
+ "emails": [
+  "crispalmovel@gmail.com",
+  "info@crispalmovel.com",
+  "o-seu@email.pt"
+ ],
+ "telefones": [
+  "+351 253 512 734",
+  "+351 913 441 122",
+  "+351913441122",
+  "243022619",
+  "246352307",
+  "246383778"
+ ],
+ "instagram": [
+  "https://www.instagram.com/crispalmovel/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/Crispalmovel/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://api.whatsapp.com/send/?phone=351913441122",
+  "https://api.whatsapp.com/send/?phone=351913441122&amp;text=Ol%C3%A1%21+Tenho+a+seguinte+d%C3%BAvida+que+gostaria+de+esclarecer%3A",
+  "https://wa.me/351913441122"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Crispalmóvel Mobiliário e Decoração Guimarães e Porto",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Hero-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Categoria-Sala-Jantar-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Categoria-Sofas-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Categoria-Quarto-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Categoria-Decoracao-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Categoria-Hall-Entrada-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Categoria-Sala-Estar-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Servicos-Projetos-Natal-2026.jpg",
+  "https://crispalmovel.com/wp-content/uploads/2026/12/Crispalmovel-Servicos-Lojas-Natal-2026.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

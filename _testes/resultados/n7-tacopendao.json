@@ -1,0 +1,16 @@
+{
+ "site": "https://tacopendao.pt",
+ "data": "2027-01-01T23:26:30.667Z",
+ "modo": "telemóvel",
+ "velocidade": 24,
+ "acessibilidade": 86,
+ "boas_praticas": 61,
+ "seo": 100,
+ "primeiro_conteudo": "2.9 s",
+ "maior_conteudo": "19.7 s",
+ "tempo_total_bloqueio": "950 ms",
+ "estabilidade_cls": "0.372",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

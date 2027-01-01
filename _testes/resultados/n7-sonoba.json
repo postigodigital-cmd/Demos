@@ -1,0 +1,16 @@
+{
+ "site": "https://vidrossonoba.pt",
+ "data": "2027-01-01T23:28:10.506Z",
+ "modo": "telemóvel",
+ "velocidade": 68,
+ "acessibilidade": 97,
+ "boas_praticas": 96,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "5.3 s",
+ "tempo_total_bloqueio": "10 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "https://crispalmovel.com",
+ "data": "2027-01-01T23:27:01.047Z",
+ "modo": "telemóvel",
+ "velocidade": 41,
+ "acessibilidade": 83,
+ "boas_praticas": 61,
+ "seo": 100,
+ "primeiro_conteudo": "3.8 s",
+ "maior_conteudo": "15.6 s",
+ "tempo_total_bloqueio": "860 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
