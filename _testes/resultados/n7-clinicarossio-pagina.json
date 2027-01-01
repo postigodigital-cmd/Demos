@@ -1,0 +1,49 @@
+{
+ "site": "http://clinicadorossio.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://clinicadorossio.pt/",
+ "emails": [
+  "geral@clinicadorossio.pt"
+ ],
+ "telefones": [
+  "+351 266 741 819",
+  "+351 964 188 985",
+  "964 188 985"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinicadorossio/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/ClinicaDoRossioLda/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://clinicadorossio.pt/wp-content/plugins/whatsapp-chat-support-pro/assets/css/ctw-custom.css?ver=1.0.2",
+  "https://clinicadorossio.pt/wp-content/plugins/whatsapp-chat-support-pro/assets/css/ctw-main.css?ver=1.0",
+  "https://wa.me/+351964188985?text=Name: nameValue. Message: messageValue"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Clinica do Rossio",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://clinicadorossio.pt/wp-content/uploads/2026/04/WhatsApp-Image-2026-03-11-at-10.51.05-150x150.jpeg",
+  "https://clinicadorossio.pt/wp-content/uploads/2026/03/WhatsApp-Image-2026-02-18-at-12.44.27-150x150.jpeg",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/doctor-1-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2025/10/vitorhenriques-150x150.jpg",
+  "https://clinicadorossio.pt/wp-content/uploads/2025/07/Imagem-WhatsApp-2025-07-02-as-10.06.54_e0baaab4-Editado-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/83cb4664-72b3-44ca-89b1-a8f867d7d962-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/07/987bc9bb-20de-4222-aab2-48fa5efedbe2-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/Rita-Ribeiro-Editado-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/0afbbb51-cbf7-418e-96ef-0998e3d2aa2e-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/f4960bc9-9176-4eef-aeef-599ee184b995-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/3d294d85-47b0-4aa4-ba93-e7ecdccb4a1d-150x150.png",
+  "https://clinicadorossio.pt/wp-content/uploads/2024/05/Imagem-WhatsApp-2024-07-01-as-10.55.10_9616fea2-150x150.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

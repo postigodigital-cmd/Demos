@@ -1,0 +1,49 @@
+{
+ "site": "http://lpstudio.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://lpstudio.pt/",
+ "emails": [
+  "lpstudio@lpstudio.pt"
+ ],
+ "telefones": [
+  "+351 234 338 394",
+  "+351 912 611 004",
+  "201711201",
+  "234 338 394",
+  "912 611 004"
+ ],
+ "instagram": [
+  "https://instagram.com/lpstudio_pt",
+  "https://www.instagram.com/lpstudio_pt/",
+  "https://www.instagram.com/lpstudio_pt/?hl=pt"
+ ],
+ "facebook": [
+  "https://facebook.com/lpstudio.pt"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "LPstudio - Estúdio de Dança - Aveiro - Aulas de Dança",
+ "feito_com": "WordPress 7.1.5",
+ "imagens": [
+  "https://lpstudio.pt/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+  "https://lpstudio.pt/wp-content/uploads/2026/04/D_Quixote_TicketLine_1024x768px-560x350.jpg",
+  "https://lpstudio.pt/wp-content/uploads/2025/12/palco_25-560x350.jpeg",
+  "https://lpstudio.pt/wp-content/uploads/2025/07/Imagem-Espetaculo-Garden-of-Angels_page-0001-560x350.jpg",
+  "https://lpstudio.pt/wp-content/uploads/2025/07/mostra_25-1-560x350.jpeg",
+  "https://lpstudio.pt/wp-content/uploads/2025/04/Cartaz_ID_02_Social_Media_1080x1350-560x350.jpg",
+  "https://lpstudio.pt/wp-content/uploads/2024/06/Post_B612_Redes-560x350.png",
+  "https://lpstudio.pt/wp-content/uploads/2024/03/Passadi-e1709315032553-560x350.png",
+  "https://lpstudio.pt/wp-content/uploads/2023/07/Mostra_2023-scaled-e1689845743755-560x350.jpg",
+  "https://lpstudio.pt/wp-content/uploads/2023/04/Post_Facebook_Instagram-560x350.png",
+  "https://lpstudio.pt/wp-content/uploads/2022/09/VAlegre-1-560x350.jpeg",
+  "https://lpstudio.pt/wp-content/uploads/2022/05/Gaia_2022_Post-560x350.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

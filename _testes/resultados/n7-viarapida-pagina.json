@@ -1,0 +1,37 @@
+{
+ "site": "http://via-rapida.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://via-rapida.pt/",
+ "emails": [
+  "geral@via-rapida.pt",
+  "nome@empresa.pt"
+ ],
+ "telefones": [
+  "214.307692",
+  "230.461538",
+  "271 222 515",
+  "923076923",
+  "964 249 866",
+  "968 013 666"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Via Rápida – Publicidade e Artes Gráficas",
+ "feito_com": null,
+ "imagens": [
+  "https://via-rapida.pt/core/views/via-rapida/assets/studio-v2.png",
+  "https://via-rapida.pt/core/views/via-rapida/assets/lusa-chavena.jpg",
+  "https://via-rapida.pt/core/views/via-rapida/assets/lusa-peca.jpg",
+  "https://via-rapida.pt/core/views/via-rapida/assets/lusa-caneca.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

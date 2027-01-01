@@ -1,0 +1,43 @@
+{
+ "site": "http://laboratoriodeexplicacoes.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.laboratoriodeexplicacoes.pt/",
+ "emails": [
+  "laboratoriodeexplicacoes@gmail.com"
+ ],
+ "telefones": [
+  "214477211",
+  "231380985",
+  "239 715 101",
+  "275862068",
+  "279043793",
+  "281916156"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://facebook.com/laboratoriodeexplicacoes/?fref=ts",
+  "https://www.facebook.com/laboratoriodeexplicacoes/about"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Home | Laboratório de Explicações | Coimbra | São Bartolomeu",
+ "feito_com": null,
+ "imagens": [
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-2-1920w-1920w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-0-300w-640w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-2-1920w-640w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-3-1920w-640w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-4-1920w-640w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-5-1920w-640w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/asset-6-1920w-640w.jpg",
+  "https://le-de.cdn-website.com/bcde134724b5423eb9e933819b4a8384/dms3rep/multi/opt/i006574-a8140f61-640w.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

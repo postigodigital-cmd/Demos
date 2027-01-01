@@ -1,0 +1,42 @@
+{
+ "site": "http://clinicavetdopaim.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "http://www.clinicavetdopaim.pt/",
+ "emails": [
+  "geral@cvpaim.pt"
+ ],
+ "telefones": [
+  "+351 296 683 200",
+  "296 683 200"
+ ],
+ "instagram": [],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=100063732515885"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Centro Veterinária do Paim  Ponta Delgada, Açores-Portugal",
+ "feito_com": null,
+ "imagens": [
+  "http://www.clinicavetdopaim.pt/assets/img/Centro_clinico_do_Paim.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/clinica_vet_paim_saudeanimal_doenca_renal_nos_gatos.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/cirurgia_ortopedia.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/ecografias_rx.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/Laborat%C3%B3rio_de_an%C3%A1lises.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/Internamento.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/Identifica%C3%A7%C3%A3o_electr%C3%B3nica.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/Banhos_Tosquias_e_Higiene_Animal.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/gallery/centro_veterinario_do_paim1.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/gallery/centro_veterinario_do_paim2.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/gallery/centro_veterinario_do_paim3.jpg",
+  "http://www.clinicavetdopaim.pt/assets/img/gallery/centro_veterinario_do_paim4.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

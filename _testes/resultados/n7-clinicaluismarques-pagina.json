@@ -1,0 +1,30 @@
+{
+ "site": "http://clinicadrlm.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.clinicadrlm.pt/",
+ "emails": [
+  "geral@clinicadrlm.pt"
+ ],
+ "telefones": [
+  "271 223 676"
+ ],
+ "instagram": [
+  "https://www.instagram.com/clinica.lm/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Início - Clínica Médica Dentária",
+ "feito_com": "WordPress 5.7.12",
+ "imagens": [],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

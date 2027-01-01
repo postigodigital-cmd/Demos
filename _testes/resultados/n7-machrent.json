@@ -1,0 +1,16 @@
+{
+ "site": "http://machrent.pt",
+ "data": "2027-01-01T23:20:43.071Z",
+ "modo": "telemóvel",
+ "velocidade": 52,
+ "acessibilidade": 78,
+ "boas_praticas": 59,
+ "seo": 92,
+ "primeiro_conteudo": "3.4 s",
+ "maior_conteudo": "34.0 s",
+ "tempo_total_bloqueio": "340 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

@@ -1,0 +1,16 @@
+{
+ "site": "http://clinicadrlm.pt",
+ "data": "2027-01-01T23:22:12.061Z",
+ "modo": "telemóvel",
+ "velocidade": 56,
+ "acessibilidade": 85,
+ "boas_praticas": 76,
+ "seo": 92,
+ "primeiro_conteudo": "7.0 s",
+ "maior_conteudo": "13.2 s",
+ "tempo_total_bloqueio": "70 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}

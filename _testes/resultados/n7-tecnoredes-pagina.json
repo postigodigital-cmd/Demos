@@ -1,0 +1,27 @@
+{
+ "site": "http://tecnoredes.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://tecnoredes.pt/",
+ "emails": [],
+ "telefones": [],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2027,
+ "titulo": "Tecnoredes - Redes e Vedações",
+ "feito_com": "WordPress 6.4.15",
+ "imagens": [
+  "https://tecnoredes.pt/wp-content/uploads/2019/12/Empresa-frente-portao.jpg",
+  "https://tecnoredes.pt/wp-content/uploads/2019/12/Empresa-frente-lateral.jpg",
+  "https://tecnoredes.pt/wp-content/uploads/2025/01/SGQ-ISO-9001-TECNOREDES-300x167.jpg",
+  "https://tecnoredes.pt/wp-content/uploads/2025/01/produto-certif.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

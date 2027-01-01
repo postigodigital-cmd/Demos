@@ -1,0 +1,16 @@
+{
+ "site": "http://surfingsilvercoast.com",
+ "data": "2027-01-01T23:21:53.222Z",
+ "modo": "telemóvel",
+ "velocidade": 54,
+ "acessibilidade": 77,
+ "boas_praticas": 83,
+ "seo": 82,
+ "primeiro_conteudo": "4.7 s",
+ "maior_conteudo": "33.2 s",
+ "tempo_total_bloqueio": "180 ms",
+ "estabilidade_cls": "0",
+ "https": false,
+ "adaptado_telemovel": true,
+ "erro": null
+}
