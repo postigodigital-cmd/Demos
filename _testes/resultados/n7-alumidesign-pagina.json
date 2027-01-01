@@ -1,0 +1,53 @@
+{
+ "site": "https://alumidesign.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://www.alumidesign.pt/",
+ "emails": [
+  "geral@alumidesign.pt",
+  "intl-segmenter@11.7.10",
+  "lodash@4.18.1",
+  "react-dom@18.3.1",
+  "react@18.3.1",
+  "rspack@1.6.8"
+ ],
+ "telefones": [
+  "+351 278 511 099",
+  "+351 932 419 414",
+  "201361852",
+  "214008789",
+  "216071924",
+  "235202010"
+ ],
+ "instagram": [
+  "https://www.instagram.com/alumidesign_oficial/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/AlumiDesign.OFICIAL"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "Sistemas Para Arquitetura | Alumidesign, Caixilharia De Alumínios",
+ "feito_com": "Wix.com Website Builder",
+ "imagens": [
+  "https://static.wixstatic.com/media/bcac39_678860f41ddd4ac5b72e298d1d052499%7Emv2.png/v1/fit/w_2500,h_1330,al_c/bcac39_678860f41ddd4ac5b72e298d1d052499%7Emv2.png",
+  "https://static.wixstatic.com/media/bcac39_678860f41ddd4ac5b72e298d1d052499~mv2.png/v1/fill/w_240,h_144,al_c,usm_0.66_1.00_0.01/bcac39_678860f41ddd4ac5b72e298d1d052499~mv2.png",
+  "https://static.wixstatic.com/media/bcac39_3c458f34649b436682051db206639562~mv2.png/v1/fill/w_42,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/bcac39_3c458f34649b436682051db206639562~mv2.png",
+  "https://static.wixstatic.com/media/bcac39_4586c9aa12e74206983e318383485a42~mv2.png/v1/fill/w_92,h_19,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/bcac39_4586c9aa12e74206983e318383485a42~mv2.png",
+  "https://static.wixstatic.com/media/bcac39_69009fd7c9fa4eb18c7febf853488094~mv2.jpg/v1/fill/w_320,h_224,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/09a7b1_a73b672fddb7406597d30f35e5c79b4e~mv2.jpg",
+  "https://static.wixstatic.com/media/bcac39_39923a0032eb413caf1304e5cf167200~mv2.jpg/v1/fill/w_83,h_126,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/bcac39_39923a0032eb413caf1304e5cf167200~mv2.jpg",
+  "https://static.wixstatic.com/media/bcac39_e8c6264c2ec04949a5dd28b8b7e36da9~mv2.jpg/v1/fill/w_83,h_126,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/b8cd1fabfe339aa01be7f5faf3cc2ce5.jpg",
+  "https://static.wixstatic.com/media/bcac39_ddba5fe484304710bc1d06b9642d75cd~mv2.jpg/v1/fill/w_83,h_126,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/130da15ba2224ba9a593f695f8324a46.jpg",
+  "https://static.wixstatic.com/media/bcac39_c2cba9e9d36348c0a0c93f0cbd04827c~mv2.jpg/v1/fill/w_83,h_126,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/d02cb525e5b010b9fdd58152f5920df5.jpg",
+  "https://static.wixstatic.com/media/bcac39_c27a5c06713d4c57904c61d234ad409d~mv2.jpg/v1/fill/w_83,h_126,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/dc04eb5236f8d6e20ffa387fa5194f9d.jpg",
+  "https://static.wixstatic.com/media/bcac39_5f0a7989859f49918b80a64bef50f51f~mv2.jpg/v1/crop/x_94,y_0,w_444,h_600/fill/w_83,h_127,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/alum_termico45.jpg",
+  "https://static.wixstatic.com/media/bcac39_5dfe2b25b17d4ad7ac7f6802ec05cb18~mv2.jpg/v1/crop/x_256,y_0,w_296,h_423/fill/w_83,h_126,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e68e817ca8e3c4a220f9ec24d34fe20.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

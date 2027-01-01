@@ -1,0 +1,44 @@
+{
+ "site": "https://tmmaluga.com",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://tmmaluga.com",
+ "emails": [
+  "geral@tmmaluga.com"
+ ],
+ "telefones": [
+  "215835734",
+  "228737536",
+  "273 313 933",
+  "910804079"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://tmmaluga.com/wp-content/plugins/creame-whatsapp-me/public/css/joinchat.min.css?ver=5.2.3"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2024,
+ "titulo": "Home - TMM",
+ "feito_com": "All in One SEO (AIOSEO) 5.0.5",
+ "imagens": [
+  "https://tmmaluga.com/wp-content/uploads/2026/04/MT5-menu-700x700.png",
+  "https://tmmaluga.com/wp-content/uploads/2025/03/swe90UF-2pb-1-scaled-1-700x700.jpg",
+  "https://tmmaluga.com/wp-content/uploads/2026/09/1747379925922666-700x700.jpg",
+  "https://tmmaluga.com/wp-content/uploads/2026/02/SWE_50UF_CUT_OUT_MAIN-700x700.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/11/WhatsApp_Image_2024-11-05_at_15.23.59-removebg-preview.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/bulldozer-90x90.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/bulldozer-1.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/ferramenta-de-reparacao.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/ISEKI.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/LS.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/SUNWARD.png",
+  "https://tmmaluga.com/wp-content/uploads/2024/10/HD.png"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

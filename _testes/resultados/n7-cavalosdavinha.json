@@ -1,0 +1,16 @@
+{
+ "site": "https://cavalosdavinha.pt",
+ "data": "2027-01-01T23:28:18.574Z",
+ "modo": "telemóvel",
+ "velocidade": 4,
+ "acessibilidade": 86,
+ "boas_praticas": 79,
+ "seo": 92,
+ "primeiro_conteudo": "5.8 s",
+ "maior_conteudo": "24.4 s",
+ "tempo_total_bloqueio": "1,640 ms",
+ "estabilidade_cls": "1.321",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}
