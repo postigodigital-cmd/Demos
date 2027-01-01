@@ -1,0 +1,16 @@
+{
+ "site": "https://carpintarialousado.com",
+ "data": "2027-01-01T23:26:18.823Z",
+ "modo": "telemóvel",
+ "velocidade": 100,
+ "acessibilidade": 95,
+ "boas_praticas": 100,
+ "seo": 92,
+ "primeiro_conteudo": "0.9 s",
+ "maior_conteudo": "1.6 s",
+ "tempo_total_bloqueio": "0 ms",
+ "estabilidade_cls": "0",
+ "https": true,
+ "adaptado_telemovel": true,
+ "erro": null
+}

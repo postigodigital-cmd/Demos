@@ -1,0 +1,45 @@
+{
+ "site": "https://davidalmeida.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://davidalmeida.pt",
+ "emails": [
+  "20geral@davidalmeida.pt",
+  "geral@davidalmeida.pt"
+ ],
+ "telefones": [
+  "965800042"
+ ],
+ "instagram": [
+  "https://www.instagram.com/davidalmeidapsicologiaclinica/"
+ ],
+ "facebook": [
+  "https://www.facebook.com/profile.php?id=61563533241669"
+ ],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "http://wa.me/965800042"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": null,
+ "titulo": "David Almeida – Psicologia Clínica – Site de Psicologia Clínica do David Almeida em Tondela e Viseu",
+ "feito_com": "WordPress 7.2",
+ "imagens": [
+  "https://davidalmeida.pt/wp-content/uploads/2025/11/dsadsdad-1.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2025/11/assinatura-PB-300x75.png",
+  "https://davidalmeida.pt/wp-content/uploads/2025/11/TONDELA-1-1.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2024/07/imagem-escritorio-24.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2024/07/imagem-escritorio-25.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2024/07/imagem-escritorio-22.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2023/11/adsadsdas-1.png",
+  "https://davidalmeida.pt/wp-content/uploads/2023/11/dfs.png",
+  "https://davidalmeida.pt/wp-content/uploads/2023/11/woman-1867881_1280-1.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2024/07/entidade-protocolada-cinza.jpg",
+  "https://davidalmeida.pt/wp-content/uploads/2024/07/ers-274x300.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}

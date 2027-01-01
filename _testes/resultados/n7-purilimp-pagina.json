@@ -1,0 +1,35 @@
+{
+ "site": "http://purilimp.pt",
+ "abre": true,
+ "estado_http": 200,
+ "url_final": "https://purilimp.pt/",
+ "emails": [
+  "info@purilimp.pt"
+ ],
+ "telefones": [
+  "+351 927 148 088"
+ ],
+ "instagram": [],
+ "facebook": [],
+ "booking": [],
+ "airbnb": [],
+ "thefork": [],
+ "whatsapp": [
+  "https://wa.me/351927148088?text=Ol%C3%A1%2C%20visitei%20o%20vosso%20site%20e%20gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%21"
+ ],
+ "botao_reserva": false,
+ "linguas": [],
+ "ano_rodape": 2026,
+ "titulo": "Limpeza e Higienização de Sofás, Tapetes e Colchões na Madeira",
+ "feito_com": "WordPress 7.0.9",
+ "imagens": [
+  "https://purilimp.pt/wp-content/uploads/2026/07/limpeza-e-higienizacao-de-sofas-2-scaled.jpg",
+  "https://purilimp.pt/wp-content/uploads/2026/07/limpeza-e-higienizacao-de-colchoes-2-scaled.jpg",
+  "https://purilimp.pt/wp-content/uploads/2026/06/limpeza-e-higienizacao-de-tapetes-e-carpetes-1.webp",
+  "https://purilimp.pt/wp-content/uploads/2026/06/limpeza-e-higienizacao-de-cortinados-1.webp",
+  "https://purilimp.pt/wp-content/uploads/2026/05/limpeza-e-hidratacao-de-peles-3-scaled.jpg",
+  "https://purilimp.pt/wp-content/uploads/2026/07/impermeabilizacao-de-tecidos-2-scaled.jpg"
+ ],
+ "acessibilidade": false,
+ "viewport_telemovel": true
+}
