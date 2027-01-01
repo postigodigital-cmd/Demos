@@ -172,4 +172,5 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 - Leva sempre os símbolos do telemóvel: hora 9:41, câmara, rede, Wi-Fi e bateria. O desenho está num só sítio, `_modelo/moldura.js` (`MOLDURA.barra(cor)`), usado por `palco.html`, `carrosseis.html`, `imagens.html`, `caso.html`, `esboco.js` e `cenas/menu.html`. O kit usa a cópia `kit/barra.svg` e o site `img/barra-tel.svg` e `img/barra-tel-clara.svg`. `teaser2.py` já tinha a sua, aprovada a 3/12.
 - Só em imagens, vídeos e publicações que mostram um telemóvel (Francisco, 30/12). As páginas dos esboços e dos sites nunca levam estes símbolos: quem as abre já tem os do próprio telemóvel.
 - A barra tem a cor do topo da página (`MOLDURA.corTopo`), com símbolos claros ou escuros conforme o fundo.
+- Stories do destaque “exemplos”: `node _modelo/reels/destaque.js` (ig/destaques/). Republicações com abertura e cores novas: roteiros `rep-*`, já com som (ig/rep/).
 - Uma peça nova com telemóvel usa a mesma moldura. Antes de entregar, confirmar os dois pontos na imagem final: símbolos e proporção.

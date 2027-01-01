@@ -86,6 +86,11 @@ elif cena=='caso':
     musica(0,5.6,[D,G],.4,.13,.1);musica(5.7,11.4,[Bm,G,A],.38,.14,.09);musica(11.6,dur-.8,[up(D),up(G),up(A)],.32,.18,.1)
     for t in (2.8,5.6,8.3,11.5,14):sopro(t,.6)
     toque(10.35);toque(10.65);aviso(11,.24)
+elif cena=='palco': # vídeos de gerar.js: 4.º argumento = início,fim,toques
+    ini,fi,*tq=map(float,sys.argv[4].split(','))
+    musica(0,ini,[G],.42,.1,.1);sopro(ini-.4);musica(ini,fi,[D,G,Bm,A],.38,.13,.09);sopro(fi-.2);musica(fi+.2,dur-.5,[up(D),up(G)],.3,.2,.1)
+    for t in tq:toque(t)
+    aviso(max(tq)+.25,.24)
 else:
     musica(3.8,dur-.8,[up(D),up(Bm),up(G),up(A)],.3,.19,.09)
     for a,d in ((.25,.35),(.6,.5),(.9,.8),(1.7,.6),(2.35,.4),(2.75,.45),(3.2,.35)):lapis(max(0,a-.8),d)

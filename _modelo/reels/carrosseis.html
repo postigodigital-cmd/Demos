@@ -24,7 +24,7 @@ ol{list-style:none;padding:0;margin-top:56px}li{font:600 42px/1.2 L;color:var(--
 async function mostrar(c,i){
   const s=c.slides[i],q=x=>document.querySelector(x);document.body.className=c.claro?'claro':'';
   const cab='<div class="k">'+(s.k||c.k)+'</div><div class="t">'+s.t+'</div>';
-  q('#d').textContent=s.pag?'Exemplo fictício · '+(i+1)+'/'+c.slides.length:i?'postigodigital.pt':'Deslize →';
+  q('#d').textContent=s.pag?'Exemplo fictício · '+(c.unico?'postigodigital.pt':(i+1)+'/'+c.slides.length):i?'postigodigital.pt':'Deslize →';
   if(!s.pag){q('#s').innerHTML='<div class="m">'+cab+(s.p?'<p>'+s.p+'</p>':'')+(s.itens?'<ol>'+s.itens.map((x,n)=>'<li><b>'+(n+1)+'</b>'+x+'</li>').join('')+'</ol>':'')+(s.fim?'<div class="f">postigodigital.pt<br>WhatsApp 923 225 607</div>':'')+'</div>'}
   else{
     q('#s').innerHTML='<div class="cab">'+cab+'</div><div class="tel"><div class="e">'+MOLDURA.barra('#F2EDE2')+'<iframe></iframe></div></div>';
