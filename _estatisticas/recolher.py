@@ -21,6 +21,9 @@ q="""query($a:String!,$i:Date!,$f:Date!){viewer{accounts(filter:{accountTag:$a})
 d=req("https://api.cloudflare.com/client/v4/graphql",{"query":q,"variables":{"a":acc,"i":str(ini),"f":str(fim)}})
 if d.get("errors"): raise SystemExit(json.dumps(d["errors"]))
 rows=d["data"]["viewer"]["accounts"][0]["rumPageloadEventsAdaptiveGroups"]
+# Sites de clientes: este ficheiro é público, por isso os números deles ficam só no painel da Cloudflare.
+CLIENTES={"quintadocirco.com","www.quintadocirco.com"}
+rows=[r for r in rows if r["dimensions"]["requestHost"] not in CLIENTES]
 out={"de":str(ini),"ate":str(fim),"sites":{}}
 for r in rows:
     dm=r["dimensions"]; h=dm["requestHost"]; s=out["sites"].setdefault(h,{"visitas":0,"paginas":0,"por_pagina":{},"origens":{},"por_dia":{}})
