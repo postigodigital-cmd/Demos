@@ -91,6 +91,11 @@ elif cena=='palco': # vídeos de gerar.js: 4.º argumento = início,fim,toques
     musica(0,ini,[G],.42,.1,.1);sopro(ini-.4);musica(ini,fi,[D,G,Bm,A],.38,.13,.09);sopro(fi-.2);musica(fi+.2,dur-.5,[up(D),up(G)],.3,.2,.1)
     for t in tq:toque(t)
     aviso(max(tq)+.25,.24)
+elif cena=='cartoes': # vídeos só de texto: 4.º argumento = entrada de cada cartão
+    tq=list(map(float,sys.argv[4].split(',')))
+    musica(0,tq[1],[G],.42,.1,.1);musica(tq[1],tq[-1],[D,G,Bm,A],.38,.13,.09);musica(tq[-1]+.1,dur-.5,[up(D),up(G)],.3,.2,.1)
+    for t in tq[1:]:sopro(max(0,t-.3));por(efe,t+.15,marimba(78),.2)
+    aviso(tq[-1]+.35,.24,81,86)
 else:
     musica(3.8,dur-.8,[up(D),up(Bm),up(G),up(A)],.3,.19,.09)
     for a,d in ((.25,.35),(.6,.5),(.9,.8),(1.7,.6),(2.35,.4),(2.75,.45),(3.2,.35)):lapis(max(0,a-.8),d)

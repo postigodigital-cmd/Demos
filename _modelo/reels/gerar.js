@@ -31,7 +31,7 @@ async function um(b,porta,nome,fotos){
   }
   if(ff){ff.stdin.end();await fim;
     if(r.som){const f=path.join(SAI,nome+'.mp4'),w=`/tmp/${nome}.wav`,m=`/tmp/${nome}.mp4`;
-      execFileSync('python3',[path.join(__dirname,'cenas/som.py'),'palco',String(r.dur),w,[r.tInicio,r.dur-r.tFim,...r.acoes.filter(a=>a.tocar).map(a=>a.t)].join()]);
+      execFileSync('python3',[path.join(__dirname,'cenas/som.py'),r.cartoes?'cartoes':'palco',String(r.dur),w,(r.cartoes?r.cartoes.map(c=>c.em):[r.tInicio,r.dur-r.tFim,...r.acoes.filter(a=>a.tocar).map(a=>a.t)]).join()]);
       execFileSync('ffmpeg',['-y','-v','error','-i',f,'-i',w,'-c:v','copy','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',m]);fs.copyFileSync(m,f);fs.unlinkSync(m)}}
   await cx.close();console.log(nome,'ok');
 }
