@@ -10,6 +10,7 @@
  "etiqueta": "Caixilharia e serralharia",
  "cor": "#14424A",
  "acento": "#1F7A78",
+ "faiscas": [59.7, 40.8, 1.499],
  "hero": "img/hero.jpg",
  "aviso_html": "<b>Modelo “Empresa”</b> · negócio fictício · fotografias ilustrativas · <b>tudo ajustável</b>",
  "titulo": "Do orçamento à obra acabada, sem perder um pedido.",
