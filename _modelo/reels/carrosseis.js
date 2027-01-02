@@ -7,15 +7,15 @@ const cartao=(d,t)=>[...d.querySelectorAll('h2,h3')].find(h=>h.innerText.include
 const C={
 alojamentos:{data:'2027-01-11',claro:1,k:'Para alojamentos',slides:[
   {t:'Da reserva<br><i>à avaliação.</i>',p:'Quatro coisas que o site da sua casa pode fazer por si.',itens:['Datas livres à vista','Check-in antes da chegada','Guia digital da casa','Pedido de avaliação']},
-  {k:'1 · Reservar',t:'As datas livres,<br><i>sempre à vista.</i>',pag:'reservas',alvo:'#cal',folga:8,faz:d=>{const l=()=>[...d.querySelectorAll('#cal button,#cal td,#cal div')].filter(x=>/^(16|19)$/.test(x.innerText.trim())&&!x.children.length);l()[0].click();l()[1].click()}},
+  {k:'1 · Reservar',t:'As datas livres,<br><i>sempre à vista.</i>',pag:'reservas',alvo:'#cal',folga:8,faz:d=>{d.querySelector('.leg').style.display='none';const l=()=>[...d.querySelectorAll('#cal button,#cal td,#cal div')].filter(x=>/^(16|19)$/.test(x.innerText.trim())&&!x.children.length);l()[0].click();l()[1].click()}},
   {k:'2 · Chegar',t:'A ficha pronta<br><i>antes da chegada.</i>',pag:'checkin',alvo:d=>cartao(d,'Do lado do alojamento')},
   {k:'3 · Ficar',t:'As respostas<br><i>no telemóvel.</i>',pag:'guia',alvo:'#chegada',folga:66},
   {k:'4 · Voltar',t:'A avaliação pedida<br><i>na altura certa.</i>',pag:'avaliacao',alvo:d=>[...d.querySelectorAll('h2')].find(h=>h.innerText.includes('A mensagem')),folga:10},
   fim('E na sua casa,<br><i>o que fazia falta?</i>','da sua casa')]},
 negocios:{data:'2027-01-21',k:'Para negócios locais',slides:[
   {t:'O balcão que<br><i>não fecha.</i>',p:'Quatro coisas que os seus clientes podem fazer no seu site, a qualquer hora.',itens:['Encomendar','Marcar hora','Ver o menu','Oferecer um vale']},
-  {k:'1 · Encomendar',t:'A encomenda feita,<br><i>a horas de levantar.</i>',pag:'encomendas',alvo:'#prods',faz:d=>{/* bolo-rei é só do Natal */let x=[...d.querySelectorAll('#prods *')].find(e=>!e.children.length&&/^Bolo-rei$/.test(e.innerText));while(!x.querySelector('button'))x=x.parentElement;x.style.display='none';const m=()=>[...d.querySelectorAll('#prods button')].filter(b=>b.innerText.trim()=='+');m()[1].click();m()[1].click();m()[2].click()}},
-  {k:'2 · Marcar',t:'A hora marcada<br><i>sem telefonemas.</i>',pag:'encomendas',alvo:'#sv',folga:70,faz:d=>[...d.querySelectorAll('button')].find(b=>b.innerText.trim()=='Marcação').click()},
+  {k:'1 · Encomendar',t:'A encomenda feita,<br><i>a horas de levantar.</i>',pag:'encomendas',alvo:'#prods',faz:d=>{/* bolo-rei é só do Natal */let x=[...d.querySelectorAll('#prods *')].find(e=>!e.children.length&&/^Bolo-rei$/.test(e.innerText));while(!x.querySelector('button'))x=x.parentElement;x.style.display='none';const m=()=>[...d.querySelectorAll('#prods button')].filter(b=>b.innerText.trim()=='+');m()[1].click();m()[1].click();m()[2].click();/* para os dias ficarem à vista */d.querySelector('#prods li').style.display='none'}},
+  {k:'2 · Marcar',t:'A hora marcada<br><i>sem telefonemas.</i>',pag:'encomendas',alvo:'#sv',folga:4,faz:d=>[...d.querySelectorAll('button')].find(b=>b.innerText.trim()=='Marcação').click()},
   {k:'3 · Escolher',t:'O menu certo,<br><i>sem reimprimir.</i>',pag:'menu',alvo:'#ent',folga:80},
   {k:'4 · Oferecer',t:'Um vale com<br><i>o nome da casa.</i>',pag:'vales',alvo:'#env',folga:36,faz:d=>{const m=d.querySelector('#me');m.value='Parabéns! Um miminho para quando lhe apetecer.';m.dispatchEvent(new Event('input',{bubbles:true}))}},
   fim('E no seu negócio,<br><i>o que ajudava mais?</i>','do seu negócio')]},
@@ -23,7 +23,7 @@ empresas:{data:'2027-01-28',claro:1,k:'Para empresas e ofícios',slides:[
   {t:'Menos telefonemas,<br><i>melhores pedidos.</i>',p:'Três coisas que o site da sua empresa pode tratar enquanto está em obra.',itens:['Mostrar os trabalhos feitos','Receber pedidos de orçamento','Marcar visitas técnicas']},
   {k:'1 · Mostrar',t:'Os seus trabalhos,<br><i>por tipo e por zona.</i>',pag:'obras',alvo:'#cards',folga:4},
   {k:'2 · Orçamentar',t:'O pedido chega<br><i>bem explicado.</i>',pag:'orcamento',alvo:'#tp',folga:60,faz:d=>{d.querySelector('#ds').value='Remodelar uma cozinha com cerca de 10 m²: bancada, azulejos e pintura.'}},
-  {k:'3 · Visitar',t:'A visita marcada<br><i>no dia certo.</i>',pag:'visita',alvo:'#cal',folga:60,faz:d=>d.querySelector('#cal [data-m="1"]').click()},
+  {k:'3 · Visitar',t:'A visita marcada<br><i>no dia certo.</i>',pag:'visita',alvo:'#cal',folga:60,faz:d=>{d.querySelector('#cal [data-m="1"]').click();d.querySelectorAll('#cal .d4g button:not(:disabled)')[1].click()}},
   fim('E na sua empresa,<br><i>o que tira mais tempo?</i>','da sua empresa')]},
 associacoes:{data:'2027-02-05',k:'Para associações',slides:[
   {t:'Mais tempo<br><i>para as atividades.</i>',p:'Três coisas que o site da sua associação pode simplificar.',itens:['Inscrições online','Lista de inscritos pronta','Avisos a quem os quer receber']},

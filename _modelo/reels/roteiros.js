@@ -40,7 +40,7 @@ const TODOS={
   {t:14.8,em:'#nm',escrever:'Rosa Matos',d:.5},{t:15.3,em:'#id',escrever:'68',d:.2},{t:15.5,em:'#tl',escrever:'912 000 000',d:.3},
   {t:15.8,rolar:'#ob',folga:120,d:.5},{t:16.3,fazer:(w,d)=>{d.querySelector('#f [required][type=checkbox]').checked=true}},{t:17,tocar:'#f .btn.lg'},{t:17.4,rolar:'.dono',folga:40,d:.8}]},
 
-'reel-negocios-marcacoes':{pagina:'/exemplo-encomendas/?l=pt',data:'2027-01-11',dur:23.5,tInicio:2.1,tFim:3,
+'reel-negocios-marcacoes':{som:1,pagina:'/exemplo-encomendas/?l=pt',data:'2027-01-11',dur:23.5,tInicio:2.1,tFim:3,
  inicio:{k:'Para negócios locais',t:'Marcações<br>e encomendas<br><i>no seu site.</i>',p:'A qualquer hora, sem telefonemas.'},fim:FIM,
  legendas:[{t:0,k:'Encomendas',x:'O cliente escolhe<br><i>os produtos</i>'},{t:6.1,k:'Encomendas',x:'E a hora<br><i>de levantar</i>'},{t:11.2,k:'Marcações',x:'Ou marca<br><i>dia e hora</i>'},{t:17.2,k:'Do seu lado',x:'O dia organizado,<br><i>à vista</i>'}],
  acoes:[{t:2.3,rolar:'#enc',folga:20,d:.8},{t:3.8,tocar:d=>d.querySelectorAll('#prods [data-d="+"]')[0]},{t:4.6,tocar:d=>d.querySelectorAll('#prods [data-d="+"]')[1]},{t:5.3,tocar:d=>d.querySelectorAll('#prods [data-d="+"]')[1]},
@@ -101,7 +101,7 @@ const TODOS={
   {t:4.6,rolar:'form.demo',folga:150,d:.7},{t:5.5,em:'#n',escrever:'Rosa Matos',d:.5},{t:6,em:'#c',escrever:'912 000 000',d:.4},{t:6.5,fazer:(w,d)=>{d.querySelector('form.demo [type=checkbox]').checked=true}},{t:7.6,tocar:'form.demo .btn.lg'},
   {t:8.8,rolar:'#ins .tel',folga:110,d:.8}]},
 
-'reel-empresas-visitas-claro':{pasta:'ig/jan',claro:true,pagina:'/exemplo-visita/?l=pt',data:'2027-02-01',dur:21,tInicio:2.1,tFim:3,
+'reel-empresas-visitas-claro':{som:1,pasta:'ig/jan',claro:true,pagina:'/exemplo-visita/?l=pt',data:'2027-02-01',dur:21,tInicio:2.1,tFim:3,
  inicio:{k:'Para assistência técnica',t:'Visitas marcadas<br><i>sem telefonemas.</i>',p:'O cliente trata de tudo no site.'},fim:FIM,
  legendas:[{t:0,k:'Passo 1',x:'O cliente diz<br><i>o que precisa</i>'},{t:6.6,k:'Passo 2',x:'Escolhe o dia<br><i>e o período</i>'},{t:10.8,k:'Passo 3',x:'Deixa a morada<br><i>e o contacto</i>'},{t:14.8,k:'Do seu lado',x:'Visitas por dia<br><i>e por zona</i>'}],
  acoes:[{t:2.2,rolar:'#mt',folga:60,d:.7},{t:3.8,tocar:texto('#mt .opc','Manutenção')},{t:4.3,em:'#cp',escrever:'3500-120',d:.6},{t:5.6,tocar:'#vz'},
