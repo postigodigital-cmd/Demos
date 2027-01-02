@@ -222,7 +222,7 @@ def gerar(d, saida, forcado=None):
         return "empresa"
     m0 = escolher(d, forcado, slug)
     m, itens = montar(d, m0)
-    corpo_html = corpo(m, d, itens)
+    corpo_html = X.por_dia(m, corpo(m, d, itens), d)
     # Menu ☰ (corrigido a 22/12, pendente 115): o nome de cada entrada vem da etiqueta da própria secção do esboço
     # (não do negócio fictício do modelo); secções sem etiqueta (só fotografia) saem do menu. "menu" no JSON força [[id, nome], ...].
     import re

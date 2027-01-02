@@ -63,13 +63,14 @@ CSS = DISCRETO + """
 @media(max-width:420px){header .hb{display:none}}
 .marca{display:flex;flex-direction:column;justify-content:center;min-height:44px}.nm{display:block;overflow:hidden;text-overflow:ellipsis}.marca.cp .nm{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .sb{display:block;font:500 12.5px/1.3 system-ui,sans-serif;letter-spacing:0;color:var(--sv);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mexe{position:relative;overflow:hidden;isolation:isolate}.ft{position:absolute;inset:0;background:#8a8a84 center/cover;animation:zoom 22s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.09)}}
+.mexe{position:relative;overflow:hidden;isolation:isolate}.ft{position:absolute;inset:0;background:#8a8a84 center/cover;animation:zoom 13s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.16)}}
 .mexe .in{position:relative;z-index:2}.mov{position:absolute;inset:0;z-index:1;pointer-events:none}
 .voo{position:absolute;left:0;animation:voa var(--t) linear var(--a0) infinite}.voo svg{display:block;width:calc(34px*var(--k));fill:#1C2A33;opacity:.8;animation:asa var(--b) ease-in-out infinite alternate}.aves-claras svg{fill:#fff;opacity:.95}
 @keyframes voa{0%{transform:translate(-50px,30px)}30%{transform:translate(30vw,-6px)}60%{transform:translate(62vw,14px)}100%{transform:translate(104vw,-34px)}}@keyframes asa{from{transform:scaleY(1.15)}to{transform:scaleY(.3)}}
 .mov i{position:absolute;top:-16px;width:calc(13px*var(--k));height:calc(11px*var(--k));border-radius:80% 0 80% 20%;background:#FBE3E8;animation:cai var(--t) linear var(--a0) infinite}.folhas i{background:#A9B65A;width:calc(14px*var(--k));height:calc(8px*var(--k))}
 @keyframes cai{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.95}50%{transform:translate(var(--x),38vh) rotate(170deg) rotateX(50deg)}90%{opacity:.9}100%{transform:translate(calc(var(--x)*.4),78vh) rotate(380deg);opacity:0}}
 .parado .ft,.parado .mov *{animation-play-state:paused}
+.dd{list-style:none;display:grid;border-bottom:1px solid var(--ln)}.dd li{display:flex;flex-direction:column;align-items:flex-start;padding:16px 0 8px;border-top:1px solid var(--ln)}.dd p{font-size:16px;color:var(--sv)}.dd b{margin-top:3px;font-size:18px;line-height:1.35;color:var(--tx)}.dd a{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:auto;font:600 16px system-ui,sans-serif;color:var(--a2);text-underline-offset:3px}#dia .nota{margin-top:12px}@media(min-width:860px){.dd{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border:0}}
 .dst{padding:20px 20px 0}.dst>div{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--cb);border:1.5px solid var(--a2)}.dst small{display:block;font:600 12.5px system-ui,sans-serif;color:var(--a2)}.dst b{display:block;line-height:1.3;margin:2px 0;color:var(--tx)}.dst p{font-size:15px;color:var(--sv)}.dst.novo>div{animation:novo 1.6s ease-out}@keyframes novo{from{box-shadow:0 0 0 7px var(--a2)}to{box-shadow:0 0 0 0 transparent}}
 .bt2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--a2);border-radius:var(--r2);background:transparent;color:var(--a2);font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}.bt2 .ico{margin:0}
 .form .chips span,.form .chips button{display:inline-flex;align-items:center;min-height:44px}.chips button{border:1px solid var(--ln);border-radius:99px;padding:8px 13px;font:500 14px system-ui,sans-serif;background:var(--cb);color:var(--tx);cursor:pointer}.chips button.on{background:var(--a);color:var(--bt);border-color:var(--a)}.chips button:disabled{opacity:.45;text-decoration:line-through;cursor:default}
@@ -135,6 +136,53 @@ def destaque(m):
     t, x = d or DESTAQUE[i]
     return f'<div class="dst" id="destaque"><div>{ico("alerta" if i == "junta" else "msg")}<div><small>Exemplo de aviso</small><b>{e(t)}</b><p>{e(x)}</p></div></div></div>'
 
+# Bloco "No vosso dia a dia" (Francisco, 02/01: "Avança"): [situação, resposta, ligação, destino]. Fala com o dono, só do que o esboço deixa experimentar.
+# Destinos: "pedido" (a secção do formulário), "chega" (Assim chega) e "publicar" (mudar o aviso; sem aviso no esboço, a linha sai e entra ACEITE).
+ACEITE = ["“Já viram a minha mensagem?”", "O cliente fica a saber quando o pedido é aceite", "Enviar e aceitar um pedido", "pedido"]
+DIA = {
+    "refugio": [["“Têm vaga para o fim de semana?”", "O hóspede vê as noites livres e escolhe as datas", "Experimentar o calendário", "pedido"],
+                ["“Que dias são? Para quantas pessoas?”", "O pedido já chega com datas, noites e pessoas", "Ver como chega", "chega"]],
+    "balcao": [["O telefone toca com gente ao balcão", "A encomenda faz-se no site, com dia e hora", "Experimentar uma encomenda", "pedido"],
+               ["Encomendas em papelinhos e mensagens", "Cada uma chega com produto, dia e contacto", "Ver como chega", "chega"],
+               ["“Hoje estão abertos?”", "O aviso do topo muda-se pelo telemóvel", "Mudar o aviso", "publicar"]],
+    "mesa": [["O telefone toca em plena hora de almoço", "O cliente reserva a mesa no site", "Experimentar uma reserva", "pedido"],
+             ["Reservas apontadas à pressa", "Cada uma chega com dia, hora e pessoas", "Ver como chega", "chega"],
+             ["“Hoje há prato do dia?”", "O aviso do topo muda-se pelo telemóvel", "Mudar o aviso", "publicar"]],
+    "loja": [["“Têm isto? Como faço para pedir?”", "O cliente escolhe o que procura e envia o pedido", "Experimentar um pedido", "pedido"],
+             ["Mensagens em várias aplicações", "Cada pedido chega já com o que a pessoa procura", "Ver como chega", "chega"],
+             ["Novidades que passam despercebidas", "O aviso do topo muda-se pelo telemóvel", "Mudar o aviso", "publicar"]],
+    "estudio": [["O telefone toca a meio de um serviço", "O cliente marca no site, com dia e hora", "Experimentar uma marcação", "pedido"],
+                ["Marcações em papel e mensagens", "Cada uma chega com serviço, dia e hora", "Ver como chega", "chega"],
+                ["Uma vaga que fica livre à última hora", "O aviso do topo muda-se pelo telemóvel", "Mudar o aviso", "publicar"]],
+    "obra": [["Pedidos sem localidade nem fotografias", "O cliente explica o trabalho e junta fotografias", "Experimentar o pedido", "pedido"],
+             ["“Quanto leva?”, a meio de um trabalho", "O pedido fica escrito, para responder com calma", "Ver como chega", "chega"]],
+    "tecnico": [["Pedidos que chegam incompletos", "O cliente escolhe o assunto e diz onde é", "Experimentar o pedido", "pedido"],
+                ["O telefone toca a meio de um trabalho", "O pedido fica escrito, para responder com calma", "Ver como chega", "chega"]],
+    "associacao": [["Inscrições em folhas e por telefone", "A inscrição faz-se no site, a qualquer hora", "Experimentar a inscrição", "pedido"],
+                   ["Nomes e contactos juntos à mão", "Cada inscrição chega com atividade e contacto", "Ver como chega", "chega"],
+                   ["Datas que mudam à última hora", "O aviso do topo muda-se pelo telemóvel", "Mudar o aviso", "publicar"]],
+}
+DIA["luminosa"] = DIA["refugio"]
+OUTRO = [["Pedidos por telefone e mensagens", "O pedido faz-se no site, a qualquer hora", "Experimentar o pedido", "pedido"],  # formulário com textos próprios ("pedido" ou "inscricao" no JSON)
+         ["Responder às mesmas perguntas", "Cada pedido chega com o assunto e o contacto", "Ver como chega", "chega"], DIA["balcao"][2]]
+ONDE = {"balcao": "encomendar", "loja": "encomendar", "estudio": "marcar", "obra": "orcamento", "tecnico": "pedido", "associacao": "inscricao"}
+
+def dia_html(linhas, titulo="O que este site pode tratar por vocês"):
+    li = "".join(f'<li><p>{e(a)}</p><b>{e(b)}</b><a href="#{z}"{x}>{e(c)} <span aria-hidden="true">→</span></a></li>' for a, b, c, z, x in linhas)
+    return f'<h2>{e(titulo)}</h2><ul class="dd">{li}</ul><p class="nota">Estas linhas são só do esboço, para experimentarem. Não aparecem no site final.</p>'
+
+def por_dia(m, corpo, d=None):
+    """Põe o bloco antes da secção do formulário (na loja, onde o formulário está junto aos produtos, a seguir a eles). "dia" no JSON troca as linhas; false retira."""
+    d = d or {}; l = d.get("dia", OUTRO if d.get("pedido") or d.get("inscricao") else DIA.get(m["id"]))
+    if not l or m["id"] == "junta": return corpo
+    if not destaque(m): l = [x for x in l if x[3] != "publicar"]
+    if len(l) == 2 and "dia" not in d: l = l + [ACEITE]
+    i = ONDE.get(m["id"], "reservar")
+    alvo = {"loja": '<section id="oferta"', "tecnico": '<section id="como"'}.get(m["id"], f'<section id="{i}"')
+    assert corpo.count(alvo) == 1, (m["id"], alvo)
+    s = f'<section id="dia" class="rv"><div class="k">No vosso dia a dia</div>{dia_html([(a, b, c, i if z == "pedido" else z, "") for a, b, c, z in l])}</section>\n'
+    return corpo.replace(alvo, s + alvo)
+
 def publicar(m):
     """Do lado do dono: muda o aviso em destaque. Só muda na página aberta."""
     if not destaque(m): return ""
@@ -189,7 +237,7 @@ def chega(titulo, linha1, linha2, dono="o pedido", grupos=()):
         r = t
         for k, g in enumerate(grupos): r = r.replace("{%d}" % k, g)
         return e(r)
-    return (f'<div class="form chega" style="margin-top:16px;--tx:#23261F;--h:#23261F;--sv:#5F5F58;--a2:var(--a);background:#fff;color:var(--tx);border-left:4px solid var(--a);gap:6px">'
+    return (f'<div class="form chega" id="chega" style="margin-top:16px;--tx:#23261F;--h:#23261F;--sv:#5F5F58;--a2:var(--a);background:#fff;color:var(--tx);border-left:4px solid var(--a);gap:6px">'
             f'<div class="lbl">Assim chega {e(dono)}</div>'
             f'<small class="nota">{e(titulo)} · agora</small><b style="font-size:15.5px" data-m="{e(linha1)}">{p(linha1)}</b><span style="font-size:14.5px" data-m="{e(linha2)}">{p(linha2)}</span>'
             f'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px"><button type="button" class="btn p" data-aceita style="padding:8px 14px;font-size:14px;min-height:44px">Aceitar</button><button type="button" class="btn o" data-responde style="padding:8px 14px;font-size:14px;min-height:44px;color:var(--h)">Responder</button></div>'
@@ -321,7 +369,7 @@ var l=el('a','bt2','Ver o aviso');l.href='#destaque';l.onclick=function(){ds.cla
 // ouvir a página
 var ov=q('.ouve'),sy=window.speechSynthesis;if(ov&&sy&&window.SpeechSynthesisUtterance){ov.hidden=false;var vez=0,le=false;function cala(){vez++;sy.cancel();le=false;lbl(ov,false)}
 ov.onclick=function(){if(le)return cala();sy.cancel();le=true;lbl(ov,true);var eu=++vez,vo=sy.getVoices(),z=vo.filter(function(x){return /^pt[-_]PT/i.test(x.lang)})[0]||vo.filter(function(x){return /^pt/i.test(x.lang)})[0];
-var ts=qa('main h1,main .hero p,main .dst b,main .dst p,main h2,main .card .ct,main a.form,main .lista li>span:first-child,main .evs li>span:nth-child(2),main .lead,main .info span').filter(function(x){return !x.closest('#publicar,#instalar,.chega')}).map(function(x){return [].map.call(x.children.length?x.children:[x],function(y){return y.textContent.trim()}).filter(Boolean).join('. ')});
+var ts=qa('main h1,main .hero p,main .dst b,main .dst p,main h2,main .card .ct,main a.form,main .lista li>span:first-child,main .evs li>span:nth-child(2),main .lead,main .info span').filter(function(x){return !x.closest('#publicar,#instalar,#dia,.chega')}).map(function(x){return [].map.call(x.children.length?x.children:[x],function(y){return y.textContent.trim()}).filter(Boolean).join('. ')});
 ts.forEach(function(t,k){var u=new SpeechSynthesisUtterance(t);u.lang='pt-PT';if(z)u.voice=z;u.onend=function(){if(eu===vez&&k===ts.length-1)cala()};sy.speak(u)})};addEventListener('pagehide',function(){sy.cancel()})}
 // instalar
 var it=q('#instalar');if(it){var ib=q('.bt2',it),ir=q('[role=status]',it),ip=null;function ja(){ib.hidden=true;ib.style.display='none';ir.textContent='Já está instalado neste aparelho.'}if(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)ja();
