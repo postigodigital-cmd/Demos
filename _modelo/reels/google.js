@@ -2,9 +2,11 @@
 /* Imagens 4:3 (1200×900) para as publicações do Perfil Google, com o palco dos carrosséis.
    node _modelo/reels/google.js   Saída: ig/google/<nome>.jpg
    data = dia da publicação (os calendários dos exemplos mostram esse mês). */
+/* Dos modelos em uso só se mostra a secção: sem cabeçalho fixo, barra de baixo nem botões flutuantes. */
+const LIMPA=d=>{const w=d.defaultView;[...d.querySelectorAll('body *')].forEach(e=>{if(/^(fixed|sticky)$/.test(w.getComputedStyle(e).position))e.style.display='none'});d.querySelectorAll('.rv').forEach(e=>{e.style.cssText+=';opacity:1;transform:none;transition:none'})};
 const G={
-'2027-01-07-encomendas':{data:'2027-01-07',unico:1,k:'Para negócios locais',slides:[{t:'A encomenda feita,<br><i>a horas de levantar.</i>',pag:'encomendas',alvo:'#prods',faz:d=>{let x=[...d.querySelectorAll('#prods *')].find(e=>!e.children.length&&/^Bolo-rei$/.test(e.innerText));if(x){while(!x.querySelector('button'))x=x.parentElement;x.style.display='none'}const m=()=>[...d.querySelectorAll('#prods button')].filter(b=>b.innerText.trim()=='+');m()[1].click();m()[1].click();m()[2].click()}}]},
-'2027-01-14-datas-livres':{data:'2027-01-14',unico:1,claro:1,k:'Para alojamentos',slides:[{t:'As datas livres,<br><i>sempre à vista.</i>',pag:'reservas',alvo:'#cal',folga:8,faz:d=>{const l=()=>[...d.querySelectorAll('#cal button,#cal td,#cal div')].filter(x=>/^(16|19)$/.test(x.innerText.trim())&&!x.children.length);l()[0].click();l()[1].click()}}]},
+'2027-01-07-encomendas':{data:'2027-01-07',unico:1,k:'Para negócios locais',slides:[{t:'A encomenda feita,<br><i>a horas de levantar.</i>',pag:1,modelo:'balcao',alvo:'#encomendar .form',folga:18,faz:LIMPA}]},
+'2027-01-14-datas-livres':{data:'2027-01-14',unico:1,claro:1,k:'Para alojamentos',slides:[{t:'As datas livres,<br><i>sempre à vista.</i>',pag:1,modelo:'refugio',alvo:'#reservar .form',folga:18,faz:LIMPA}]},
 '2027-01-21-orcamento':{data:'2027-01-21',unico:1,k:'Para empresas e ofícios',slides:[{t:'O pedido chega<br><i>bem explicado.</i>',pag:'orcamento',alvo:'#tp',folga:60,faz:d=>{d.querySelector('#ds').value='Remodelar uma cozinha com cerca de 10 m²: bancada, azulejos e pintura.'}}]},
 '2027-01-28-como-trabalhamos':{data:'2027-01-28',claro:1,k:'Como trabalhamos',slides:[{t:'Sem <i>surpresas.</i>',itens:['Esboço grátis, antes de decidir','Proposta escrita, com preço fechado','50% com o esboço aprovado, 50% na entrega','Site e domínio em seu nome']}]}
 };

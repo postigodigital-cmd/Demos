@@ -28,7 +28,7 @@ async function mostrar(c,i){
   if(!s.pag){q('#s').innerHTML='<div class="m">'+cab+(s.p?'<p>'+s.p+'</p>':'')+(s.itens?'<ol>'+s.itens.map((x,n)=>'<li><b>'+(n+1)+'</b>'+x+'</li>').join('')+'</ol>':'')+(s.fim?'<div class="f">postigodigital.pt<br>WhatsApp 923 225 607</div>':'')+'</div>'}
   else{
     q('#s').innerHTML='<div class="cab">'+cab+'</div><div class="tel"><div class="e">'+MOLDURA.barra('#F2EDE2')+'<iframe></iframe></div></div>';
-    const f=q('iframe');await new Promise(k=>{f.onload=k;f.src='/exemplo-'+s.pag+'/?l=pt'});
+    const f=q('iframe');await new Promise(k=>{f.onload=k;f.src=s.modelo?'/modelos/'+s.modelo+'/':'/exemplo-'+s.pag+'/?l=pt'});
     const d=f.contentDocument,st=d.createElement('style');
     st.textContent='@font-face{font-family:Georgia;src:url(/_modelo/kit/lora.woff2);font-weight:400 700}html{scroll-behavior:auto!important}footer{display:none!important}body{padding-bottom:400px}';d.head.append(st);
     q('.barra-tel').outerHTML=MOLDURA.barra(d.defaultView.getComputedStyle(d.body).backgroundColor);if(s.faz)s.faz(d);await d.fonts.ready;
