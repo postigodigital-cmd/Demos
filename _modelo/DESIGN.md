@@ -173,5 +173,5 @@ Pedido do Francisco (27/12): considerar nos modelos os pontos feitos para as jun
 - Só em imagens, vídeos e publicações que mostram um telemóvel (Francisco, 30/12). As páginas dos esboços e dos sites nunca levam estes símbolos: quem as abre já tem os do próprio telemóvel.
 - A barra tem a cor do topo da página (`MOLDURA.corTopo`), com símbolos claros ou escuros conforme o fundo.
 - Stories do destaque “exemplos”: `node _modelo/reels/destaque.js` (ig/destaques/). Republicações com abertura e cores novas: roteiros `rep-*`, já com som (ig/rep/).
-- Perfil Google: imagens 4:3 (1200 × 900), com o telemóvel inteiro, para não serem cortadas: `node _modelo/reels/google.js` (ig/google/). Marcações, encomendas e calendários mostram-se sempre a partir de `modelos/` (campo `modelo`), não das páginas `exemplo-*`, que ainda têm a escolha de datas antiga (Francisco, 2/1).
+- Perfil Google: imagens 4:3 (1200 × 900), com o telemóvel inteiro, para não serem cortadas: `node _modelo/reels/google.js` (ig/google/). As páginas `exemplo-*` têm desde 2/1 a mesma escolha de datas dos `modelos/` (chegada e saída com faixa; quatro dias de cada vez com "Mais dias"): mudar uma é mudar a outra.
 - Uma peça nova com telemóvel usa a mesma moldura. Antes de entregar, confirmar os dois pontos na imagem final: símbolos e proporção.

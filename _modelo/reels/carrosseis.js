@@ -23,7 +23,7 @@ empresas:{data:'2027-01-28',claro:1,k:'Para empresas e ofícios',slides:[
   {t:'Menos telefonemas,<br><i>melhores pedidos.</i>',p:'Três coisas que o site da sua empresa pode tratar enquanto está em obra.',itens:['Mostrar os trabalhos feitos','Receber pedidos de orçamento','Marcar visitas técnicas']},
   {k:'1 · Mostrar',t:'Os seus trabalhos,<br><i>por tipo e por zona.</i>',pag:'obras',alvo:'#cards',folga:4},
   {k:'2 · Orçamentar',t:'O pedido chega<br><i>bem explicado.</i>',pag:'orcamento',alvo:'#tp',folga:60,faz:d=>{d.querySelector('#ds').value='Remodelar uma cozinha com cerca de 10 m²: bancada, azulejos e pintura.'}},
-  {k:'3 · Visitar',t:'A visita marcada<br><i>no dia certo.</i>',pag:'visita',alvo:'#cal',folga:60,faz:d=>[...d.querySelectorAll('#cal button')].find(b=>b.innerText.trim()=='›').click()},
+  {k:'3 · Visitar',t:'A visita marcada<br><i>no dia certo.</i>',pag:'visita',alvo:'#cal',folga:60,faz:d=>d.querySelector('#cal [data-m="1"]').click()},
   fim('E na sua empresa,<br><i>o que tira mais tempo?</i>','da sua empresa')]},
 associacoes:{data:'2027-02-05',k:'Para associações',slides:[
   {t:'Mais tempo<br><i>para as atividades.</i>',p:'Três coisas que o site da sua associação pode simplificar.',itens:['Inscrições online','Lista de inscritos pronta','Avisos a quem os quer receber']},
