@@ -303,7 +303,7 @@ def gerar_demos():
             j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelo-junta.json"), encoding="utf-8"))
             open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(modelo_freguesia.pagina(j, "junta", gerar_auto)); modelo_freguesia.instalavel(j, d); continue
         n = {**m, "selos": selo_exemplo(NOTAS[m["id"]])} if m["id"] in NOTAS else m
-        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(n, n["hero"](n) + corpo(n), n["hcss"])); X.ficheiros(m, d)
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(pagina(n, n["hero"](n) + X.por_dia(n, corpo(n)), n["hcss"])); X.ficheiros(m, d)
 
     import gerar_auto  # modelo Empresa (29/12): página própria, em modelo_empresa.py
     gerar_auto.gerar(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modelo-empresa.json"), encoding="utf-8")), os.path.join(RAIZ, "empresa"), "empresa")
