@@ -1,6 +1,7 @@
 /* Um roteiro por vídeo. t em segundos; as ações correm na página de exemplo, dentro do telemóvel do palco. */
 const FIM={t:'Esboço grátis<br><i>em 48 horas.</i>',p:'Só avança se gostar.'};
-const calDia=(id,n)=>d=>[...d.querySelectorAll(id+' .cal-g button')].filter(b=>!/pas|oc/.test(b.className)).find(b=>+b.textContent===n);
+/* dia n no calendário de alojamentos; nas marcações (quadros de quatro dias), o último dia livre à vista */
+const calDia=(id,n)=>d=>d.querySelector(id+' .d4g')?[...d.querySelectorAll(id+' .d4g button:not(:disabled)')].pop():[...d.querySelectorAll(id+' .cal-g button:not(:disabled)')].find(b=>+b.textContent===n);
 const texto=(s,x)=>d=>[...d.querySelectorAll(s)].find(b=>b.textContent.includes(x));
 const reserva=(o)=>[
  {t:o+.2,rolar:'#datas',folga:14,d:.9},
@@ -104,7 +105,7 @@ const TODOS={
  inicio:{k:'Para assistência técnica',t:'Visitas marcadas<br><i>sem telefonemas.</i>',p:'O cliente trata de tudo no site.'},fim:FIM,
  legendas:[{t:0,k:'Passo 1',x:'O cliente diz<br><i>o que precisa</i>'},{t:6.6,k:'Passo 2',x:'Escolhe o dia<br><i>e o período</i>'},{t:10.8,k:'Passo 3',x:'Deixa a morada<br><i>e o contacto</i>'},{t:14.8,k:'Do seu lado',x:'Visitas por dia<br><i>e por zona</i>'}],
  acoes:[{t:2.2,rolar:'#mt',folga:60,d:.7},{t:3.8,tocar:texto('#mt .opc','Manutenção')},{t:4.3,em:'#cp',escrever:'3500-120',d:.6},{t:5.6,tocar:'#vz'},
-  {t:6.6,rolar:'#cal',folga:60,d:.7},{t:8.2,tocar:d=>[...d.querySelectorAll('#cal .cal-g button')].filter(b=>!/pas|oc/.test(b.className))[4]},{t:8.6,rolar:'#pr',folga:300,d:.6},{t:9.8,tocar:texto('#pr .chip','Tarde')},
+  {t:6.6,rolar:'#cal',folga:60,d:.7},{t:8.2,tocar:d=>[...d.querySelectorAll('#cal .d4g button:not(:disabled)')].pop()},{t:8.6,rolar:'#pr',folga:300,d:.6},{t:9.8,tocar:texto('#pr .chip','Tarde')},
   {t:10.7,rolar:'#f',folga:60,d:.7},{t:11.5,em:'#mo',escrever:'Rua do Exemplo, 12',d:.6},{t:12.1,em:'#nm',escrever:'Rui Costa',d:.4},{t:12.5,em:'#tl',escrever:'912 000 000',d:.4},{t:13.9,tocar:'#f .btn.lg'},
   {t:14.8,rolar:'.dono',folga:24,d:.8}]},
 
