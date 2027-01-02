@@ -14,6 +14,8 @@
 #   "avaliacoes": [{fonte, nota, total}]  só as verificadas, como nos outros modelos; "nota_exemplo" só vale no modelo fictício ("demo")
 #   "abre":      separador que aparece primeiro: orcamento (sem o campo), assistencia ou visita
 #   "textos":    troca palavras para outros ofícios (ver TX), por exemplo numa oficina "Visita" passa a "Marcação" e o local passa a ser o carro
+#   "faiscas":   [x, y, largura/altura]  faíscas de soldadura na abertura: ponto da fotografia em % (só quando a fotografia mostra mesmo soldadura, e com hero_pos ao centro)
+#   "dia":       [[situação, resposta, botão, destino], ...]  bloco "No vosso dia a dia", antes do pedido (ver DIA); destino: orcamento, lista ou visita; false retira o bloco
 #   "t_serv", "l_serv": título e texto da secção de serviços
 import html, json, re
 from urllib.parse import quote
@@ -41,6 +43,11 @@ textarea.cp{min-height:92px;resize:vertical}.fts{display:flex;flex-wrap:wrap;gap
 #lado{background:var(--h);color:#fff}#lado h2{color:#fff}#lado .lead{color:#fff;opacity:.88}.pds{list-style:none;display:grid;gap:12px;margin-top:22px}.pds li{display:grid;gap:12px;padding:16px;border-radius:16px;background:#fff;color:#20252B}.pds li.eu{box-shadow:0 0 0 3px #E9B25A}.pds .ct{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.pds b{display:block;line-height:1.3;color:#14191E}.pds small{display:block;font-size:.875rem;color:#525B63;overflow-wrap:anywhere}
 .fz{flex:none;padding:4px 10px;border-radius:99px;font-size:.8125rem;font-weight:600;background:#FBE9C8;color:#5B3B00}.fz.f1{background:#DCE9F7;color:#123E6B}.fz.f2{background:#E8E4F6;color:#40307A}.fz.f3{background:#D9EFDF;color:#175A2D}
 .pds .ac{display:flex;flex-wrap:wrap;gap:8px}.pds button{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--h);background:#fff;color:var(--h);font-size:.9375rem;font-weight:600;cursor:pointer}.pds button.av{background:var(--h);color:#fff}.pds .rs{padding:12px 14px;border-radius:12px;background:var(--c);font-size:.9375rem}.pds .rs[hidden]{display:none}#cont{margin-top:16px;font-weight:600}#lado .nota{color:#fff;opacity:.85;margin-top:14px}
+.capa .ft{animation:aprox 13s ease-in-out infinite alternate}@keyframes aprox{to{transform:scale(1.16)}}
+.ft:has(.sol){container-type:size}.sol{position:absolute;left:50%;top:50%;width:max(100cqw,calc(100cqh*var(--r)));aspect-ratio:var(--r);transform:translate(-50%,-50%)}.sol div{position:absolute}.sol i{position:absolute;width:4px;height:4px;border-radius:50%;background:#FFE9B0;box-shadow:0 0 6px 2px rgba(255,176,64,.85);opacity:0;animation:faisca var(--t) linear var(--a0) infinite}.parado .ft,.parado .ft *{animation-play-state:paused!important}
+@keyframes faisca{0%{transform:translate(0,0) scale(var(--k));opacity:0;animation-timing-function:ease-out}6%{opacity:1}30%{transform:translate(calc(var(--x)*.5),var(--s)) scale(var(--k));opacity:1;animation-timing-function:ease-in}80%{opacity:.8}100%{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}
+#dia{padding-top:8px}#dia .ante{font-size:.875rem;font-weight:600;color:var(--a);margin-bottom:6px}.dd{list-style:none;display:grid;margin-top:20px;border-bottom:1px solid #D3D9DD}.dd li{display:flex;flex-direction:column;align-items:flex-start;padding:18px 0 10px;border-top:1px solid #D3D9DD}.dd p{color:#525B63}.dd b{margin-top:4px;font-size:1.125rem;line-height:1.35;color:#14191E}.dd a{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:auto;font-weight:600;color:var(--h);text-underline-offset:3px}#dia .nota{margin-top:12px}#pedido{scroll-margin-top:12px}
+@media(min-width:960px){#dia{padding-top:0}.dd{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;border:0}}
 .legal{margin-top:24px;padding-top:18px;border-top:1px solid #DDE1E4}.legal a{display:inline-flex;align-items:center;min-height:44px;margin-right:20px;font-size:.9375rem;text-underline-offset:3px}
 @media(min-width:620px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.fct{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));padding:22px 8px}.fct li{padding:0 18px}.fct li+li{border-top:0;border-left:1px solid #E3E7EA}}
 @media(min-width:960px){.capa h1{max-width:18ch}.zona{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;padding:22px 26px}.zona .res{margin:0}.sv a{grid-template-columns:168px 1fr;min-height:150px}.pds{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.pds .ct{display:grid;gap:8px;justify-items:start}.pds .fz{order:-1}}
@@ -81,6 +88,7 @@ q('#r-nome').textContent=f.nome.value||'Carla Dias';q('#r-resp').textContent=f.r
 function limpa(){q('#feito').hidden=q('#fases').hidden=true}
 f.addEventListener('input',function(){limpa();pinta()});
 d.addEventListener('click',function(x){var a=x.target.closest('[data-sv]');if(!a)return;f.querySelector('[name=tipo][value=orcamento]').checked=true;f.querySelectorAll('[name=sv]')[+a.dataset.sv].checked=true;limpa();pinta()});
+d.addEventListener('click',function(x){var a=x.target.closest('[data-tp]');if(!a)return;f.querySelector('[name=tipo][value='+a.dataset.tp+']').checked=true;limpa();pinta()});
 function tira(){var p=PD.filter(function(z){return z.eu})[0];if(p)qa('#fases li').forEach(function(l,k){l.classList.toggle('on',k<=p.f)})}
 f.addEventListener('submit',function(x){x.preventDefault();pinta();var t=v('tipo'),mk=t==='visita'?1:0;PD=PD.filter(function(z){return !z.eu});
 PD.unshift({eu:1,n:128,nome:f.nome.value.trim()||'Carla Dias',t:assunto(t),l:(f.local.value.trim()||__LOCAL__)+(fts.length&&t!=='visita'?' · '+(fts.length===1?'1 fotografia':fts.length+' fotografias'):''),f:mk,vis:mk?q('#r-det').textContent:''});
@@ -105,6 +113,27 @@ var fa=q('.fala'),fo=fa.querySelector('button');function fal(z){fa.classList.tog
 function ver(){fa.classList.toggle('ver',scrollY>120)}addEventListener('scroll',ver,{passive:true});ver();
 fo.onclick=function(){fal(!fa.classList.contains('on'))};d.addEventListener('click',function(x){if(!fa.contains(x.target)||x.target.closest('.fala a'))fal(false)});
 d.addEventListener('keydown',function(x){if(x.key==='Escape'&&fa.classList.contains('on')){fal(false);fo.focus()}})})()"""
+
+# Bloco "No vosso dia a dia" (02/01/2027): fala com a empresa, só com o que o esboço deixa experimentar. Não faz parte do site final.
+DIA = [["Pedidos sem medidas nem fotografias", "O orçamento chega com local, tipo de trabalho e fotografias", "Experimentar o pedido", "orcamento"],
+       ["“Então, e o meu orçamento?”", "Cada pedido fica numa lista, com a fase em que está", "Ver a lista", "lista"],
+       ["Visitas combinadas ao telefone", "O cliente escolhe um dia que esteja livre", "Marcar uma visita", "visita"]]
+
+def faiscas(d):
+    """Faíscas presas ao ponto da soldadura: a caixa .sol tem o tamanho e a posição que a fotografia ocupa com background-size:cover."""
+    if not d.get("faiscas"): return ""
+    x, y, r = d["faiscas"]
+    h = "".join(f'<i style="--x:{a}px;--s:-{b}px;--y:{c}px;--t:{t}s;--a0:-{o}s;--k:{k}"></i>' for a, b, c, t, o, k in
+                ((-46, 26, 120, 1.9, .2, 1), (34, 34, 96, 1.6, .9, .8), (-18, 42, 150, 2.3, 1.4, 1.1), (58, 18, 130, 2.1, .5, .9), (-70, 14, 84, 1.7, 1.1, .7), (14, 48, 170, 2.6, 2, 1),
+                 (-34, 38, 60, 1.5, .6, .8), (44, 8, 160, 2.4, 1.7, 1.1), (-8, 20, 110, 1.8, 1.3, .7), (78, 30, 70, 2, .1, .8), (-58, 6, 150, 2.5, 1.9, .9), (24, 12, 140, 2.2, .8, .7)))
+    return f'<div class="sol" style="--r:{r}"><div style="left:{x}%;top:{y}%">{h}</div></div>'
+
+def dia(d, t):
+    l = d.get("dia", DIA)
+    if not l: return ""
+    if "dia" not in d and t["visita"] != "Visita": l = l[:2] + [[f'{t["visita"]} combinada ao telefone', l[2][1], "Escolher o dia", "visita"]]
+    li = "".join(f'<li><p>{e(a)}</p><b>{e(b)}</b><a href="#{"lado" if z == "lista" else "pedido"}"{"" if z == "lista" else f' data-tp="{z}"'}>{e(c)} <span aria-hidden="true">→</span></a></li>' for a, b, c, z in l)
+    return f'<section id="dia"><div class="w"><p class="ante">No vosso dia a dia</p><h2>O que este site pode tratar por vocês</h2><ul class="dd">{li}</ul><p class="nota">Estas linhas são só do esboço, para experimentarem. Não aparecem no site final.</p></div></section>\n'
 
 def selos(d):
     """Avaliações verificadas do prospeto ("avaliacoes") ou, só no modelo fictício ("demo"), a etiqueta de exemplo ("nota_exemplo")."""
@@ -160,9 +189,9 @@ def pagina(d, slug, A):
 <header><div class="w"><a class="marca" href="#topo">{logo}<span class="nm">{topo}</span></a><a class="btn p" href="#pedir" aria-label="{e(t["cta"][0])}"><span class="ol">{e(t["cta"][0])}</span><i>{e(t["cta"][1])}</i></a><button class="mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div>
 <nav class="menu" id="menu" aria-label="Secções"><div class="w">{"".join(f'<a href="#{i}">{e(t)}</a>' for i, t in menu)}</div></nav></header>
 <main id="topo">
-<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}"></div>{F.anima(d.get("anima"))}<div class="w"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{selos(d)}<div class="cts"><a class="btn" href="#pedir">{e(t["cta"][0])}</a><a class="btn t" href="#servicos">Ver serviços</a></div></div></div><div class="w">{zon}{fct}</div></div>
+<div class="hero ch"><div class="capa mexe"><div class="ft" style="{fundo}">{faiscas(d)}</div>{F.anima(d.get("anima"))}<div class="w"><h1>{e(d["titulo"])}</h1><p>{e(d["sub"])}</p>{selos(d)}<div class="cts"><a class="btn" href="#pedir">{e(t["cta"][0])}</a><a class="btn t" href="#servicos">Ver serviços</a></div></div></div><div class="w">{zon}{fct}</div></div>
 <section id="servicos"><div class="w"><h2>{e(d.get("t_serv") or "O que fazemos")}</h2>{f'<p class="lead">{e(d["l_serv"])}</p>' if d.get("l_serv") else ""}<ul class="sv">{serv}</ul></div></section>
-<section id="pedir" style="background:var(--c)"><div class="w"><h2>{e(t["t_pedir"])}</h2><p class="lead">{e(t["l_pedir"])}</p><div class="duas">
+{dia(d, t)}<section id="pedir" style="background:var(--c)"><div class="w"><h2>{e(t["t_pedir"])}</h2><p class="lead">{e(t["l_pedir"])}</p><div class="duas">
 <form id="pedido" autocomplete="off"><fieldset><legend>O que precisa?</legend><div class="abas{"" if ass else " n2"}">{abas}</div></fieldset>
 <fieldset data-de="orcamento visita"><legend>{e(t["para_que"])}</legend>{F.radios("sv", nomes)}</fieldset>{det}
 {f'<fieldset data-de="assistencia" hidden><legend>{e(ass[0])}</legend>{F.radios("as", ass[1])}</fieldset>' if ass else ""}
